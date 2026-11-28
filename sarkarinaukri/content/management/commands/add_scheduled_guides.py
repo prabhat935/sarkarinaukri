@@ -449,7 +449,8 @@ SCHEDULED_GUIDES = [
 <tbody>
 <tr><td>Typing test (English)</td><td>35 words per minute (about 10,500 key depressions per hour)</td></tr>
 <tr><td>Typing test (Hindi)</td><td>30 words per minute (about 9,000 key depressions per hour)</td></tr>
-<tr><td>Data entry skill test / DEST</td><td>8,000 key depressions per hour on a computer</td></tr>
+<tr><td>CHSL Data Entry Operator skill test (most departments)</td><td>8,000 key depressions per hour on a computer, 15-minute test</td></tr>
+<tr><td>CHSL Data Entry Operator in Consumer Affairs, the SSC and Culture</td><td>15,000 key depressions per hour, 15-minute test</td></tr>
 </tbody>
 </table>
 <p>Tests usually last 10 to 15 minutes, and you type a given passage. Accuracy matters as well as speed: errors are counted, and too many mistakes mean failure even if your speed is high. Candidates with certain disabilities may get extra time or exemption under the rules in the notification.</p>
@@ -597,6 +598,118 @@ SCHEDULED_GUIDES = [
 
 <h2>How to Practise</h2>
 <p>Learn the fraction table until you can recall any entry in a second; it is the biggest single time-saver. Then practise mixed sets against the clock, because in the exam you will not be told which formula to use. Once percentages are fast, move on to profit and loss and simple and compound interest, which reuse the same multiplying factors. When you take a mock test, use our <a href="/tools/exam-score-calculator/">exam score calculator</a> to see what your wrong answers cost you under negative marking, and read our guide on <a href="/content/guides/negative-marking-when-to-guess/">when to guess</a>.</p>
+""",
+    },
+    {
+        # Source: SSC Notice of Combined Higher Secondary (10+2) Level Examination, 2026 (ssc.gov.in, 07-09-2026)
+        # and SSC notice dated 23-11-2026 on the Tier-I exam city and admission certificate
+        'title': 'SSC CHSL 2026: Exam Pattern, Syllabus, Posts, Salary and Preparation Guide',
+        'slug': 'ssc-chsl-2026-exam-pattern-syllabus',
+        'category': 'exam-guide',
+        'published_date': datetime.date(2026, 11, 27),
+        'excerpt': 'Everything about SSC CHSL 2026 from the official notice: posts and pay levels, eligibility, the Tier-I and Tier-II pattern, typing and skill tests, qualifying marks and syllabus, with links to practice tools and tutorials.',
+        'meta_description': 'SSC CHSL 2026 from the official notice: LDC/JSA and DEO posts, pay, age 18-27, Tier-I and Tier-II pattern, typing test, qualifying marks and syllabus.',
+        'content': """<p>The Combined Higher Secondary (10+2) Level Examination, or CHSL, is the Staff Selection Commission's main exam for 12th-pass candidates. It fills clerical and data entry posts in central government ministries, departments and offices. This guide brings together the rules from the official notice for CHSL 2026, published by the SSC on 7 September 2026, and links to the tools and tutorials on this site that help with each stage.</p>
+
+<h2>Where CHSL 2026 Stands</h2>
+<ul>
+<li><strong>Applications:</strong> closed on 7 October 2026 (fee payment until 8 October, corrections from 14 to 16 October).</li>
+<li><strong>Tier-I:</strong> computer-based exam from 3 to 31 December 2026, as announced by the SSC on 23 November 2026. Candidates can see their exam city now, and the admission certificate comes out two or three days before each candidate's own exam date. See our <a href="/content/admit-card/149/">CHSL 2026 Tier-I admit card post</a>.</li>
+<li><strong>Tier-II:</strong> to be notified later.</li>
+<li><strong>Vacancies:</strong> about 2,536 tentative vacancies. The SSC will publish post-wise and category-wise figures in due course.</li>
+</ul>
+<p>Track the days left with our <a href="/tools/exam-countdown/">exam countdown</a>.</p>
+
+<h2>Posts and Pay</h2>
+<table>
+<thead><tr><th>Post</th><th>Pay level (7th CPC)</th><th>Pay range</th></tr></thead>
+<tbody>
+<tr><td>Lower Division Clerk (LDC) / Junior Secretariat Assistant (JSA)</td><td>Level 2</td><td>Rs 19,900 to 63,200</td></tr>
+<tr><td>Data Entry Operator (DEO)</td><td>Level 4 and Level 5</td><td>Rs 25,500 to 81,100 / Rs 29,200 to 92,300</td></tr>
+<tr><td>Data Entry Operator, Grade 'A'</td><td>Level 4</td><td>Rs 25,500 to 81,100</td></tr>
+</tbody>
+</table>
+<p>The pay range is the basic pay; DA, HRA and transport allowance are added on top. Use our <a href="/tools/7th-pay-commission-salary-calculator/">in-hand salary calculator</a> with Level 2 or Level 4 to see the monthly take-home pay in your city. Posts are allotted on merit and on the order of preferences you give in the online option form, so think about that order carefully: the notice warns that a candidate who is allotted a post but does not meet its standards is rejected, not moved to another post.</p>
+
+<h2>Eligibility</h2>
+<h3>Education (as on 7 October 2026)</h3>
+<ul>
+<li><strong>LDC/JSA and most DEO posts:</strong> 12th standard pass from a recognised board or university.</li>
+<li><strong>DEO / DEO Grade 'A' in the Ministry of Consumer Affairs, Food and Public Distribution, the SSC and the Ministry of Culture:</strong> 12th pass in the Science stream with Mathematics as a subject.</li>
+<li>Candidates who had appeared in the 12th exam could apply, but must have passed by 7 October 2026.</li>
+</ul>
+<h3>Age (as on 1 August 2026)</h3>
+<p>18 to 27 years: born not before 2 August 1999 and not later than 1 August 2008. The upper limit is relaxed as follows:</p>
+<table>
+<thead><tr><th>Category</th><th>Relaxation</th></tr></thead>
+<tbody>
+<tr><td>SC / ST</td><td>5 years</td></tr>
+<tr><td>OBC</td><td>3 years</td></tr>
+<tr><td>PwBD</td><td>10 years</td></tr>
+<tr><td>PwBD (OBC)</td><td>13 years</td></tr>
+<tr><td>PwBD (SC/ST)</td><td>15 years</td></tr>
+<tr><td>Ex-servicemen</td><td>3 years after deducting military service from actual age on 1 August 2026</td></tr>
+<tr><td>Central Government civilian employees with 3 years' regular service</td><td>Up to 40 years (higher for SC/ST)</td></tr>
+</tbody>
+</table>
+<p>The notice lists further categories, such as defence personnel disabled in operations. Check your own case with our <a href="/tools/age-eligibility-calculator/">age eligibility calculator</a>, and read why EWS candidates get no age relaxation in our <a href="/content/guides/age-relaxation-government-jobs-2026/">age relaxation guide</a>.</p>
+<h3>Fee</h3>
+<p>Rs 100. Women and candidates from the SC, ST, PwBD and ex-servicemen (eligible for reservation) categories were exempt.</p>
+
+<h2>Exam Pattern</h2>
+<h3>Tier-I (computer-based)</h3>
+<table>
+<thead><tr><th>Part</th><th>Questions / marks</th></tr></thead>
+<tbody>
+<tr><td>English Language (Basic Knowledge)</td><td>25 / 50</td></tr>
+<tr><td>General Intelligence</td><td>25 / 50</td></tr>
+<tr><td>Quantitative Aptitude (Basic Arithmetic Skill)</td><td>25 / 50</td></tr>
+<tr><td>General Awareness</td><td>25 / 50</td></tr>
+<tr><td><strong>Total</strong></td><td><strong>100 / 200</strong></td></tr>
+</tbody>
+</table>
+<p>60 minutes in all, with a sectional timer of 15 minutes for each part (80 minutes, with 20 minutes per part, for candidates eligible for a scribe). Each question carries 2 marks and <strong>0.50 marks are deducted for each wrong answer</strong>. Tier-I is used to shortlist candidates for Tier-II.</p>
+
+<h3>Tier-II (computer-based, two sessions on the same day)</h3>
+<table>
+<thead><tr><th>Section</th><th>Questions</th><th>Marks</th><th>Time</th></tr></thead>
+<tbody>
+<tr><td>Section I: Mathematical Abilities + Reasoning and General Intelligence</td><td>30 + 30</td><td>180</td><td>1 hour (30 minutes each)</td></tr>
+<tr><td>Section II: English Language and Comprehension + General Awareness</td><td>40 + 20</td><td>180</td><td>1 hour (40 + 20 minutes)</td></tr>
+<tr><td>Section III: Computer Knowledge Test</td><td>15</td><td>45 (qualifying)</td><td>15 minutes</td></tr>
+<tr><td>Section IV: Skill Test / Typing Test</td><td>-</td><td>Qualifying</td><td>15 minutes (DEO) / 10 minutes (LDC/JSA)</td></tr>
+</tbody>
+</table>
+<p>Each question in Sections I to III carries 3 marks, and <strong>1 mark is deducted for each wrong answer</strong>. Sections I, II and III form Session I (2 hours 15 minutes); the skill or typing test is Session II. You must qualify in every section.</p>
+
+<h3>Skill test and typing test</h3>
+<ul>
+<li><strong>LDC/JSA typing test:</strong> 35 words per minute in English or 30 in Hindi (about 10,500 and 9,000 key depressions per hour), judged on accuracy over a 10-minute passage. The medium chosen in the application form cannot be changed. <strong>Hindi must be typed in the Mangal font</strong>; any other font leads to disqualification.</li>
+<li><strong>DEO skill test, most departments:</strong> 8,000 key depressions per hour, entering an English passage of about 2,000 to 2,200 key depressions in 15 minutes.</li>
+<li><strong>DEO skill test in Consumer Affairs, the SSC and Culture:</strong> 15,000 key depressions per hour, with a passage of about 3,700 to 4,000 key depressions in 15 minutes.</li>
+</ul>
+<p>Practise with our <a href="/tools/ssc-typing-test/">English typing test</a> and our <a href="/tools/hindi-typing-test/">Hindi typing test</a>, which uses Unicode Hindi, the same kind of text the Mangal font displays. Our <a href="/content/guides/ssc-typing-skill-test-preparation/">typing and skill test guide</a> has a six-week plan.</p>
+
+<h3>Qualifying marks and normalisation</h3>
+<p>The minimum qualifying marks in Tier-I and in Sections I to III of Tier-II are <strong>30% for unreserved, 25% for OBC and EWS, and 20% for all other categories</strong>. Scores from different shifts are normalised using the procedure in the SSC's notice of 2 June 2025, and the normalised scores decide merit and cut-offs. Separate cut-offs may be set for the three groups of posts. After each tier, tentative answer keys are published; objections cost Rs 50 per question and the fee is not refunded. Work out your raw score from the key with our <a href="/tools/exam-score-calculator/">exam score calculator</a>, which has the +2 / &minus;0.5 scheme of Tier-I built in.</p>
+
+<h2>Syllabus in Brief</h2>
+<ul>
+<li><strong>Quantitative Aptitude / Mathematical Abilities:</strong> number systems; percentages, ratio and proportion, square roots, averages, simple and compound interest, profit and loss, discount, partnership, mixture and alligation, time and distance, time and work; basic algebra; geometry; mensuration; trigonometry; and tables and graphs (Tier-II adds mean, median, mode, standard deviation and simple probability). Start with our <a href="/content/guides/percentages-government-exams-practice/">percentages tutorial</a>, which the other arithmetic topics build on.</li>
+<li><strong>General Intelligence / Reasoning:</strong> verbal and non-verbal questions: analogies, classification, series, coding-decoding, Venn diagrams, paper folding and punched holes, embedded figures, space orientation, numerical operations and problem solving.</li>
+<li><strong>English:</strong> spot the error, fill in the blanks, synonyms and antonyms, spellings, idioms, one-word substitution, sentence improvement, voice and narration, sentence shuffling, cloze and comprehension passages. Tier-II comprehension includes one simple passage and one based on a current affairs editorial or report.</li>
+<li><strong>General Awareness:</strong> current events, everyday science, and India and its neighbours: history, culture, geography, economy, policy and scientific research.</li>
+<li><strong>Computer Knowledge (Tier-II):</strong> computer basics and memory, Windows and keyboard shortcuts, MS Word, Excel and PowerPoint, internet and e-mail, e-banking, and the basics of networking and cyber security.</li>
+</ul>
+
+<h2>How to Prepare</h2>
+<ul>
+<li><strong>Tier-I first.</strong> With the exam running through December, focus on timed mock tests. Each section has its own 15-minute timer, so practise finishing 25 questions in 15 minutes per section rather than one 60-minute paper.</li>
+<li><strong>Mind the negative marking.</strong> At +2 / &minus;0.5, a blind guess is only slightly positive on average and a guess between two options is clearly worth taking. Our guide to <a href="/content/guides/negative-marking-when-to-guess/">negative marking</a> works through the numbers. In Tier-II the penalty is a third of the marks, so be more careful there.</li>
+<li><strong>Start typing practice now,</strong> not after Tier-I. Reaching 35 WPM with good accuracy takes most people several weeks.</li>
+<li><strong>Keep documents ready</strong> for document verification: 12th marksheet, category certificate in the central format, and the PwBD or ex-servicemen documents if you claim those. Our <a href="/content/guides/document-verification-government-exams-checklist/">document verification checklist</a> covers the details.</li>
+</ul>
+<p>The figures here are from the SSC's notice for CHSL 2026. If the SSC issues a corrigendum, the latest notice on ssc.gov.in prevails.</p>
 """,
     },
 ]
