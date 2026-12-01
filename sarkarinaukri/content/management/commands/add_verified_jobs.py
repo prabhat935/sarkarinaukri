@@ -934,6 +934,69 @@ VERIFIED_JOBS = [
             'Interview dates will be announced separately.'
         ),
     },
+    {
+        # Source: UPSC Advertisement No. 14/2026, uploaded 27 Nov 2026 (official PDF on upsc.gov.in)
+        'slug': 'upsc-advt-14-2026-specialist-microbiology-radio',
+        'location': ('Dholpur House, Shahjahan Road', 'New Delhi', 'Delhi', '110069'),
+        'qualification': 'pg',
+        'title': 'UPSC Microbiology and Radio-diagnosis Specialist Recruitment 2026 (8 Posts, Advt 14/2026)',
+        'organization': 'upsc',
+        'category': 'medical',
+        'vacancies': 8,
+        'application_start_date': datetime.date(2026, 11, 28),
+        'application_end_date': datetime.date(2026, 12, 18),
+        'exam_date': None,
+        'max_age': 50,
+        'min_age': None,
+        'salary_min': Decimal('67700'),
+        'salary_max': Decimal('208700'),
+        'application_fee': Decimal('25'),
+        'application_link': 'https://upsconline.nic.in',
+        'meta_description': (
+            'UPSC Advt 14/2026: 6 Specialist Grade-III (Microbiology/Bacteriology) and 2 Radio-diagnosis '
+            'posts at Level 11 plus NPA. Apply by 6 pm, 18 Dec 2026.'
+        ),
+        'eligibility': (
+            'Specialist Grade-III (Microbiology or Bacteriology), 6 posts: a post-graduate medical qualification '
+            'listed in Schedule-VI of the CHS (amended) Rules 2019, namely MD or DNB in Bacteriology or '
+            'Microbiology, or MBBS with an M.Sc. in Medical Bacteriology, or an M.Sc. in Medical Microbiology or '
+            'Medical Bacteriology with a Ph.D. or D.Sc. in the same subject. You also need three years\' '
+            'experience in the speciality after your first post-graduate degree.\n\n'
+            'Specialist Grade-II (Junior Scale), Radio-diagnosis, 2 posts: a recognised medical qualification '
+            'under the Indian Medical Council Act, 1956, plus an MD in Radio-diagnosis or a two-year DMRD or '
+            'equivalent diploma, with three years\' experience after the post-graduate degree or five years after '
+            'the diploma.\n\n'
+            'Upper age limit: for the Microbiology posts, 40 years for unreserved, 43 for OBC and 45 for SC '
+            'candidates; for the Radio-diagnosis posts (one OBC and one SC vacancy), 48 for OBC and 50 for SC. '
+            'Candidates with benchmark disabilities get up to 10 more years. Age and all other conditions are '
+            'judged on the closing date, 18 December 2026.'
+        ),
+        'description': (
+            'The Union Public Service Commission has advertised eight Group A gazetted specialist doctor posts '
+            'under Advertisement No. 14/2026. Both posts are at Level 11 of the 7th Pay Commission pay matrix '
+            '(Rs 67,700 to 2,08,700 basic), plus non-practising allowance; private practice of any kind is not '
+            'allowed.\n\n'
+            'The posts:\n'
+            '1. Specialist Grade-III (Microbiology or Bacteriology), Department of Health and Family Welfare: '
+            '6 vacancies (UR 3, OBC 2, SC 1). This is a permanent post in the non-teaching specialist sub-cadre '
+            'of the Central Health Service. The work is research in the speciality and patient care. '
+            'Headquarters are in Himachal Pradesh, Delhi and West Bengal, but officers can be posted anywhere in '
+            'India, and may be required to serve in defence-related posts for up to four years (not after ten '
+            'years of service, and ordinarily not after the age of 45).\n'
+            '2. Specialist Grade-II (Junior Scale), Radio-diagnosis, New Delhi Municipal Council: 2 vacancies '
+            '(OBC 1, SC 1), based in New Delhi. The work is patient care and research in the speciality.\n\n'
+            'Both posts are not reserved for, but are open to, candidates with suitable benchmark disabilities, '
+            'as set out in the notice. Probation is one year.\n\n'
+            'Selection: UPSC usually shortlists candidates on the information in the online application and '
+            'calls them for an interview, and may hold a Recruitment Test first. Shortlisting can use higher '
+            'qualifications or more experience than the minimum, so enter every qualification and upload clear '
+            'experience certificates in the prescribed format. The minimum interview score is 50 out of 100 for '
+            'unreserved, 45 for OBC and 40 for SC, ST and disabled candidates.\n\n'
+            'Fee: Rs 25, paid online. Women, SC, ST and disabled candidates pay no fee.\n\n'
+            'Important dates: apply on upsconline.nic.in from 28 November 2026 until 6 pm on 18 December 2026. '
+            'Interview dates will be announced separately.'
+        ),
+    },
 ]
 
 

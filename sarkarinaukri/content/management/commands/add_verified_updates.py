@@ -158,6 +158,44 @@ ADMIT_CARDS = [
             'not allowed inside; the admit card lists the full set of prohibited items.'
         ),
     },
+    {
+        # Source: SSC Important Notice F.No. HQ-EC033/7/2025-EC dated 27.11.2026 (re-exam of SI in DP and
+        # CAPFs Examination 2026, Paper-1, Shift-I of 26.11.2026), ssc.gov.in
+        'slug': 'ssc-si-dp-capf-2026-paper-1-re-exam-admit-card',
+        'exam_name': 'SSC SI in Delhi Police and CAPFs 2026 Paper-1 Re-Exam (Shift-I, 26 Nov)',
+        'organization': 'ssc',
+        'category': 'police',
+        'exam_date': datetime.date(2026, 12, 2),
+        'admit_card_date': datetime.date(2026, 11, 28),
+        'download_link': 'https://ssc.gov.in',
+        'exam_duration': '',
+        'description': (
+            'The Staff Selection Commission has cancelled the Shift-I paper of the Sub-Inspector in Delhi Police '
+            'and Central Armed Police Forces Examination, 2026 (Paper-1) held on 26 November 2026. In a notice '
+            'dated 27 November 2026, the SSC said it found that questions had been repeated in that shift\'s '
+            'question paper.\n\n'
+            'Who is affected: only candidates who sat the exam in Shift-I on 26 November 2026. They must take a '
+            're-examination, which the SSC has fixed for Wednesday, 2 December 2026. Candidates who took the exam '
+            'in any other shift or on any other date are not affected by this notice.\n\n'
+            'New venue and admit card: the revised venue and the Admission Certificate for the re-exam are made '
+            'available on the SSC website from 28 November 2026. Do not go to your old centre: the venue can be '
+            'different from the one on your earlier admission certificate. Log in on ssc.gov.in with your '
+            'registration details and download the new admission certificate for the re-exam.\n\n'
+            'Your earlier Shift-I attempt is cancelled, so only your performance in the re-exam will count for '
+            'Paper-1. The SSC has asked candidates to check its website regularly for further updates. Candidates '
+            'whose Constable (GD) physical test dates clash with the SI exam schedule were covered by a separate '
+            'SSC notice of 17 November 2026.'
+        ),
+        'instructions': (
+            'Download the new Admission Certificate for the re-exam and check the date (2 December 2026), shift, '
+            'reporting time and venue on it carefully, because the venue may have changed.\n\n'
+            'Carry the documents your Admission Certificate asks for, normally a printout of it and an original '
+            'photo identity document. Reach the venue well before the reporting time printed on the card; entry '
+            'closes before the exam starts.\n\n'
+            'If you cannot find a re-exam admission certificate in your login although you sat Shift-I on '
+            '26 November, contact the SSC regional office for your region (listed on ssc.gov.in) without delay.'
+        ),
+    },
 ]
 
 
