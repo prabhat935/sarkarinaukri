@@ -1,0 +1,232 @@
+"""
+Finds new notices on official recruitment websites and lists them in the
+admin ("Official notices found") for the editor to review. It never publishes
+anything: posts are still written by hand from the official PDF, which keeps
+the site clear of Google's rules on automatically generated content.
+
+Sources are public pages that the organisations publish for everyone. Sites
+that refuse automated requests are not covered and are checked by hand: SSC
+(JavaScript notice board), UPSC (its feed refuses automated clients) and RSSB
+Rajasthan (its server needs an outdated TLS setting).
+
+Run it with `python manage.py detect_notices`; the site also runs it in the
+background at most once every 6 hours (see maybe_run_in_background).
+"""
+import html
+import logging
+import re
+import threading
+import time
+import urllib.request
+from html.parser import HTMLParser
+from urllib.parse import unquote, urldefrag, urljoin
+
+logger = logging.getLogger(__name__)
+
+USER_AGENT = 'Mozilla/5.0 (compatible; SarkariNaukriNoticeCheck/1.0; +https://www.sarkarinaukriresult.online/contact/)'
+TIMEOUT = 25
+MAX_BYTES = 4 * 1024 * 1024
+RUN_EVERY_SECONDS = 6 * 3600
+
+# kind 'rss': items of an RSS feed; kind 'links': links on an HTML page that
+# point to a PDF or whose text looks like a recruitment notice
+SOURCES = [
+    {'name': 'IBPS', 'kind': 'links', 'url': 'https://www.ibps.in/index.php/recruitment/',
+     'only': r'ibpsreg\.ibps\.in|\.pdf'},
+    {'name': 'BPSC', 'kind': 'links', 'url': 'https://bpsc.bihar.gov.in/'},
+    {'name': 'RPSC', 'kind': 'links', 'url': 'https://rpsc.rajasthan.gov.in/'},
+    {'name': 'RPSC', 'kind': 'links', 'url': 'https://rpsc.rajasthan.gov.in/viewcommon?Slice=RA'},
+    {'name': 'MPPSC', 'kind': 'links', 'url': 'https://mppsc.mp.gov.in/'},
+    {'name': 'MPPSC', 'kind': 'links', 'url': 'https://mppsc.mp.gov.in/Advertisement'},
+    {'name': 'UKSSSC', 'kind': 'links', 'url': 'https://sssc.uk.gov.in/'},
+    {'name': 'UKSSSC', 'kind': 'links', 'url': 'https://sssc.uk.gov.in/recruitment-notification/'},
+    {'name': 'UPPSC', 'kind': 'links', 'url': 'https://uppsc.up.nic.in/'},
+    {'name': 'DSSSB', 'kind': 'links', 'url': 'https://dsssb.delhi.gov.in/'},
+    {'name': 'DSSSB', 'kind': 'links', 'url': 'https://dsssb.delhi.gov.in/dsssb-vacancies'},
+]
+
+# Text that marks a link as a recruitment-related notice (English and Hindi)
+WANTED = re.compile(
+    r'advert|recruit|vacanc|notification|notice|result|admit|call letter|answer key|exam|'
+    r'interview|selection|merit list|syllabus|'
+    r'भर्ती|विज्ञापन|परिणाम|प्रवेश पत्र|परीक्षा|सूचना|अधिसूचना|रिक्त',
+    re.I)
+UNWANTED = re.compile(r'tender|\brti\b|annual report|budget|e-?auction|quotation|right to information', re.I)
+
+
+class _Links(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.links, self._href, self._text = [], None, []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'a':
+            self._href = dict(attrs).get('href')
+            self._text = []
+
+    def handle_data(self, data):
+        if self._href is not None:
+            self._text.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == 'a' and self._href is not None:
+            self.links.append((self._href, ' '.join(''.join(self._text).split())))
+            self._href = None
+
+
+def _fetch(url):
+    # The checker identifies itself honestly. If a site refuses it or its
+    # certificate does not verify, the source is reported as unreadable and
+    # left for a manual check; we do not work around a site's restrictions.
+    req = urllib.request.Request(url, headers={'User-Agent': USER_AGENT, 'Accept-Language': 'en-IN,en;q=0.8'})
+    resp = urllib.request.urlopen(req, timeout=TIMEOUT)
+    data = resp.read(MAX_BYTES)
+    charset = resp.headers.get_content_charset() or 'utf-8'
+    return data.decode(charset, errors='replace')
+
+
+def _title_from_url(url):
+    name = url.rstrip('/').rsplit('/', 1)[-1]
+    name = re.sub(r'\.pdf$', '', name, flags=re.I)
+    return re.sub(r'[_\-]+', ' ', unquote(name)).strip() or url
+
+
+def _items_rss(text, source):
+    items = []
+    for block in re.findall(r'<item>(.*?)</item>', text, re.S):
+        link = re.search(r'<link>\s*(.*?)\s*</link>', block, re.S)
+        if not link or not link.group(1).startswith('http'):
+            continue
+        desc = re.search(r'<(?:guid|description)>\s*(.*?)\s*</(?:guid|description)>', block, re.S)
+        title = html.unescape(desc.group(1)) if desc else _title_from_url(link.group(1))
+        items.append((link.group(1).strip(), title))
+    return items
+
+
+def _items_links(text, source):
+    parser = _Links()
+    parser.feed(text)
+    only = re.compile(source['only'], re.I) if source.get('only') else None
+    items = []
+    for href, label in parser.links:
+        if not href or href.startswith(('#', 'mailto:', 'tel:', 'javascript:')):
+            continue
+        url = urldefrag(urljoin(source['url'], href.strip()))[0]
+        if not url.startswith('http'):
+            continue
+        is_pdf = url.lower().endswith('.pdf')
+        hay = f'{label} {url}'
+        if only and not only.search(url):
+            continue
+        if not (is_pdf or WANTED.search(label)) or UNWANTED.search(hay):
+            continue
+        title = label if len(label) >= 8 else _title_from_url(url)
+        items.append((url, title))
+    return items
+
+
+def check_source(source):
+    """Returns the (url, title) pairs currently listed by one source."""
+    text = _fetch(source['url'])
+    parse = _items_rss if source['kind'] == 'rss' else _items_links
+    seen, out = set(), []
+    for url, title in parse(text, source):
+        if url not in seen and len(url) <= 600:
+            seen.add(url)
+            out.append((url, title[:300]))
+    return out
+
+
+def run_detection(run=None):
+    """Checks every source and stores links not seen before. The first time a
+    source works, everything it lists is stored as 'baseline' so the review
+    list starts empty instead of holding years of old notices."""
+    from django.utils import timezone
+    from .models import DetectedNotice, DetectorRun
+
+    if run is None:
+        run = DetectorRun.objects.create(slot=-int(time.time()))  # manual runs use a negative slot
+    lines, new_total = [], 0
+    for source in SOURCES:
+        try:
+            items = check_source(source)
+        except Exception as e:  # one broken site must not stop the others
+            lines.append(f"{source['name']} ({source['url']}): could not read ({type(e).__name__}: {str(e)[:120]})")
+            continue
+        # A page counts as checked before if an earlier finished run read it
+        # successfully (its report line then starts with a link count)
+        first_time = not DetectorRun.objects.filter(
+            finished_at__isnull=False, report__regex=r'\(' + re.escape(source['url']) + r'\): [0-9]'
+        ).exclude(pk=run.pk).exists()
+        known = set(DetectedNotice.objects.filter(url__in=[u for u, _ in items]).values_list('url', flat=True))
+        fresh = [(u, t) for u, t in items if u not in known]
+        DetectedNotice.objects.bulk_create(
+            [DetectedNotice(source=source['name'], page=source['url'], url=u, title=t,
+                            status='baseline' if first_time else 'new')
+             for u, t in fresh],
+            ignore_conflicts=True,
+        )
+        if not first_time:
+            new_total += len(fresh)
+        lines.append(f"{source['name']} ({source['url']}): {len(items)} links, {len(fresh)} new"
+                     + (' (first check: stored as baseline)' if first_time and fresh else ''))
+    run.finished_at = timezone.now()
+    run.new_count = new_total
+    run.report = '\n'.join(lines)
+    run.save(update_fields=['finished_at', 'new_count', 'report'])
+    logger.info('Notice check done: %s new. %s', new_total, ' | '.join(lines))
+    return run
+
+
+_last_look = 0.0
+_look_lock = threading.Lock()
+
+
+def maybe_run_in_background():
+    """Called on page requests. At most every 10 minutes per process it checks
+    whether the current 6-hour slot has had a run; if not, it claims the slot
+    (unique in the database, so only one process wins) and runs the check in a
+    background thread."""
+    global _last_look
+    now = time.time()
+    with _look_lock:
+        if now - _last_look < 600:
+            return
+        _last_look = now
+    try:
+        from django.db import IntegrityError, transaction
+        from .models import DetectorRun
+        slot = int(now // RUN_EVERY_SECONDS)
+        if DetectorRun.objects.filter(slot=slot).exists():
+            return
+        with transaction.atomic():
+            run = DetectorRun.objects.create(slot=slot)
+    except IntegrityError:
+        return  # another process started this slot's run
+    except Exception:
+        logger.exception('Notice check scheduling failed')
+        return
+
+    def work():
+        from django.db import connection
+        try:
+            run_detection(run)
+        except Exception:
+            logger.exception('Notice check failed')
+        finally:
+            connection.close()
+
+    threading.Thread(target=work, name='notice-detector', daemon=True).start()
+
+
+class NoticeDetectorMiddleware:
+    """Starts the background notice check when it is due. Adds no work to the
+    request itself beyond a timestamp comparison."""
+
+    def __init__(self, get_response):
+        self.get_response = get_response
+
+    def __call__(self, request):
+        response = self.get_response(request)
+        maybe_run_in_background()
+        return response

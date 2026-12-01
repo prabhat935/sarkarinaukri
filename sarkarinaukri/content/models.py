@@ -774,3 +774,46 @@ class FAQ(models.Model):
 
     def __str__(self):
         return self.question
+
+class DetectorRun(models.Model):
+    """One pass of the official-notice detector (content/notice_detector.py).
+    `slot` is the 6-hour window the run belongs to; it is unique so that two
+    server processes cannot start the same scheduled run."""
+    slot = models.BigIntegerField(unique=True)
+    started_at = models.DateTimeField(auto_now_add=True)
+    finished_at = models.DateTimeField(null=True, blank=True)
+    new_count = models.PositiveIntegerField(default=0)
+    report = models.TextField(blank=True, help_text="Result for each source")
+
+    class Meta:
+        ordering = ['-started_at']
+        verbose_name = "Notice check"
+        verbose_name_plural = "Notice checks"
+
+    def __str__(self):
+        return f"Check at {self.started_at:%d %b %Y %H:%M}"
+
+
+class DetectedNotice(models.Model):
+    """A notice or PDF link found on an official recruitment website. Only a
+    pointer for the editor: nothing here is ever shown on the public site."""
+    STATUS = [
+        ('new', 'New - to review'),
+        ('done', 'Posted / handled'),
+        ('ignored', 'Ignored'),
+        ('baseline', 'Already there at first check'),
+    ]
+    source = models.CharField(max_length=40, db_index=True)
+    page = models.URLField(max_length=300, blank=True, db_index=True, help_text="Listing page the link was found on")
+    title = models.CharField(max_length=300)
+    url = models.URLField(max_length=600, unique=True)
+    found_at = models.DateTimeField(auto_now_add=True, db_index=True)
+    status = models.CharField(max_length=10, choices=STATUS, default='new', db_index=True)
+
+    class Meta:
+        ordering = ['-found_at']
+        verbose_name = "Official notice found"
+        verbose_name_plural = "Official notices found"
+
+    def __str__(self):
+        return f"[{self.source}] {self.title[:80]}"

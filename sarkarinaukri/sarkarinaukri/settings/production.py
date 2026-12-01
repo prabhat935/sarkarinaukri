@@ -36,6 +36,8 @@ MIDDLEWARE.insert(1, 'whitenoise.middleware.WhiteNoiseMiddleware')
 
 # One address for the whole site: sarkarinaukriresult.online -> www (301)
 MIDDLEWARE.insert(0, 'sarkarinaukri.middleware.CanonicalHostMiddleware')
+# Background check of official recruitment sites, at most every 6 hours
+MIDDLEWARE.append('content.notice_detector.NoticeDetectorMiddleware')
 
 # CompressedStaticFilesStorage serves gzip-compressed files without a
 # manifest. Safe with Wagtail (whose admin CSS has url() references that

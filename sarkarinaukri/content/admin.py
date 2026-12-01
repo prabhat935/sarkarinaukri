@@ -6,7 +6,7 @@ from django.utils.html import format_html
 from .models import (
     Organization, ExamCategory, State, QualificationLevel,
     JobPosting, ExamResult, AdmitCard, AnswerKey, Syllabus,
-    AdmissionForm, CertificateVerification, SavedJob
+    AdmissionForm, CertificateVerification, SavedJob, DetectedNotice, DetectorRun
 )
 from .search_ping import job_url, notify, notify_jobs
 
@@ -259,3 +259,72 @@ class SavedJobAdmin(admin.ModelAdmin):
     def job_title(self, obj):
         return obj.job.title
     job_title.short_description = 'Job Title'
+
+@admin.register(DetectedNotice)
+class DetectedNoticeAdmin(admin.ModelAdmin):
+    """Notices found on official websites by content/notice_detector.py.
+    Review them here; write any post by hand from the official PDF."""
+    list_display = ('title_link', 'source', 'found_at', 'status')
+    list_filter = ('status', 'source')
+    search_fields = ('title', 'url')
+    list_editable = ('status',)
+    readonly_fields = ('source', 'title', 'url', 'found_at')
+    actions = ['mark_done', 'mark_ignored']
+    change_list_template = 'admin/content/detectednotice/change_list.html'
+
+    def changelist_view(self, request, extra_context=None):
+        # Open on the "to review" list unless the editor picked a filter
+        if not request.GET and request.method == 'GET':
+            from django.http import HttpResponseRedirect
+            return HttpResponseRedirect(request.path + '?status__exact=new')
+        extra_context = extra_context or {}
+        extra_context['last_run'] = DetectorRun.objects.first()
+        return super().changelist_view(request, extra_context=extra_context)
+
+    @admin.display(description='Notice', ordering='title')
+    def title_link(self, obj):
+        return format_html('<a href="{}" target="_blank" rel="noopener">{}</a>', obj.url, obj.title[:120])
+
+    @admin.action(description='Mark as posted / handled')
+    def mark_done(self, request, queryset):
+        self.message_user(request, f'{queryset.update(status="done")} marked as handled.')
+
+    @admin.action(description='Mark as ignored')
+    def mark_ignored(self, request, queryset):
+        self.message_user(request, f'{queryset.update(status="ignored")} marked as ignored.')
+
+    def get_urls(self):
+        from django.urls import path
+        return [path('check-now/', self.admin_site.admin_view(self.check_now), name='content_detectednotice_check_now')] + super().get_urls()
+
+    def check_now(self, request):
+        import threading
+        from django.contrib import messages
+        from django.db import connection
+        from django.http import HttpResponseRedirect
+        from .notice_detector import run_detection
+
+        def work():
+            try:
+                run_detection()
+            finally:
+                connection.close()
+        threading.Thread(target=work, daemon=True).start()
+        messages.info(request, 'Checking the official websites now. Reload this page in about a minute to see new notices; the result for each site is under "Notice checks".')
+        return HttpResponseRedirect('../?status__exact=new')
+
+    def has_add_permission(self, request):
+        return False
+
+
+@admin.register(DetectorRun)
+class DetectorRunAdmin(admin.ModelAdmin):
+    list_display = ('started_at', 'finished_at', 'new_count', 'summary')
+    readonly_fields = ('slot', 'started_at', 'finished_at', 'new_count', 'report')
+
+    @admin.display(description='Result per site')
+    def summary(self, obj):
+        return format_html('<span style="white-space:pre-line">{}</span>', obj.report or 'running...')
+
+    def has_add_permission(self, request):
+        return False
