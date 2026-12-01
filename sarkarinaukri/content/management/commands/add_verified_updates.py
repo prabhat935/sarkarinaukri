@@ -162,7 +162,7 @@ ADMIT_CARDS = [
         # Source: SSC Important Notice F.No. HQ-EC033/7/2025-EC dated 27.11.2026 (re-exam of SI in DP and
         # CAPFs Examination 2026, Paper-1, Shift-I of 26.11.2026), ssc.gov.in
         'slug': 'ssc-si-dp-capf-2026-paper-1-re-exam-admit-card',
-        'exam_name': 'SSC SI in Delhi Police and CAPFs 2026 Paper-1 Re-Exam (Shift-I, 26 Nov)',
+        'exam_name': 'SSC SI DP and CAPFs 2026 Paper-1 Re-Exam',
         'organization': 'ssc',
         'category': 'police',
         'exam_date': datetime.date(2026, 12, 2),

@@ -48,8 +48,21 @@
     <section class="list-section">
         <div class="container">
             <div class="list-header">
-                <h1 class="list-title"><i class="fas fa-id-card"></i> Exam Admit Cards</h1>
+                <h2 class="list-title"><i class="fas fa-id-card"></i> Exam Admit Cards</h2>
                 <span class="list-count">{{ paginator.count }} Admit Cards</span>
+            </div>
+            <div class="list-intro" style="background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:14px 16px;margin:0 0 16px;line-height:1.75;color:#334155;font-size:15.5px;">
+                <p style="margin:0 0 8px">Each admit card post below is written from the conducting body's own notice. It gives
+                the exam date, when and how the admission certificate is released, what to check on it and what to carry
+                on the day, with a link to the official website where you download the card. We do not host or send admit
+                cards ourselves; you always download yours from the commission or board after logging in with your
+                registration details.</p>
+                <p style="margin:0">Most commissions now release admit cards only a few days before each candidate's own
+                exam date, and some first publish a city slip so you can plan travel. Download the card as soon as it
+                appears, check your name, photograph, date, shift and venue, and report any mistake to the conducting body
+                straight away. If the download fails, our guide to
+                <a href="/content/guides/how-to-download-admit-cards-online/">downloading admit cards</a> covers the usual
+                problems, and the <a href="/tools/exam-countdown/">exam countdown</a> shows how many days are left.</p>
             </div>
 
             {% if admit_cards %}
