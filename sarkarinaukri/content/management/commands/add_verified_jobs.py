@@ -683,7 +683,7 @@ VERIFIED_JOBS = [
         'slug': 'bhu-non-teaching-medical-advt-06-2026-27',
         'location': ('Banaras Hindu University', 'Varanasi', 'Uttar Pradesh', ''),
         'qualification': 'graduate',
-        'title': 'BHU Non-Teaching Recruitment 2026 (601 Medical Posts incl. 381 Nursing Officers, Advt 06/2026-27)',
+        'title': 'BHU Nursing Officer and Non-Teaching Recruitment 2026 (601 Posts incl. 381 Nursing Officers, Advt 06/2026-27)',
         'organization': 'bhu',
         'category': 'medical',
         'state': 'Uttar Pradesh',
