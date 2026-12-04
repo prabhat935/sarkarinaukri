@@ -1136,6 +1136,78 @@ VERIFIED_JOBS = [
             'candidates in government or public sector jobs need a no-objection certificate at the interview.'
         ),
     },
+    {
+        # Source: UPPSC Advt. No. A-6/E-1/2026 dated 20/11/2026, U.P. Judicial Service Civil Judge (Junior Division)
+        # Examination 2026 (official PDF from uppsc.up.nic.in)
+        'slug': 'uppsc-civil-judge-junior-division-2026',
+        'location': ('Uttar Pradesh Public Service Commission, 10 Kasturba Gandhi Marg', 'Prayagraj', 'Uttar Pradesh', '211001'),
+        'qualification': 'graduate',
+        'title': 'UPPSC Civil Judge Junior Division Recruitment 2026 (365 Posts, Advt A-6/E-1/2026)',
+        'organization': 'uppsc',
+        'category': 'state-psc',
+        'state': 'Uttar Pradesh',
+        'vacancies': 365,
+        'application_start_date': datetime.date(2026, 11, 20),
+        'application_end_date': datetime.date(2026, 12, 21),
+        'exam_date': None,
+        'max_age': 35,
+        'min_age': 22,
+        'salary_min': Decimal('77840'),
+        'salary_max': Decimal('136520'),
+        'application_fee': Decimal('125'),
+        'application_link': 'https://uppsc.up.nic.in',
+        'meta_description': (
+            'UPPSC Civil Judge (Junior Division) 2026: 365 posts. LL.B., advocate enrolment and 1 year of practice '
+            'now required. Apply by 21 Dec 2026.'
+        ),
+        'eligibility': (
+            'Under the transitional arrangement following the Supreme Court judgment of 21 August 2026 (Bhumika '
+            'Trust vs. Union of India), a candidate must: (A) be an Indian national and hold a Bachelor of Laws '
+            'degree from a university established by law in Uttar Pradesh or another Indian university recognised '
+            'by the Governor; (B) be enrolled as an advocate under the Advocates Act, 1961; and (C) have completed '
+            'at least one year of legal practice by the date of the advertisement (20 November 2026), counted from '
+            'the date of provisional enrolment with the State Bar Council, with a certificate of practice. For the '
+            'period from passing the LL.B. up to 21 August 2026, no certificate of practice is needed; candidates '
+            'are treated as having practised during that time. Candidates must also have a thorough knowledge of '
+            'Hindi in Devanagari script, and all qualifications must be held by the last date of application.\n\n'
+            'Age: at least 22 and not more than 35 years on 1 July 2027, that is, born between 2 July 1992 and '
+            '1 July 2005. The upper limit is 5 years higher for SC, ST and OBC candidates of U.P. and for skilled '
+            'players of U.P., 3 years plus the period of army service for ex-army personnel and ECO/SSC officers of '
+            'U.P., and 15 years higher for candidates with disabilities (not born before 2 July 1977). Candidates '
+            'who were eligible by age for the 2023, 2024 or 2025 examination are treated as eligible (not born '
+            'before 2 July 1989). A candidate may take the examination at most four times. Government employees '
+            'may apply but get no age relaxation, and the U.P. rule raising the limit to 40 does not apply to this '
+            'post. Reservation and relaxation are only for permanent residents of Uttar Pradesh; others apply as '
+            'unreserved.'
+        ),
+        'description': (
+            'The Uttar Pradesh Public Service Commission has advertised the U.P. Judicial Service Civil Judge '
+            '(Junior Division) Examination, 2026 (Advertisement No. A-6/E-1/2026) for 365 Group B gazetted posts, '
+            'at Pay Level 10 (revised pay scale Rs 77,840 to 1,36,520). The vacancy count may change.\n\n'
+            'Vacancies: SC 76, ST 7, OBC 98, EWS 36 and unreserved 148. Horizontal reservation within these: women '
+            '71 (UR 29, SC 15, ST 1, OBC 19, EWS 7), ex-servicemen 15, persons with disabilities 12 and dependents '
+            'of freedom fighters 4.\n\n'
+            'The big change this year: following the Supreme Court judgment of 21 August 2026, fresh law graduates '
+            'can no longer apply straight after the LL.B. You must be an enrolled advocate with at least one year of '
+            'practice. Check this condition first before you apply.\n\n'
+            'Selection: a preliminary examination of objective questions at centres across U.P., a main (written) '
+            'examination and an interview. In the preliminary exam each question has four options, and one third '
+            'of the marks for a question is deducted for a wrong answer (or more than one answer); blank answers '
+            'carry no penalty. Candidates are shortlisted for the main exam at 1:10 and for interview at 1:3 of '
+            'the vacancies. The minimum is 40% in the preliminary and main examinations (35% for SC, ST and '
+            'disabled candidates). Final selection is on the total of the main examination and interview marks.\n\n'
+            'Fee for the preliminary exam: Rs 125 (Rs 100 + Rs 25 processing) for unreserved, EWS, OBC and '
+            'other-state candidates; Rs 65 for SC and ST candidates of U.P. and ex-army personnel of U.P.; Rs 25 '
+            'for candidates with disabilities of U.P. Those who pass pay a separate main examination fee (Rs 225, '
+            'Rs 105 or Rs 25 by category).\n\n'
+            'How to apply: you need a One Time Registration (OTR) number from otr.pariksha.nic.in at least 72 hours '
+            'before applying, then apply on uppsc.up.nic.in, pay the fee by net banking, card or other modes, and '
+            'print the application and payment slip. Your category, domicile, date of birth and other details '
+            'come from your OTR, so check them first. Date of birth is taken from the High School certificate.\n\n'
+            'Important dates: online application from 20 November 2026; last date for fee payment and submission '
+            '21 December 2026; last date for correction and fee reconciliation 28 December 2026.'
+        ),
+    },
 ]
 
 
