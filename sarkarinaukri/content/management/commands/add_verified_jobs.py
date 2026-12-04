@@ -997,6 +997,73 @@ VERIFIED_JOBS = [
             'Interview dates will be announced separately.'
         ),
     },
+    {
+        # Source: SBI Advertisement No. CRPD/SCO/2026-27/32 (Rajbhasha Adhikari, JMGS-I), official PDF on sbi.bank.in
+        'slug': 'sbi-rajbhasha-adhikari-crpd-sco-2026-27-32',
+        'location': ('Central Recruitment & Promotion Department, Corporate Centre', 'Mumbai', 'Maharashtra', ''),
+        'qualification': 'pg',
+        'title': 'SBI Rajbhasha Adhikari Recruitment 2026 (21 Posts, JMGS-I, Advt CRPD/SCO/2026-27/32)',
+        'organization': 'sbi',
+        'category': 'bank',
+        'vacancies': 21,
+        'application_start_date': datetime.date(2026, 11, 30),
+        'application_end_date': datetime.date(2026, 12, 20),
+        'exam_date': None,
+        'max_age': 32,
+        'min_age': 23,
+        'salary_min': Decimal('48480'),
+        'salary_max': Decimal('85920'),
+        'application_fee': Decimal('750'),
+        'application_link': 'https://sbi.bank.in/web/careers/current-openings',
+        'meta_description': (
+            'SBI Rajbhasha Adhikari 2026: 21 JMGS-I posts for postgraduates in Hindi/English with translation '
+            'experience. Age 23-32. Apply 30 Nov to 20 Dec 2026.'
+        ),
+        'eligibility': (
+            'Education: a Master\'s degree from a recognised university in one of these combinations: Hindi, with '
+            'English as a compulsory or elective subject or the medium of examination at degree level; English, '
+            'with Hindi as a compulsory or elective subject or the medium at degree level; or any other subject, '
+            'with Hindi and English at degree level as compulsory or elective subjects or as the medium of '
+            'examination (one of them as the medium and the other as a subject also qualifies).\n\n'
+            'Experience: at least 1 year of full-time work after qualifying, translating from English to Hindi and '
+            'vice versa, in central or state government, an autonomous or statutory body, a public sector '
+            'undertaking, or the banking, financial services and insurance sector. SBI also lists reading and '
+            'writing one Indian language other than Hindi and English as a specific skill for the post.\n\n'
+            'Age on 31 October 2026: 23 to 32 years for unreserved candidates, with relaxation under Government of '
+            'India rules for reserved categories; for candidates with benchmark disabilities SBI gives 10 years '
+            '(UR/EWS), 13 (OBC) and 15 (SC/ST). Relaxations cannot be combined. OBC candidates in the creamy layer '
+            'apply as unreserved, and the OBC non-creamy layer certificate must be dated between 1 April 2026 and '
+            'the interview date.'
+        ),
+        'description': (
+            'State Bank of India has advertised 21 regular posts of Rajbhasha Adhikari (official language officer) '
+            'in Junior Management Grade Scale I under Advertisement No. CRPD/SCO/2026-27/32. Vacancies: SC 3, '
+            'ST 1, OBC 5, EWS 2 and unreserved 10, with 1 post for a visually impaired candidate reserved '
+            'horizontally within these. Officers can be posted anywhere in India.\n\n'
+            'The work: implementing the bank\'s official language policy, translating between English, Hindi and '
+            'other Indian languages, running Hindi meetings, workshops, competitions and Hindi fortnight, training '
+            'staff in functional Hindi, Hindi typing and Unicode, publishing magazines and bank literature, '
+            'inspecting branches for official language compliance, and coordinating with the Department of '
+            'Financial Services, the Reserve Bank and parliamentary committees on official language.\n\n'
+            'Pay: basic pay in the JMGS-I scale of Rs 48,480-2,000/7-62,480-2,340/2-67,160-2,680/7-85,920, plus DA, '
+            'HRA, CCA, NPS pension contribution, leave fare concession, medical facilities and other benefits under '
+            'the bank\'s rules.\n\n'
+            'Selection: an online written test, tentatively in January 2027, followed by an interview. The objective '
+            'test has General Aptitude (Reasoning, General Awareness and English, 25 questions each, qualifying '
+            'only, 60 minutes together) and Professional Knowledge (25 questions, 25 marks, 20 minutes), which '
+            'counts for merit. The descriptive test has 26 questions for 75 marks in 100 minutes, typed on the '
+            'computer; Hindi answers must be typed using the InScript or Remington (GAIL) keyboard layout. There '
+            'is no negative marking. Candidates must qualify in both the objective and descriptive tests, and the '
+            'final merit list combines the written test and interview in a 70:30 ratio. Test centres are spread '
+            'across the country, from Guwahati and Patna to Mumbai, Chennai and Jaipur; you choose one in the form.\n\n'
+            'Fee: Rs 750 for General, EWS and OBC candidates; no fee for SC, ST and PwBD candidates. It is not '
+            'refundable.\n\n'
+            'Important dates: online registration and fee payment from 30 November to 20 December 2026; the '
+            'application can be printed until 4 January 2027. Upload your resume, ID, age proof, certificates and '
+            'experience proof with the application, or it will not be considered. Candidates working in government '
+            'or public sector organisations need a no-objection certificate from their employer at the interview.'
+        ),
+    },
 ]
 
 
