@@ -196,6 +196,49 @@ ADMIT_CARDS = [
             '26 November, contact the SSC regional office for your region (listed on ssc.gov.in) without delay.'
         ),
     },
+    {
+        # Source: UPPSC notice No. 25/04/E-2/2026-27 dated 26.11.2026 (PCS Pre 2026 schedule, district slip and
+        # admit card) and UPPSC press note dated 02.12.2026, from uppsc.up.nic.in (in Hindi)
+        'slug': 'uppsc-pcs-prelims-2026-admit-card',
+        'exam_name': 'UPPSC PCS Prelims 2026',
+        'organization': 'uppsc',
+        'category': 'state-psc',
+        'exam_date': datetime.date(2026, 12, 6),
+        'admit_card_date': datetime.date(2026, 12, 1),
+        'download_link': 'https://uppsc.up.nic.in',
+        'exam_duration': '2 hours per paper',
+        'description': (
+            'The Uttar Pradesh Public Service Commission will hold the Combined State / Upper Subordinate '
+            'Services (General / Special Selection) Preliminary Examination, 2026, advertised under '
+            'Advertisement No. A-1/E-1/2026 dated 25 June 2026, on Sunday, 6 December 2026. The exam is in two '
+            'sessions, 9:30 am to 11:30 am and 2:30 pm to 4:30 pm, at centres in all 75 districts of Uttar '
+            'Pradesh.\n\n'
+            'Admit card: the admission certificate has been available on uppsc.up.nic.in since 1 December 2026, '
+            'five days before the exam. Log in with your OTR (One Time Registration) number, download the admit '
+            'card and the instructions, and check the district, centre, date and timings printed on it. Since '
+            '27 November 2026 candidates have also been able to download a District Information Slip, which only '
+            'tells you the district where your centre is; it is not an admit card and will not get you into the '
+            'exam.\n\n'
+            'Is the exam going ahead? In a press note dated 2 December 2026, the Commission said that no competent '
+            'court has passed any order against holding the PCS (Pre) 2026 exam on 6 December, and that it is '
+            'studying recent High Court orders on its reservation procedure in other petitions. It said paragraph '
+            '20 of the advertisement already provides that action will follow the laws and government orders in '
+            'force, and asked candidates not to pay attention to rumours.\n\n'
+            'Strict rules apply: under the Uttar Pradesh Public Examinations (Prevention of Unfair Means) Act, '
+            '2024, using unfair means, copying, impersonation or leaking a question paper are offences punishable '
+            'with a fine of up to Rs 1 crore and imprisonment up to life.'
+        ),
+        'instructions': (
+            'Carry the admit card, two photographs, and the original of your photo identity proof along with a '
+            'photocopy of it; the photocopy must be given to the invigilator in the exam room.\n\n'
+            'Entry to the centre opens 1 hour 30 minutes before the start of each session and closes 45 minutes '
+            'before it starts. For the morning paper (9:30 am) that means reaching by 8:45 am at the latest, and '
+            'for the afternoon paper (2:30 pm) by 1:45 pm. Plan to reach the district a day early if your centre '
+            'is far from home.\n\n'
+            'Appear at the centre printed on your admit card only, on the given date and time. Read the '
+            'instructions downloaded with the admit card for the list of items not allowed in the exam room.'
+        ),
+    },
 ]
 
 
