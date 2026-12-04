@@ -9,6 +9,7 @@ from wagtail.admin import urls as wagtailadmin_urls
 from wagtail import urls as wagtail_urls
 from wagtail.documents import urls as wagtaildocs_urls
 
+from content.feed_views import notices_feed
 from search import views as search_views
 from home import views as home_views
 from .sitemaps import sitemaps
@@ -23,6 +24,7 @@ def robots_txt(request):
         "Disallow: /django-admin/",
         "Disallow: /admin/",
         "Disallow: /notifications/",
+        "Disallow: /internal/",
         "Disallow: /search/?*",
         "Allow: /search/",
         "",
@@ -64,6 +66,8 @@ urlpatterns = [
     path("disclaimer/", home_views.disclaimer, name="disclaimer"),
     path("about-us/", home_views.about_us, name="about_us"),
     path("tools/age-eligibility-calculator/", home_views.age_calculator, name="age_calculator"),
+    # Private read-only feed for the editor's assistant (404 unless NOTICE_FEED_TOKEN is set and sent)
+    path("internal/notices-feed/", notices_feed, name="notices_feed"),
     path("tools/photo-signature-resizer/", home_views.photo_resizer, name="photo_resizer"),
     path("tools/ssc-typing-test/", home_views.typing_test, name="typing_test"),
     path("tools/7th-pay-commission-salary-calculator/", home_views.salary_calculator, name="salary_calculator"),
