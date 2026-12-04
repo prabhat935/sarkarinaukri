@@ -26,6 +26,7 @@ ORGANIZATIONS = [
     {'name': 'RSSB Rajasthan', 'slug': 'rssb', 'website': 'https://rssb.rajasthan.gov.in'},
     {'name': 'Bihar Vidhan Sabha', 'slug': 'bihar-vidhan-sabha', 'website': 'https://vidhansabha.bihar.gov.in'},
     {'name': 'Union Public Service Commission', 'slug': 'upsc', 'website': 'https://www.upsc.gov.in'},
+    {'name': 'Punjab & Sind Bank', 'slug': 'punjab-sind-bank', 'website': 'https://punjabandsind.bank.in'},
 ]
 
 
@@ -1062,6 +1063,77 @@ VERIFIED_JOBS = [
             'application can be printed until 4 January 2027. Upload your resume, ID, age proof, certificates and '
             'experience proof with the application, or it will not be considered. Candidates working in government '
             'or public sector organisations need a no-objection certificate from their employer at the interview.'
+        ),
+    },
+    {
+        # Source: Punjab & Sind Bank notification "Lateral Recruitment of Specialist Officers in MMGS II, MMGS III
+        # and SMGS IV" (H.O. HRD Dept., online 01.12.2026 to 15.12.2026), official PDF
+        'slug': 'punjab-sind-bank-specialist-officers-2026',
+        'location': ('H.O. HRD Dept., NBCC Building Block 3, Kidwai Nagar', 'New Delhi', 'Delhi', '110023'),
+        'qualification': 'graduate',
+        'title': 'Punjab & Sind Bank Specialist Officer Recruitment 2026 (171 Posts, MMGS II, III and SMGS IV)',
+        'organization': 'punjab-sind-bank',
+        'category': 'bank',
+        'vacancies': 171,
+        'application_start_date': datetime.date(2026, 12, 1),
+        'application_end_date': datetime.date(2026, 12, 15),
+        'exam_date': None,
+        'max_age': 45,
+        'min_age': 25,
+        'salary_min': Decimal('64820'),
+        'salary_max': Decimal('120940'),
+        'application_fee': Decimal('850'),
+        'application_link': 'https://punjabandsind.bank.in/',
+        'meta_description': (
+            'Punjab & Sind Bank 2026: 171 experienced specialist officer posts (IT, Forex, Credit, Cyber Security '
+            'and more) in MMGS II-SMGS IV. Apply by 15 Dec 2026.'
+        ),
+        'eligibility': (
+            'Each post has its own qualification and experience requirement, set out post by post in the '
+            'notification; work experience and qualifications are counted up to 15 December 2026. Two examples: '
+            'Manager - Credit needs full-time graduation with 60% (55% for SC, ST, OBC-NCL and PwBD), or CA, CMA or '
+            'CFA, or a full-time 2-year MBA/PGDM in Finance with 60%, plus at least 3 years as an officer in a '
+            'scheduled commercial bank in credit appraisal, processing or sanction (teaching experience does not '
+            'count). Manager - IT needs a full-time B.E./B.Tech in Computer Science, IT, Electronics and '
+            'Communication, Electronics or Electrical and Electronics, or a full-time MCA or M.Sc. (Computer Science '
+            'or IT), with 60% (55% for reserved categories), plus the experience listed for that post.\n\n'
+            'Age on 1 December 2026: MMGS-II 25 to 35 years; MMGS-III 26 to 38 (born 2 December 1988 to 1 December '
+            '2000); SMGS-IV 30 to 45 (born 2 December 1981 to 1 December 1996). The upper limit is for General and '
+            'EWS candidates. Relaxation: SC/ST 5 years, OBC (non-creamy layer) 3 years, persons with benchmark '
+            'disabilities 10 years, ex-service commissioned officers with at least 5 years of service 5 years, and '
+            'persons affected by the 1984 riots 5 years. The SC/ST/OBC relaxation can be combined with only one of '
+            'the other relaxations.'
+        ),
+        'description': (
+            'Punjab & Sind Bank, a Government of India undertaking, is recruiting 171 experienced specialist officers '
+            'on a regular basis through lateral recruitment. The posts:\n'
+            'Manager (MMGS-II), 155 posts: IT 46, Forex 40, Credit 30, Agriculture 10, Cyber Security 10, Treasury '
+            '10, Artificial Intelligence 5, Data Privacy 3 and Company Secretary 1.\n'
+            'Senior Manager (MMGS-III), 10 posts: Forex 5, Data Privacy 2, Risk 2 and Artificial Intelligence 1.\n'
+            'Chief Manager (SMGS-IV), 6 posts: Company Secretary 2, Risk 1, Chartered Accountant 1, Data Privacy 1 '
+            'and Treasury Dealer 1.\n'
+            'In total: UR 76, OBC 44, SC 24, ST 14 and EWS 13 (some reserved posts are backlog vacancies), with 5 '
+            'posts for hearing-impaired and 3 for orthopedically challenged candidates within these.\n\n'
+            'Pay (basic): MMGS-II Rs 64,820-2,340/1-67,160-2,680/10-93,960; MMGS-III Rs 85,920-2,680/5-99,320-'
+            '2,980/2-1,05,280; SMGS-IV Rs 1,02,300-2,980/4-1,14,220-3,360/2-1,20,940. DA, HRA or leased '
+            'accommodation, CCA, medical, LTC and other benefits are paid as per the bank\'s rules and the place of '
+            'posting.\n\n'
+            'Service bond: selected officers serve a 1-year probation and sign a bond to serve at least 2 years, '
+            'with one surety. Leaving earlier means paying the bond amount, equal to 3 months\' gross salary '
+            '(initial basic, DA, special allowance and DA on it) in that scale.\n\n'
+            'Selection: an online written test where the bank holds one, then shortlisting and a personal '
+            'interview. The test has English Language (20 questions, 20 marks, 15 minutes), General Awareness (20, '
+            '20, 30 minutes) and Professional Knowledge (60, 60, 60 minutes): 100 marks in 105 minutes. The minimum '
+            'is 40% in each test for General and EWS candidates and 35% for reserved categories, and only the '
+            'Professional Knowledge marks are used to shortlist and rank candidates. The interview also needs 40% '
+            '(35% for reserved categories) and is held in New Delhi unless the bank decides otherwise. The final '
+            'merit list combines the written test and interview scores.\n\n'
+            'Fee: Rs 850 plus taxes and gateway charges for General, EWS and OBC candidates, Rs 100 plus taxes for '
+            'SC, ST and PwD candidates; not refundable.\n\n'
+            'Important dates: apply online, edit the application and pay the fee from 1 to 15 December 2026 '
+            '(through the link on punjabandsind.bank.in). Keep scans of your photo, signature, thumb impression, '
+            'hand-written declaration and all education and experience certificates ready before you start; '
+            'candidates in government or public sector jobs need a no-objection certificate at the interview.'
         ),
     },
 ]
