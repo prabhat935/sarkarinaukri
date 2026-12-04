@@ -5,8 +5,8 @@
 {% endblock %}
 {% block content_title %}
   <h1>Official notices found</h1>
-  <p style="max-width:860px;line-height:1.6">New notices and PDFs found on UPSC, IBPS and state commission websites.
+  <p style="max-width:860px;line-height:1.6">New notices and PDFs found on the IBPS, BPSC, UKSSSC, UPPSC and DSSSB websites.
   Open each one, and if it is worth a post, download the PDF and send it for writing, then mark it "Posted / handled".
-  Nothing here is published automatically. SSC is not covered (its site has no public feed): check ssc.gov.in by hand.
-  {% if last_run %}<br><strong>Last check:</strong> {{ last_run.started_at|date:"d M Y, H:i" }} &ndash; {{ last_run.new_count }} new.{% endif %}</p>
+  Nothing here is published automatically. Not covered, so check by hand: SSC, UPSC, RPSC, RSSB and MPPSC (their sites cannot be read automatically). UPPSC links open its home page: download UPPSC notices from its What's New list.
+  {% if last_run %}<br><strong>Last check:</strong> {{ last_run.started_at|date:"d M Y, H:i" }} (UTC) &ndash; {{ last_run.new_count }} new.{% endif %}</p>
 {% endblock %}
