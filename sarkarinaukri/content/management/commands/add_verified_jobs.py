@@ -818,7 +818,7 @@ VERIFIED_JOBS = [
         # Source: Bihar Vidhan Sabha Secretariat Advt. No. 01/2026 (Junior Secretariat Assistant) and
         # 02/2026 (Office Attendant), vidhansabha.bihar.gov.in (in Hindi)
         'slug': 'bihar-vidhan-sabha-jsa-office-attendant-2026',
-        'location': ('Bihar Vidhan Sabha Secretariat', 'Patna', 'Bihar', ''),
+        'location': ('Bihar Vidhan Sabha Secretariat', 'Patna', 'Bihar', '800015'),
         'qualification': '12th',
         'title': 'Bihar Vidhan Sabha JSA and Office Attendant Recruitment 2026 (20 Posts)',
         'organization': 'bihar-vidhan-sabha',
