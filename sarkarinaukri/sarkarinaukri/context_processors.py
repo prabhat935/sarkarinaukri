@@ -47,6 +47,8 @@ def _compute_section_flags():
     }
 
 
+from content.states import STATE_NAMES
+
 NO_ADS_COOKIE = 'sn_no_ads'
 
 
@@ -74,5 +76,6 @@ def monetization_context(request):
         'site_description': settings.SITE_DESCRIPTION,
         'site_keywords': settings.SITE_KEYWORDS,
         'static_version': getattr(settings, 'STATIC_VERSION', '1'),
+        'indian_states': STATE_NAMES,
         **content_section_flags(),
     }

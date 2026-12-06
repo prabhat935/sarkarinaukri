@@ -27,6 +27,12 @@
                 <option value="scst">SC / ST</option>
             </select>
         </label>
+        <label>Your state
+            <select name="state">
+                <option value="">All India</option>
+                {% for s in indian_states %}<option value="{{ s }}">{{ s }}</option>{% endfor %}
+            </select>
+        </label>
         <label>Job type
             <select name="type">
                 <option value="all">All jobs + apprenticeships</option>

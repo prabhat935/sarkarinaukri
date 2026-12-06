@@ -143,7 +143,8 @@ def eligibility_finder(request):
             'appr': 'apprentice' in j.title.lower(),
         })
     jobs.sort(key=lambda x: x['last'] or '9999')
-    return render(request, 'home/tools/eligibility_finder.html', {'jobs': jobs})
+    from content.states import STATE_NAMES
+    return render(request, 'home/tools/eligibility_finder.html', {'jobs': jobs, 'states': STATE_NAMES})
 
 
 @require_http_methods(["GET"])

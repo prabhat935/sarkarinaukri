@@ -95,6 +95,19 @@
                 <option value="scst">SC / ST</option>
             </select>
             <label class="check"><input type="checkbox" id="pwbd"> I have a benchmark disability (PwBD, 40% or more)</label>
+            <label for="mystate">Your state</label>
+            <select id="mystate">
+                <option value="">Select your state</option>
+                {% for s in states %}<option value="{{ s }}">{{ s }}</option>{% endfor %}
+            </select>
+            <label for="scope">Show jobs from</label>
+            <select id="scope">
+                <option value="cmine">Central government + my state</option>
+                <option value="mine">My state only</option>
+                <option value="central">Central government only (all-India)</option>
+                <option value="all">All India: central and every state</option>
+            </select>
+            <div class="hint">Central jobs (UPSC, SSC, railways, banks, PSUs, central universities) are open to all of India. State jobs usually give reservation and age relaxation only to that state's residents.</div>
             <label for="jtype">Job type</label>
             <select id="jtype">
                 <option value="all">All jobs and apprenticeships</option>
@@ -198,7 +211,8 @@
     function save() {
         try {
             localStorage.setItem(KEY, JSON.stringify({ dob: $('dob').value, quals: quals(), final: $('final').checked,
-                                                       cat: $('cat').value, pwbd: $('pwbd').checked, jtype: $('jtype').value }));
+                                                       cat: $('cat').value, pwbd: $('pwbd').checked, jtype: $('jtype').value,
+                                                       mystate: $('mystate').value, scope: $('scope').value }));
         } catch (e) {}
     }
     function restore() {
@@ -216,6 +230,11 @@
         if (cat && RELAX.hasOwnProperty(cat)) $('cat').value = cat;
         var jt = q.get('type') || s.jtype;
         if (jt && /^(all|regular|appr)$/.test(jt)) $('jtype').value = jt;
+        var st = q.has('state') ? q.get('state') : s.mystate;
+        if (st && Array.prototype.some.call($('mystate').options, function (o) { return o.value === st; })) $('mystate').value = st;
+        // A state chosen on the quick form means "central + my state" unless a scope is given
+        var sc = q.get('scope') || (q.get('state') ? 'cmine' : s.scope) || ($('mystate').value ? 'cmine' : 'all');
+        if (/^(cmine|mine|central|all)$/.test(sc)) $('scope').value = sc;
         if (q.has('final') ? q.get('final') === '1' : s.final) $('final').checked = true;
         if (q.has('pwbd') ? q.get('pwbd') === '1' : s.pwbd) $('pwbd').checked = true;
     }
@@ -224,10 +243,14 @@
         var dob = parse($('dob').value), mine = myLevel();
         if (!dob || !mine) { $('ef-out').innerHTML = '<p class="hint">Enter your date of birth and tick your qualifications to see the matching jobs. ' + JOBS.length + ' open posts are checked.</p>'; return; }
         var finalYear = $('final').checked, mq = quals(), hasEng = mq.indexOf('eng') !== -1 || mq.indexOf('dip') !== -1;
-        var jtype = $('jtype').value;
+        var jtype = $('jtype').value, scope = $('scope').value, mystate = $('mystate').value;
         var match = [], check = [], no = [];
         JOBS.forEach(function (j) {
             if ((jtype === 'appr' && !j.appr) || (jtype === 'regular' && j.appr)) return;
+            var central = !j.state;
+            if (scope === 'central' && !central) return;
+            if (scope === 'mine' && j.state !== mystate) return;
+            if (scope === 'cmine' && !central && j.state !== mystate) return;
             var on = parse(j.ageOn);
             var age = on && utc(dob) <= utc(on) ? diff(dob, on) : null;
             var need = LEVEL[j.qual] || 0;
@@ -269,18 +292,26 @@
         out += group('Matches your age and qualification', match, 'Your qualification level and age fit these posts (with the usual relaxation for your category). Check the subject or branch and other conditions in each post before applying.');
         out += group('Check these posts', check, '');
         out += group('Not open to you', no, '');
-        $('ef-out').innerHTML = out || '<p class="hint">' + (jtype === 'appr' ? 'No apprenticeships are open right now. New ones are added as soon as they are notified.' : 'No open posts right now.') + '</p>';
+        var none = jtype === 'appr' ? 'No apprenticeships match these filters right now.' :
+                   scope === 'mine' ? 'No ' + esc(mystate) + ' state recruitments are open on this site right now. Try "Central government + my state" to see all-India jobs too.' :
+                   'No open posts match these filters right now.';
+        $('ef-out').innerHTML = out || '<p class="hint">' + none + ' New jobs are added as soon as they are notified.</p>';
         LAST = { match: match.length, check: check.length, no: no.length };
         $('ef-out').querySelectorAll('a[data-url]').forEach(function (a) { a.setAttribute('href', a.getAttribute('data-url')); });
     }
     var LAST = null, QNAME = { q10: '10th', iti: 'ITI', q12: '12th', dip: 'Diploma', grad: 'Graduate', eng: 'B.E./B.Tech',
                                 pg: 'Post graduate', ca: 'CA/CMA/CS', phd: 'Ph.D' };
     var TNAME = { all: 'All jobs and apprenticeships', regular: 'Regular jobs only', appr: 'Apprenticeships only' };
+    function scopeName() {
+        var s = $('scope').value, st = $('mystate').value;
+        return s === 'central' ? 'Central government only' : s === 'all' ? 'All India' :
+               s === 'mine' ? st + ' state jobs only' : 'Central + ' + st;
+    }
     function applied() {
         var dob = parse($('dob').value);
         if (!dob || !myLevel() || !LAST) { $('ef-applied').innerHTML = ''; return; }
         var chips = ['Born ' + fmt(dob), quals().map(function (v) { return QNAME[v]; }).join(', '),
-                     CATNAME[$('cat').value] + ($('pwbd').checked ? ' + PwBD' : ''), TNAME[$('jtype').value]];
+                     CATNAME[$('cat').value] + ($('pwbd').checked ? ' + PwBD' : ''), scopeName(), TNAME[$('jtype').value]];
         if ($('final').checked) chips.push('Final-year student');
         $('ef-applied').innerHTML = '<div class="ef-applied"><i class="fas fa-check-circle"></i><div><strong>Filters applied: ' +
             LAST.match + ' matching job' + (LAST.match === 1 ? '' : 's') + ', ' + LAST.check + ' to check</strong>' +
@@ -294,6 +325,10 @@
         e.preventDefault();
         if (!parse($('dob').value)) { $('dob').focus(); $('ef-applied').innerHTML = '<p class="hint" style="color:#b91c1c;font-weight:600">Please enter your date of birth.</p>'; return; }
         if (!myLevel()) { $('ef-applied').innerHTML = '<p class="hint" style="color:#b91c1c;font-weight:600">Please tick at least one qualification.</p>'; return; }
+        if (($('scope').value === 'mine' || $('scope').value === 'cmine') && !$('mystate').value) {
+            $('mystate').focus();
+            $('ef-applied').innerHTML = '<p class="hint" style="color:#b91c1c;font-weight:600">Please select your state, or choose "Central government only" or "All India".</p>'; return;
+        }
         save(); run(); applied(); setStale(false);
         $('ef-applied').scrollIntoView({ behavior: 'smooth', block: 'start' });
     });

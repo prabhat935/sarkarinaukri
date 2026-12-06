@@ -9,6 +9,7 @@ from decimal import Decimal
 from django.core.management.base import BaseCommand
 from content.models import ExamCategory, JobPosting, Organization, QualificationLevel, State
 from content.seeding import upsert
+from content.states import get_state
 from content.search_ping import notify_jobs
 
 
@@ -696,7 +697,6 @@ VERIFIED_JOBS = [
         'title': 'BHU Nursing Officer and Non-Teaching Recruitment 2026 (601 Posts incl. 381 Nursing Officers, Advt 06/2026-27)',
         'organization': 'bhu',
         'category': 'medical',
-        'state': 'Uttar Pradesh',
         'vacancies': 601,
         'application_start_date': None,
         'application_end_date': datetime.date(2026, 12, 15),
@@ -1896,8 +1896,8 @@ class Command(BaseCommand):
                  extra['location_region'], extra['location_postal_code']) = data['location']
             if data.get('qualification'):
                 extra['qualification_level'], _ = QualificationLevel.objects.get_or_create(level=data['qualification'])
-            if data.get('state'):
-                extra['state'] = State.objects.filter(name__iexact=data['state']).first()
+            # State recruitments get their state (created if missing); everything else is central
+            extra['state'] = get_state(data['state']) if data.get('state') else None
             obj, created = upsert(JobPosting, 
                 slug=data['slug'],
                 defaults={
