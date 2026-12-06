@@ -817,3 +817,27 @@ class DetectedNotice(models.Model):
 
     def __str__(self):
         return f"[{self.source}] {self.title[:80]}"
+
+
+class FinderSearch(models.Model):
+    """One search made in the job eligibility finder, kept as anonymous counts
+    of the filters chosen. No date of birth, IP address or anything else that
+    identifies a person is stored."""
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True)
+    qualifications = models.CharField(max_length=80, blank=True)  # e.g. "q10,q12,grad"
+    category = models.CharField(max_length=10, blank=True)
+    pwbd = models.BooleanField(default=False)
+    state = models.CharField(max_length=60, blank=True)
+    scope = models.CharField(max_length=10, blank=True)
+    job_type = models.CharField(max_length=10, blank=True)
+    sectors = models.CharField(max_length=200, blank=True)
+    age_band = models.CharField(max_length=10, blank=True)  # e.g. "21-24"
+    matches = models.PositiveIntegerField(default=0)
+
+    class Meta:
+        ordering = ['-created_at']
+        verbose_name = 'Eligibility finder search'
+        verbose_name_plural = 'Eligibility finder searches'
+
+    def __str__(self):
+        return f'{self.created_at:%d %b %Y %H:%M} {self.qualifications} {self.state or "All India"}'

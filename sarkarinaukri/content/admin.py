@@ -6,7 +6,7 @@ from django.utils.html import format_html
 from .models import (
     Organization, ExamCategory, State, QualificationLevel,
     JobPosting, ExamResult, AdmitCard, AnswerKey, Syllabus,
-    AdmissionForm, CertificateVerification, SavedJob, DetectedNotice, DetectorRun
+    AdmissionForm, CertificateVerification, SavedJob, DetectedNotice, DetectorRun, FinderSearch
 )
 from .search_ping import job_url, notify, notify_jobs
 
@@ -328,3 +328,51 @@ class DetectorRunAdmin(admin.ModelAdmin):
 
     def has_add_permission(self, request):
         return False
+
+
+@admin.register(FinderSearch)
+class FinderSearchAdmin(admin.ModelAdmin):
+    """What students look for in the job eligibility finder: anonymous counts
+    of the filters chosen, summarised above the list."""
+    list_display = ('created_at', 'qualifications', 'category', 'state', 'scope', 'sectors', 'job_type', 'age_band', 'matches')
+    list_filter = ('category', 'scope', 'job_type', 'age_band', 'pwbd', 'state')
+    date_hierarchy = 'created_at'
+    change_list_template = 'admin/content/findersearch/change_list.html'
+
+    QUAL_NAMES = {'q10': '10th', 'iti': 'ITI', 'q12': '12th', 'dip': 'Diploma', 'grad': 'Graduate',
+                  'eng': 'B.E./B.Tech', 'pg': 'Post graduate', 'ca': 'CA/CMA/CS', 'phd': 'Ph.D'}
+
+    def has_add_permission(self, request):
+        return False
+
+    def has_change_permission(self, request, obj=None):
+        return False
+
+    def changelist_view(self, request, extra_context=None):
+        import datetime
+        from collections import Counter
+        from django.utils import timezone
+        since = timezone.now() - datetime.timedelta(days=30)
+        rows = list(FinderSearch.objects.filter(created_at__gte=since).values(
+            'qualifications', 'category', 'state', 'scope', 'job_type', 'sectors', 'age_band', 'matches'))
+        cat_names = dict(ExamCategory.objects.values_list('slug', 'name'))
+        cat_names['other'] = 'Other'
+
+        def top(counter, names=None, n=10):
+            return [((names or {}).get(k, k) or 'Not chosen', v) for k, v in counter.most_common(n)]
+        quals = Counter(q for r in rows for q in r['qualifications'].split(',') if q)
+        sectors = Counter(s for r in rows for s in r['sectors'].split(',') if s)
+        summary = [
+            ('Qualifications ticked', top(quals, self.QUAL_NAMES)),
+            ('States chosen', top(Counter(r['state'] or 'All India / none' for r in rows))),
+            ('Sectors ticked', top(sectors, cat_names) or [('All sectors (none ticked)', len(rows))]),
+            ('Category', top(Counter(r['category'] for r in rows),
+                             {'gen': 'General/EWS', 'obc': 'OBC', 'scst': 'SC/ST'})),
+            ('Age range', top(Counter(r['age_band'] for r in rows))),
+            ('Job type', top(Counter(r['job_type'] for r in rows),
+                             {'all': 'All', 'regular': 'Regular jobs', 'appr': 'Apprenticeships'})),
+        ]
+        no_match = sum(1 for r in rows if not r['matches'])
+        extra_context = {**(extra_context or {}), 'finder_total': len(rows), 'finder_summary': summary,
+                         'finder_no_match': no_match}
+        return super().changelist_view(request, extra_context=extra_context)

@@ -1,0 +1,21 @@
+{% extends "admin/change_list.html" %}
+{% block content_title %}
+  <h1>What students search for in the Job Eligibility Finder</h1>
+  <p style="max-width:860px;line-height:1.6">Anonymous counts of the filters chosen each time someone presses
+  "Search jobs" in the finder. No date of birth or personal details are stored. Use this to decide which jobs,
+  states and sectors to cover next.</p>
+  <p style="font-size:15px"><strong>Last 30 days: {{ finder_total }} searches</strong>
+  {% if finder_total %}&middot; {{ finder_no_match }} found no matching job (worth covering those needs){% endif %}</p>
+  {% if finder_total %}
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:12px 0 22px">
+    {% for title, items in finder_summary %}
+    <div style="border:1px solid var(--hairline-color,#ddd);border-radius:8px;padding:10px 12px">
+      <strong>{{ title }}</strong>
+      <table style="width:100%;margin-top:6px">
+        {% for name, count in items %}<tr><td>{{ name }}</td><td style="text-align:right"><strong>{{ count }}</strong></td></tr>{% endfor %}
+      </table>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
+{% endblock %}

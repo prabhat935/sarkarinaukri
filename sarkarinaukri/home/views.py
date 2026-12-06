@@ -2,6 +2,7 @@
 Views for legal and informational pages
 """
 from django.shortcuts import render
+from django.views.decorators.csrf import csrf_exempt
 from django.views.decorators.http import require_http_methods
 
 
@@ -141,10 +142,68 @@ def eligibility_finder(request):
             'eng': bool(j.exam_category and j.exam_category.slug == 'engineering'),
             # Apprenticeships (training with a stipend, not a regular post)
             'appr': 'apprentice' in j.title.lower(),
+            'sector': j.exam_category.slug if j.exam_category else 'other',
         })
     jobs.sort(key=lambda x: x['last'] or '9999')
+    from collections import Counter
+    from content.models import ExamCategory
     from content.states import STATE_NAMES
-    return render(request, 'home/tools/eligibility_finder.html', {'jobs': jobs, 'states': STATE_NAMES})
+    # Sectors that have open jobs, biggest first, with how many each has
+    counts = Counter(j['sector'] for j in jobs)
+    names = dict(ExamCategory.objects.filter(slug__in=counts).values_list('slug', 'name'))
+    names['other'] = 'Other'
+    sectors = sorted(((slug, names.get(slug, slug.replace('-', ' ').title()), n) for slug, n in counts.items()),
+                     key=lambda s: (s[0] == 'other', -s[2], s[1]))
+    return render(request, 'home/tools/eligibility_finder.html',
+                  {'jobs': jobs, 'states': STATE_NAMES, 'sectors': sectors})
+
+
+FINDER_VALUES = {
+    'quals': {'q10', 'iti', 'q12', 'dip', 'grad', 'eng', 'pg', 'ca', 'phd'},
+    'category': {'gen', 'obc', 'scst'},
+    'scope': {'cmine', 'mine', 'central', 'all'},
+    'job_type': {'all', 'regular', 'appr'},
+    'age_band': {'under-18', '18-20', '21-24', '25-28', '29-32', '33-40', '41-plus'},
+}
+
+
+@csrf_exempt
+@require_http_methods(["POST"])
+def eligibility_finder_log(request):
+    """Count one finder search: only the filters chosen and an age band, never
+    a date of birth or anything that identifies the visitor. Bad or repeated
+    requests are ignored quietly."""
+    import hashlib
+    import json
+    from django.core.cache import cache
+    from django.http import HttpResponse
+    from content.models import ExamCategory, FinderSearch
+    from content.states import STATE_NAMES
+
+    done = HttpResponse(status=204)
+    if len(request.body) > 2000:
+        return done
+    # At most one record every few seconds from the same address (the address is not stored)
+    ip = request.META.get('HTTP_X_FORWARDED_FOR', request.META.get('REMOTE_ADDR', '')).split(',')[0].strip()
+    key = 'finderlog:' + hashlib.sha256(ip.encode()).hexdigest()[:24]
+    if cache.get(key):
+        return done
+    cache.set(key, 1, 5)
+    try:
+        d = json.loads(request.body)
+        quals = [q for q in d.get('quals', []) if q in FINDER_VALUES['quals']][:9]
+        sectors = set(ExamCategory.objects.values_list('slug', flat=True)) | {'other'}
+        chosen = [s for s in d.get('sectors', []) if s in sectors][:12]
+        state = d.get('state') if d.get('state') in STATE_NAMES else ''
+        row = {k: (d.get(k) if d.get(k) in FINDER_VALUES[k] else '') for k in ('category', 'scope', 'job_type', 'age_band')}
+        if not quals:
+            return done
+        FinderSearch.objects.create(
+            qualifications=','.join(sorted(quals)), sectors=','.join(sorted(chosen)), state=state,
+            pwbd=bool(d.get('pwbd')), matches=min(max(int(d.get('matches') or 0), 0), 9999), **row)
+    except (ValueError, TypeError, AttributeError):
+        pass
+    return done
 
 
 @require_http_methods(["GET"])

@@ -29,7 +29,8 @@
 .ef-quals label { display: flex; align-items: center; gap: 8px; font-weight: 500; margin: 0; padding: 6px 8px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; cursor: pointer; }
 .ef-quals label:has(input:checked) { border-color: #1d4ed8; background: #eff6ff; }
 .ef-quals input { width: 18px; height: 18px; }
-.ef-actions { grid-column: 1 / -1; }
+.ef-actions, .ef-sectors-wrap { grid-column: 1 / -1; }
+.ef-n { margin-left: auto; font-size: 12px; font-weight: 700; color: #475569; background: #f1f5f9; border-radius: 999px; padding: 0 7px; }
 #ef-applied { scroll-margin-top: 150px; }
 .ef-actions .tool-btn { width: 100%; font-size: 17px; padding: 12px 18px; }
 .ef-actions .tool-btn.stale { background: #f59e0b; }
@@ -116,12 +117,21 @@
             </select>
             <div class="hint">Apprenticeships are paid training (with a stipend), usually for 10th, ITI, diploma or graduate candidates.</div>
         </div>
+        <div class="ef-sectors-wrap">
+            <span class="ef-label">Sectors <small>(tick the ones you want, or leave all unticked for every sector)</small></span>
+            <div class="ef-quals" id="sectors">
+                {% for slug, name, n in sectors %}<label><input type="checkbox" value="{{ slug }}"> {{ name }} <small class="ef-n">{{ n }}</small></label>
+                {% endfor %}
+            </div>
+        </div>
         <div class="ef-actions">
             <button type="submit" class="tool-btn" id="ef-go"><i class="fas fa-search"></i> Search jobs</button>
         </div>
     </form>
-    <p class="privacy-line">Matching happens in your browser. Your details are not sent to us; they are remembered only in
-    this browser so you do not have to type them again. <a href="#" id="ef-forget">Forget my details</a></p>
+    <p class="privacy-line">Matching happens in your browser and your date of birth is never sent to us. To learn what
+    students look for, we count which filters are used (qualifications, state, sector, category, job type and an age range),
+    with nothing that identifies you. Your choices are remembered only in this browser.
+    <a href="#" id="ef-forget">Forget my details</a></p>
 
     <div id="ef-applied" aria-live="polite"></div>
     <div id="ef-out" aria-live="polite"><p class="hint">Enter your date of birth to see the matching jobs. {{ jobs|length }} open posts are checked.</p></div>
@@ -205,6 +215,8 @@
     function setQuals(list) {
         document.querySelectorAll('#quals input').forEach(function (i) { i.checked = list.indexOf(i.value) !== -1; });
     }
+    function sectors() { return Array.prototype.map.call(document.querySelectorAll('#sectors input:checked'), function (i) { return i.value; }); }
+    function setSectors(list) { document.querySelectorAll('#sectors input').forEach(function (i) { i.checked = list.indexOf(i.value) !== -1; }); }
     function myLevel() { return quals().reduce(function (m, q) { return Math.max(m, QLEVEL[q] || 0); }, 0); }
     var KEY = 'sn_ef_v1';
     function relaxYears() { return RELAX[$('cat').value] + ($('pwbd').checked ? 10 : 0); }
@@ -212,7 +224,7 @@
         try {
             localStorage.setItem(KEY, JSON.stringify({ dob: $('dob').value, quals: quals(), final: $('final').checked,
                                                        cat: $('cat').value, pwbd: $('pwbd').checked, jtype: $('jtype').value,
-                                                       mystate: $('mystate').value, scope: $('scope').value }));
+                                                       mystate: $('mystate').value, scope: $('scope').value, sectors: sectors() }));
         } catch (e) {}
     }
     function restore() {
@@ -235,6 +247,8 @@
         // A state chosen on the quick form means "central + my state" unless a scope is given
         var sc = q.get('scope') || (q.get('state') ? 'cmine' : s.scope) || ($('mystate').value ? 'cmine' : 'all');
         if (/^(cmine|mine|central|all)$/.test(sc)) $('scope').value = sc;
+        var secs = q.getAll('sector').length ? q.getAll('sector') : (Array.isArray(s.sectors) ? s.sectors : []);
+        setSectors(secs);
         if (q.has('final') ? q.get('final') === '1' : s.final) $('final').checked = true;
         if (q.has('pwbd') ? q.get('pwbd') === '1' : s.pwbd) $('pwbd').checked = true;
     }
@@ -243,10 +257,11 @@
         var dob = parse($('dob').value), mine = myLevel();
         if (!dob || !mine) { $('ef-out').innerHTML = '<p class="hint">Enter your date of birth and tick your qualifications to see the matching jobs. ' + JOBS.length + ' open posts are checked.</p>'; return; }
         var finalYear = $('final').checked, mq = quals(), hasEng = mq.indexOf('eng') !== -1 || mq.indexOf('dip') !== -1;
-        var jtype = $('jtype').value, scope = $('scope').value, mystate = $('mystate').value;
+        var jtype = $('jtype').value, scope = $('scope').value, mystate = $('mystate').value, secs = sectors();
         var match = [], check = [], no = [];
         JOBS.forEach(function (j) {
             if ((jtype === 'appr' && !j.appr) || (jtype === 'regular' && j.appr)) return;
+            if (secs.length && secs.indexOf(j.sector) === -1) return;
             var central = !j.state;
             if (scope === 'central' && !central) return;
             if (scope === 'mine' && j.state !== mystate) return;
@@ -312,10 +327,27 @@
         if (!dob || !myLevel() || !LAST) { $('ef-applied').innerHTML = ''; return; }
         var chips = ['Born ' + fmt(dob), quals().map(function (v) { return QNAME[v]; }).join(', '),
                      CATNAME[$('cat').value] + ($('pwbd').checked ? ' + PwBD' : ''), scopeName(), TNAME[$('jtype').value]];
+        var sn = sectors().map(function (v) { var i = document.querySelector('#sectors input[value="' + v + '"]'); return i ? i.parentNode.firstChild.nextSibling.textContent.trim() : v; });
+        chips.push(sn.length ? 'Sectors: ' + sn.join(', ') : 'All sectors');
         if ($('final').checked) chips.push('Final-year student');
         $('ef-applied').innerHTML = '<div class="ef-applied"><i class="fas fa-check-circle"></i><div><strong>Filters applied: ' +
             LAST.match + ' matching job' + (LAST.match === 1 ? '' : 's') + ', ' + LAST.check + ' to check</strong>' +
             '<div class="chips">' + chips.map(function (c) { return '<span class="chip">' + esc(c) + '</span>'; }).join('') + '</div></div></div>';
+    }
+    function ageBand() {
+        var dob = parse($('dob').value), now = new Date();
+        if (!dob) return '';
+        var a = diff(dob, { y: now.getFullYear(), m: now.getMonth() + 1, d: now.getDate() }).y;
+        return a < 18 ? 'under-18' : a <= 20 ? '18-20' : a <= 24 ? '21-24' : a <= 28 ? '25-28' : a <= 32 ? '29-32' : a <= 40 ? '33-40' : '41-plus';
+    }
+    // Anonymous count of the filters used: no date of birth or personal details
+    function logSearch() {
+        try {
+            fetch('{% url "eligibility_finder_log" %}', { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ quals: quals(), category: $('cat').value, pwbd: $('pwbd').checked, state: $('mystate').value,
+                                       scope: $('scope').value, job_type: $('jtype').value, sectors: sectors(), age_band: ageBand(),
+                                       matches: LAST ? LAST.match : 0 }) }).catch(function () {});
+        } catch (e) {}
     }
     function setStale(stale) {
         $('ef-go').classList.toggle('stale', stale);
@@ -329,7 +361,7 @@
             $('mystate').focus();
             $('ef-applied').innerHTML = '<p class="hint" style="color:#b91c1c;font-weight:600">Please select your state, or choose "Central government only" or "All India".</p>'; return;
         }
-        save(); run(); applied(); setStale(false);
+        save(); run(); applied(); setStale(false); logSearch();
         $('ef-applied').scrollIntoView({ behavior: 'smooth', block: 'start' });
     });
     $('ef').addEventListener('input', function () { if (LAST) setStale(true); });
@@ -337,7 +369,7 @@
     $('ef-forget').addEventListener('click', function (e) {
         e.preventDefault();
         try { localStorage.removeItem(KEY); } catch (err) {}
-        $('ef').reset(); setQuals([]); history.replaceState(null, '', location.pathname); LAST = null; setStale(false); run(); applied();
+        $('ef').reset(); setQuals([]); setSectors([]); history.replaceState(null, '', location.pathname); LAST = null; setStale(false); run(); applied();
     });
     restore();
     if ($('dob').value) save();
