@@ -1478,6 +1478,111 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
 <p>Do ten questions a day and draw every one, even the easy ones, until drawing becomes automatic. Then mix blood relations with <a href="/content/guides/coding-decoding-reasoning-practice/">coding-decoding</a>, since both often appear in the same section. The <a href="/content/preparation/police/">police exam preparation page</a> lists the other subjects and guides for constable and SI exams.</p>
 """,
     },
+    {
+        # Sources: Gujarat Police Recruitment Board Advt GPRB/202627/1 and GPRB/202627/4 (2026); UP Sub-Inspector
+        # and Inspector (Civil Police) Service Rules 2015, consolidated to the fourth amendment of 2018
+        # (uppbpb.gov.in); UKSSSC Advt 84/UKSSSC/2026
+        'title': 'Police Physical Test: Running, Height and Chest Standards from Official Notices (Gujarat, UP SI, Uttarakhand)',
+        'slug': 'police-physical-test-running-height-chest',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 7),
+        'excerpt': 'What the police physical test actually asks for, taken from official notices and service rules: running distance and time, height, chest and weight for Gujarat constable and PSI, UP Police SI and Uttarakhand constable, with pacing targets and training advice.',
+        'meta_description': 'Police physical test standards from official notices: running time, height and chest for Gujarat constable and PSI, UP SI and Uttarakhand constable.',
+        'content': """<p>For most police recruitments, the physical test decides who even gets to the written exam, or who stays in the race after it. Yet the standards are often passed around as rumours: "5 km in 25 minutes", "168 cm height". This guide takes the numbers only from <strong>official recruitment notices and service rules</strong>, shows them side by side, and explains how to train for them. We will add more states as their official notices are published.</p>
+<p><strong>Always check the notice for your recruitment.</strong> Standards are set by each state's rules and can change between recruitments. The source for every figure is named below.</p>
+
+<h2>1. How Police Physical Tests Work</h2>
+<p>Police selection usually has two physical parts, plus a medical examination later:</p>
+<ul>
+<li><strong>Physical Standard Test (PST):</strong> your height and, for men, chest (unexpanded and expanded) are measured. Some rules also set a minimum weight for women. You either meet the standard or you do not.</li>
+<li><strong>Physical Efficiency Test (PET):</strong> a timed run, and in some states other events such as long jump or chin-ups. In many recruitments the PET is only <em>qualifying</em>; in others each event is <em>scored</em> and you need a minimum in every event.</li>
+<li><strong>Medical examination:</strong> after selection, a medical board checks eyesight, hearing and physical defects such as knock knees or flat feet.</li>
+</ul>
+<p>The order differs. Gujarat holds the physical test first and calls only those who pass to the written test; UP Police SI rules put the written exam first and the physical tests after it.</p>
+
+<h2>2. Gujarat Police: Lokrakshak Constable and PSI (2026)</h2>
+<p><em>Source: Gujarat Police Recruitment Board, Advertisement GPRB/202627/1 (Lokrakshak cadre) and GPRB/202627/4 (PSI cadre).</em> The same physical test applies to both cadres.</p>
+<table>
+<thead><tr><th>Standard</th><th>Men</th><th>Women</th></tr></thead>
+<tbody>
+<tr><td>Height</td><td>165 cm (162 cm for Scheduled Tribe candidates originally from Gujarat)</td><td>155 cm (150 cm for Scheduled Tribe candidates originally from Gujarat)</td></tr>
+<tr><td>Chest</td><td>79 cm unexpanded, 84 cm expanded; expansion of at least 5 cm</td><td>Not measured</td></tr>
+<tr><td>Run (qualifying)</td><td>5,000 metres in 25 minutes</td><td>1,600 metres in 9 minutes 30 seconds</td></tr>
+</tbody>
+</table>
+<p>Ex-servicemen run 2,400 metres in 12 minutes 30 seconds. The run comes first; those who pass have their height and chest measured, and only candidates who clear both go on to the written test. The notice also lists defects that make a candidate unfit, including knock knee, pigeon chest, squint eye, flat feet, varicose veins, hammer toes, decayed teeth and colour blindness (colour blindness does not apply to jail sepoy posts).</p>
+<p>See our posts on the <a href="/content/jobs/?category=police">Gujarat Police Lokrakshak and PSI recruitments</a> for vacancies, dates and the written exam pattern.</p>
+
+<h2>3. UP Police Sub-Inspector (Civil Police)</h2>
+<p><em>Source: Uttar Pradesh Sub-Inspector and Inspector (Civil Police) Service Rules, 2015, consolidated up to the fourth amendment of May 2018, published by the UP Police Recruitment and Promotion Board. A later amendment (2020) also exists, so confirm the figures against the advertisement for your recruitment.</em></p>
+<table>
+<thead><tr><th>Standard</th><th>Men</th><th>Women</th></tr></thead>
+<tbody>
+<tr><td>Height</td><td>168 cm (General, OBC and SC); 160 cm (ST)</td><td>152 cm (General, OBC and SC); 147 cm (ST)</td></tr>
+<tr><td>Chest</td><td>79 cm unexpanded, 84 cm expanded (General, OBC, SC); 77 / 82 cm (ST); expansion of at least 5 cm</td><td>Not measured</td></tr>
+<tr><td>Weight</td><td>Not specified</td><td>At least 40 kg</td></tr>
+<tr><td>Run (qualifying)</td><td>4.8 km in 28 minutes</td><td>2.4 km in 16 minutes</td></tr>
+</tbody>
+</table>
+<p>Under these rules the age limit is 21 to 28 years on 1 July of the recruitment year, with relaxation for reserved categories as the government specifies. The written exam comes first: four objective papers of 100 marks each (general Hindi; basic law, Constitution and general knowledge; numerical and mental ability; and mental aptitude, intelligence and reasoning), and you must score at least 50% in each. Candidates who pass the written test then have their documents checked and the physical standards measured, and finally take the run. A candidate unhappy with a height or chest measurement can appeal on the same day, and is measured again by a separate committee.</p>
+
+<h2>4. Uttarakhand Uniformed Constable (2026)</h2>
+<p><em>Source: UKSSSC Advertisement 84/UKSSSC/2026 (Uttarakhand Police constable, PAC/IRB, fireman, forest constable, jail warder and other posts).</em></p>
+<table>
+<thead><tr><th>Standard</th><th>Men</th><th>Women</th></tr></thead>
+<tbody>
+<tr><td>Height</td><td>165 cm (General, SC, OBC); 160 cm (hill-area candidates); 157.5 cm (ST)</td><td>152 cm (General, SC, OBC); 147 cm (ST and hill-area candidates)</td></tr>
+<tr><td>Chest</td><td>78.8 cm unexpanded, 83.8 cm expanded; 76.5 / 81.5 cm for ST and hill-area candidates</td><td>Not measured</td></tr>
+</tbody>
+</table>
+<p>Uttarakhand's physical efficiency test is <strong>scored</strong>, and you must reach the minimum marks in every event. The events depend on the post; for the Excise Constable post, for example, they include a run (5 km for men, 2 km for women), long jump, cricket ball throw, chin-ups for men and a shuttle race for women. The physical tests come first, followed by a 100-mark objective written test. Details are in our <a href="/content/jobs/?category=police">UKSSSC constable post</a>.</p>
+
+<h2>5. Side by Side</h2>
+<table>
+<thead><tr><th>Recruitment</th><th>Men: height / run</th><th>Women: height / run</th></tr></thead>
+<tbody>
+<tr><td>Gujarat constable and PSI (2026)</td><td>165 cm / 5 km in 25 min</td><td>155 cm / 1.6 km in 9 min 30 s</td></tr>
+<tr><td>UP Police SI (rules 2015, as amended to 2018)</td><td>168 cm / 4.8 km in 28 min</td><td>152 cm / 2.4 km in 16 min</td></tr>
+<tr><td>Uttarakhand constable (2026)</td><td>165 cm / scored events, vary by post</td><td>152 cm / scored events, vary by post</td></tr>
+</tbody>
+</table>
+<p>Heights shown are for General category candidates; reserved and hill-area candidates have the lower limits given above.</p>
+
+<h2>6. What Pace You Need</h2>
+<p>Turn the time limit into a pace per kilometre and train to beat it comfortably, because on test day nerves, heat, crowding and an unfamiliar track all slow you down.</p>
+<table>
+<thead><tr><th>Test</th><th>Required average pace</th></tr></thead>
+<tbody>
+<tr><td>5 km in 25 minutes (Gujarat, men)</td><td>5 min 00 s per km</td></tr>
+<tr><td>4.8 km in 28 minutes (UP SI, men)</td><td>5 min 50 s per km</td></tr>
+<tr><td>1.6 km in 9 min 30 s (Gujarat, women)</td><td>about 5 min 56 s per km</td></tr>
+<tr><td>2.4 km in 16 minutes (UP SI, women)</td><td>about 6 min 40 s per km</td></tr>
+</tbody>
+</table>
+<p>A sensible target is to finish your practice runs at least a minute or two inside the limit before the test date.</p>
+
+<h2>7. How to Train for the Run</h2>
+<ul>
+<li><strong>Start early.</strong> Begin running training when you apply, not when the admit card comes. Running fitness builds over weeks and months.</li>
+<li><strong>Build gradually.</strong> If you are new to running, start with run-walk sessions and add distance slowly, about 10% a week. Sudden jumps in distance are the most common cause of shin and knee injuries.</li>
+<li><strong>Mix your sessions.</strong> In a week, combine one longer, slow run, one session of faster repeats (for example several 400 m or 1 km efforts with rest in between) and easy runs. Faster repeats teach your body the pace you need.</li>
+<li><strong>Practise the exact distance.</strong> Once a week, time yourself over the full test distance on a measured track or route.</li>
+<li><strong>Do not run on an empty stomach or right after a heavy meal,</strong> drink enough water, and rest at least one day a week.</li>
+<li><strong>See a doctor first</strong> if you have any heart, breathing or joint problem, and stop if you feel chest pain or dizziness while training.</li>
+</ul>
+
+<h2>8. On Measurement Day</h2>
+<ul>
+<li>Height is measured without shoes, standing straight with heels, back and head against the stand. Practise standing correctly; slouching can cost you a centimetre.</li>
+<li>For the chest, the expansion matters as much as the size: you need at least 5 cm between unexpanded and expanded in all three recruitments above. Breathing exercises help.</li>
+<li>Carry every certificate that gives you a lower standard (Scheduled Tribe, hill area and so on); without it you will be measured against the general standard.</li>
+<li>If the rules allow an appeal against a measurement, as the UP SI rules do, it usually has to be made on the same day.</li>
+</ul>
+
+<h2>Prepare for the Written Test Too</h2>
+<p>Passing the physical test only gets you to (or keeps you in) the merit list; the written test decides your rank. Our <a href="/content/preparation/police/">police exam preparation page</a> brings together the reasoning and maths tutorials, eligibility guides and open police jobs. Use the <a href="/tools/age-eligibility-calculator/">age eligibility calculator</a> to check your age against the cut-off date in your notice.</p>
+""",
+    },
 ]
 
 

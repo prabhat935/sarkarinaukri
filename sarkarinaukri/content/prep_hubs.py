@@ -63,6 +63,9 @@ HUBS = [
                 'police-jobs-india-2026-guide',
                 'top-government-jobs-after-12th-pass-2026',
             ]),
+            ('Physical test', [
+                'police-physical-test-running-height-chest',
+            ]),
             ('Eligibility', [
                 'age-relaxation-government-jobs-2026',
                 'ex-servicemen-age-relaxation-calculation',
