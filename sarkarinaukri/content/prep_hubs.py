@@ -79,7 +79,7 @@ HUBS = [
         'covers': 'RRB NTPC, Group D, ALP, JE, Apprentice',
         'icon': 'fas fa-train',
         'color': '#047857',
-        'title': 'Railway Exam Preparation: RRB NTPC, Group D, ALP and JE',
+        'title': 'Railway Exam Preparation: RRB NTPC, Group D, ALP, JE',
         'meta': 'Prepare for RRB NTPC, Group D, ALP and JE: railway exam guide, maths tutorials with solved questions, exam-day guides and open railway jobs.',
         'intro': (
             '<p>Railway Recruitment Boards (RRBs) and Railway Recruitment Cells (RRCs) fill posts across Indian '
@@ -166,7 +166,7 @@ HUBS = [
         'covers': 'Civil Services, CDS, NDA',
         'icon': 'fas fa-shield-alt',
         'color': '#7c3aed',
-        'title': 'UPSC and Defence Exam Preparation: Civil Services, CDS and NDA',
+        'title': 'UPSC and Defence Exam Prep: Civil Services, CDS, NDA',
         'meta': 'Prepare for UPSC Civil Services, CDS and NDA: exam guides, prelims and mains strategy, current affairs sources, maths tutorials and open UPSC posts.',
         'intro': (
             '<p>The Union Public Service Commission conducts the Civil Services Examination for the IAS, IPS, IFS '
