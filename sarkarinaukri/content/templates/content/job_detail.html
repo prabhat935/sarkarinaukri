@@ -33,8 +33,8 @@
     "currency": "INR",
     "value": {
       "@type": "QuantitativeValue",
-      "minValue": {{ job.salary_min|floatformat:0 }},{% if job.salary_max %}
-      "maxValue": {{ job.salary_max|floatformat:0 }},{% endif %}
+      {% if job.salary_max %}"minValue": {{ job.salary_min|floatformat:0 }},
+      "maxValue": {{ job.salary_max|floatformat:0 }},{% else %}"value": {{ job.salary_min|floatformat:0 }},{% endif %}
       "unitText": "MONTH"
     }
   },{% endif %}
@@ -135,7 +135,12 @@
                                 {% if job.salary_min and job.salary_max %}
                                 <div class="info-item">
                                     <span class="info-label"><i class="fas fa-rupee-sign"></i> Salary</span>
-                                    <span class="info-value">&#8377;{{ job.salary_min }} – &#8377;{{ job.salary_max }}</span>
+                                    <span class="info-value">&#8377;{{ job.salary_min|floatformat:"0g" }} – &#8377;{{ job.salary_max|floatformat:"0g" }}</span>
+                                </div>
+                                {% elif job.salary_min %}
+                                <div class="info-item">
+                                    <span class="info-label"><i class="fas fa-rupee-sign"></i> Salary</span>
+                                    <span class="info-value">&#8377;{{ job.salary_min|floatformat:"0g" }} a month</span>
                                 </div>
                                 {% endif %}
                                 {% if job.application_start_date %}
