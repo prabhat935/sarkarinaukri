@@ -139,6 +139,8 @@ def eligibility_finder(request):
             'state': j.state.name if j.state else '',
             # Engineering posts need an engineering degree or diploma, not just any qualification at that level
             'eng': bool(j.exam_category and j.exam_category.slug == 'engineering'),
+            # Apprenticeships (training with a stipend, not a regular post)
+            'appr': 'apprentice' in j.title.lower(),
         })
     jobs.sort(key=lambda x: x['last'] or '9999')
     return render(request, 'home/tools/eligibility_finder.html', {'jobs': jobs})

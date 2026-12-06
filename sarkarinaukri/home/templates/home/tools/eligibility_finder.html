@@ -29,6 +29,16 @@
 .ef-quals label { display: flex; align-items: center; gap: 8px; font-weight: 500; margin: 0; padding: 6px 8px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; cursor: pointer; }
 .ef-quals label:has(input:checked) { border-color: #1d4ed8; background: #eff6ff; }
 .ef-quals input { width: 18px; height: 18px; }
+.ef-actions { grid-column: 1 / -1; }
+#ef-applied { scroll-margin-top: 150px; }
+.ef-actions .tool-btn { width: 100%; font-size: 17px; padding: 12px 18px; }
+.ef-actions .tool-btn.stale { background: #f59e0b; }
+.ef-applied { display: flex; gap: 10px; align-items: flex-start; background: #f0fdf4; border: 1px solid #86efac; border-radius: 12px; padding: 12px 14px; margin: 16px 0 6px; animation: efpop .35s ease; }
+.ef-applied > i { color: #16a34a; font-size: 20px; margin-top: 2px; }
+.ef-applied strong { color: #166534; }
+.ef-applied .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.ef-applied .chip { font-size: 13px; background: #fff; border: 1px solid #bbf7d0; border-radius: 999px; padding: 2px 10px; color: #14532d; }
+@keyframes efpop { from { transform: scale(.97); opacity: .3; } to { transform: none; opacity: 1; } }
 </style>
 {% endblock %}
 
@@ -56,7 +66,7 @@
     notice's cut-off date, checks the qualification level and the age limits with the usual relaxation for your category,
     and shows each post's own age rules.</p>
 
-    <form class="calc" id="ef" onsubmit="return false">
+    <form class="calc" id="ef">
         <div>
             <label for="dob">Your date of birth</label>
             <input type="date" id="dob">
@@ -85,11 +95,22 @@
                 <option value="scst">SC / ST</option>
             </select>
             <label class="check"><input type="checkbox" id="pwbd"> I have a benchmark disability (PwBD, 40% or more)</label>
+            <label for="jtype">Job type</label>
+            <select id="jtype">
+                <option value="all">All jobs and apprenticeships</option>
+                <option value="regular">Regular jobs only</option>
+                <option value="appr">Apprenticeships only</option>
+            </select>
+            <div class="hint">Apprenticeships are paid training (with a stipend), usually for 10th, ITI, diploma or graduate candidates.</div>
+        </div>
+        <div class="ef-actions">
+            <button type="submit" class="tool-btn" id="ef-go"><i class="fas fa-search"></i> Search jobs</button>
         </div>
     </form>
     <p class="privacy-line">Matching happens in your browser. Your details are not sent to us; they are remembered only in
     this browser so you do not have to type them again. <a href="#" id="ef-forget">Forget my details</a></p>
 
+    <div id="ef-applied" aria-live="polite"></div>
     <div id="ef-out" aria-live="polite"><p class="hint">Enter your date of birth to see the matching jobs. {{ jobs|length }} open posts are checked.</p></div>
 
     <div class="tool-note"><strong>How to read the result.</strong> "Matches" means your qualification level and minimum
@@ -177,7 +198,7 @@
     function save() {
         try {
             localStorage.setItem(KEY, JSON.stringify({ dob: $('dob').value, quals: quals(), final: $('final').checked,
-                                                       cat: $('cat').value, pwbd: $('pwbd').checked }));
+                                                       cat: $('cat').value, pwbd: $('pwbd').checked, jtype: $('jtype').value }));
         } catch (e) {}
     }
     function restore() {
@@ -193,6 +214,8 @@
         list = list.filter(function (v) { return QLEVEL.hasOwnProperty(v); });
         if (list.length) setQuals(list);
         if (cat && RELAX.hasOwnProperty(cat)) $('cat').value = cat;
+        var jt = q.get('type') || s.jtype;
+        if (jt && /^(all|regular|appr)$/.test(jt)) $('jtype').value = jt;
         if (q.has('final') ? q.get('final') === '1' : s.final) $('final').checked = true;
         if (q.has('pwbd') ? q.get('pwbd') === '1' : s.pwbd) $('pwbd').checked = true;
     }
@@ -201,8 +224,10 @@
         var dob = parse($('dob').value), mine = myLevel();
         if (!dob || !mine) { $('ef-out').innerHTML = '<p class="hint">Enter your date of birth and tick your qualifications to see the matching jobs. ' + JOBS.length + ' open posts are checked.</p>'; return; }
         var finalYear = $('final').checked, mq = quals(), hasEng = mq.indexOf('eng') !== -1 || mq.indexOf('dip') !== -1;
+        var jtype = $('jtype').value;
         var match = [], check = [], no = [];
         JOBS.forEach(function (j) {
+            if ((jtype === 'appr' && !j.appr) || (jtype === 'regular' && j.appr)) return;
             var on = parse(j.ageOn);
             var age = on && utc(dob) <= utc(on) ? diff(dob, on) : null;
             var need = LEVEL[j.qual] || 0;
@@ -244,19 +269,45 @@
         out += group('Matches your age and qualification', match, 'Your qualification level and age fit these posts (with the usual relaxation for your category). Check the subject or branch and other conditions in each post before applying.');
         out += group('Check these posts', check, '');
         out += group('Not open to you', no, '');
-        $('ef-out').innerHTML = out || '<p class="hint">No open posts right now.</p>';
+        $('ef-out').innerHTML = out || '<p class="hint">' + (jtype === 'appr' ? 'No apprenticeships are open right now. New ones are added as soon as they are notified.' : 'No open posts right now.') + '</p>';
+        LAST = { match: match.length, check: check.length, no: no.length };
         $('ef-out').querySelectorAll('a[data-url]').forEach(function (a) { a.setAttribute('href', a.getAttribute('data-url')); });
     }
-    $('ef').addEventListener('input', function () { save(); run(); });
-    $('ef').addEventListener('change', function () { save(); run(); });
+    var LAST = null, QNAME = { q10: '10th', iti: 'ITI', q12: '12th', dip: 'Diploma', grad: 'Graduate', eng: 'B.E./B.Tech',
+                                pg: 'Post graduate', ca: 'CA/CMA/CS', phd: 'Ph.D' };
+    var TNAME = { all: 'All jobs and apprenticeships', regular: 'Regular jobs only', appr: 'Apprenticeships only' };
+    function applied() {
+        var dob = parse($('dob').value);
+        if (!dob || !myLevel() || !LAST) { $('ef-applied').innerHTML = ''; return; }
+        var chips = ['Born ' + fmt(dob), quals().map(function (v) { return QNAME[v]; }).join(', '),
+                     CATNAME[$('cat').value] + ($('pwbd').checked ? ' + PwBD' : ''), TNAME[$('jtype').value]];
+        if ($('final').checked) chips.push('Final-year student');
+        $('ef-applied').innerHTML = '<div class="ef-applied"><i class="fas fa-check-circle"></i><div><strong>Filters applied: ' +
+            LAST.match + ' matching job' + (LAST.match === 1 ? '' : 's') + ', ' + LAST.check + ' to check</strong>' +
+            '<div class="chips">' + chips.map(function (c) { return '<span class="chip">' + esc(c) + '</span>'; }).join('') + '</div></div></div>';
+    }
+    function setStale(stale) {
+        $('ef-go').classList.toggle('stale', stale);
+        $('ef-go').innerHTML = stale ? '<i class="fas fa-sync-alt"></i> Search again with new filters' : '<i class="fas fa-search"></i> Search jobs';
+    }
+    $('ef').addEventListener('submit', function (e) {
+        e.preventDefault();
+        if (!parse($('dob').value)) { $('dob').focus(); $('ef-applied').innerHTML = '<p class="hint" style="color:#b91c1c;font-weight:600">Please enter your date of birth.</p>'; return; }
+        if (!myLevel()) { $('ef-applied').innerHTML = '<p class="hint" style="color:#b91c1c;font-weight:600">Please tick at least one qualification.</p>'; return; }
+        save(); run(); applied(); setStale(false);
+        $('ef-applied').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    $('ef').addEventListener('input', function () { if (LAST) setStale(true); });
+    $('ef').addEventListener('change', function () { if (LAST) setStale(true); });
     $('ef-forget').addEventListener('click', function (e) {
         e.preventDefault();
         try { localStorage.removeItem(KEY); } catch (err) {}
-        $('ef').reset(); setQuals([]); history.replaceState(null, '', location.pathname); run();
+        $('ef').reset(); setQuals([]); history.replaceState(null, '', location.pathname); LAST = null; setStale(false); run(); applied();
     });
     restore();
     if ($('dob').value) save();
     run();
+    if (parse($('dob').value) && myLevel()) applied(); else LAST = null;
 })();
 </script>
 {% endblock %}
