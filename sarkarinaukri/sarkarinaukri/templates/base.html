@@ -145,6 +145,7 @@
                             {% if has_board_results %}<li class="nav-item"><a class="nav-link {% block nav_board %}{% endblock %}" href="{% url 'board_results' %}"><i class="fas fa-graduation-cap"></i> Board</a></li>{% endif %}
                             {% if has_scholarships %}<li class="nav-item"><a class="nav-link {% block nav_scholar %}{% endblock %}" href="{% url 'scholarships' %}"><i class="fas fa-coins"></i> Scholarships</a></li>{% endif %}
                             {% if has_notifications %}<li class="nav-item"><a class="nav-link {% block nav_alerts %}{% endblock %}" href="{% url 'important_notifications' %}"><i class="fas fa-bell"></i> Alerts</a></li>{% endif %}
+                            <li class="nav-item"><a class="nav-link" href="{% url 'eligibility_finder' %}"><i class="fas fa-user-check"></i> Eligible Jobs</a></li>
                             <li class="nav-item"><a class="nav-link" href="{% url 'preparation_index' %}"><i class="fas fa-graduation-cap"></i> Preparation</a></li>
                             <li class="nav-item"><a class="nav-link {% block nav_guides %}{% endblock %}" href="{% url 'article_list' %}"><i class="fas fa-book-open"></i> Guides</a></li>
                             {% if has_faqs %}<li class="nav-item"><a class="nav-link {% block nav_faq %}{% endblock %}" href="{% url 'faq' %}"><i class="fas fa-question-circle"></i> FAQ</a></li>{% endif %}

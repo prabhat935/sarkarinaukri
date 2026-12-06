@@ -1,0 +1,42 @@
+{# Quick "which jobs can I apply for?" form. Submits to the eligibility finder, which does the matching in the browser. #}
+<div class="elig-box">
+    <div class="elig-box-head">
+        <i class="fas fa-user-check"></i>
+        <div>
+            <strong>Which of these jobs can you apply for?</strong>
+            <span>Enter your date of birth, qualification and category to see the open jobs that fit your age and education.</span>
+        </div>
+    </div>
+    <form class="elig-box-form" method="get" action="{% url 'eligibility_finder' %}">
+        <label>Date of birth<input type="date" name="dob" required></label>
+        <label>Qualification
+            <select name="qual">
+                <option value="1">10th pass / ITI</option>
+                <option value="2">12th pass / diploma</option>
+                <option value="3" selected>Graduate / B.Tech</option>
+                <option value="4">Post graduate / MBA / CA</option>
+                <option value="5">Ph.D</option>
+            </select>
+        </label>
+        <label>Category
+            <select name="cat">
+                <option value="gen">General / EWS</option>
+                <option value="obc">OBC</option>
+                <option value="scst">SC / ST</option>
+            </select>
+        </label>
+        <button type="submit"><i class="fas fa-search"></i> Show my jobs</button>
+    </form>
+</div>
+<style>
+.elig-box { background: linear-gradient(135deg, #eff6ff, #f0fdf4); border: 1px solid #bfdbfe; border-radius: 14px; padding: 16px 18px; margin: 18px 0; }
+.elig-box-head { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 12px; }
+.elig-box-head > i { font-size: 22px; color: #1d4ed8; margin-top: 2px; }
+.elig-box-head strong { display: block; font-size: 17px; color: #0f172a; }
+.elig-box-head span { font-size: 14px; color: #475569; }
+.elig-box-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; align-items: end; }
+.elig-box-form label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 600; color: #334155; margin: 0; }
+.elig-box-form input, .elig-box-form select { height: 40px; border: 1px solid #cbd5e1; border-radius: 8px; padding: 0 10px; font-size: 15px; background: #fff; width: 100%; }
+.elig-box-form button { height: 40px; border: 0; border-radius: 8px; background: #1d4ed8; color: #fff; font-weight: 700; font-size: 15px; cursor: pointer; }
+.elig-box-form button:hover { background: #1e40af; }
+</style>

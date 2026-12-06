@@ -21,6 +21,8 @@
 .ef-age b { color: #1e3a8a; }
 .ef-rule { font-size: 13.5px; color: #475569; background: #f8fafc; border-radius: 8px; padding: 8px 10px; margin-top: 8px; line-height: 1.6; }
 .ef-why { font-size: 13.5px; color: #b91c1c; margin-top: 6px; font-weight: 600; }
+.ef-note { font-size: 13.5px; color: #166534; margin-top: 6px; font-weight: 600; }
+.calc select { width: 100%; }
 </style>
 {% endblock %}
 
@@ -43,10 +45,10 @@
 <div class="page-wrapper">
 <div class="tool-wrap">
     <h1>Job Eligibility Finder</h1>
-    <p class="tool-lead">Which of the open government jobs can you apply for? Enter your date of birth and your highest
-    qualification. For every open post on this site, the finder works out your exact age on that notice's cut-off date,
-    checks the qualification level and minimum age, and shows the post's own age rules so you can check the upper limit
-    for your category.</p>
+    <p class="tool-lead">Which of the open government jobs can you apply for? Enter your date of birth, your highest
+    qualification and your category. For every open post on this site, the finder works out your exact age on that
+    notice's cut-off date, checks the qualification level and the age limits with the usual relaxation for your category,
+    and shows each post's own age rules.</p>
 
     <form class="calc" id="ef" onsubmit="return false">
         <div>
@@ -65,8 +67,18 @@
             </select>
             <label class="check"><input type="checkbox" id="final"> I am in the final year of this qualification</label>
         </div>
+        <div>
+            <label for="cat">Your category</label>
+            <select id="cat">
+                <option value="gen">General / EWS</option>
+                <option value="obc">OBC (non-creamy layer)</option>
+                <option value="scst">SC / ST</option>
+            </select>
+            <label class="check"><input type="checkbox" id="pwbd"> I have a benchmark disability (PwBD, 40% or more)</label>
+        </div>
     </form>
-    <p class="privacy-line">Matching happens in your browser. Your date of birth is not sent to us or stored.</p>
+    <p class="privacy-line">Matching happens in your browser. Your details are not sent to us; they are remembered only in
+    this browser so you do not have to type them again. <a href="#" id="ef-forget">Forget my details</a></p>
 
     <div id="ef-out" aria-live="polite"><p class="hint">Enter your date of birth to see the matching jobs. {{ jobs|length }} open posts are checked.</p></div>
 
@@ -85,9 +97,12 @@
         <li><strong>Qualification level.</strong> Posts are tagged with the minimum level of education they need, from 10th
         pass to post graduate. A post that needs a higher level than yours is listed as not open to you. Final-year students
         are shown posts at their next level with a reminder to check whether the notice accepts final-year candidates.</li>
-        <li><strong>Upper age limit.</strong> This depends on your category, disability, ex-servicemen status and, in state
-        jobs, often on where you live. The finder shows each post's age rule and leaves that comparison to you; use the
-        <a href="{% url 'age_calculator' %}">age eligibility calculator</a> to work out your relaxed limit.</li>
+        <li><strong>Upper age limit.</strong> The finder adds the usual central government relaxation for your category:
+        3 years for OBC, 5 years for SC and ST, and for persons with benchmark disabilities 10 years (13 for OBC, 15 for SC
+        and ST). Many notices follow these rules, but not all: state recruitments usually give relaxation only to that
+        state's own reserved-category residents, and women, ex-servicemen and others may get extra years. So a post above
+        your limit is shown under "Check these posts", not hidden, and each post's own age rule is shown. Use the
+        <a href="{% url 'age_calculator' %}">age eligibility calculator</a> to work out your relaxed limit in detail.</li>
     </ul>
 
     <h2>Things the Finder Cannot Check</h2>
@@ -133,9 +148,30 @@
              (last ? ' &middot; Last date ' + fmt(last) : '') + '</div>';
         if (age && on) h += '<div class="ef-age">Your age on ' + fmt(on) + (j.ageOnAssumed ? ' (last date; check the notice\'s age date)' : '') +
              ': <b>' + age.y + ' years, ' + age.m + ' months, ' + age.d + ' days</b></div>';
-        if (why) h += '<div class="ef-why">' + why + '</div>';
+        if (why) h += '<div class="' + (cls === 'match' ? 'ef-note' : 'ef-why') + '">' + why + '</div>';
         if (j.ageRule && cls !== 'no') h += '<div class="ef-rule">' + esc(j.ageRule) + '</div>';
         return h + '</div>';
+    }
+
+    var RELAX = { gen: 0, obc: 3, scst: 5 }, CATNAME = { gen: 'General/EWS', obc: 'OBC', scst: 'SC/ST' };
+    var KEY = 'sn_ef_v1';
+    function relaxYears() { return RELAX[$('cat').value] + ($('pwbd').checked ? 10 : 0); }
+    function save() {
+        try {
+            localStorage.setItem(KEY, JSON.stringify({ dob: $('dob').value, qual: $('qual').value, final: $('final').checked,
+                                                       cat: $('cat').value, pwbd: $('pwbd').checked }));
+        } catch (e) {}
+    }
+    function restore() {
+        var q = new URLSearchParams(location.search), s = null;
+        try { s = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
+        s = s || {};
+        var dob = q.get('dob') || s.dob, qual = q.get('qual') || s.qual, cat = q.get('cat') || s.cat;
+        if (dob && parse(dob)) $('dob').value = dob;
+        if (qual && /^[1-5]$/.test(qual)) $('qual').value = qual;
+        if (cat && RELAX.hasOwnProperty(cat)) $('cat').value = cat;
+        if (q.has('final') ? q.get('final') === '1' : s.final) $('final').checked = true;
+        if (q.has('pwbd') ? q.get('pwbd') === '1' : s.pwbd) $('pwbd').checked = true;
     }
 
     function run() {
@@ -157,14 +193,21 @@
             if (age && j.maxAge && age.y > j.maxAge + 15) {
                 no.push(card(j, 'no', age, 'Well above the upper age limits in this notice (ex-servicemen should check their own rules).')); return;
             }
-            var overMax = age && j.maxAge && age.y > j.maxAge;
-            if (!need || (finalYear && need === mine + 1) || j.ageOnAssumed || !age || overMax) {
+            var r = relaxYears(), overMax = age && j.maxAge && age.y > j.maxAge;
+            var withinRelax = overMax && r && age.y <= j.maxAge + r;
+            var relaxNote = withinRelax
+                ? 'Above the general limit of ' + j.maxAge + ', but within it with the usual ' + r + '-year relaxation for ' +
+                  CATNAME[$('cat').value] + ($('pwbd').checked ? ' PwBD' : '') + ' candidates' +
+                  (j.state ? '. In ' + j.state + ' state posts, relaxation usually applies only to the state\'s own residents: check the age rule.' : ': confirm it in the age rule below.')
+                : 'Above the upper age limit of ' + j.maxAge + (r ? ' even with the usual ' + r + '-year relaxation for your category' : ' for General candidates') +
+                  '; open to you only if another relaxation in the notice (women, ex-servicemen, state rules and so on) covers it.';
+            if (!need || (finalYear && need === mine + 1) || j.ageOnAssumed || !age || (overMax && !(withinRelax && !j.state))) {
                 var note = !need ? 'Qualification level not tagged: check the post.' :
                     (finalYear && need === mine + 1) ? 'Open to you only if the notice accepts final-year candidates.' :
-                    overMax ? 'You are above the upper age limit of ' + j.maxAge + ' given for this post; it is open to you only if the relaxation for your category covers the difference.' : '';
+                    overMax ? relaxNote : '';
                 check.push(card(j, 'check', age, note));
             } else {
-                match.push(card(j, 'match', age, ''));
+                match.push(card(j, 'match', age, withinRelax ? relaxNote : ''));
             }
         });
         var out = '';
@@ -173,14 +216,21 @@
             return '<div class="ef-group"><h3>' + title + ' <span class="ef-count">' + items.length + '</span></h3>' +
                    (intro ? '<p class="hint">' + intro + '</p>' : '') + items.join('') + '</div>';
         }
-        out += group('Matches your qualification and minimum age', match, 'Now compare your age with the upper limit for your category in each post\'s age rule.');
+        out += group('Matches your age and qualification', match, 'Your qualification level and age fit these posts (with the usual relaxation for your category). Check the subject or branch and other conditions in each post before applying.');
         out += group('Check these posts', check, '');
         out += group('Not open to you', no, '');
         $('ef-out').innerHTML = out || '<p class="hint">No open posts right now.</p>';
         $('ef-out').querySelectorAll('a[data-url]').forEach(function (a) { a.setAttribute('href', a.getAttribute('data-url')); });
     }
-    $('ef').addEventListener('input', run);
-    $('ef').addEventListener('change', run);
+    $('ef').addEventListener('input', function () { save(); run(); });
+    $('ef').addEventListener('change', function () { save(); run(); });
+    $('ef-forget').addEventListener('click', function (e) {
+        e.preventDefault();
+        try { localStorage.removeItem(KEY); } catch (err) {}
+        $('ef').reset(); history.replaceState(null, '', location.pathname); run();
+    });
+    restore();
+    if ($('dob').value) save();
     run();
 })();
 </script>
