@@ -27,6 +27,8 @@ ORGANIZATIONS = [
     {'name': 'Bihar Vidhan Sabha', 'slug': 'bihar-vidhan-sabha', 'website': 'https://vidhansabha.bihar.gov.in'},
     {'name': 'Union Public Service Commission', 'slug': 'upsc', 'website': 'https://www.upsc.gov.in'},
     {'name': 'Punjab & Sind Bank', 'slug': 'punjab-sind-bank', 'website': 'https://punjabandsind.bank.in'},
+    {'name': 'Gujarat Police Recruitment Board', 'slug': 'gujarat-police-recruitment-board', 'website': 'https://gprb.gujarat.gov.in'},
+    {'name': 'Bharat Heavy Electricals Limited (BHEL)', 'slug': 'bhel', 'website': 'https://careers.bhel.in'},
 ]
 
 
@@ -1345,6 +1347,268 @@ VERIFIED_JOBS = [
             'NCOs and ORs as specified in the notice pay no fee.\n\n'
             'Important dates: notification on 2 December 2026; apply online on upsc.gov.in until 6 pm on 22 December '
             '2026; written exam on 11 April 2027.'
+        ),
+    },
+    {
+        # Source: Gujarat Police Recruitment Board, Advt GPRB/202627/1 (Lokrakshak Cadre), detailed instructions
+        # PDF from ojas.gujarat.gov.in
+        'slug': 'gujarat-police-lokrakshak-gprb-202627-1',
+        'location': ('Bungalow No. G-12, near Sarita Udyan, Sector 9', 'Gandhinagar', 'Gujarat', '382007'),
+        'qualification': '12th',
+        'state': 'Gujarat',
+        'title': 'Gujarat Police Lokrakshak Constable and Jail Sepoy Recruitment 2026: 12,752 Posts',
+        'organization': 'gujarat-police-recruitment-board',
+        'category': 'police',
+        'vacancies': 12752,
+        'application_start_date': datetime.date(2026, 11, 26),
+        'application_end_date': datetime.date(2026, 12, 16),
+        'exam_date': None,
+        'max_age': 33,
+        'min_age': 18,
+        'salary_min': Decimal('26000'),
+        'salary_max': None,
+        'application_fee': Decimal('100'),
+        'application_link': 'https://ojas.gujarat.gov.in',
+        'meta_description': (
+            'Gujarat Police Lokrakshak 2026 (GPRB/202627/1): 12,752 constable and jail sepoy posts for 12th pass. '
+            'Apply on OJAS by 16 Dec 2026.'
+        ),
+        'eligibility': (
+            'Education: Higher Secondary (Class 12) pass from the Gujarat Secondary and Higher Secondary Education '
+            'Board, or an equivalent qualification recognised by the Government. Candidates also need basic '
+            'computer knowledge and a working knowledge of Gujarati, Hindi or both, as the recruitment rules require.\n\n'
+            'Age on 16 December 2026: 18 to 33 years (born between 16 December 1993 and 16 December 2008). Upper '
+            'age relaxation: 5 years for General category women, 5 years for reserved category men, 10 years for '
+            'reserved category women (maximum age 45), a further 5 years for sportspersons (maximum 45), and for '
+            'ex-servicemen their length of service plus 3 years. Reservation and age relaxation apply only to SC, '
+            'ST, SEBC and EWS candidates originally from Gujarat, with certificates issued by the Gujarat Government '
+            'by 16 December 2026.\n\n'
+            'Minimum physical standards: men - height 165 cm (162 cm for Scheduled Tribe candidates originally from '
+            'Gujarat), chest 79 cm unexpanded and 84 cm expanded, with at least 5 cm expansion; women - height 155 cm '
+            '(150 cm for Scheduled Tribe candidates originally from Gujarat). Candidates with defects such as knock '
+            'knee, flat feet, squint eye, varicose veins or colour blindness are treated as unfit (colour blindness '
+            'does not apply to jail sepoy posts).'
+        ),
+        'description': (
+            'The Gujarat Police Recruitment Board has published Advertisement No. GPRB/202627/1 for direct '
+            'recruitment to the Lokrakshak cadre of the Gujarat State Police (Class III). There are 12,752 posts:\n'
+            'Unarmed Police Constable: 8,233 (2,717 reserved for women).\n'
+            'Armed Police Constable: 1,132 (374 for women).\n'
+            'Armed Police Constable (SRPF), men only: 3,107.\n'
+            'Jail Sepoy (men): 251.\n'
+            'Jail Sepoy (women/matron): 29.\n'
+            'By category the total is General 5,214, EWS 1,271, SEBC 3,431, SC 890 and ST 1,946. Ten per cent of '
+            'the posts are reserved for ex-servicemen under the rules, and the numbers may change.\n\n'
+            'Selection has two stages. Stage 1 is a qualifying physical test: a 5,000 metre run in 25 minutes for '
+            'men, 1,600 metres in 9 minutes 30 seconds for women, and 2,400 metres in 12 minutes 30 seconds for '
+            'ex-servicemen, followed by measurement of height and chest. Stage 2 is an objective MCQ test of 200 '
+            'questions and 200 marks in 3 hours. Part A (80 marks) covers reasoning and data interpretation (30), '
+            'quantitative aptitude (30) and comprehension in Gujarati (20). Part B (120 marks) covers the '
+            'Constitution of India (30), current affairs, science and technology and general knowledge (40), and '
+            'the history, cultural heritage and geography of Gujarat and India (50). Candidates need at least 40% '
+            'in each part separately. A wrong answer, or a question left with no option marked, costs 0.25 marks; '
+            'choosing option E ("not attempted") costs nothing. The merit list is drawn from the total out of 200.\n\n'
+            'Pay: appointments are on a five-year contract at a fixed monthly pay of Rs 26,000; after satisfactory '
+            'service the candidate is appointed to the regular pay scale of the post. Selected candidates '
+            'must obtain a light or heavy motor vehicle driving licence during the contract (within two years of appointment for SRPF).\n\n'
+            'Fee: Rs 100 plus bank charges for General category candidates, paid online by 19 December 2026. EWS, '
+            'SC, ST, SEBC and ex-servicemen candidates pay no fee.\n\n'
+            'Important dates: apply online on ojas.gujarat.gov.in from 2 pm on 26 November 2026 to 11:59 pm on '
+            '16 December 2026; fee payment closes at 11:59 pm on 19 December 2026. Dates for the physical test, '
+            'written test and document verification will be announced on gprb.gujarat.gov.in and '
+            'ojas.gujarat.gov.in.'
+        ),
+    },
+    {
+        # Source: Gujarat Police Recruitment Board, Advt GPRB/202627/4 (PSI Cadre), detailed instructions PDF
+        # from ojas.gujarat.gov.in
+        'slug': 'gujarat-police-psi-jailer-gprb-202627-4',
+        'location': ('Bungalow No. G-12, near Sarita Udyan, Sector 9', 'Gandhinagar', 'Gujarat', '382007'),
+        'qualification': 'graduate',
+        'state': 'Gujarat',
+        'title': 'Gujarat Police PSI and Jailer Group-2 Recruitment 2026: 241 Posts, GPRB/202627/4',
+        'organization': 'gujarat-police-recruitment-board',
+        'category': 'police',
+        'vacancies': 241,
+        'application_start_date': datetime.date(2026, 11, 26),
+        'application_end_date': datetime.date(2026, 12, 16),
+        'exam_date': None,
+        'max_age': 35,
+        'min_age': None,
+        'salary_min': Decimal('49600'),
+        'salary_max': None,
+        'application_fee': Decimal('100'),
+        'application_link': 'https://ojas.gujarat.gov.in',
+        'meta_description': (
+            'Gujarat Police PSI 2026 (GPRB/202627/4): 225 Unarmed PSI and 16 Jailer Group-2 (women) posts for '
+            'graduates. Apply on OJAS by 16 Dec 2026.'
+        ),
+        'eligibility': (
+            'Education: a bachelor\'s degree from a university established or incorporated by a Central or State '
+            'Act, or an institution deemed to be a university under section 3 of the UGC Act, 1956, or an '
+            'equivalent qualification recognised by the Government.\n\n'
+            'Age: not more than 35 years on 16 December 2026 (born on or after 16 December 1991). Upper age '
+            'relaxation: 5 years for General category women, 5 years for reserved category men, 10 years for '
+            'reserved category women (maximum 45), a further 5 years for sportspersons (maximum 45), a further 3 '
+            'years for serving constables, head constables and ASIs of the State Police (maximum 45), and for '
+            'ex-servicemen their length of service plus 3 years. Reservation applies only to SC, ST, SEBC and EWS '
+            'candidates originally from Gujarat.\n\n'
+            'Minimum physical standards: men - height 165 cm (162 cm for Scheduled Tribe candidates originally from '
+            'Gujarat), chest 79 cm unexpanded and 84 cm expanded, with at least 5 cm expansion; women - height 155 cm '
+            '(150 cm for Scheduled Tribe candidates originally from Gujarat). Physical defects such as knock knee, '
+            'flat feet, squint eye, varicose veins and colour blindness make a candidate unfit.'
+        ),
+        'description': (
+            'The Gujarat Police Recruitment Board has published Advertisement No. GPRB/202627/4 for the PSI cadre. '
+            'There are 241 posts:\n'
+            'Unarmed Police Sub Inspector (men and women): 225 (General 95, EWS 22, SEBC 60, SC 15, ST 33), of which '
+            '74 are reserved for women.\n'
+            'Jailer Group-2 (women): 16 (General 7, EWS 2, SEBC 4, SC 1, ST 2).\n'
+            'Ten per cent of the posts are reserved for ex-servicemen under the rules, and the numbers may change.\n\n'
+            'Selection: Stage 1 is a qualifying physical test - a 5,000 metre run in 25 minutes for men, 1,600 '
+            'metres in 9 minutes 30 seconds for women and 2,400 metres in 12 minutes 30 seconds for ex-servicemen - '
+            'followed by measurement of height and chest. Stage 2 is a written main exam of 300 marks:\n'
+            'Paper 1, General Studies (MCQ), 200 marks, 3 hours. Part A (100): reasoning and data interpretation '
+            '50, quantitative aptitude 50. Part B (100): Constitution of India and public administration 25; '
+            'history, geography and cultural heritage 25; current affairs and general knowledge 25; environment, '
+            'science and technology and economics 25. At least 40% is needed in each part, and a wrong or blank '
+            'answer costs 0.25 marks (option E, "not attempted", costs nothing).\n'
+            'Paper 2, Gujarati and English Language Skill (descriptive), 100 marks, 3 hours: Gujarati essay of 350 '
+            'words (30), precis, comprehension, report and letter writing (10 each); English precis and '
+            'comprehension (10 each) and translation from Gujarati to English (10). The qualifying mark is 40%. '
+            'Paper 2 is evaluated only for about twenty times as many top Paper 1 qualifiers as there are vacancies.\n\n'
+            'Pay: selected candidates serve a five-year contract on a fixed monthly pay of Rs 49,600, then move to '
+            'the regular pay scale of the post after satisfactory service and training. They must obtain a light or '
+            'heavy motor vehicle driving licence during the contract period.\n\n'
+            'Fee: Rs 100 plus bank charges for General category candidates, paid online by 19 December 2026. EWS, '
+            'SC, ST, SEBC and ex-servicemen candidates pay no fee.\n\n'
+            'Important dates: apply online on ojas.gujarat.gov.in from 2 pm on 26 November 2026 to 11:59 pm on '
+            '16 December 2026; fee payment closes on 19 December 2026. Physical and written test dates will be '
+            'announced on gprb.gujarat.gov.in and ojas.gujarat.gov.in.'
+        ),
+    },
+    {
+        # Source: BHEL Advt. 02/2026, Engineer/Executive Trainee 2027 Recruitment, detailed advertisement PDF
+        # from careers.bhel.in
+        'slug': 'bhel-engineer-executive-trainee-2027-advt-02-2026',
+        'location': ('BHEL House, Siri Fort', 'New Delhi', 'Delhi', '110049'),
+        'qualification': 'graduate',
+        'title': 'BHEL Engineer and Executive Trainee 2027 Recruitment: 200 Posts, Advt 02/2026',
+        'organization': 'bhel',
+        'category': 'engineering',
+        'vacancies': 200,
+        'application_start_date': datetime.date(2026, 11, 25),
+        'application_end_date': datetime.date(2026, 12, 28),
+        'exam_date': datetime.date(2027, 1, 27),
+        'max_age': 27,
+        'min_age': None,
+        'salary_min': Decimal('50000'),
+        'salary_max': Decimal('180000'),
+        'application_fee': Decimal('1072'),
+        'application_link': 'https://careers.bhel.in',
+        'meta_description': (
+            'BHEL Engineer and Executive Trainee 2027 (Advt 02/2026): 200 posts for B.E./B.Tech, CA/CMA and HR. '
+            'Apply by 28 Dec 2026; CBE on 27 Jan 2027.'
+        ),
+        'eligibility': (
+            'Engineer Trainee (Mechanical, Electrical, Electronics, Civil, IT/CS): a full-time bachelor\'s degree '
+            'in engineering or technology, or a five-year integrated master\'s or dual degree, in the discipline '
+            'from a recognised Indian university or institute. BHEL also accepts the allied branches listed in the '
+            'advertisement for each discipline.\n'
+            'Executive Trainee (Finance): CA or CMA qualified from ICAI or the Institute of Cost Accountants of India.\n'
+            'Executive Trainee (HR): a full-time regular bachelor\'s degree with at least 60% aggregate, plus a '
+            'two-year full-time PG degree or diploma in HR, personnel management, industrial relations, social work '
+            'or MBA with at least 55%; social work and MBA holders need a specialisation in personnel management, '
+            'labour welfare or HRM in the final year.\n'
+            'Final-year students may apply but must show proof of passing at document verification.\n\n'
+            'Upper age on 1 November 2026: 27 years for Engineer Trainees (born on or after 1 November 1999), or 29 '
+            'with a two-year full-time PG in engineering or management; 29 years for Finance and HR (born on or '
+            'after 1 November 1997). Relaxation: SC/ST 5 years, OBC (NCL) 3 years, PwBD 10/13/15 years (General/'
+            'OBC/SC-ST), ex-servicemen as per Government rules, and 5 years for those domiciled in Jammu and Kashmir '
+            'from 1 January 1980 to 31 December 1989. BHEL employees already selected as ET, ST or artisan, or '
+            'serving probation, cannot apply.'
+        ),
+        'description': (
+            'Bharat Heavy Electricals Limited has advertised 200 Engineer/Executive Trainee posts (Advt. 02/2026) '
+            'for 2027. The discipline-wise break-up (tentative) is:\n'
+            'Mechanical: 80. Electrical: 30. Electronics: 25. Civil: 15. HR: 20 (also used to fill Welfare Officer '
+            'positions). Finance: 20. IT/CS: 10 (posted in Delhi).\n'
+            'By category: UR 82, EWS 20, OBC 55, SC 29, ST 14; 8 posts are identified for persons with '
+            'disabilities. Postings are at BHEL manufacturing units (such as Trichy, Ranipet, Vizag, Bangalore, '
+            'Hyderabad, Bhopal, Haridwar and Jhansi) and power sector sites, and selected trainees must serve at '
+            'the allotted place for at least 10 years.\n\n'
+            'Selection: a computer based examination (CBE), bilingual in Hindi and English except the English '
+            'section, followed by an interview for those shortlisted at 1:5 in each category. The minimum CBE mark '
+            'is 40% for UR and EWS and 30% for OBC (NCL), SC and ST, with relaxation for PwBD candidates. Final '
+            'merit gives 75% weight to the CBE score and 25% to the interview. The ET and Supervisor Trainee exams '
+            'for the same discipline are on the same day, so candidates should apply for only one of them.\n\n'
+            'Pay: one year of training on a basic pay of Rs 50,000 in the scale Rs 50,000-1,60,000; after training, '
+            'absorption as Engineer or Executive in the scale Rs 60,000-1,80,000 with basic pay of Rs 60,000. BHEL '
+            'gives the approximate CTC as Rs 12 lakh a year. A service bond of 3 years after training applies, with '
+            'liquidated damages of Rs 5,00,000.\n\n'
+            'Fee: UR, EWS and OBC - Rs 600 exam fee plus Rs 400 processing fee plus GST (Rs 1,072); SC, ST, PwBD '
+            'and ex-servicemen - processing fee only (Rs 472).\n\n'
+            'Important dates (tentative): apply online on careers.bhel.in from 10 am on 25 November 2026 to 11:45 '
+            'pm on 28 December 2026; computer based exam on 27 January 2027.'
+        ),
+    },
+    {
+        # Source: BHEL Advt. 03/2026, Supervisor Trainee 2027 Recruitment, detailed advertisement PDF from
+        # careers.bhel.in
+        'slug': 'bhel-supervisor-trainee-2027-advt-03-2026',
+        'location': ('BHEL House, Siri Fort', 'New Delhi', 'Delhi', '110049'),
+        'title': 'BHEL Supervisor Trainee 2027 Recruitment: 215 Posts for Diploma, BBA and B.Com',
+        'organization': 'bhel',
+        'category': 'engineering',
+        'vacancies': 215,
+        'application_start_date': datetime.date(2026, 11, 25),
+        'application_end_date': datetime.date(2026, 12, 28),
+        'exam_date': datetime.date(2027, 1, 27),
+        'max_age': 27,
+        'min_age': None,
+        'salary_min': Decimal('32000'),
+        'salary_max': Decimal('120000'),
+        'application_fee': Decimal('1072'),
+        'application_link': 'https://careers.bhel.in',
+        'meta_description': (
+            'BHEL Supervisor Trainee 2027 (Advt 03/2026): 215 posts for engineering diploma, BBA/BSW and B.Com '
+            'holders with 65%. Apply by 28 Dec 2026.'
+        ),
+        'eligibility': (
+            'Supervisor Trainee (Mechanical, Electrical, Civil, Electronics): a full-time regular diploma in '
+            'engineering in the discipline from a recognised Indian university or institute.\n'
+            'Supervisor Trainee (HR): a full-time regular bachelor\'s degree in business administration, social '
+            'work or business management, or BBS or BMS.\n'
+            'Supervisor Trainee (Finance): a full-time regular bachelor\'s degree in commerce.\n'
+            'For all posts a minimum of 65% marks (or equivalent CGPA) in aggregate across all years or semesters '
+            'is needed, relaxed to 60% for SC and ST candidates applying against reserved posts. Only full-time '
+            'regular courses count. Final-year students may apply but must show proof of passing at document '
+            'verification.\n\n'
+            'Upper age on 1 November 2026: 27 years (born on or after 1 November 1999). Relaxation: SC/ST 5 years, '
+            'OBC (NCL) 3 years, PwBD 10/13/15 years (General/OBC/SC-ST), ex-servicemen as per Government rules, and '
+            '5 years for those domiciled in Jammu and Kashmir from 1 January 1980 to 31 December 1989.'
+        ),
+        'description': (
+            'Bharat Heavy Electricals Limited has advertised 215 Supervisor Trainee posts (Advt. 03/2026) for 2027. '
+            'The discipline-wise break-up (tentative) is:\n'
+            'Mechanical: 103. Electrical: 30. Electronics: 11. Civil: 26. HR: 20. Finance: 25.\n'
+            'By category: UR 102, EWS 16, OBC 54, SC 33, ST 10; 12 posts are identified for persons with '
+            'disabilities and 29 for ex-servicemen. Some posts are earmarked for dependants of deceased BHEL '
+            'employees on compassionate grounds. Selected trainees must serve at the allotted unit or power sector '
+            'site for at least 10 years.\n\n'
+            'Selection: Stage I is a computer based examination (CBE). The minimum mark is 40% for UR and EWS and '
+            '30% for OBC (NCL), SC and ST, with relaxation for PwBD and ex-servicemen. Candidates are shortlisted '
+            'for Stage II, document verification, at 1:3 in order of merit. Document verification is qualifying '
+            'only; final merit is based on the CBE score alone. There is no interview. The ST and Engineer/Executive '
+            'Trainee exams for the same discipline are on the same day.\n\n'
+            'Pay: one year of training on a basic pay of Rs 32,000 in the scale Rs 32,000-1,00,000; after training, '
+            'absorption as Supervisor in the scale Rs 33,500-1,20,000 with basic pay of Rs 33,500. BHEL gives the '
+            'approximate CTC as Rs 7.5 lakh a year. A service bond of 3 years after training applies, with '
+            'liquidated damages of Rs 3,00,000.\n\n'
+            'Fee: UR, EWS and OBC - Rs 600 exam fee plus Rs 400 processing fee plus GST (Rs 1,072); SC, ST, PwBD '
+            'and ex-servicemen - processing fee only (Rs 472).\n\n'
+            'Important dates (tentative): apply online on careers.bhel.in from 10 am on 25 November 2026 to 11:45 '
+            'pm on 28 December 2026; computer based exam on 27 January 2027.'
         ),
     },
 ]
