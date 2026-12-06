@@ -691,7 +691,7 @@ VERIFIED_JOBS = [
     {
         # Source: BHU Advertisement No. 06/2026-27, Non-Teaching Group A, B & C (Medical Sector), bhu.ac.in
         'slug': 'bhu-non-teaching-medical-advt-06-2026-27',
-        'location': ('Banaras Hindu University', 'Varanasi', 'Uttar Pradesh', ''),
+        'location': ('Banaras Hindu University', 'Varanasi', 'Uttar Pradesh', '221005'),
         'qualification': 'graduate',
         'title': 'BHU Nursing Officer and Non-Teaching Recruitment 2026 (601 Posts incl. 381 Nursing Officers, Advt 06/2026-27)',
         'organization': 'bhu',
@@ -1011,7 +1011,7 @@ VERIFIED_JOBS = [
     {
         # Source: SBI Advertisement No. CRPD/SCO/2026-27/32 (Rajbhasha Adhikari, JMGS-I), official PDF on sbi.bank.in
         'slug': 'sbi-rajbhasha-adhikari-crpd-sco-2026-27-32',
-        'location': ('Central Recruitment & Promotion Department, Corporate Centre', 'Mumbai', 'Maharashtra', ''),
+        'location': ('Central Recruitment & Promotion Department, Corporate Centre', 'Mumbai', 'Maharashtra', '400021'),
         'qualification': 'pg',
         'title': 'SBI Rajbhasha Adhikari Recruitment 2026 (21 Posts, JMGS-I, Advt CRPD/SCO/2026-27/32)',
         'organization': 'sbi',
@@ -1301,8 +1301,8 @@ VERIFIED_JOBS = [
         'exam_date': datetime.date(2027, 4, 11),
         'max_age': 19,
         'min_age': 16,
-        'salary_min': None,
-        'salary_max': None,
+        'salary_min': Decimal('56100'),
+        'salary_max': Decimal('177500'),
         'application_fee': Decimal('100'),
         'application_link': 'https://upsc.gov.in',
         'meta_description': (
