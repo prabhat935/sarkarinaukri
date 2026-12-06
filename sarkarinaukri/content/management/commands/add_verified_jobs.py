@@ -29,6 +29,8 @@ ORGANIZATIONS = [
     {'name': 'Punjab & Sind Bank', 'slug': 'punjab-sind-bank', 'website': 'https://punjabandsind.bank.in'},
     {'name': 'Gujarat Police Recruitment Board', 'slug': 'gujarat-police-recruitment-board', 'website': 'https://gprb.gujarat.gov.in'},
     {'name': 'Bharat Heavy Electricals Limited (BHEL)', 'slug': 'bhel', 'website': 'https://careers.bhel.in'},
+    {'name': 'NHPC Limited', 'slug': 'nhpc', 'website': 'https://www.nhpcindia.com'},
+    {'name': 'Reserve Bank of India (RBI)', 'slug': 'rbi', 'website': 'https://www.rbi.org.in'},
 ]
 
 
@@ -1609,6 +1611,260 @@ VERIFIED_JOBS = [
             'and ex-servicemen - processing fee only (Rs 472).\n\n'
             'Important dates (tentative): apply online on careers.bhel.in from 10 am on 25 November 2026 to 11:45 '
             'pm on 28 December 2026; computer based exam on 27 January 2027.'
+        ),
+    },
+    {
+        # Source: RBI Services Board Advt. No. RBISB/DA/03/2026-27 (Grade 'A' DR General, CSG cadre, PY 2026),
+        # official PDF from opportunities.rbi.org.in
+        'slug': 'rbi-grade-a-general-csg-py-2026',
+        'location': ('Shahid Bhagat Singh Marg, Fort', 'Mumbai', 'Maharashtra', '400001'),
+        'qualification': 'graduate',
+        'title': 'RBI Grade A General Officer 2026 Recruitment: 40 Posts, Advt RBISB/DA/03/2026-27',
+        'organization': 'rbi',
+        'category': 'bank',
+        'vacancies': 40,
+        'application_start_date': datetime.date(2026, 12, 4),
+        'application_end_date': datetime.date(2026, 12, 24),
+        'exam_date': datetime.date(2027, 1, 18),
+        'max_age': 28,
+        'min_age': 21,
+        'salary_min': Decimal('62500'),
+        'salary_max': Decimal('126100'),
+        'application_fee': Decimal('850'),
+        'application_link': 'https://opportunities.rbi.org.in',
+        'meta_description': (
+            'RBI Grade A (General) 2026: 40 officer posts for graduates with 55%, age 21-28. Apply by 24 Dec 2026; '
+            'online exam on 18 Jan 2027.'
+        ),
+        'eligibility': (
+            'Education on 1 December 2026: a graduation degree in any discipline with at least 55% aggregate marks '
+            '(45% for SC, ST and PwBD candidates applying against posts reserved for them), or a post-graduation '
+            'degree in any discipline with a pass. The percentage is worked out over all semesters or years; '
+            '54.99% counts as below 55%. Where a university gives no conversion rule, a CGPA of 6.25 on a 10-point '
+            'scale equals 55%.\n\n'
+            'Age on 1 December 2026: 21 to 28 years (born between 2 December 1998 and 1 December 2005, both days '
+            'included). Upper age relaxation: SC/ST 5 years and OBC 3 years (where the post is reserved for them), '
+            'PwBD 10 years (OBC 13, SC/ST 15), up to 5 years for eligible ex-servicemen and ECOs/SSCOs, and 5 years '
+            'for retrenched bank and Government employees as described in the advertisement.\n\n'
+            'Attempts: General and EWS candidates may take the exam at most six times; there is no limit for SC, ST, '
+            'OBC and PwBD candidates where the post is reserved for them. Category certificates (OBC-NCL, EWS) must '
+            'be dated on or before 24 December 2026.'
+        ),
+        'description': (
+            'The Reserve Bank of India Services Board has advertised 40 posts of Officers in Grade \'A\' (Direct '
+            'Recruit) (General) in the Combined Seniority Group cadre for Panel Year 2026 (Advt. No. RBISB/DA/03/'
+            '2026-27). By category: UR 17, EWS 4, OBC 10, SC 6, ST 3; within these, one post each is identified for '
+            'PwBD categories B and C.\n\n'
+            'Selection (out of 240 marks): an online exam of 200 marks on 18 January 2027, then a personal '
+            'interaction of 40 marks.\n'
+            'Paper I (objective, 170 marks): Reasoning 50 questions / 50 marks / 45 minutes; Quantitative Aptitude '
+            'including data analysis and interpretation 50 / 50 / 45 minutes; English Language 20 / 20 / 15 '
+            'minutes; General Awareness 50 / 50 / 30 minutes. One third of the marks for a question is deducted for '
+            'each wrong answer.\n'
+            'Paper II (descriptive English, typed on a keyboard, 30 marks, 45 minutes): two short essays of 10 marks '
+            'each and one precis of 10 marks.\n'
+            'Papers are set in Hindi and English except the English tests. There are sectional and aggregate '
+            'cut-offs in Paper I; Paper II is marked only for candidates up to 15 times the vacancies in each '
+            'category, and up to 3 times the vacancies are called to the personal interaction, which has two group '
+            'activities (a structured group discussion and a case study, 10 marks each) and an interview of 20 '
+            'marks. Final merit adds Paper I, Paper II and the personal interaction.\n\n'
+            'Pay: starting basic pay of Rs 62,500 a month in the scale Rs 62,500-1,26,100, with initial gross '
+            'monthly emoluments of about Rs 1,33,730 (without HRA). HRA of 15% of pay is paid if the Bank does not '
+            'provide quarters. Appointment is on probation for two years, and new joiners are covered by NPS and '
+            'gratuity.\n\n'
+            'Fee: Rs 850 plus 18% GST for General, OBC and EWS candidates; Rs 100 plus GST (intimation charges) for '
+            'SC, ST and PwBD candidates; nil for eligible RBI staff. The Bank also offers free six-day online '
+            'pre-exam training for SC, ST, OBC and PwBD candidates.\n\n'
+            'Important dates: apply online and pay the fee from 4 December 2026 to 6 pm on 24 December 2026; online '
+            'exam on 18 January 2027. The advertisement is on rbi.org.in and opportunities.rbi.org.in.'
+        ),
+    },
+    {
+        # Source: NHPC Advt. No. NH/Talent Acquisition/07/2026 (Trainee Engineer Civil, Electrical, Mechanical
+        # through GATE 2025/2026), official PDF from nhpcindia.com
+        'slug': 'nhpc-trainee-engineer-civil-electrical-mech-gate',
+        'location': ('NHPC Office Complex, Sector 33', 'Faridabad', 'Haryana', '121003'),
+        'qualification': 'graduate',
+        'title': 'NHPC Trainee Engineer 2026 via GATE: 205 Civil, Electrical, Mech Posts',
+        'organization': 'nhpc',
+        'category': 'engineering',
+        'vacancies': 205,
+        'application_start_date': datetime.date(2026, 11, 27),
+        'application_end_date': datetime.date(2026, 12, 26),
+        'exam_date': None,
+        'max_age': 30,
+        'min_age': None,
+        'salary_min': Decimal('50000'),
+        'salary_max': Decimal('160000'),
+        'application_fee': Decimal('708'),
+        'application_link': 'https://www.nhpcindia.com',
+        'meta_description': (
+            'NHPC Trainee Engineer 2026 (Advt 07/2026): 205 Civil, Electrical and Mechanical posts in NHPC and NHDC '
+            'through GATE 2025/2026. Apply by 26 Dec.'
+        ),
+        'eligibility': (
+            'Education: a full-time regular B.E., B.Tech or B.Sc (Engineering) from a recognised AICTE-approved '
+            'Indian university or institute, or AMIE (enrolled up to 31 May 2013), with at least 60% marks or '
+            'equivalent grade (50% for SC, ST and PwBD). Only these branches are accepted: Civil; Electrical '
+            '(Electrical, Electrical and Electronics, Power Systems and High Voltage, Power Engineering); Mechanical '
+            '(Mechanical, Production, Thermal, Mechanical and Automation).\n\n'
+            'GATE: a valid score in GATE 2025 or GATE 2026 in the matching paper - Civil (CE), Electrical (EE) or '
+            'Mechanical (ME). If you took both, enter your better score; it cannot be changed later. Final-year '
+            'students are not eligible.\n\n'
+            'Age: at most 30 years on 26 December 2026. Relaxation: SC/ST 5 years, OBC (NCL) 3 years, PwBD 10/13/15 '
+            'years (General/OBC/SC-ST), ex-servicemen as per Government rules, and 5 years for those domiciled in '
+            'Jammu and Kashmir from 1 January 1980 to 31 December 1989. Only Indian nationals may apply.'
+        ),
+        'description': (
+            'NHPC Limited, the Navratna hydropower company, has advertised Trainee Engineer posts through GATE '
+            '(Advt. No. NH/Talent Acquisition/07/2026), for itself and for its joint venture NHDC Limited:\n'
+            'Trainee Engineer (Civil), NHPC: 64 (UR 20, EWS 12, OBC 19, SC 8, ST 5).\n'
+            'Trainee Engineer (Electrical), NHPC: 76 (UR 37, EWS 14, OBC 14, SC 7, ST 4); NHDC: 12.\n'
+            'Trainee Engineer (Mechanical), NHPC: 48 (UR 25, EWS 16, OBC 4, SC 2, ST 1); NHDC: 5.\n'
+            'That makes 205 posts, with 8 more identified for persons with benchmark disabilities. To be considered '
+            'for both NHPC and NHDC in Electrical or Mechanical you must submit two separate applications, each '
+            'with its own fee; NHPC\'s notice of 4 December 2026 adds that each must use a different email ID '
+            '(the same phone number is allowed).\n\n'
+            'Selection: candidates are shortlisted on their normalised GATE marks out of 100 (up to five times the '
+            'vacancies) for a group discussion and personal interview, and may also take a psychometric '
+            'assessment. Final score: GATE 75%, group discussion 5%, interview 20%. The combined GD and interview '
+            'score must be at least 40% (UR, OBC, EWS) or 30% (SC, ST, PwBD). Ties go to the older candidate.\n\n'
+            'Pay: E2 grade, Rs 50,000-3%-1,60,000 (IDA), during one year of training and then as Engineer on one '
+            'year of probation; NHPC puts total annual emoluments for a new joiner at about Rs 16 to 17 lakh. '
+            'Postings can be at projects, power stations and offices anywhere in India or abroad. A service bond '
+            'for four years (including training) of Rs 4,00,000 plus GST (Rs 2,00,000 plus GST for SC, ST and PwBD) '
+            'applies.\n\n'
+            'Fee: Rs 600 plus taxes (Rs 708) for UR, EWS and OBC (NCL). SC, ST, PwBD, women and ex-servicemen pay '
+            'no fee.\n\n'
+            'Important dates: apply online at nhpcindia.com (Career) from 10 am on 27 November 2026 to 5 pm on 26 '
+            'December 2026.'
+        ),
+    },
+    {
+        # Source: NHPC Advt. No. NH/Talent Acquisition/09/2026 (E&C, Environment, IT, Geology, Geophysicist
+        # through GATE 2026), official PDF from nhpcindia.com
+        'slug': 'nhpc-trainee-ec-env-it-geology-gate-2026',
+        'location': ('NHPC Office Complex, Sector 33', 'Faridabad', 'Haryana', '121003'),
+        'qualification': 'graduate',
+        'title': 'NHPC Trainee E&C, IT, Environment, Geology 2026 via GATE: 45 Posts',
+        'organization': 'nhpc',
+        'category': 'engineering',
+        'vacancies': 45,
+        'application_start_date': datetime.date(2026, 11, 27),
+        'application_end_date': datetime.date(2026, 12, 26),
+        'exam_date': None,
+        'max_age': 30,
+        'min_age': None,
+        'salary_min': Decimal('50000'),
+        'salary_max': Decimal('160000'),
+        'application_fee': Decimal('708'),
+        'application_link': 'https://www.nhpcindia.com',
+        'meta_description': (
+            'NHPC Trainee 2026 (Advt 09/2026): 45 E&C, Environment, IT, Geology and Geophysicist posts through GATE '
+            '2026. Apply by 26 Dec 2026.'
+        ),
+        'eligibility': (
+            'Education (full-time regular, from a recognised AICTE-approved Indian university or institute):\n'
+            'E&C: B.E., B.Tech or B.Sc (Engg) in Electronics and Communication, Electronics, Electronics and '
+            'Telecommunication, Electronics and Power, Power Electronics, Electronics and Instrumentation, or '
+            'Instrumentation and Control; or AMIE (enrolled up to 31 May 2013) with at least 60%.\n'
+            'Environment: B.E./B.Tech in Environmental Engineering or M.Sc in Environmental Science, with at least '
+            '60% (MSW or MBA Rural Management desirable).\n'
+            'IT: B.E., B.Tech or B.Sc (Engg) in Information Technology, Computer Science or Computer Engineering, '
+            'or MCA, with at least 60%.\n'
+            'Geology: M.Sc Geology or M.Tech Applied Geology (with Geology plus Maths or Physics at graduation), '
+            'with at least 60% in the master\'s degree.\n'
+            'Geophysicist: M.Tech or M.Sc (Tech) in Applied, Exploration or General Geophysics, with at least 60% in '
+            'the master\'s degree.\n'
+            'Only the listed branches are accepted.\n\n'
+            'GATE 2026 (no other year): EC for E&C, ES for Environment, CS for IT, and GG for Geology and '
+            'Geophysicist. Final-year students are not eligible.\n\n'
+            'Age: at most 30 years on 26 December 2026, with relaxation of 5 years for SC/ST, 3 for OBC (NCL), '
+            '10/13/15 for PwBD, as per rules for ex-servicemen, and 5 years for those domiciled in Jammu and Kashmir '
+            'from 1980 to 1989.'
+        ),
+        'description': (
+            'NHPC Limited has advertised Trainee Engineer and Trainee Officer posts in five disciplines through GATE '
+            '2026 (Advt. No. NH/Talent Acquisition/09/2026):\n'
+            'Trainee Engineer (E&C): 11 (UR 6, EWS 1, OBC 3, SC 1).\n'
+            'Trainee Engineer/Officer (Environment): 10 (UR 4, EWS 1, OBC 3, SC 1, ST 1).\n'
+            'Trainee Engineer/Officer (IT): 13 (UR 4, EWS 2, OBC 4, SC 2, ST 1).\n'
+            'Trainee Officer (Geology): 7 (UR 4, EWS 1, OBC 1, SC 1).\n'
+            'Trainee Officer (Geophysicist): 4 (UR 3, OBC 1).\n'
+            'The total of 45 includes 6 backlog vacancies carried over from Advt. NH/Rectt./04/2023-24; one IT post '
+            'and one Environment post are reserved for persons with benchmark disabilities.\n\n'
+            'Selection: shortlisting on GATE 2026 marks out of 100 (up to five times the vacancies) for a group '
+            'discussion and personal interview, possibly with a psychometric assessment. Final score: GATE 75%, '
+            'group discussion 5%, interview 20%, and the combined GD and interview score must be at least 40% (UR, '
+            'OBC, EWS) or 30% (SC, ST, PwBD).\n\n'
+            'Pay: E2 grade, Rs 50,000-3%-1,60,000 (IDA), during one year of training and afterwards; NHPC puts total '
+            'annual emoluments for a new joiner at about Rs 16 to 17 lakh. A four-year service bond of Rs 4,00,000 '
+            'plus GST (Rs 2,00,000 plus GST for SC, ST and PwBD) applies.\n\n'
+            'Fee: Rs 600 plus taxes (Rs 708) for UR, EWS and OBC (NCL). SC, ST, PwBD, women and ex-servicemen pay '
+            'no fee.\n\n'
+            'Important dates: apply online at nhpcindia.com from 10 am on 27 November 2026 to 5 pm on 26 December '
+            '2026.'
+        ),
+    },
+    {
+        # Source: NHPC Advt. No. NH/Talent Acquisition/08/2026 (Trainee Officer HR and PR through UGC NET June
+        # 2026, Law through CLAT PG 2026), official PDF from nhpcindia.com
+        'slug': 'nhpc-trainee-officer-hr-pr-law-2026',
+        'location': ('NHPC Office Complex, Sector 33', 'Faridabad', 'Haryana', '121003'),
+        'qualification': 'pg',
+        'title': 'NHPC Trainee Officer HR, PR, Law 2026 via UGC NET/CLAT PG: 44 Posts',
+        'organization': 'nhpc',
+        'category': '',
+        'vacancies': 44,
+        'application_start_date': datetime.date(2026, 11, 27),
+        'application_end_date': datetime.date(2026, 12, 26),
+        'exam_date': None,
+        'max_age': 30,
+        'min_age': None,
+        'salary_min': Decimal('50000'),
+        'salary_max': Decimal('160000'),
+        'application_fee': Decimal('708'),
+        'application_link': 'https://www.nhpcindia.com',
+        'meta_description': (
+            'NHPC Trainee Officer 2026 (Advt 08/2026): 44 HR, PR and Law posts through UGC NET June 2026 and CLAT '
+            'PG 2026. Apply by 26 Dec 2026.'
+        ),
+        'eligibility': (
+            'Trainee Officer (HR): a full-time two-year PG degree, diploma or programme in management with '
+            'specialisation in HR, HRM, industrial relations or personnel management; or a two-year MSW in personnel '
+            'management and industrial relations; or MHROD (MBA HRD); or a two-year MBA with HR as a major - with at '
+            'least 60% marks. Score needed: UGC NET June 2026, subject code 55.\n'
+            'Trainee Officer (PR): a full-time two-year PG degree or diploma in communication, mass communication, '
+            'journalism or public relations with at least 60%. Score needed: UGC NET June 2026, subject code 63 (Mass '
+            'Communication and Journalism).\n'
+            'Trainee Officer (Law): a full-time professional law degree (3-year LLB or 5-year integrated course) '
+            'recognised by the Bar Council of India with at least 60%. Score needed: CLAT (PG) 2026.\n'
+            'Only the listed branches are accepted, and only June 2026 NET or '
+            'CLAT PG 2026 scores count.\n\n'
+            'Age: at most 30 years on 26 December 2026, with relaxation of 5 years for SC/ST, 3 for OBC (NCL), '
+            '10/13/15 for PwBD, as per rules for ex-servicemen, and 5 years for those domiciled in Jammu and Kashmir '
+            'from 1980 to 1989.'
+        ),
+        'description': (
+            'NHPC Limited has advertised Trainee Officer posts in HR, PR and Law (Advt. No. NH/Talent Acquisition/'
+            '08/2026), using UGC NET June 2026 scores for HR and PR and CLAT (PG) 2026 scores for Law:\n'
+            'Trainee Officer (HR), NHPC: 25 (UR 14, EWS 2, OBC 7, SC 2).\n'
+            'Trainee Officer (PR), NHPC: 2 (UR 1, SC 1).\n'
+            'Trainee Officer (Law), NHPC: 12 (UR 6, EWS 1, OBC 1, SC 3, ST 1); NHDC: 2 (UR 1, OBC 1).\n'
+            'Special recruitment drive for persons with benchmark disabilities: HR (NHPC) 2 and Law (NHDC) 1.\n'
+            'That makes 44 posts. Candidates who want the Law post in both NHPC and NHDC must apply separately to '
+            'each, with a different email ID for each application (NHPC notice of 4 December 2026).\n\n'
+            'Selection: shortlisting by merit on the marks in the relevant UGC NET or CLAT PG paper (up to five times '
+            'the vacancies) for a group discussion and personal interview, possibly with a psychometric assessment. '
+            'Final score: NET or CLAT 75%, group discussion 5%, interview 20%; the combined GD and interview score '
+            'must be at least 40% (UR, OBC, EWS) or 30% (SC, ST, PwBD).\n\n'
+            'Pay: E2 grade, Rs 50,000-3%-1,60,000 (IDA), during one year of training and afterwards; NHPC puts total '
+            'annual emoluments for a new joiner at about Rs 16 to 17 lakh. A four-year service bond of Rs 4,00,000 '
+            'plus GST (Rs 2,00,000 plus GST for SC, ST and PwBD) applies.\n\n'
+            'Fee: Rs 600 plus taxes (Rs 708) for UR, EWS and OBC (NCL). SC, ST, PwBD, women and ex-servicemen pay '
+            'no fee.\n\n'
+            'Important dates: apply online at nhpcindia.com from 10 am on 27 November 2026 to 5 pm on 26 December '
+            '2026.'
         ),
     },
 ]
