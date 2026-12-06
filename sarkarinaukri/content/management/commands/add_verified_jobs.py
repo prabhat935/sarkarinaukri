@@ -1877,10 +1877,15 @@ class Command(BaseCommand):
         for org in ORGANIZATIONS:
             Organization.objects.get_or_create(slug=org['slug'], defaults=org)
 
+        LIMITS = {f.name: f.max_length for f in JobPosting._meta.fields if f.max_length}
+        LOCATION_FIELDS = ('location_street', 'location_city', 'location_region', 'location_postal_code')
         for data in VERIFIED_JOBS:
             # Postgres rejects over-long values and would stop the deploy; SQLite does not check
-            if len(data['meta_description']) > 160:
-                self.stderr.write(f"  Skipped {data['slug']}: meta_description over 160 characters")
+            too_long = [k for k, v in data.items() if isinstance(v, str) and LIMITS.get(k) and len(v) > LIMITS[k]]
+            loc = data.get('location') or ()
+            too_long += [n for n, v in zip(LOCATION_FIELDS, loc) if v and len(v) > LIMITS[n]]
+            if too_long:
+                self.stderr.write(f"  Skipped {data['slug']}: too long for the database: {', '.join(too_long)}")
                 continue
             org = Organization.objects.get(slug=data['organization'])
             category = ExamCategory.objects.filter(slug=data['category']).first()

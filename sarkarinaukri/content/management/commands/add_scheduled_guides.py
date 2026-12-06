@@ -1486,7 +1486,7 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
         'slug': 'police-physical-test-running-height-chest',
         'category': 'preparation',
         'published_date': datetime.date(2026, 12, 7),
-        'excerpt': 'What the police physical test actually asks for, taken from official notices and service rules: running distance and time, height, chest and weight for UP Police constable and SI, Bihar and Rajasthan constable, Gujarat constable and PSI and Uttarakhand constable, with pacing targets and training advice.',
+        'excerpt': 'Police physical test standards from official notices and rules: running distance and time, height, chest and weight for UP constable and SI, Bihar, Rajasthan, Gujarat and Uttarakhand, with pacing targets and training advice.',
         'meta_description': 'Police physical test standards from official rules: running time, height and chest for UP constable and SI, Bihar, Rajasthan, Gujarat and Uttarakhand.',
         'content': """<p>For most police recruitments, the physical test decides who even gets to the written exam, or who stays in the race after it. Yet the standards are often passed around as rumours: "5 km in 25 minutes", "168 cm height". This guide takes the numbers only from <strong>official recruitment notices and service rules</strong>, shows them side by side, and explains how to train for them. We will add more states as their official notices are published.</p>
 <p><strong>Always check the notice for your recruitment.</strong> Standards are set by each state's rules and can change between recruitments. The source for every figure is named below.</p>
@@ -1652,10 +1652,12 @@ class Command(BaseCommand):
 
     def handle(self, *args, **options):
         created = 0
+        LIMITS = {f.name: f.max_length for f in Article._meta.fields if f.max_length}
         for data in SCHEDULED_GUIDES:
             # Postgres rejects over-long values and would stop the deploy; SQLite does not check
-            if len(data['meta_description']) > 160 or len(data['slug']) > 50:
-                self.stderr.write(f"  Skipped {data['slug']}: meta_description or slug too long")
+            too_long = [k for k, v in data.items() if isinstance(v, str) and LIMITS.get(k) and len(v) > LIMITS[k]]
+            if too_long:
+                self.stderr.write(f"  Skipped {data['slug']}: too long for the database: {', '.join(too_long)}")
                 continue
             obj, was_created = upsert(Article, 
                 slug=data['slug'],
