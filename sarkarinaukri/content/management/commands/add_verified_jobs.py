@@ -1208,6 +1208,75 @@ VERIFIED_JOBS = [
             '21 December 2026; last date for correction and fee reconciliation 28 December 2026.'
         ),
     },
+    {
+        # Source: UPSC Examination Notice No. 4/2027-CDS-I dated 02.12.2026 (official PDF on upsc.gov.in)
+        'slug': 'upsc-cds-1-2027',
+        'location': ('Dholpur House, Shahjahan Road', 'New Delhi', 'Delhi', '110069'),
+        'qualification': 'graduate',
+        'title': 'UPSC CDS I 2027: IMA, INA, AFA and OTA Officer Entry (451 Posts, Notice 4/2027-CDS-I)',
+        'organization': 'upsc',
+        'category': 'defence',
+        'vacancies': 451,
+        'application_start_date': datetime.date(2026, 12, 2),
+        'application_end_date': datetime.date(2026, 12, 22),
+        'exam_date': datetime.date(2027, 4, 11),
+        'max_age': 25,
+        'min_age': 19,
+        'salary_min': Decimal('56100'),
+        'salary_max': Decimal('177500'),
+        'application_fee': Decimal('200'),
+        'application_link': 'https://upsc.gov.in',
+        'meta_description': (
+            'UPSC CDS I 2027: 451 officer posts in IMA, Naval Academy, Air Force Academy and OTA for graduates. '
+            'Apply by 22 Dec 2026; exam 11 April 2027.'
+        ),
+        'eligibility': (
+            'Education: a degree from a recognised university for IMA and OTA; a degree in Engineering, or a B.Sc. '
+            'with Physics as a core or elective subject (with Physics and Mathematics in Class 12), for the Indian '
+            'Naval Academy; and a degree with Physics and Mathematics in Class 12, or a B.E., for the Air Force '
+            'Academy. Final-year students can apply, but must show proof of passing by the date the course starts '
+            '(1 January 2028 for IMA and INA, 13 November 2027 for AFA, 1 April 2028 for OTA) and bring a bonafide '
+            'certificate from their college to the SSB interview.\n\n'
+            'Age (dates of birth, both days included):\n'
+            'IMA and Indian Naval Academy: unmarried men born between 1 January 2004 and 1 January 2009 (19 to 24).\n'
+            'Air Force Academy: born between 1 January 2004 and 1 January 2008 (20 to 24 on 1 January 2028); up to '
+            '26 for holders of a commercial pilot licence issued by DGCA, that is born between 1 January 2002 and '
+            '1 January 2008. Candidates under 25 must be unmarried.\n'
+            'OTA (SSC men): unmarried men born between 1 January 2003 and 1 January 2009 (19 to 25).\n'
+            'OTA (SSC women, non-technical): unmarried women, and issueless widows or divorcees who have not '
+            'remarried, born between 1 January 2003 and 1 January 2009.\n'
+            'Divorced or widowed men are not eligible for any course, and marriage is not permitted during '
+            'training. The date of birth is taken from the Class 10 certificate.'
+        ),
+        'description': (
+            'The Union Public Service Commission has notified the Combined Defence Services Examination (I), 2027 '
+            '(Examination Notice No. 4/2027-CDS-I) for entry as officers into the Army, Navy and Air Force. There '
+            'are about 451 vacancies:\n'
+            'Indian Military Academy, Dehradun, 164th (DE) Course from January 2028: 100 (13 reserved for NCC '
+            '"C" certificate holders, Army Wing).\n'
+            'Indian Naval Academy, Ezhimala, Executive Branch (General Service)/Hydro, from January 2028: 26 (6 for '
+            'NCC "C" Naval Wing).\n'
+            'Air Force Academy, Hyderabad, 223 F(P) Course (pre-flying) from January 2028: 32 (3 for NCC "C" Air '
+            'Wing through NCC Special Entry).\n'
+            'Officers\' Training Academy, Chennai, 127th SSC (Men) non-technical course from April 2028: 275.\n'
+            'Officers\' Training Academy, Chennai, 127th SSC Women non-technical course from April 2028: 18.\n'
+            'The numbers are tentative. Candidates choose their courses in order of preference in the form; anyone '
+            'who wants the OTA short service course as well as a permanent commission course should list OTA last, '
+            'and AFA must be the first choice for those wanting the Air Force.\n\n'
+            'Selection: a written exam on 11 April 2027, followed by the SSB intelligence and personality test. '
+            'IMA, INA and AFA candidates write three objective papers - English, General Knowledge and Elementary '
+            'Mathematics - of 2 hours and 100 marks each; OTA candidates write only English and General Knowledge. '
+            'One third of the marks for a question is deducted for each wrong answer, and calculators are not '
+            'allowed. The SSB interview carries the same maximum marks as the written exam (300 for IMA, INA and '
+            'AFA, 200 for OTA). Our CDS exam guide covers the syllabus and the SSB stages in detail.\n\n'
+            'Pay: officer cadets receive a fixed stipend of Rs 56,100 a month during training at IMA, INA, AFA and '
+            'OTA. On commission, a Lieutenant is at Level 10 (Rs 56,100 to 1,77,500), plus Military Service Pay of '
+            'Rs 15,500 a month and other allowances.\n\n'
+            'Fee: Rs 200, paid online by net banking, card or UPI. Women, SC and ST candidates pay no fee.\n\n'
+            'Important dates: notification on 2 December 2026; apply online on upsc.gov.in until 6 pm on 22 December '
+            '2026; written exam on 11 April 2027.'
+        ),
+    },
 ]
 
 

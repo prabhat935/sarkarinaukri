@@ -712,6 +712,92 @@ SCHEDULED_GUIDES = [
 <p>The figures here are from the SSC's notice for CHSL 2026. If the SSC issues a corrigendum, the latest notice on ssc.gov.in prevails.</p>
 """,
     },
+    {
+        # Source: UPSC Examination Notice No. 4/2027-CDS-I dated 02.12.2026, including Appendix I (scheme and
+        # syllabus) and Appendix IV (pay)
+        'title': 'CDS Exam Guide 2027: Eligibility, Exam Pattern, Syllabus, SSB Interview and Salary',
+        'slug': 'cds-exam-guide-eligibility-pattern-syllabus-ssb',
+        'category': 'exam-guide',
+        'published_date': datetime.date(2026, 12, 6),
+        'excerpt': 'How the Combined Defence Services exam works, from the official CDS (I) 2027 notice: who can apply to IMA, Naval Academy, Air Force Academy and OTA, the papers, the full maths syllabus, negative marking, the SSB and officer pay.',
+        'meta_description': 'CDS exam guide from the CDS I 2027 notice: eligibility for IMA, INA, AFA and OTA, papers and marks, maths syllabus, SSB stages and Lieutenant pay.',
+        'content': """<p>The Combined Defence Services (CDS) Examination is UPSC's main route for graduates to become officers in the Army, Navy and Air Force. It is held twice a year. This guide explains how it works, using the official notice for CDS (I) 2027 (Examination Notice No. 4/2027-CDS-I, published on 2 December 2026), for which applications close at 6 pm on 22 December 2026 and the written exam is on 11 April 2027.</p>
+
+<h2>The Five Entries</h2>
+<table>
+<thead><tr><th>Course</th><th>Starts</th><th>Vacancies (CDS I 2027)</th><th>Commission</th></tr></thead>
+<tbody>
+<tr><td>Indian Military Academy (IMA), Dehradun</td><td>January 2028</td><td>100</td><td>Permanent</td></tr>
+<tr><td>Indian Naval Academy (INA), Ezhimala</td><td>January 2028</td><td>26</td><td>Permanent</td></tr>
+<tr><td>Air Force Academy (AFA), Hyderabad</td><td>January 2028</td><td>32</td><td>Permanent</td></tr>
+<tr><td>Officers' Training Academy (OTA), Chennai - men</td><td>April 2028</td><td>275</td><td>Short Service</td></tr>
+<tr><td>Officers' Training Academy (OTA), Chennai - women</td><td>April 2028</td><td>18</td><td>Short Service</td></tr>
+</tbody>
+</table>
+<p>Some IMA, INA and AFA seats are reserved for holders of the NCC "C" certificate in the matching wing. In the application you rank the courses you want; you are considered only for the courses you choose. If you want the OTA short service course as well as a permanent commission course, put OTA last. If you want the Air Force, AFA must be your first choice.</p>
+
+<h2>Who Can Apply</h2>
+<h3>Education</h3>
+<ul>
+<li><strong>IMA and OTA:</strong> a degree from a recognised university, in any subject.</li>
+<li><strong>Naval Academy:</strong> a degree in Engineering, or a B.Sc. with Physics as a core or elective subject, with Physics and Mathematics in Class 12.</li>
+<li><strong>Air Force Academy:</strong> a degree with Physics and Mathematics in Class 12, or a B.E.</li>
+</ul>
+<p>Final-year students can apply. They must bring a certificate from their college to the SSB interview and show proof of passing the degree by the date their course begins.</p>
+
+<h3>Age and marital status for CDS (I) 2027</h3>
+<ul>
+<li><strong>IMA and Naval Academy:</strong> unmarried men born between 1 January 2004 and 1 January 2009.</li>
+<li><strong>Air Force Academy:</strong> born between 1 January 2004 and 1 January 2008 (20 to 24 on 1 January 2028), or up to 26 years for those with a DGCA commercial pilot licence. Candidates below 25 must be unmarried.</li>
+<li><strong>OTA (men):</strong> unmarried men born between 1 January 2003 and 1 January 2009.</li>
+<li><strong>OTA (women):</strong> unmarried women, or issueless widows and divorcees who have not remarried, born between 1 January 2003 and 1 January 2009.</li>
+</ul>
+<p>Divorced or widowed men are not eligible, and candidates may not marry during training. Your date of birth is taken only from your Class 10 certificate. Each new CDS notice moves these birth-date windows forward, so always check the notice for your attempt; our <a href="/tools/age-eligibility-calculator/">age eligibility calculator</a> works out your exact age on any date.</p>
+
+<h2>The Written Exam</h2>
+<table>
+<thead><tr><th>Paper</th><th>Time</th><th>Marks</th><th>Who writes it</th></tr></thead>
+<tbody>
+<tr><td>English</td><td>2 hours</td><td>100</td><td>Everyone</td></tr>
+<tr><td>General Knowledge</td><td>2 hours</td><td>100</td><td>Everyone</td></tr>
+<tr><td>Elementary Mathematics</td><td>2 hours</td><td>100</td><td>IMA, INA and AFA only</td></tr>
+</tbody>
+</table>
+<p>So the written exam is out of 300 for IMA, INA and AFA and 200 for OTA. All papers are objective. The General Knowledge and Mathematics papers are printed in Hindi and English; the English paper is in English only. Calculators are not allowed. UPSC can set qualifying marks for any paper.</p>
+<p><strong>Negative marking:</strong> every question has four options, and one third (0.33) of the marks for a question is deducted for a wrong answer. Marking more than one answer counts as wrong; leaving a question blank costs nothing. With this penalty a pure guess gains nothing on average, but a guess between two options is worth taking. Our guide to <a href="/content/guides/negative-marking-when-to-guess/">negative marking</a> explains the maths, and the <a href="/tools/exam-score-calculator/">exam score calculator</a> has the one-third scheme built in.</p>
+
+<h2>Syllabus</h2>
+<p><strong>Standard:</strong> Mathematics is at matriculation (Class 10) level; the other papers are at the level expected of a graduate.</p>
+<ul>
+<li><strong>English:</strong> understanding of English and workmanlike use of words.</li>
+<li><strong>General Knowledge:</strong> current events and everyday science of the kind an educated person who has not studied science specially should know, plus questions on the History and Geography of India.</li>
+<li><strong>Elementary Mathematics:</strong>
+<ul>
+<li><em>Arithmetic:</em> number system, square roots, decimals, unitary method, time and distance, time and work, percentages, simple and compound interest, profit and loss, ratio and proportion, variation; elementary number theory (divisibility tests for 2, 3, 4, 5, 9 and 11, HCF and LCM, Euclidean algorithm, logarithms to base 10).</li>
+<li><em>Algebra:</em> factors, remainder theorem, polynomials, quadratic equations and the relation between roots and coefficients, simultaneous linear equations and inequations in two variables, sets, laws of indices.</li>
+<li><em>Trigonometry:</em> sine, cosine and tangent for angles between 0&deg; and 90&deg;, standard values, simple identities, heights and distances.</li>
+<li><em>Geometry:</em> lines and angles, parallel lines, triangles (congruency, similarity, medians and altitudes), parallelograms, rectangles and squares, circles with tangents and normals, loci.</li>
+<li><em>Mensuration:</em> areas of plane figures, surface area and volume of cuboids, cones, cylinders and spheres.</li>
+<li><em>Statistics:</em> tabulation, frequency polygons, histograms, bar and pie charts, measures of central tendency.</li>
+</ul></li>
+</ul>
+<p>Percentages sit under a large part of the arithmetic section; our <a href="/content/guides/percentages-government-exams-practice/">percentages tutorial</a> is a good place to start.</p>
+
+<h2>The SSB Interview</h2>
+<p>Candidates who clear the written exam are called to a Services Selection Board for an intelligence and personality test, which carries the same maximum marks as the written exam (300 for IMA, INA and AFA, 200 for OTA). It has two stages:</p>
+<ul>
+<li><strong>Stage I:</strong> an Officer Intelligence Rating (OIR) test and a Picture Perception and Description Test (PP&amp;DT). Only those who clear Stage I go on.</li>
+<li><strong>Stage II (four days):</strong> an interview, Group Testing Officer tasks, psychology tests and a final conference. You are assessed separately by the Interviewing Officer, the Group Testing Officer and the Psychologist.</li>
+</ul>
+<p>Candidates who are recommended then go through a medical examination by the services, and final merit is drawn from the written and SSB marks together.</p>
+
+<h2>Pay</h2>
+<p>During training at IMA, INA, AFA or OTA, officer cadets receive a fixed stipend of Rs 56,100 a month. On commission as a Lieutenant, pay is at Level 10 of the pay matrix (Rs 56,100 to 1,77,500), plus Military Service Pay of Rs 15,500 a month from Lieutenant to Brigadier, and other allowances. Promotion runs through Captain (Level 10B), Major (Level 11) and Lieutenant Colonel (Level 12A) upward.</p>
+
+<h2>Applying</h2>
+<p>Apply on upsc.gov.in using UPSC's online application, which has a one-time account, universal registration and common application form, plus the exam-specific part. The fee is Rs 200, waived for women, SC and ST candidates. Choose your courses carefully: preferences cannot be changed later. See our <a href="/content/jobs/?category=defence">current defence vacancies</a> for the CDS (I) 2027 post with dates and vacancies.</p>
+""",
+    },
 ]
 
 
