@@ -1277,6 +1277,70 @@ VERIFIED_JOBS = [
             '2026; written exam on 11 April 2027.'
         ),
     },
+    {
+        # Source: UPSC Examination Notice No. 3/2027 NDA-I dated 02.12.2026 (official PDF on upsc.gov.in)
+        'slug': 'upsc-nda-na-1-2027',
+        'location': ('National Defence Academy, Khadakwasla', 'Pune', 'Maharashtra', '411023'),
+        'qualification': '12th',
+        'title': 'UPSC NDA and NA I 2027: Army, Navy and Air Force Entry after 12th (394 Posts, Notice 3/2027)',
+        'organization': 'upsc',
+        'category': 'defence',
+        'vacancies': 394,
+        'application_start_date': datetime.date(2026, 12, 2),
+        'application_end_date': datetime.date(2026, 12, 22),
+        'exam_date': datetime.date(2027, 4, 11),
+        'max_age': 19,
+        'min_age': 16,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': Decimal('100'),
+        'application_link': 'https://upsc.gov.in',
+        'meta_description': (
+            'UPSC NDA and NA I 2027: 394 seats in the Army, Navy and Air Force wings of NDA and the Naval Academy '
+            'for 12th pass. Apply by 22 Dec 2026; exam 11 April.'
+        ),
+        'eligibility': (
+            'Education: Army wing of NDA - Class 12 pass (10+2 pattern) from a State Board or University. Air Force '
+            'and Naval wings of NDA, and the 10+2 Cadet Entry Scheme at the Indian Naval Academy - Class 12 pass with '
+            'Physics, Chemistry and Mathematics. Students now in Class 12 can apply; they must produce their pass '
+            'certificate as the notice requires, and the originals of their Class 10 and 12 certificates at the '
+            'SSB interview.\n\n'
+            'Age: unmarried men and women born not earlier than 1 July 2008 and not later than 1 July 2011. The date '
+            'of birth is taken from the Class 10 (matriculation) certificate. Candidates must remain unmarried until '
+            'they complete their training.'
+        ),
+        'description': (
+            'The Union Public Service Commission has notified the National Defence Academy and Naval Academy '
+            'Examination (I), 2027 (Examination Notice No. 3/2027 NDA-I) for the 159th Course of the NDA and the 121st '
+            'Indian Naval Academy Course (10+2 Cadet Entry Scheme), both starting on 1 January 2028. It is the main '
+            'way to become an officer in the armed forces straight after Class 12.\n\n'
+            'Vacancies (approximate, total 394: 370 for men, 24 for women):\n'
+            'NDA Army: 208 (198 men, 10 women).\n'
+            'NDA Navy: 42 (37 men, 5 women), all Executive branch.\n'
+            'NDA Air Force: Flying 92 (90 men, 2 women); Ground Duties (Technical) 18 (16, 2); Ground Duties '
+            '(Non-Technical) 10 (8, 2).\n'
+            'Indian Naval Academy, 10+2 Cadet Entry Scheme: 24 (21 men, 3 women), all Executive branch.\n'
+            'Results and merit lists for men and women are prepared separately as per the vacancies notified.\n\n'
+            'Selection: a written exam on 11 April 2027, then the SSB intelligence and personality test. The written '
+            'exam has two objective papers of 2 hours 30 minutes each: Mathematics (300 marks) and the General '
+            'Ability Test (600 marks: English 200, General Knowledge 400, covering Physics, Chemistry, General '
+            'Science, Social Studies, Geography and current events). The SSB carries another 900 marks. One third of '
+            'the marks for a question is deducted for a wrong answer. The Mathematics paper and the General Knowledge '
+            'part are set in Hindi and English.\n\n'
+            'Training: selected cadets spend 3 years at the National Defence Academy, Khadakwasla, Pune, and earn a '
+            'degree from Jawaharlal Nehru University (B.Sc., B.Sc. Computer or B.A. for Army cadets; B.Tech for '
+            'Naval cadets; B.Tech, B.Sc. or B.Sc. Computer for Air Force cadets), then go on to their service '
+            'academy. During training at the service academy (for example IMA) cadets receive a fixed stipend of '
+            'Rs 56,100 a month, and on commissioning their pay is fixed in the first cell of Pay Level 10. On joining '
+            'NDA, parents deposit amounts including a pocket allowance of Rs 40,000 a year (Rs 1,20,000 for three '
+            'years) and Rs 14,000 for the Army Group Insurance Fund; financial help is available through the '
+            'District Magistrate for families who need it.\n\n'
+            'Fee: Rs 100, paid online by net banking, card or UPI. SC and ST candidates, women, and wards of JCOs, '
+            'NCOs and ORs as specified in the notice pay no fee.\n\n'
+            'Important dates: notification on 2 December 2026; apply online on upsc.gov.in until 6 pm on 22 December '
+            '2026; written exam on 11 April 2027.'
+        ),
+    },
 ]
 
 
