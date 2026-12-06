@@ -158,6 +158,21 @@ class ArticleSitemap(HttpsSitemap):
         return obj.updated_at
 
 
+class PreparationSitemap(HttpsSitemap):
+    """Exam-wise preparation pages: the index and one page per exam group."""
+    changefreq = 'weekly'
+    priority = 0.9
+
+    def items(self):
+        from content.prep_hubs import HUBS
+        return [''] + [h['slug'] for h in HUBS]
+
+    def location(self, slug):
+        if not slug:
+            return reverse('preparation_index')
+        return reverse('preparation_hub', args=[slug])
+
+
 # Collected for use in urls.py
 sitemaps = {
     'static':       StaticPagesSitemap,
@@ -166,4 +181,5 @@ sitemaps = {
     'results':      ExamResultSitemap,
     'admit-cards':  AdmitCardSitemap,
     'syllabus':     SyllabusSitemap,
+    'preparation':  PreparationSitemap,
 }

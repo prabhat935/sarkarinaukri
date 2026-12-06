@@ -21,4 +21,6 @@ urlpatterns = [
     path('guides/', views.ArticleListView.as_view(), name='article_list'),
     path('guides/<slug:slug>/', views.ArticleDetailView.as_view(), name='article_detail'),
     path('faq/', views.faq_list, name='faq'),
+    path('preparation/', views.preparation_index, name='preparation_index'),
+    path('preparation/<slug:slug>/', views.preparation_hub, name='preparation_hub'),
 ]

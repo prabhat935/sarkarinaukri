@@ -579,3 +579,46 @@ def faq_list(request):
         'faq_groups': faq_groups,
         'faqs': [faq for _, _, items in faq_groups for faq in items],
     })
+
+def _hub_articles(slugs):
+    """Published articles for the given slugs, in the given order (missing or
+    not-yet-published slugs are skipped)."""
+    found = {a.slug: a for a in Article.published().filter(slug__in=slugs)}
+    return [found[s] for s in slugs if s in found]
+
+
+def preparation_index(request):
+    """Landing page for exam-wise preparation: one card per exam group."""
+    from .prep_hubs import HUBS, MATHS
+    hubs = []
+    for hub in HUBS:
+        slugs = {s for _, group in hub['sections'] for s in group}
+        hubs.append({**hub, 'guide_count': len(_hub_articles(list(slugs)))})
+    return render(request, 'content/prep_index.html', {
+        'hubs': hubs,
+        'maths': _hub_articles(MATHS),
+    })
+
+
+def preparation_hub(request, slug):
+    """Everything for one exam group: guides, tutorials, tools and open jobs."""
+    from django.http import Http404
+    from django.urls import reverse
+    from .prep_hubs import HUBS, HUBS_BY_SLUG
+    hub = HUBS_BY_SLUG.get(slug)
+    if hub is None:
+        raise Http404('No such preparation page')
+    sections = [(heading, arts) for heading, group in hub['sections']
+                if (arts := _hub_articles(group))]
+    tools = [(reverse(name), label) for name, label in hub['tools']]
+    jobs = written_up_jobs(
+        JobPosting.open_jobs().filter(hub['jobs']).select_related('organization')
+        .order_by('application_end_date')
+    )
+    return render(request, 'content/prep_hub.html', {
+        'hub': hub,
+        'sections': sections,
+        'tools': tools,
+        'jobs': jobs[:10],
+        'other_hubs': [h for h in HUBS if h['slug'] != slug],
+    })

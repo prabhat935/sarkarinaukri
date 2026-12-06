@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+
+{% block title %}{{ hub.title }} - Sarkari Naukri{% endblock %}
+{% block meta_description %}{{ hub.meta }}{% endblock %}
+{% block og_title %}{{ hub.title }}{% endblock %}
+{% block og_description %}{{ hub.meta }}{% endblock %}
+{% block body_class %}page-prep{% endblock %}
+
+{% block extra_css %}
+<style>
+.prep-layout { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 28px; align-items: start; }
+@media (max-width: 991px) { .prep-layout { grid-template-columns: minmax(0, 1fr); } }
+.prep-intro { color: #334155; line-height: 1.7; }
+.prep-steps { background: #f8fafc; border: 1px solid #e2e8f0; border-left: 4px solid var(--hub-color); border-radius: 12px; padding: 16px 20px; margin: 20px 0 8px; }
+.prep-steps h2 { font-size: 17px; font-weight: 700; margin: 0 0 8px; color: #0f172a; }
+.prep-steps ol { margin: 0; padding-left: 20px; color: #334155; line-height: 1.7; }
+.prep-section-title { font-size: 19px; font-weight: 700; color: #0f172a; margin: 28px 0 10px; display: flex; align-items: center; gap: 10px; }
+.prep-section-title::before { content: ""; width: 6px; height: 20px; border-radius: 3px; background: var(--hub-color); }
+.prep-list { list-style: none; padding: 0; margin: 0; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; }
+.prep-list li { border-bottom: 1px solid #f1f5f9; }
+.prep-list li:last-child { border-bottom: 0; }
+.prep-list a { display: block; padding: 12px 16px; text-decoration: none; color: #1e293b; }
+.prep-list a:hover { background: #f8fafc; color: #1d4ed8; }
+.prep-list .prep-item-title { font-weight: 600; display: block; }
+.prep-list .prep-item-excerpt { font-size: 14px; color: #64748b; display: block; margin-top: 2px; }
+.prep-side-box { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px; margin-bottom: 20px; }
+.prep-side-box h2 { font-size: 16px; font-weight: 700; margin: 0 0 10px; color: #0f172a; }
+.prep-side-box ul { list-style: none; padding: 0; margin: 0; }
+.prep-side-box li { padding: 6px 0; border-bottom: 1px solid #f1f5f9; font-size: 14px; }
+.prep-side-box li:last-child { border-bottom: 0; }
+.prep-side-box a { text-decoration: none; color: #1e293b; }
+.prep-side-box a:hover { color: #1d4ed8; }
+.prep-job-date { display: block; font-size: 12px; color: #b45309; }
+.prep-empty { font-size: 14px; color: #64748b; margin: 0; }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="page-wrapper" style="--hub-color: {{ hub.color }};">
+    <div class="page-hero">
+        <div class="container">
+            <div class="page-hero-icon"><i class="{{ hub.icon }}"></i></div>
+            <div class="page-hero-body">
+                <nav class="page-hero-eyebrow">
+                    <a href="/">Home</a>
+                    <span class="sep">&rsaquo;</span>
+                    <a href="{% url 'preparation_index' %}">Preparation</a>
+                    <span class="sep">&rsaquo;</span>
+                    <span class="current">{{ hub.name }}</span>
+                </nav>
+                <h1 class="page-hero-title">{{ hub.title }}</h1>
+                <p class="page-hero-sub">{{ hub.covers }}</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="list-section">
+        <div class="container prep-layout">
+            <div>
+                <div class="prep-intro">{{ hub.intro|safe }}</div>
+
+                <div class="prep-steps">
+                    <h2>Suggested study order</h2>
+                    <ol>
+                        {% for step in hub.steps %}<li>{{ step }}</li>{% endfor %}
+                    </ol>
+                </div>
+
+                {% for heading, articles in sections %}
+                <h2 class="prep-section-title">{{ heading }}</h2>
+                <ul class="prep-list">
+                    {% for a in articles %}
+                    <li><a href="{% url 'article_detail' a.slug %}">
+                        <span class="prep-item-title">{{ a.title }}</span>
+                        <span class="prep-item-excerpt">{{ a.excerpt|truncatechars:150 }}</span>
+                    </a></li>
+                    {% endfor %}
+                </ul>
+                {% endfor %}
+            </div>
+
+            <aside>
+                <div class="prep-side-box">
+                    <h2><i class="fas fa-briefcase"></i> Open {{ hub.name }} Jobs</h2>
+                    {% if jobs %}
+                    <ul>
+                        {% for job in jobs %}
+                        <li><a href="{% url 'job_detail' job.pk %}">{{ job.short_title }}</a>
+                            {% if job.application_end_date %}<span class="prep-job-date">Last date {{ job.application_end_date|date:"d M Y" }}</span>{% endif %}</li>
+                        {% endfor %}
+                    </ul>
+                    {% else %}
+                    <p class="prep-empty">No posts in this group are open right now. New notifications are added as soon as they are published; see <a href="{% url 'job_list' %}">all open jobs</a>.</p>
+                    {% endif %}
+                </div>
+
+                <div class="prep-side-box">
+                    <h2><i class="fas fa-toolbox"></i> Free Tools</h2>
+                    <ul>
+                        {% for url, label in tools %}<li><a href="{{ url }}">{{ label }}</a></li>{% endfor %}
+                    </ul>
+                </div>
+
+                <div class="prep-side-box">
+                    <h2><i class="fas fa-graduation-cap"></i> Other Exams</h2>
+                    <ul>
+                        {% for h in other_hubs %}<li><a href="{% url 'preparation_hub' h.slug %}">{{ h.name }}</a></li>{% endfor %}
+                    </ul>
+                </div>
+            </aside>
+        </div>
+    </section>
+</div>
+{% endblock %}
