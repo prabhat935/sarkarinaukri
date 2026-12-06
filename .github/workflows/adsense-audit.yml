@@ -1,0 +1,25 @@
+name: Weekly AdSense audit
+
+# Audits the live site for AdSense policy and readiness problems every Monday
+# at 09:00 IST (03:30 UTC). If it finds an error the run fails, and GitHub
+# emails the repository owner. It only sends GET requests to the public site.
+on:
+  schedule:
+    - cron: "30 3 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Run AdSense audit against the live site
+        working-directory: tools/adsense-check
+        run: npm run check:adsense

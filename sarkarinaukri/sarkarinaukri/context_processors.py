@@ -47,6 +47,17 @@ def _compute_section_flags():
     }
 
 
+NO_ADS_COOKIE = 'sn_no_ads'
+
+
+def is_owner_device(request):
+    """True for staff users and for any browser a staff user has logged in
+    from (the no-ads cookie set by OwnerNoAdsMiddleware stays after logout)."""
+    user = getattr(request, 'user', None)
+    return bool((user is not None and user.is_authenticated and user.is_staff)
+                or request.COOKIES.get(NO_ADS_COOKIE) == '1')
+
+
 def monetization_context(request):
     """
     Add monetization settings (Google AdSense, Analytics) to template context
@@ -54,6 +65,10 @@ def monetization_context(request):
     return {
         'google_adsense_client_id': settings.GOOGLE_ADSENSE_CLIENT_ID,
         'google_adsense_enabled': settings.GOOGLE_ADSENSE_ENABLED,
+        # The site owner's devices never load ads, so they cannot click their
+        # own ads by accident (an AdSense invalid-traffic risk)
+        'show_ads': bool(settings.GOOGLE_ADSENSE_ENABLED and settings.GOOGLE_ADSENSE_CLIENT_ID
+                         and not is_owner_device(request)),
         'google_analytics_id': settings.GOOGLE_ANALYTICS_ID,
         'site_name': settings.SITE_NAME,
         'site_description': settings.SITE_DESCRIPTION,

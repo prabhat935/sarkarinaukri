@@ -161,6 +161,13 @@ async function siteChecks(home) {
     }
   }
 
+  // Ads on error pages: AdSense policy forbids ads on pages without content
+  const missing = await get(`${BASE}/content/adsense-audit-missing-page/`, { follow: false });
+  if (missing.status !== 404 && missing.status !== 410)
+    warn('Error pages', '/content/adsense-audit-missing-page/', `A missing page should return 404, got ${missing.status}.`);
+  if (/adsbygoogle/.test(missing.body || ''))
+    err('Ads on error page', '/content/adsense-audit-missing-page/', 'The 404 page loads AdSense; ads must not appear on pages without content.');
+
   // robots.txt and sitemap
   const robots = await get(`${BASE}/robots.txt`);
   let sitemapUrls = [];
