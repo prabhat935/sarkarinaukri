@@ -1033,7 +1033,223 @@ Milk = 30 litres and water = 10 litres. Milk does not change, so 30 / (10 + x) =
 </ul>
 
 <h2>How to Practise</h2>
-<p>Learn the multiplier for each common percentage (10% profit = 1.1, 25% loss = 0.75, and so on) so that chains of changes become single multiplications. Do a mixed set of ten questions daily for a week, timing yourself. Then revise <a href="/content/guides/ratio-proportion-government-exams-practice/">ratio and proportion</a>, since many profit questions are solved fastest by comparing ratios. Our <a href="/content/guides/negative-marking-when-to-guess/">negative marking guide</a> explains when it is worth guessing on a question you cannot finish in time.</p>
+<p>Learn the multiplier for each common percentage (10% profit = 1.1, 25% loss = 0.75, and so on) so that chains of changes become single multiplications. Do a mixed set of ten questions daily for a week, timing yourself. Then revise <a href="/content/guides/ratio-proportion-government-exams-practice/">ratio and proportion</a>, since many profit questions are solved fastest by comparing ratios. After that, try our <a href="/content/guides/simple-compound-interest-government-exams/">simple and compound interest tutorial</a>. Our <a href="/content/guides/negative-marking-when-to-guess/">negative marking guide</a> explains when it is worth guessing on a question you cannot finish in time.</p>
+""",
+    },
+    {
+        'title': 'Simple and Compound Interest for SSC, Railway and Bank Exams: Formulas, Shortcuts and 15 Practice Questions',
+        'slug': 'simple-compound-interest-government-exams',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 6),
+        'excerpt': 'Simple and compound interest questions appear in SSC, railway and especially bank exams. Learn both formulas, the CI minus SI shortcut, half-yearly compounding and doubling questions, then try 15 practice questions with worked answers.',
+        'meta_description': 'Simple and compound interest for SSC, railway and bank exams: formulas, CI minus SI shortcut, half-yearly compounding and 15 practice questions with answers.',
+        'content': """<p>Interest questions are a regular part of the arithmetic section in SSC, railway and state exams, and bank exams test them even more often. The two formulas are short, but examiners like to hide them inside questions about doubling money, differences between the two kinds of interest, or population growth. This tutorial covers both types of interest, the shortcuts that save time, and fifteen exam-style questions with worked answers. Compound interest is really a chain of percentage increases, so our <a href="/content/guides/percentages-government-exams-practice/">percentages tutorial</a> is useful background.</p>
+
+<h2>1. The Terms</h2>
+<ul>
+<li><strong>Principal (P):</strong> the money lent or borrowed.</li>
+<li><strong>Rate (R):</strong> the interest per cent per year (per annum), unless the question says otherwise.</li>
+<li><strong>Time (T):</strong> in years. Convert months to years (8 months = 8/12 = 2/3 year).</li>
+<li><strong>Amount (A):</strong> principal plus interest.</li>
+</ul>
+
+<h2>2. Simple Interest</h2>
+<p>With simple interest, the interest is the same every year because it is always worked out on the original principal.</p>
+<p><strong>SI = P &times; R &times; T / 100</strong>, and Amount = P + SI.</p>
+<p><strong>Example:</strong> Simple interest on &#8377;5,000 at 8% a year for 3 years = 5,000 &times; 8 &times; 3 / 100 = &#8377;1,200. The amount is &#8377;6,200.</p>
+<p>The same formula can be turned round to find any one of P, R or T when the other three are known. For example, R = SI &times; 100 / (P &times; T).</p>
+
+<h2>3. Doubling and Tripling under Simple Interest</h2>
+<p>A sum doubles when the interest equals the principal, that is when R &times; T = 100. So a sum that doubles in 8 years earns 100 / 8 = 12.5% a year. A sum becomes three times itself when the interest is twice the principal: R &times; T = 200. In general, to become n times itself, R &times; T = 100 &times; (n &minus; 1).</p>
+
+<h2>4. Compound Interest</h2>
+<p>With compound interest, each year's interest is added to the principal and earns interest itself. The amount after T years is:</p>
+<p><strong>A = P &times; (1 + R/100)<sup>T</sup></strong>, and CI = A &minus; P.</p>
+<p><strong>Example:</strong> &#8377;10,000 at 10% a year compounded annually for 2 years: A = 10,000 &times; 1.1 &times; 1.1 = &#8377;12,100, so CI = &#8377;2,100. Simple interest for the same period would be only &#8377;2,000; the extra &#8377;100 is interest earned on the first year's interest.</p>
+<p><strong>Shortcut for two years:</strong> the total rate over two years is 2R + R&sup2;/100. At 10% that is 20 + 1 = 21%, which matches &#8377;2,100 on &#8377;10,000.</p>
+
+<h2>5. The Difference between CI and SI</h2>
+<p>These questions appear in almost every paper. For the same principal, rate and time:</p>
+<ul>
+<li><strong>For 2 years:</strong> CI &minus; SI = P &times; (R/100)&sup2;.</li>
+<li><strong>For 3 years:</strong> CI &minus; SI = P &times; (R/100)&sup2; &times; (3 + R/100).</li>
+</ul>
+<p><strong>Example:</strong> On &#8377;8,000 at 5% for 2 years, the difference is 8,000 &times; 0.05 &times; 0.05 = &#8377;20.</p>
+
+<h2>6. Half-yearly and Quarterly Compounding</h2>
+<p>When interest is compounded half-yearly, halve the rate and double the number of periods. Quarterly: divide the rate by 4 and multiply the periods by 4.</p>
+<p><strong>Example:</strong> &#8377;16,000 at 10% a year for 1 year, compounded half-yearly, is 2 periods at 5%: A = 16,000 &times; 1.05 &times; 1.05 = &#8377;17,640, so CI = &#8377;1,640.</p>
+
+<h2>7. Doubling under Compound Interest</h2>
+<p>Under compound interest, growth multiplies. If a sum doubles in n years, it becomes 4 times in 2n years and 8 times in 3n years, because each n-year period doubles whatever is there at the start.</p>
+
+<h2>8. Growth and Depreciation</h2>
+<p>Population growth uses the compound interest formula, with the growth rate in place of R. Depreciation (the falling value of a machine or vehicle) uses the same formula with a minus sign: value after T years = P &times; (1 &minus; R/100)<sup>T</sup>.</p>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer. Use multipliers (1.1 for 10%, 1.05 for 5%) to keep the working short.</p>
+
+<p><strong>1.</strong> Find the simple interest on &#8377;5,000 at 8% a year for 3 years.</p>
+<details><summary>Show answer</summary><p><strong>&#8377;1,200.</strong> 5,000 &times; 8 &times; 3 / 100.</p></details>
+
+<p><strong>2.</strong> &#8377;6,000 amounts to &#8377;7,200 in 4 years at simple interest. Find the rate.</p>
+<details><summary>Show answer</summary><p><strong>5% a year.</strong> SI = 1,200, so R = 1,200 &times; 100 / (6,000 &times; 4) = 5.</p></details>
+
+<p><strong>3.</strong> A sum doubles itself in 8 years at simple interest. Find the rate.</p>
+<details><summary>Show answer</summary><p><strong>12.5%.</strong> R &times; T = 100, so R = 100 / 8.</p></details>
+
+<p><strong>4.</strong> At what rate of simple interest will a sum become three times itself in 10 years?</p>
+<details><summary>Show answer</summary><p><strong>20%.</strong> The interest must be 2P, so R &times; 10 = 200.</p></details>
+
+<p><strong>5.</strong> Find the compound interest on &#8377;10,000 at 10% a year for 2 years, compounded annually.</p>
+<details><summary>Show answer</summary><p><strong>&#8377;2,100.</strong> 10,000 &times; 1.21 = 12,100, minus 10,000.</p></details>
+
+<p><strong>6.</strong> Find the difference between compound and simple interest on &#8377;8,000 at 5% for 2 years.</p>
+<details><summary>Show answer</summary><p><strong>&#8377;20.</strong> 8,000 &times; (5/100)&sup2; = 20.</p></details>
+
+<p><strong>7.</strong> The difference between compound and simple interest on a sum for 2 years at 10% is &#8377;50. Find the sum.</p>
+<details><summary>Show answer</summary><p><strong>&#8377;5,000.</strong> P &times; (0.1)&sup2; = 50, so P = 50 / 0.01.</p></details>
+
+<p><strong>8.</strong> Find the compound interest on &#8377;16,000 for 1 year at 10% a year, compounded half-yearly.</p>
+<details><summary>Show answer</summary><p><strong>&#8377;1,640.</strong> Two half-years at 5%: 16,000 &times; 1.1025 = 17,640.</p></details>
+
+<p><strong>9.</strong> A sum amounts to &#8377;8,820 in 2 years at 5% compound interest. Find the sum.</p>
+<details><summary>Show answer</summary><p><strong>&#8377;8,000.</strong> 8,820 / (1.05 &times; 1.05) = 8,820 / 1.1025 = 8,000.</p></details>
+
+<p><strong>10.</strong> A sum doubles in 5 years at compound interest. In how many years will it become 8 times?</p>
+<details><summary>Show answer</summary><p><strong>15 years.</strong> 8 = 2 &times; 2 &times; 2, so three doubling periods of 5 years.</p></details>
+
+<p><strong>11.</strong> A sum amounts to &#8377;6,050 in 2 years and &#8377;6,655 in 3 years at compound interest. Find the rate and the sum.</p>
+<details><summary>Show answer</summary><p><strong>10%, &#8377;5,000.</strong> The third year's interest is 605 on 6,050, which is 10%. Then P = 6,050 / 1.21 = 5,000.</p></details>
+
+<p><strong>12.</strong> The simple interest on a sum for 3 years at 12% is &#8377;1,800. Find the compound interest on the same sum at the same rate for 2 years.</p>
+<details><summary>Show answer</summary><p><strong>&#8377;1,272.</strong> P = 1,800 &times; 100 / 36 = 5,000. Two-year rate = 24 + 1.44 = 25.44%, and 25.44% of 5,000 = 1,272.</p></details>
+
+<p><strong>13.</strong> Find the difference between compound and simple interest on &#8377;10,000 for 3 years at 10%.</p>
+<details><summary>Show answer</summary><p><strong>&#8377;310.</strong> 10,000 &times; 0.01 &times; 3.1 = 310. Check: CI = 3,310 and SI = 3,000.</p></details>
+
+<p><strong>14.</strong> A sum at simple interest amounts to &#8377;9,800 in 5 years and &#8377;12,005 in 8 years. Find the rate.</p>
+<details><summary>Show answer</summary><p><strong>12%.</strong> Interest for 3 years = 2,205, so one year's interest = 735. Five years' interest = 3,675, so P = 9,800 &minus; 3,675 = 6,125. R = 735 / 6,125 &times; 100 = 12.</p></details>
+
+<p><strong>15.</strong> The population of a town is 50,000 and grows at 10% a year. What will it be after 2 years?</p>
+<details><summary>Show answer</summary><p><strong>60,500.</strong> 50,000 &times; 1.1 &times; 1.1.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Using CI formula for SI questions, or the other way round.</strong> Read whether the question says simple or compound before writing anything.</li>
+<li><strong>Forgetting to adjust rate and time for half-yearly or quarterly compounding.</strong></li>
+<li><strong>Leaving time in months.</strong> Convert to years for the formula.</li>
+<li><strong>Answering with the amount when the question asks for the interest</strong> (or the reverse). Check the last line of the question.</li>
+<li><strong>Treating compound doubling like simple doubling.</strong> Under CI, 8 times takes three doubling periods, not four.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Learn the squares and cubes of common multipliers (1.1&sup2; = 1.21, 1.1&sup3; = 1.331, 1.05&sup2; = 1.1025, 1.2&sup2; = 1.44) so that two- and three-year questions take seconds. Then do mixed sets of ten questions a day. Interest questions often appear alongside <a href="/content/guides/profit-loss-discount-government-exams-practice/">profit and loss</a> and <a href="/content/guides/ratio-proportion-government-exams-practice/">ratio</a> in the same section, so revise those together, and try our <a href="/content/guides/time-and-work-government-exams-practice/">time and work tutorial</a> next.</p>
+""",
+    },
+    {
+        'title': 'Time and Work for SSC, Railway and Bank Exams: LCM Method, Pipes and Cisterns and 15 Practice Questions',
+        'slug': 'time-and-work-government-exams-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 6),
+        'excerpt': 'Time and work questions, including pipes and cisterns and work-and-wages, appear in every SSC, railway and bank exam. Learn the LCM method that turns them into simple arithmetic, then try 15 practice questions with worked answers.',
+        'meta_description': 'Time and work for SSC, railway and bank exams: the LCM method, efficiency, man-days, pipes and cisterns, wages and 15 practice questions with answers.',
+        'content': """<p>Time and work is one of the topics students find hardest at first, mainly because fractions like 1/12 + 1/18 slow them down. There is a better way. The <strong>LCM method</strong> turns almost every time and work question into simple whole-number arithmetic. This tutorial explains that method, then applies it to efficiency, man-days, pipes and cisterns and sharing wages, and finishes with fifteen exam-style questions with worked answers. The thinking is closely related to <a href="/content/guides/ratio-proportion-government-exams-practice/">ratio and proportion</a>, especially inverse proportion.</p>
+
+<h2>1. The Basic Idea</h2>
+<p>If a person can finish a job in 12 days, they do 1/12 of the job each day. That is their <strong>rate</strong> or <strong>efficiency</strong>. When people work together, their rates add up. Time taken = total work / combined rate.</p>
+<p>The classic formula follows from this: if A takes a days and B takes b days, together they take <strong>ab / (a + b)</strong> days. For 12 and 18 days: 12 &times; 18 / 30 = 7.2 days.</p>
+
+<h2>2. The LCM Method</h2>
+<p>Instead of using fractions, assume the total work is a number that every given time divides into. The LCM of the times is the easiest choice.</p>
+<p><strong>Example:</strong> A can do a job in 12 days and B in 18 days. How long will they take together?</p>
+<ul>
+<li>LCM of 12 and 18 = 36. Let the job be 36 units.</li>
+<li>A does 36 / 12 = 3 units a day; B does 36 / 18 = 2 units a day.</li>
+<li>Together: 5 units a day, so 36 / 5 = 7.2 days.</li>
+</ul>
+<p>The same method handles three people, people leaving part-way, and pipes, without a single fraction until the last step.</p>
+
+<h2>3. Working Out One Person's Time</h2>
+<p><strong>Example:</strong> A and B together can do a job in 10 days, and A alone in 15 days. How long would B take alone?<br>
+LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. So B does 1 unit a day and needs 30 days.</p>
+
+<h2>4. Efficiency</h2>
+<p>"A is twice as efficient as B" means A does twice as much work per day, so A takes half the time. Time and efficiency are in <strong>inverse proportion</strong>.</p>
+<p><strong>Example:</strong> A is twice as efficient as B, and together they finish a job in 14 days. Give A 2 units a day and B 1 unit. Together they do 3 units a day for 14 days, so the job is 42 units. A alone takes 42 / 2 = 21 days.</p>
+
+<h2>5. Man-days and Man-hours</h2>
+<p>When groups of identical workers are involved, the total work can be measured in man-days (or man-hours). For the same job:</p>
+<p><strong>M<sub>1</sub> &times; D<sub>1</sub> &times; H<sub>1</sub> = M<sub>2</sub> &times; D<sub>2</sub> &times; H<sub>2</sub></strong></p>
+<p>where M is the number of workers, D the days and H the hours worked per day. If the amount of work also changes, divide each side by its work: M<sub>1</sub>D<sub>1</sub>H<sub>1</sub> / W<sub>1</sub> = M<sub>2</sub>D<sub>2</sub>H<sub>2</sub> / W<sub>2</sub>.</p>
+<p><strong>Example:</strong> 12 men working 8 hours a day finish a job in 10 days. 12 &times; 8 &times; 10 = 960 man-hours. 16 men working 6 hours a day need 960 / (16 &times; 6) = 10 days.</p>
+
+<h2>6. Pipes and Cisterns</h2>
+<p>Pipes are time and work with a twist: a pipe that fills a tank does positive work, and a pipe or leak that empties it does negative work. Use the LCM method and <strong>subtract</strong> the rate of any emptying pipe.</p>
+<p><strong>Example:</strong> Pipe A fills a tank in 6 hours and pipe B empties it in 9 hours. If both are open, take the tank as 18 units: A adds 3 units an hour and B removes 2. The net filling is 1 unit an hour, so the tank fills in 18 hours.</p>
+
+<h2>7. Work and Wages</h2>
+<p>When several people are paid together for a job, the money is shared in the ratio of the <strong>work each one did</strong>. If they all worked the same number of days, that is simply the ratio of their efficiencies. The person who takes fewer days does more work per day and gets a bigger share.</p>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer. Use the LCM method wherever you can.</p>
+
+<p><strong>1.</strong> A can do a job in 12 days and B in 18 days. How long will they take together?</p>
+<details><summary>Show answer</summary><p><strong>7.2 days.</strong> 36 units; A 3 and B 2 units a day; 36 / 5 = 7.2.</p></details>
+
+<p><strong>2.</strong> A and B together finish a job in 10 days; A alone takes 15 days. How long does B take alone?</p>
+<details><summary>Show answer</summary><p><strong>30 days.</strong> 30 units; together 3 a day, A 2 a day, so B does 1 a day.</p></details>
+
+<p><strong>3.</strong> A, B and C can do a job in 20, 30 and 60 days respectively. How long will they take working together?</p>
+<details><summary>Show answer</summary><p><strong>10 days.</strong> 60 units; rates 3 + 2 + 1 = 6 a day; 60 / 6 = 10.</p></details>
+
+<p><strong>4.</strong> A is twice as efficient as B, and together they finish a job in 14 days. How long will A take alone?</p>
+<details><summary>Show answer</summary><p><strong>21 days.</strong> Rates 2 and 1; job = 3 &times; 14 = 42 units; 42 / 2 = 21.</p></details>
+
+<p><strong>5.</strong> 15 men can complete a job in 20 days. How many men are needed to finish it in 12 days?</p>
+<details><summary>Show answer</summary><p><strong>25 men.</strong> 15 &times; 20 = 300 man-days; 300 / 12 = 25.</p></details>
+
+<p><strong>6.</strong> 12 men working 8 hours a day finish a job in 10 days. In how many days will 16 men working 6 hours a day finish it?</p>
+<details><summary>Show answer</summary><p><strong>10 days.</strong> 12 &times; 8 &times; 10 = 960 = 16 &times; 6 &times; D, so D = 10.</p></details>
+
+<p><strong>7.</strong> A can do a job in 10 days and B in 15 days. They work together for 4 days, then A leaves. In how many more days will B finish the job?</p>
+<details><summary>Show answer</summary><p><strong>5 days.</strong> 30 units; together 5 a day, so 20 units in 4 days. B does the remaining 10 units at 2 a day.</p></details>
+
+<p><strong>8.</strong> A and B can do a job in 12 days, B and C in 15 days, and C and A in 20 days. How long will A, B and C take together?</p>
+<details><summary>Show answer</summary><p><strong>10 days.</strong> 60 units; the pair rates are 5, 4 and 3 a day, adding to 12. That counts each person twice, so A + B + C = 6 a day, and 60 / 6 = 10.</p></details>
+
+<p><strong>9.</strong> Pipe A fills a tank in 6 hours and pipe B empties it in 9 hours. If both are opened together, how long will the tank take to fill?</p>
+<details><summary>Show answer</summary><p><strong>18 hours.</strong> 18 units; A +3, B &minus;2, net 1 unit an hour.</p></details>
+
+<p><strong>10.</strong> Pipes A and B fill a tank in 12 and 15 hours, and pipe C empties it in 20 hours. If all three are opened, how long will the tank take to fill?</p>
+<details><summary>Show answer</summary><p><strong>10 hours.</strong> 60 units; 5 + 4 &minus; 3 = 6 units an hour.</p></details>
+
+<p><strong>11.</strong> A can do a job in 15 days and B in 10 days. Working together, they are paid &#8377;3,000. What is A's share?</p>
+<details><summary>Show answer</summary><p><strong>&#8377;1,200.</strong> 30 units; A does 2 and B 3 units a day, so the ratio is 2 : 3 and A gets 2/5 of 3,000.</p></details>
+
+<p><strong>12.</strong> A can do a job in 6 days and B in 8 days. With the help of C, they finish it in 3 days and are paid &#8377;3,200. What is C's share?</p>
+<details><summary>Show answer</summary><p><strong>&#8377;400.</strong> 24 units; in 3 days A does 12 and B does 9, so C does 3. Shares are 12 : 9 : 3 = 4 : 3 : 1, and C gets 1/8 of 3,200.</p></details>
+
+<p><strong>13.</strong> 4 men or 6 women can do a job in 20 days. How long will 2 men and 9 women take?</p>
+<details><summary>Show answer</summary><p><strong>10 days.</strong> 4 men = 6 women, so 1 man = 1.5 women, and 2 men + 9 women = 12 women. The job is 6 &times; 20 = 120 woman-days, and 120 / 12 = 10.</p></details>
+
+<p><strong>14.</strong> A does 40% of a job in 8 days, and B then finishes the rest in 9 days. How long would they take working together from the start?</p>
+<details><summary>Show answer</summary><p><strong>8 4/7 days.</strong> A alone needs 20 days. B does 60% in 9 days, so B alone needs 15 days. Together: 20 &times; 15 / 35 = 60/7 days.</p></details>
+
+<p><strong>15.</strong> A tap fills a tank in 4 hours, but because of a leak it takes 5 hours. How long would the leak take to empty a full tank?</p>
+<details><summary>Show answer</summary><p><strong>20 hours.</strong> 20 units; the tap adds 5 an hour, but with the leak the net is 4 an hour, so the leak removes 1 unit an hour.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Adding days instead of rates.</strong> If A takes 12 days and B 18, together they do not take 30 days. Rates add; days do not.</li>
+<li><strong>Forgetting the minus sign for leaks and outlet pipes.</strong></li>
+<li><strong>Mixing up efficiency and time.</strong> More efficient means fewer days. "Twice as efficient" halves the time.</li>
+<li><strong>Splitting wages by days instead of work done.</strong> Shares follow the work each person did.</li>
+<li><strong>Double-counting in pair questions.</strong> When pairs are given (A+B, B+C, C+A), adding them counts everyone twice, so halve the total.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Use the LCM method on every question for a week until it becomes automatic; it is usually faster than the formula and much less error-prone. Mix in pipes and wages questions so that you recognise them quickly in the exam. Our <a href="/content/guides/simple-compound-interest-government-exams/">simple and compound interest tutorial</a> and <a href="/content/guides/percentages-government-exams-practice/">percentages tutorial</a> cover the other arithmetic topics that appear in the same section, and the <a href="/tools/exam-score-calculator/">exam score calculator</a> shows what wrong answers cost you under negative marking in a mock test.</p>
 """,
     },
 ]
