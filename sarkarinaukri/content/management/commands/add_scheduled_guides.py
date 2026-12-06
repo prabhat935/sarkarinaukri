@@ -597,7 +597,7 @@ SCHEDULED_GUIDES = [
 </ul>
 
 <h2>How to Practise</h2>
-<p>Learn the fraction table until you can recall any entry in a second; it is the biggest single time-saver. Then practise mixed sets against the clock, because in the exam you will not be told which formula to use. Once percentages are fast, move on to profit and loss and simple and compound interest, which reuse the same multiplying factors. When you take a mock test, use our <a href="/tools/exam-score-calculator/">exam score calculator</a> to see what your wrong answers cost you under negative marking, and read our guide on <a href="/content/guides/negative-marking-when-to-guess/">when to guess</a>.</p>
+<p>Learn the fraction table until you can recall any entry in a second; it is the biggest single time-saver. Then practise mixed sets against the clock, because in the exam you will not be told which formula to use. Once percentages are fast, move on to our <a href="/content/guides/profit-loss-discount-government-exams-practice/">profit, loss and discount tutorial</a> and <a href="/content/guides/ratio-proportion-government-exams-practice/">ratio and proportion tutorial</a>, which reuse the same multiplying factors. When you take a mock test, use our <a href="/tools/exam-score-calculator/">exam score calculator</a> to see what your wrong answers cost you under negative marking, and read our guide on <a href="/content/guides/negative-marking-when-to-guess/">when to guess</a>.</p>
 """,
     },
     {
@@ -796,6 +796,244 @@ SCHEDULED_GUIDES = [
 
 <h2>Applying</h2>
 <p>Apply on upsc.gov.in using UPSC's online application, which has a one-time account, universal registration and common application form, plus the exam-specific part. The fee is Rs 200, waived for women, SC and ST candidates. Choose your courses carefully: preferences cannot be changed later. See our <a href="/content/jobs/?category=defence">current defence vacancies</a> for the CDS (I) 2027 post with dates and vacancies.</p>
+""",
+    },
+    {
+        'title': 'Ratio and Proportion for SSC, Railway and Bank Exams: Concepts, Shortcuts and 15 Practice Questions',
+        'slug': 'ratio-proportion-government-exams-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 6),
+        'excerpt': 'Ratio and proportion questions appear in every SSC, railway and bank paper, and they sit underneath partnership, mixtures, ages and time and work. Learn the methods step by step, then try 15 exam-style questions with worked answers.',
+        'meta_description': 'Ratio and proportion for SSC, railway and bank exams: dividing amounts, combining ratios, ages, mixtures, partnership and 15 practice questions with solutions.',
+        'content': """<p>Ratio and proportion is one of the most frequently tested topics in the quantitative section of SSC, railway, bank and state exams. It also powers many other chapters: partnership, mixtures and alligation, ages, time and work and even geometry questions are often ratio questions in disguise. The good news is that nearly all of them use one idea - think in <em>parts</em>. This tutorial builds that idea step by step and ends with fifteen exam-style questions, each with a worked solution. If percentages are still slow for you, read our <a href="/content/guides/percentages-government-exams-practice/">percentages tutorial</a> first.</p>
+
+<h2>1. What a Ratio Means</h2>
+<p>A ratio compares two quantities of the same kind. If a class has 21 boys and 15 girls, the ratio of boys to girls is 21 : 15. Like a fraction, a ratio can be simplified by dividing both terms by their common factor: 21 : 15 = 7 : 5.</p>
+<ul>
+<li>The order matters: boys to girls is 7 : 5, but girls to boys is 5 : 7.</li>
+<li>Both quantities must be in the same unit. To compare 50 paise with &#8377;2, first write &#8377;2 as 200 paise: 50 : 200 = 1 : 4.</li>
+<li>Multiplying or dividing both terms by the same number does not change the ratio. 2 : 3 = 4 : 6 = 10 : 15.</li>
+</ul>
+
+<h2>2. The "Parts" Method</h2>
+<p>A ratio of 7 : 5 means that for every 7 parts of the first, there are 5 parts of the second. Together they make 12 parts. Almost every ratio question is solved by finding the value of <strong>one part</strong>.</p>
+<p><strong>Example:</strong> Divide &#8377;1,800 between A and B in the ratio 4 : 5.<br>
+Total parts = 4 + 5 = 9. One part = 1,800 / 9 = &#8377;200. A gets 4 &times; 200 = &#8377;800 and B gets 5 &times; 200 = &#8377;1,000.</p>
+<p><strong>Example:</strong> The ratio of boys to girls is 7 : 5 and there are 60 girls. How many students are there?<br>
+5 parts = 60, so one part = 12. Total = 12 parts = 144 students.</p>
+<p>Writing the quantities as 7k and 5k (where k is the value of one part) is the same idea in algebra form, and it is the fastest way to set up harder questions.</p>
+
+<h2>3. Combining Two Ratios</h2>
+<p>When A : B and B : C are given separately, make the common term (B) equal in both, then join them.</p>
+<p><strong>Example:</strong> A : B = 2 : 3 and B : C = 4 : 5. Find A : B : C.<br>
+B is 3 in the first ratio and 4 in the second. The LCM of 3 and 4 is 12. Multiply the first ratio by 4 (8 : 12) and the second by 3 (12 : 15). So A : B : C = 8 : 12 : 15.</p>
+<p><strong>Shortcut:</strong> for A : B = a : b and B : C = c : d, the combined ratio is A : B : C = ac : bc : bd. Here that gives 2&times;4 : 3&times;4 : 3&times;5 = 8 : 12 : 15.</p>
+
+<h2>4. Proportion</h2>
+<p>Four numbers a, b, c, d are in proportion when a : b = c : d, written a : b :: c : d. The key rule is that the <strong>product of the extremes equals the product of the means</strong>: a &times; d = b &times; c.</p>
+<ul>
+<li><strong>Fourth proportional</strong> to a, b, c is d = bc / a. For 4, 9 and 12: d = 9 &times; 12 / 4 = 27.</li>
+<li><strong>Third proportional</strong> to a and b is c in a : b = b : c, so c = b&sup2; / a. For 8 and 12: 144 / 8 = 18.</li>
+<li><strong>Mean proportional</strong> between a and b is &radic;(ab). Between 9 and 16 it is &radic;144 = 12.</li>
+</ul>
+
+<h2>5. When Both Quantities Change</h2>
+<p>A very common pattern: two numbers are in a ratio, the same amount is added to (or subtracted from) both, and the ratio changes. Write the numbers as multiples of k and form one equation.</p>
+<p><strong>Example:</strong> Two numbers are in the ratio 3 : 5. If 9 is added to each, the ratio becomes 3 : 4. Find the numbers.<br>
+Let them be 3k and 5k. Then (3k + 9) / (5k + 9) = 3 / 4. Cross-multiplying: 12k + 36 = 15k + 27, so 3k = 9 and k = 3. The numbers are 9 and 15. Check: 18 : 24 = 3 : 4.</p>
+<p>Age questions work the same way, because both people get older by the same number of years.</p>
+
+<h2>6. Direct and Inverse Proportion</h2>
+<ul>
+<li><strong>Direct:</strong> when one quantity doubles, the other doubles. Cost and quantity bought at a fixed rate, or distance and time at a fixed speed. If 5 kg costs &#8377;240, then 8 kg costs 240 &times; 8 / 5 = &#8377;384.</li>
+<li><strong>Inverse:</strong> when one quantity doubles, the other halves. Number of workers and days needed for the same job, or speed and time for the same distance. If 12 workers finish a job in 15 days, 20 workers take 12 &times; 15 / 20 = 9 days.</li>
+</ul>
+<p>Before calculating, always ask: "if this goes up, should the answer go up or down?" That one question prevents most mistakes in this type.</p>
+
+<h2>7. Partnership</h2>
+<p>When partners invest money in a business, profit is shared in the ratio of <strong>capital &times; time</strong>. If everyone invests for the same period, the ratio is simply the ratio of the capitals.</p>
+<p><strong>Example:</strong> A invests &#8377;30,000 for 12 months and B invests &#8377;40,000 for 6 months. The profit is &#8377;15,000.<br>
+A : B = 30,000 &times; 12 : 40,000 &times; 6 = 3,60,000 : 2,40,000 = 3 : 2. A's share = 15,000 &times; 3 / 5 = &#8377;9,000, and B gets &#8377;6,000.</p>
+
+<h2>8. Mixtures and Coins</h2>
+<p>In a mixture, work out the actual amount of each part first, then change only the part that is added.</p>
+<p><strong>Example:</strong> 40 litres of a mixture has milk and water in the ratio 3 : 1. How much water must be added to make the ratio 3 : 2?<br>
+Milk = 30 litres and water = 10 litres. Milk does not change, so 30 / (10 + x) = 3 / 2, giving 60 = 30 + 3x and x = 10 litres.</p>
+<p>For coins, remember that the ratio of the <em>number</em> of coins is not the ratio of their <em>values</em>. Multiply each count by the coin's value first (see practice question 9).</p>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer. Most of these should take under a minute once the parts method is familiar.</p>
+
+<p><strong>1.</strong> Divide &#8377;2,700 between P and Q in the ratio 4 : 5.</p>
+<details><summary>Show answer</summary><p><strong>P &#8377;1,200, Q &#8377;1,500.</strong> 9 parts = 2,700, so one part = 300. P = 4 &times; 300, Q = 5 &times; 300.</p></details>
+
+<p><strong>2.</strong> A : B = 3 : 4 and B : C = 6 : 5. Find A : B : C.</p>
+<details><summary>Show answer</summary><p><strong>9 : 12 : 10.</strong> Make B equal: the LCM of 4 and 6 is 12. A : B = 9 : 12 and B : C = 12 : 10.</p></details>
+
+<p><strong>3.</strong> Find the fourth proportional to 4, 9 and 12.</p>
+<details><summary>Show answer</summary><p><strong>27.</strong> 4 : 9 = 12 : d, so d = 9 &times; 12 / 4 = 27.</p></details>
+
+<p><strong>4.</strong> Find the mean proportional between 9 and 16.</p>
+<details><summary>Show answer</summary><p><strong>12.</strong> &radic;(9 &times; 16) = &radic;144 = 12.</p></details>
+
+<p><strong>5.</strong> Find the third proportional to 8 and 12.</p>
+<details><summary>Show answer</summary><p><strong>18.</strong> 8 : 12 = 12 : c, so c = 12 &times; 12 / 8 = 18.</p></details>
+
+<p><strong>6.</strong> Two numbers are in the ratio 3 : 5. If 9 is added to each, the ratio becomes 3 : 4. Find the numbers.</p>
+<details><summary>Show answer</summary><p><strong>9 and 15.</strong> (3k + 9) / (5k + 9) = 3/4 gives 12k + 36 = 15k + 27, so k = 3.</p></details>
+
+<p><strong>7.</strong> The present ages of A and B are in the ratio 5 : 7. After 6 years the ratio will be 7 : 9. Find their present ages.</p>
+<details><summary>Show answer</summary><p><strong>15 and 21 years.</strong> (5k + 6) / (7k + 6) = 7/9 gives 45k + 54 = 49k + 42, so 4k = 12 and k = 3. Check: 21 : 27 = 7 : 9.</p></details>
+
+<p><strong>8.</strong> The salaries of A and B are in the ratio 2 : 3. If each gets a raise of &#8377;4,000, the ratio becomes 3 : 4. Find their original salaries.</p>
+<details><summary>Show answer</summary><p><strong>&#8377;8,000 and &#8377;12,000.</strong> (2k + 4,000) / (3k + 4,000) = 3/4 gives 8k + 16,000 = 9k + 12,000, so k = 4,000.</p></details>
+
+<p><strong>9.</strong> A bag contains &#8377;1, 50 paise and 25 paise coins in the ratio 5 : 6 : 8 by number. The total value is &#8377;210. How many 25 paise coins are there?</p>
+<details><summary>Show answer</summary><p><strong>168.</strong> The ratio of values is 5 &times; 1 : 6 &times; 0.50 : 8 &times; 0.25 = 5 : 3 : 2, which is 10 parts. One part = 210 / 10 = &#8377;21, so the 25 paise coins are worth 2 &times; 21 = &#8377;42, which is 42 / 0.25 = 168 coins.</p></details>
+
+<p><strong>10.</strong> A invests &#8377;30,000 for 12 months and B invests &#8377;40,000 for 6 months. Out of a profit of &#8377;15,000, what is A's share?</p>
+<details><summary>Show answer</summary><p><strong>&#8377;9,000.</strong> 30,000 &times; 12 : 40,000 &times; 6 = 3 : 2, so A gets 3/5 of 15,000.</p></details>
+
+<p><strong>11.</strong> 40 litres of a mixture contains milk and water in the ratio 3 : 1. How much water must be added to make the ratio 3 : 2?</p>
+<details><summary>Show answer</summary><p><strong>10 litres.</strong> Milk 30, water 10. 30 / (10 + x) = 3/2 gives x = 10.</p></details>
+
+<p><strong>12.</strong> Two numbers are in the ratio 4 : 7 and their LCM is 140. What is their sum?</p>
+<details><summary>Show answer</summary><p><strong>55.</strong> Let the numbers be 4k and 7k. Since 4 and 7 have no common factor, the LCM is 28k = 140, so k = 5. The numbers are 20 and 35.</p></details>
+
+<p><strong>13.</strong> If a : b = 2 : 3, find (3a + 2b) : (4a &minus; b).</p>
+<details><summary>Show answer</summary><p><strong>12 : 5.</strong> Put a = 2 and b = 3: (6 + 6) : (8 &minus; 3) = 12 : 5.</p></details>
+
+<p><strong>14.</strong> 12 workers can finish a job in 15 days. How many days will 20 workers take?</p>
+<details><summary>Show answer</summary><p><strong>9 days.</strong> More workers means fewer days (inverse proportion): 12 &times; 15 / 20 = 9.</p></details>
+
+<p><strong>15.</strong> The ratio of boys to girls in a school is 7 : 5. There are 60 girls. If 8 more girls join, what is the new ratio of boys to girls?</p>
+<details><summary>Show answer</summary><p><strong>21 : 17.</strong> One part = 60 / 5 = 12, so there are 84 boys. New girls = 68. 84 : 68 = 21 : 17.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Reversing the order.</strong> "The ratio of A to B" means A first. Underline the order in the question before you start.</li>
+<li><strong>Adding a number to a ratio instead of to the quantities.</strong> If 9 is added to numbers in the ratio 3 : 5, the new ratio is not 12 : 14. Convert to 3k and 5k first.</li>
+<li><strong>Mixing units.</strong> Rupees with paise, or litres with millilitres, must be converted before forming a ratio.</li>
+<li><strong>Forgetting time in partnership.</strong> If the investment periods differ, the share depends on capital &times; time, not capital alone.</li>
+<li><strong>Treating coin counts as values.</strong> Convert the number of coins to their value before using the total amount.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Do ten questions a day for a week, mixing the types above, and time yourself. Once the parts method feels automatic, move on to our <a href="/content/guides/profit-loss-discount-government-exams-practice/">profit, loss and discount tutorial</a>, which uses the same thinking. For the exams that test this topic, see the syllabus in our <a href="/content/guides/ssc-chsl-2026-exam-pattern-syllabus/">SSC CHSL guide</a>, and use the <a href="/tools/exam-score-calculator/">exam score calculator</a> to check your mock test marks with negative marking.</p>
+""",
+    },
+    {
+        'title': 'Profit, Loss and Discount for SSC, Railway and Bank Exams: Formulas, Shortcuts and 15 Practice Questions',
+        'slug': 'profit-loss-discount-government-exams-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 6),
+        'excerpt': 'Profit and loss questions appear in almost every government exam, from SSC CGL and CHSL to railway and bank papers. Learn cost price, selling price, marked price, successive discounts and dishonest-dealer questions, then try 15 practice questions with worked answers.',
+        'meta_description': 'Profit, loss and discount for SSC, railway and bank exams: CP, SP and MP formulas, successive discounts, false weights and 15 practice questions with answers.',
+        'content': """<p>Profit, loss and discount is a favourite topic of question setters because it tests whether you can handle percentages quickly and accurately. Every question in this chapter rests on a handful of formulas and one habit: always know which amount a percentage is calculated on. This tutorial explains the formulas, the shortcuts that save time in the exam, and the traps examiners set, followed by fifteen exam-style questions with worked answers. It builds on our <a href="/content/guides/percentages-government-exams-practice/">percentages tutorial</a>, so read that first if successive percentage changes still feel slow.</p>
+
+<h2>1. The Basic Terms</h2>
+<ul>
+<li><strong>Cost price (CP):</strong> what the seller paid for the article, including any extra costs such as transport or repairs, unless the question says otherwise.</li>
+<li><strong>Selling price (SP):</strong> what the buyer pays the seller.</li>
+<li><strong>Profit</strong> = SP &minus; CP (when SP is more than CP). <strong>Loss</strong> = CP &minus; SP (when SP is less than CP).</li>
+<li><strong>Profit % and loss % are always calculated on the CP</strong>, unless the question clearly says otherwise. Profit % = Profit / CP &times; 100.</li>
+</ul>
+<p><strong>Example:</strong> An article bought for &#8377;800 is sold for &#8377;920. Profit = &#8377;120, and profit % = 120 / 800 &times; 100 = 15%.</p>
+
+<h2>2. Finding SP or CP Directly</h2>
+<p>Treat the CP as 100. A profit of x% makes the SP (100 + x); a loss of x% makes it (100 &minus; x).</p>
+<ul>
+<li>SP = CP &times; (100 + profit%) / 100, or CP &times; (100 &minus; loss%) / 100.</li>
+<li>CP = SP &times; 100 / (100 + profit%), or SP &times; 100 / (100 &minus; loss%).</li>
+</ul>
+<p><strong>Example:</strong> An article sold at a 10% loss fetches &#8377;1,350. CP = 1,350 &times; 100 / 90 = &#8377;1,500. To make a 10% profit instead, it should be sold for 1,500 &times; 110 / 100 = &#8377;1,650.</p>
+<p>In multiplier form, a 10% profit means &times;1.1 and a 10% loss means &times;0.9. Multipliers make chains of changes much quicker.</p>
+
+<h2>3. Marked Price and Discount</h2>
+<p>The <strong>marked price (MP)</strong>, or list price, is the price printed on the tag. A <strong>discount is always calculated on the marked price</strong>, not on the cost price.</p>
+<ul>
+<li>SP = MP &minus; discount = MP &times; (100 &minus; discount%) / 100.</li>
+<li><strong>Example:</strong> MP &#8377;2,000 with a 15% discount gives SP = 2,000 &times; 0.85 = &#8377;1,700.</li>
+</ul>
+<p>Many questions link all three prices. If an article is marked x% above cost and then sold at a d% discount, the final result on cost is (1 + x/100) &times; (1 &minus; d/100). Marked 40% above cost and sold at 25% off: 1.4 &times; 0.75 = 1.05, which is a 5% profit.</p>
+
+<h2>4. Successive Discounts</h2>
+<p>Two discounts of a% and b% do <em>not</em> add up to (a + b)%. The second discount is taken on the already reduced price. The single equivalent discount is:</p>
+<p><strong>a + b &minus; ab/100</strong></p>
+<p><strong>Example:</strong> Discounts of 20% and 10% are the same as one discount of 20 + 10 &minus; 200/100 = 28%, not 30%. Check with multipliers: 0.8 &times; 0.9 = 0.72, which is 28% off.</p>
+<p>"Buy 4, get 1 free" is also a discount: you pay for 4 and receive 5, so the discount is 1/5 = 20%.</p>
+
+<h2>5. Same Selling Price, Equal Profit and Loss</h2>
+<p>If two articles are sold for the same price, one at x% profit and the other at x% loss, the seller always makes an overall <strong>loss of x&sup2;/100 %</strong>. With x = 10, the overall loss is 1%. The reason is that the article sold at a loss had a higher cost price, so the 10% loss is on a bigger amount.</p>
+
+<h2>6. Dishonest Dealers and False Weights</h2>
+<p>A shopkeeper who claims to sell at cost price but gives less weight still makes a profit. Gain % = (true weight &minus; false weight) / false weight &times; 100.</p>
+<p><strong>Example:</strong> A seller uses an 800 g weight in place of 1 kg and charges the cost price of 1 kg. Gain = 200 / 800 &times; 100 = 25%. Note that the denominator is the weight actually given (800 g), not 1,000 g.</p>
+
+<h2>7. Articles Bought and Sold in Groups</h2>
+<p>When the question compares the price of different numbers of articles, use the idea that profit is "extra articles" earned.</p>
+<p><strong>Example:</strong> The SP of 15 articles equals the CP of 20 articles. Selling 15 brings in what 20 cost, so the profit is the cost of 5 articles on a cost of 15: 5 / 15 &times; 100 = 33.33%.</p>
+<p>Shortcut: if the CP of x articles = SP of y articles, profit % = (x &minus; y) / y &times; 100 (a negative answer means a loss).</p>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer. Aim to finish each in about a minute.</p>
+
+<p><strong>1.</strong> An article bought for &#8377;800 is sold for &#8377;920. Find the profit percentage.</p>
+<details><summary>Show answer</summary><p><strong>15%.</strong> Profit = 120, and 120 / 800 &times; 100 = 15.</p></details>
+
+<p><strong>2.</strong> By selling a watch for &#8377;1,350, a shopkeeper loses 10%. What is the cost price?</p>
+<details><summary>Show answer</summary><p><strong>&#8377;1,500.</strong> 1,350 = 0.9 &times; CP, so CP = 1,500.</p></details>
+
+<p><strong>3.</strong> A man buys 12 pens for &#8377;10 and sells 10 pens for &#8377;12. Find his profit percentage.</p>
+<details><summary>Show answer</summary><p><strong>44%.</strong> CP per pen = 10/12 = 5/6 rupee; SP per pen = 12/10 = 6/5 rupee. SP / CP = (6/5) &times; (6/5) = 36/25 = 1.44, so the profit is 44%.</p></details>
+
+<p><strong>4.</strong> The marked price of a shirt is &#8377;2,000 and a discount of 15% is given. Find the selling price.</p>
+<details><summary>Show answer</summary><p><strong>&#8377;1,700.</strong> 2,000 &times; 0.85 = 1,700.</p></details>
+
+<p><strong>5.</strong> What single discount is equal to successive discounts of 20% and 10%?</p>
+<details><summary>Show answer</summary><p><strong>28%.</strong> 20 + 10 &minus; (20 &times; 10)/100 = 28.</p></details>
+
+<p><strong>6.</strong> A shopkeeper marks goods 40% above cost price and allows a discount of 25%. Find his profit or loss percentage.</p>
+<details><summary>Show answer</summary><p><strong>5% profit.</strong> 1.40 &times; 0.75 = 1.05.</p></details>
+
+<p><strong>7.</strong> Two articles are each sold for &#8377;990, one at a 10% profit and the other at a 10% loss. Find the overall profit or loss.</p>
+<details><summary>Show answer</summary><p><strong>Loss of &#8377;20 (1%).</strong> CPs are 990 / 1.1 = 900 and 990 / 0.9 = 1,100, a total of 2,000. Total SP = 1,980. Shortcut: loss % = 10&sup2;/100 = 1%.</p></details>
+
+<p><strong>8.</strong> A dishonest grocer uses an 800 g weight for 1 kg and sells at the cost price. Find his gain percentage.</p>
+<details><summary>Show answer</summary><p><strong>25%.</strong> He gains 200 g on every 800 g he actually gives: 200 / 800 &times; 100 = 25.</p></details>
+
+<p><strong>9.</strong> The selling price of 15 articles equals the cost price of 20 articles. Find the profit percentage.</p>
+<details><summary>Show answer</summary><p><strong>33.33%.</strong> (20 &minus; 15) / 15 &times; 100 = 33.33.</p></details>
+
+<p><strong>10.</strong> By selling an item for &#8377;1,140, a trader loses 5%. At what price should he sell it to gain 5%?</p>
+<details><summary>Show answer</summary><p><strong>&#8377;1,260.</strong> CP = 1,140 / 0.95 = 1,200, and 1,200 &times; 1.05 = 1,260.</p></details>
+
+<p><strong>11.</strong> A shopkeeper wants a 20% profit after giving a 10% discount. By what percentage above the cost price should he mark the goods?</p>
+<details><summary>Show answer</summary><p><strong>33.33%.</strong> MP &times; 0.9 = CP &times; 1.2, so MP = CP &times; 1.2 / 0.9 = 1.3333 &times; CP.</p></details>
+
+<p><strong>12.</strong> A scooter is bought for &#8377;4,500, &#8377;500 is spent on repairs, and it is sold for &#8377;5,400. Find the profit percentage.</p>
+<details><summary>Show answer</summary><p><strong>8%.</strong> Total CP = 5,000 and profit = 400; 400 / 5,000 &times; 100 = 8. Repair costs are part of the cost price.</p></details>
+
+<p><strong>13.</strong> A shop offers "buy 4, get 1 free". What is the effective discount?</p>
+<details><summary>Show answer</summary><p><strong>20%.</strong> You pay for 4 and get 5, so 1 article in 5 is free.</p></details>
+
+<p><strong>14.</strong> An article sold for &#8377;720 gives a profit of 20%. What would the profit percentage be if it were sold for &#8377;630?</p>
+<details><summary>Show answer</summary><p><strong>5%.</strong> CP = 720 / 1.2 = 600. At 630 the profit is 30, which is 5% of 600.</p></details>
+
+<p><strong>15.</strong> A sells a bicycle to B at a 20% profit, and B sells it to C at a 10% loss. If C pays &#8377;1,620, how much did A pay for it?</p>
+<details><summary>Show answer</summary><p><strong>&#8377;1,500.</strong> A's CP &times; 1.2 &times; 0.9 = 1,620, so A's CP = 1,620 / 1.08 = 1,500.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Taking profit % on the selling price.</strong> Profit and loss percentages are on the cost price; discounts are on the marked price. Mixing the two bases is the most common error.</li>
+<li><strong>Adding successive discounts.</strong> 20% and 10% is 28%, not 30%.</li>
+<li><strong>Ignoring extra costs.</strong> Transport, repairs and taxes paid by the seller are added to the cost price.</li>
+<li><strong>Using the wrong base in false-weight questions.</strong> Divide by the weight actually given, not by 1 kg.</li>
+<li><strong>Assuming equal profit and loss cancel out.</strong> Same selling price with x% profit and x% loss always gives an overall loss.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Learn the multiplier for each common percentage (10% profit = 1.1, 25% loss = 0.75, and so on) so that chains of changes become single multiplications. Do a mixed set of ten questions daily for a week, timing yourself. Then revise <a href="/content/guides/ratio-proportion-government-exams-practice/">ratio and proportion</a>, since many profit questions are solved fastest by comparing ratios. Our <a href="/content/guides/negative-marking-when-to-guess/">negative marking guide</a> explains when it is worth guessing on a question you cannot finish in time.</p>
 """,
     },
 ]
