@@ -489,7 +489,7 @@ VERIFIED_JOBS = [
     {
         # Source: Exim Bank Advt. No. HRM/MT/M/2026-27/05 and addendum dated 20 Nov 2026 (official PDFs on eximbankindia.in/careers)
         'slug': 'exim-bank-management-trainee-manager-2026',
-        'location': ('', 'Mumbai', 'Maharashtra', ''),
+        'location': ('Centre One Building, World Trade Centre Complex, Cuffe Parade', 'Mumbai', 'Maharashtra', '400005'),
         'qualification': 'pg',
         'title': 'Exim Bank Management Trainee and Manager Recruitment 2026 (120 Posts)',
         'organization': 'exim-bank',
