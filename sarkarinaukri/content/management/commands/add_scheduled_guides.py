@@ -1481,7 +1481,7 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
     {
         # Sources: Gujarat Police Recruitment Board Advt GPRB/202627/1 and GPRB/202627/4 (2026); UP Sub-Inspector
         # and Inspector (Civil Police) Service Rules 2015, consolidated to the fourth amendment of 2018
-        # (uppbpb.gov.in); UKSSSC Advt 84/UKSSSC/2026
+        # (uppbpb.gov.in); UP PAC Subordinate Officers Service Rules 2015 and First Amendment 2016; UKSSSC Advt 84/UKSSSC/2026
         'title': 'Police Physical Test: Running, Height and Chest Standards from Official Notices (Gujarat, UP SI, Uttarakhand)',
         'slug': 'police-physical-test-running-height-chest',
         'category': 'preparation',
@@ -1525,6 +1525,7 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
 </tbody>
 </table>
 <p>Under these rules the age limit is 21 to 28 years on 1 July of the recruitment year, with relaxation for reserved categories as the government specifies. The written exam comes first: four objective papers of 100 marks each (general Hindi; basic law, Constitution and general knowledge; numerical and mental ability; and mental aptitude, intelligence and reasoning), and you must score at least 50% in each. Candidates who pass the written test then have their documents checked and the physical standards measured, and finally take the run. A candidate unhappy with a height or chest measurement can appeal on the same day, and is measured again by a separate committee.</p>
+<p><strong>UP PAC (Provincial Armed Constabulary):</strong> under the UP PAC Subordinate Officers Service Rules, 2015, as amended in March 2016, direct recruitment to Sub-Inspector Armed Police / Platoon Commander follows the same process as Sub-Inspector (Civil Police), and PAC constables are recruited by the same process as civil police constables, under the rules in force at the time. So the SI standards above apply to PAC Platoon Commander recruitment as well.</p>
 
 <h2>4. Uttarakhand Uniformed Constable (2026)</h2>
 <p><em>Source: UKSSSC Advertisement 84/UKSSSC/2026 (Uttarakhand Police constable, PAC/IRB, fireman, forest constable, jail warder and other posts).</em></p>
