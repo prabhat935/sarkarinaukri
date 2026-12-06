@@ -18,6 +18,12 @@ MATHS = [
     'time-and-work-government-exams-practice',
 ]
 
+# Reasoning tutorials, in study order
+REASONING = [
+    'coding-decoding-reasoning-practice',
+    'blood-relations-reasoning-practice',
+]
+
 EXAM_SKILLS = [
     'negative-marking-when-to-guess',
     'answer-key-calculate-score-raise-objection',
@@ -27,6 +33,53 @@ EXAM_SKILLS = [
 ]
 
 HUBS = [
+    {
+        'slug': 'police',
+        'name': 'Police Exams',
+        'covers': 'Constable, SI, CAPF, State Police',
+        'icon': 'fas fa-user-shield',
+        'color': '#b91c1c',
+        'title': 'Police Exam Preparation: Constable, SI and CAPF',
+        'meta': 'Prepare for police constable, sub inspector and CAPF exams: police jobs guide, maths tutorials with solved questions, age rules and open police jobs.',
+        'intro': (
+            '<p>Police recruitment in India happens at two levels. State police boards recruit constables and sub '
+            'inspectors for their own states, and the central armed police forces recruit through exams such as SSC '
+            'GD and SSC CPO. Almost all police exams combine a written test in general knowledge, reasoning, '
+            'arithmetic and language with a physical test of running and body measurements, followed by document '
+            'checks and a medical examination.</p>'
+            '<p>Because the physical test is usually qualifying and the written test decides the merit, give the '
+            'written subjects steady daily time while you train for the run. Always check your state\'s notice for '
+            'the exact running distance, time and height rules, since these differ between states and between men '
+            'and women.</p>'
+        ),
+        'steps': [
+            'Read the police jobs guide to compare state police, CAPF and SI routes.',
+            'Check your age and category relaxation against the notice.',
+            'Work through the maths tutorials in order for the written test.',
+            'Train for the running test from the start, not after the written exam.',
+        ],
+        'sections': [
+            ('Start here: exam guide', [
+                'police-jobs-india-2026-guide',
+                'top-government-jobs-after-12th-pass-2026',
+            ]),
+            ('Eligibility', [
+                'age-relaxation-government-jobs-2026',
+                'ex-servicemen-age-relaxation-calculation',
+                'obc-non-creamy-layer-certificate-central-jobs',
+                'ews-certificate-central-government-jobs',
+            ]),
+            ('Maths tutorials (in study order)', MATHS),
+            ('Reasoning tutorials', REASONING),
+            ('Exam day and after', EXAM_SKILLS),
+        ],
+        'tools': [
+            ('age_calculator', 'Age Eligibility Calculator'),
+            ('photo_resizer', 'Photo and Signature Resizer'),
+            ('score_calculator', 'Exam Score Calculator'),
+        ],
+        'jobs': Q(exam_category__slug='police'),
+    },
     {
         'slug': 'ssc',
         'name': 'SSC Exams',
@@ -58,6 +111,7 @@ HUBS = [
                 'how-to-prepare-for-ssc-exams',
             ]),
             ('Maths tutorials (in study order)', MATHS),
+            ('Reasoning tutorials', REASONING),
             ('Skill test and study plan', [
                 'ssc-typing-skill-test-preparation',
                 'current-affairs-government-exams-best-sources',
@@ -102,6 +156,7 @@ HUBS = [
                 'top-government-jobs-after-12th-pass-2026',
             ]),
             ('Maths tutorials (in study order)', MATHS),
+            ('Reasoning tutorials', REASONING),
             ('Study plan', [
                 'current-affairs-government-exams-best-sources',
                 'prepare-government-exams-while-working',
@@ -146,6 +201,7 @@ HUBS = [
                 'best-government-jobs-after-graduation-2026',
             ]),
             ('Maths tutorials (in study order)', MATHS),
+            ('Reasoning tutorials', REASONING),
             ('Study plan', [
                 'exam-study-strategy-prelims-mains',
                 'current-affairs-government-exams-best-sources',
@@ -204,52 +260,6 @@ HUBS = [
             ('score_calculator', 'Exam Score Calculator'),
         ],
         'jobs': Q(organization__slug='upsc') | Q(exam_category__slug='defence'),
-    },
-    {
-        'slug': 'police',
-        'name': 'Police Exams',
-        'covers': 'Constable, SI, CAPF, State Police',
-        'icon': 'fas fa-user-shield',
-        'color': '#b91c1c',
-        'title': 'Police Exam Preparation: Constable, SI and CAPF',
-        'meta': 'Prepare for police constable, sub inspector and CAPF exams: police jobs guide, maths tutorials with solved questions, age rules and open police jobs.',
-        'intro': (
-            '<p>Police recruitment in India happens at two levels. State police boards recruit constables and sub '
-            'inspectors for their own states, and the central armed police forces recruit through exams such as SSC '
-            'GD and SSC CPO. Almost all police exams combine a written test in general knowledge, reasoning, '
-            'arithmetic and language with a physical test of running and body measurements, followed by document '
-            'checks and a medical examination.</p>'
-            '<p>Because the physical test is usually qualifying and the written test decides the merit, give the '
-            'written subjects steady daily time while you train for the run. Always check your state\'s notice for '
-            'the exact running distance, time and height rules, since these differ between states and between men '
-            'and women.</p>'
-        ),
-        'steps': [
-            'Read the police jobs guide to compare state police, CAPF and SI routes.',
-            'Check your age and category relaxation against the notice.',
-            'Work through the maths tutorials in order for the written test.',
-            'Train for the running test from the start, not after the written exam.',
-        ],
-        'sections': [
-            ('Start here: exam guide', [
-                'police-jobs-india-2026-guide',
-                'top-government-jobs-after-12th-pass-2026',
-            ]),
-            ('Eligibility', [
-                'age-relaxation-government-jobs-2026',
-                'ex-servicemen-age-relaxation-calculation',
-                'obc-non-creamy-layer-certificate-central-jobs',
-                'ews-certificate-central-government-jobs',
-            ]),
-            ('Maths tutorials (in study order)', MATHS),
-            ('Exam day and after', EXAM_SKILLS),
-        ],
-        'tools': [
-            ('age_calculator', 'Age Eligibility Calculator'),
-            ('photo_resizer', 'Photo and Signature Resizer'),
-            ('score_calculator', 'Exam Score Calculator'),
-        ],
-        'jobs': Q(exam_category__slug='police'),
     },
 ]
 

@@ -1252,6 +1252,232 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
 <p>Use the LCM method on every question for a week until it becomes automatic; it is usually faster than the formula and much less error-prone. Mix in pipes and wages questions so that you recognise them quickly in the exam. Our <a href="/content/guides/simple-compound-interest-government-exams/">simple and compound interest tutorial</a> and <a href="/content/guides/percentages-government-exams-practice/">percentages tutorial</a> cover the other arithmetic topics that appear in the same section, and the <a href="/tools/exam-score-calculator/">exam score calculator</a> shows what wrong answers cost you under negative marking in a mock test.</p>
 """,
     },
+    {
+        'title': 'Coding-Decoding Reasoning for Police, SSC and Railway Exams: Methods and 15 Practice Questions',
+        'slug': 'coding-decoding-reasoning-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 8),
+        'excerpt': 'Coding-decoding questions appear in the reasoning section of almost every police, SSC, railway and bank exam. Learn the letter positions, the common coding patterns and how to crack sentence codes, then try 15 practice questions with worked answers.',
+        'meta_description': 'Coding-decoding for police, SSC and railway exams: letter positions, shifting, opposite letters, number and sentence codes, with 15 solved practice questions.',
+        'content': """<p>Coding-decoding is one of the most common question types in the reasoning section of police constable and sub inspector exams, SSC, railway and bank exams. A word is changed into a code by a hidden rule, and you have to find the rule and apply it to another word. Once you know the handful of patterns examiners use, most of these questions take under a minute. This tutorial covers the patterns one by one and ends with fifteen practice questions with worked answers.</p>
+
+<h2>1. Learn the Letter Positions</h2>
+<p>Almost every letter code depends on the position of letters in the alphabet. Knowing them without counting on your fingers is the single biggest time-saver.</p>
+<table>
+<tbody>
+<tr><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th><th>F</th><th>G</th></tr>
+<tr><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr>
+<tr><th>H</th><th>I</th><th>J</th><th>K</th><th>L</th><th>M</th></tr>
+<tr><td>8</td><td>9</td><td>10</td><td>11</td><td>12</td><td>13</td></tr>
+<tr><th>N</th><th>O</th><th>P</th><th>Q</th><th>R</th><th>S</th><th>T</th></tr>
+<tr><td>14</td><td>15</td><td>16</td><td>17</td><td>18</td><td>19</td><td>20</td></tr>
+<tr><th>U</th><th>V</th><th>W</th><th>X</th><th>Y</th><th>Z</th></tr>
+<tr><td>21</td><td>22</td><td>23</td><td>24</td><td>25</td><td>26</td></tr>
+</tbody>
+</table>
+<p><strong>Memory trick:</strong> the word <strong>EJOTY</strong> gives the multiples of 5: E = 5, J = 10, O = 15, T = 20, Y = 25. From these anchors you can reach any letter in one or two steps (for example, R is two before T, so R = 18).</p>
+<p><strong>Opposite letters:</strong> a letter and its "opposite" (counting from the other end) always add up to 27. A&ndash;Z (1 + 26), B&ndash;Y, C&ndash;X, and so on. So the opposite of G (7) is 27 &minus; 7 = 20, which is T.</p>
+
+<h2>2. Letter Shifting</h2>
+<p>The most common pattern: each letter moves forward or backward by a fixed number of places.</p>
+<p><strong>Example:</strong> If CAT is coded DBU, each letter moves one place forward (C&rarr;D, A&rarr;B, T&rarr;U). So DOG becomes EPH.</p>
+<p>The shift can also change from letter to letter: +1, +2, +3, +4 (LOVE &rarr; MQYI), or alternate between +1 and &minus;1 (BRAIN &rarr; CQBHO). Write the positions of the word and its code one under the other and look at the differences.</p>
+<p><strong>Wrapping round:</strong> after Z the alphabet starts again at A. So A moved one place back is Z, and Y moved three places forward is B.</p>
+
+<h2>3. Opposite-Letter Codes</h2>
+<p>Each letter is replaced by its opposite. If GOLD is coded TLOW, check: G (7) and T (20) add to 27, O (15) and L (12) add to 27, and so on. Spotting this is quick once you know that pairs add to 27.</p>
+
+<h2>4. Reversing and Rearranging</h2>
+<p>Sometimes the letters are not changed at all, only their order: PENCIL becomes LICNEP (written backwards). Other codes reverse the word <em>and</em> shift each letter. When the code has the same letters as the word, look for a change of order first.</p>
+
+<h2>5. Number Codes</h2>
+<ul>
+<li><strong>Position codes:</strong> each letter is written as its position. MANGO = 13-1-14-7-15.</li>
+<li><strong>Sum codes:</strong> the code is the total of the positions. CAT = 3 + 1 + 20 = 24.</li>
+<li><strong>Letter-to-digit codes:</strong> each letter is given a digit, and you must match the letters across several coded words (see practice question 10).</li>
+</ul>
+
+<h2>6. Substitution</h2>
+<p>Here words stand for other words: "if water is called air, and air is called sky...". Read the real-world question, find the real answer, then give its <em>new name</em>. Birds fly in the sky; if sky is called sea, the answer is "sea".</p>
+
+<h2>7. Sentence Codes</h2>
+<p>Several sentences are given in a code language, and you must find the code for one word. Compare two sentences at a time: the word they share has the code they share.</p>
+<p><strong>Example:</strong> "pit na sa" means "you are good", and "na la ra" means "you can go". The only common word is "you", and the only common code is "na", so "you" = "na".</p>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer. Write the letter positions down if it helps; speed comes with practice.</p>
+
+<p><strong>1.</strong> If CAT is coded DBU, how is DOG coded?</p>
+<details><summary>Show answer</summary><p><strong>EPH.</strong> Each letter moves one place forward.</p></details>
+
+<p><strong>2.</strong> If MONKEY is coded XDJMNL, how is TIGER coded?</p>
+<details><summary>Show answer</summary><p><strong>QDFHS.</strong> The word is reversed (YEKNOM) and each letter moves one place back (XDJMNL). TIGER reversed is REGIT, and one place back gives QDFHS.</p></details>
+
+<p><strong>3.</strong> If GOLD is coded TLOW, how is SILVER coded?</p>
+<details><summary>Show answer</summary><p><strong>HROEVI.</strong> Each letter is replaced by its opposite (the pair adds to 27): S&rarr;H, I&rarr;R, L&rarr;O, V&rarr;E, E&rarr;V, R&rarr;I.</p></details>
+
+<p><strong>4.</strong> If CAT = 24, what is DOG?</p>
+<details><summary>Show answer</summary><p><strong>26.</strong> The code is the sum of positions: D (4) + O (15) + G (7) = 26.</p></details>
+
+<p><strong>5.</strong> If FACE is coded 6135, how is DEAF coded?</p>
+<details><summary>Show answer</summary><p><strong>4516.</strong> Each letter is its position: D = 4, E = 5, A = 1, F = 6.</p></details>
+
+<p><strong>6.</strong> If PENCIL is written as LICNEP, how is ERASER written?</p>
+<details><summary>Show answer</summary><p><strong>RESARE.</strong> The word is written backwards.</p></details>
+
+<p><strong>7.</strong> If water is called air, air is called sky, sky is called sea and sea is called road, where do birds fly?</p>
+<details><summary>Show answer</summary><p><strong>Sea.</strong> Birds fly in the sky, and sky is called sea.</p></details>
+
+<p><strong>8.</strong> In a code language, "pit na sa" means "you are good", "sa ka pit" means "they are good" and "na la ra" means "you can go". What is the code for "they"?</p>
+<details><summary>Show answer</summary><p><strong>ka.</strong> The first two sentences share "are good" and the codes "pit sa", so the remaining word "they" is "ka".</p></details>
+
+<p><strong>9.</strong> If BRAIN is coded CQBHO, how is TRAIN coded?</p>
+<details><summary>Show answer</summary><p><strong>UQBHO.</strong> The pattern is +1, &minus;1, +1, &minus;1, +1: T&rarr;U, R&rarr;Q, A&rarr;B, I&rarr;H, N&rarr;O.</p></details>
+
+<p><strong>10.</strong> If ROSE is coded 6821, CHAIR is coded 73456 and PREACH is coded 961473, how is SEARCH coded?</p>
+<details><summary>Show answer</summary><p><strong>214673.</strong> From the words given: S = 2, E = 1, A = 4, R = 6, C = 7, H = 3.</p></details>
+
+<p><strong>11.</strong> If LOVE is coded MQYI, how is HATE coded?</p>
+<details><summary>Show answer</summary><p><strong>ICWI.</strong> The shifts are +1, +2, +3, +4: H&rarr;I, A&rarr;C, T&rarr;W, E&rarr;I.</p></details>
+
+<p><strong>12.</strong> If MANGO is coded 13-1-14-7-15, how is APPLE coded?</p>
+<details><summary>Show answer</summary><p><strong>1-16-16-12-5.</strong> Each letter is written as its position.</p></details>
+
+<p><strong>13.</strong> If TRUTH is written SQTSG, how is FALSE written?</p>
+<details><summary>Show answer</summary><p><strong>EZKRD.</strong> Each letter moves one place back. A moved one place back wraps round to Z.</p></details>
+
+<p><strong>14.</strong> If FISH is coded EHRG, which word is coded BZS?</p>
+<details><summary>Show answer</summary><p><strong>CAT.</strong> The code moves each letter one place back, so to decode, move each letter one place forward: B&rarr;C, Z&rarr;A, S&rarr;T.</p></details>
+
+<p><strong>15.</strong> If ACE = 9 and BDF = 12, what is CEG?</p>
+<details><summary>Show answer</summary><p><strong>15.</strong> The code is the sum of positions: 3 + 5 + 7.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Counting positions on your fingers.</strong> It is slow and error-prone. Learn EJOTY and the pairs that add to 27.</li>
+<li><strong>Forgetting to wrap round</strong> from Z to A (or A to Z) when shifting.</li>
+<li><strong>Checking only the first letter.</strong> A rule that fits the first letter may not fit the rest; check at least three letters before answering.</li>
+<li><strong>Decoding in the wrong direction.</strong> If the code moves letters back, decoding moves them forward.</li>
+<li><strong>In substitution questions, giving the real answer</strong> instead of its new name.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Spend the first two days learning the letter positions until you can name any letter's number instantly, then do ten mixed questions a day. Next, try our <a href="/content/guides/blood-relations-reasoning-practice/">blood relations tutorial</a>, another reasoning topic that appears in almost every police and SSC paper. For the full list of what to study for your exam, see the <a href="/content/preparation/police/">police exam preparation page</a> or the <a href="/content/preparation/ssc/">SSC preparation page</a>.</p>
+""",
+    },
+    {
+        'title': 'Blood Relations Reasoning for Police, SSC and Railway Exams: Family Tree Method and 15 Practice Questions',
+        'slug': 'blood-relations-reasoning-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 10),
+        'excerpt': 'Blood relation questions appear in the reasoning section of police, SSC, railway and bank exams. Learn the family tree method, the common relation terms and coded relations, then try 15 practice questions with worked answers.',
+        'meta_description': 'Blood relations for police, SSC and railway exams: family tree method, relation terms, pointing and coded questions, and 15 practice questions with answers.',
+        'content': """<p>Blood relation questions describe a family in a sentence or two and ask how two people are related. They look confusing when read quickly, but they become simple once you draw them. This tutorial teaches the family tree method, the relation terms you need, the three common question types (direct statements, "pointing to a photograph" and coded relations), and ends with fifteen practice questions with worked answers. These questions appear in police constable and SI exams, SSC, railway and bank reasoning papers.</p>
+
+<h2>1. Draw, Don't Imagine</h2>
+<p>Trying to hold a family in your head is where mistakes come from. Draw a quick family tree using a simple set of symbols:</p>
+<ul>
+<li><strong>+</strong> for a male and <strong>&minus;</strong> for a female (or a square and a circle).</li>
+<li>A <strong>horizontal double line (=)</strong> joins a married couple.</li>
+<li>A <strong>horizontal single line</strong> joins brothers and sisters.</li>
+<li>A <strong>vertical line</strong> goes down from parents to their children, so each generation sits on its own level.</li>
+</ul>
+<p>Put the older generation at the top. When the gender of a person is not given, leave it blank; do not guess.</p>
+
+<h2>2. The Relation Terms</h2>
+<table>
+<thead><tr><th>Relation</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>Grandfather / grandmother</td><td>Father or mother of your father or mother</td></tr>
+<tr><td>Uncle</td><td>Brother of your father or mother, or the husband of your aunt</td></tr>
+<tr><td>Aunt</td><td>Sister of your father or mother, or the wife of your uncle</td></tr>
+<tr><td>Cousin</td><td>Child of your uncle or aunt</td></tr>
+<tr><td>Nephew / niece</td><td>Son / daughter of your brother or sister</td></tr>
+<tr><td>Father-in-law / mother-in-law</td><td>Father / mother of your husband or wife</td></tr>
+<tr><td>Brother-in-law</td><td>Brother of your husband or wife, or the husband of your sister</td></tr>
+<tr><td>Sister-in-law</td><td>Sister of your husband or wife, or the wife of your brother</td></tr>
+</tbody>
+</table>
+<p>Two shortcuts are worth remembering. "My father's only son" or "my mother's only son" is the speaker himself if the speaker is male. "My mother's only daughter" is the speaker herself if the speaker is female.</p>
+
+<h2>3. Work from the Far End</h2>
+<p>Long statements such as "the son of the daughter of the father of my uncle" are solved from the <strong>end nearest the speaker</strong> backwards: first "my uncle", then "his father", then "his daughter", then "her son". Replace each part with a simpler relation as you go.</p>
+<p><strong>Example:</strong> Pointing to a man, Riya says, "He is the son of my grandfather's only son." Riya's grandfather's only son is Riya's father. His son is Riya's <strong>brother</strong>.</p>
+
+<h2>4. When the Answer Cannot Be Fixed</h2>
+<p>If A is the father of B and B is the sister of C, then C is A's child, but nothing tells us whether C is a son or a daughter. Exam options often include "cannot be determined"; choose it only when the gender (or the side of the family) is genuinely missing, not just because the question is long.</p>
+
+<h2>5. Coded Relations</h2>
+<p>Some questions give symbols for relations, for example:</p>
+<ul>
+<li>A + B means A is the father of B</li>
+<li>A &minus; B means A is the wife of B</li>
+<li>A &times; B means A is the brother of B</li>
+<li>A &divide; B means A is the daughter of B</li>
+</ul>
+<p>Read an expression such as P &minus; Q + R one symbol at a time: P is the wife of Q, and Q is the father of R, so P is the <strong>mother</strong> of R. Draw each step on your tree as you read it.</p>
+
+<h2>Practice Questions</h2>
+<p>Draw a small family tree for each one before opening the answer.</p>
+
+<p><strong>1.</strong> A is B's brother. C is A's father. D is C's mother. How is D related to B?</p>
+<details><summary>Show answer</summary><p><strong>Grandmother.</strong> C is the father of both A and B, and D is C's mother.</p></details>
+
+<p><strong>2.</strong> Pointing to a man, Riya says, "He is the son of my grandfather's only son." How is the man related to Riya?</p>
+<details><summary>Show answer</summary><p><strong>Brother.</strong> Her grandfather's only son is her father, and her father's son is her brother.</p></details>
+
+<p><strong>3.</strong> Pointing to a woman, Amit says, "She is the daughter of my mother's only brother." How is the woman related to Amit?</p>
+<details><summary>Show answer</summary><p><strong>Cousin.</strong> His mother's brother is his maternal uncle, and the uncle's daughter is his cousin.</p></details>
+
+<p><strong>4.</strong> Pointing to a photograph, Ravi says, "Her mother is the only daughter of my mother." How is the girl in the photograph related to Ravi?</p>
+<details><summary>Show answer</summary><p><strong>Niece.</strong> Ravi is male, so his mother's only daughter is his sister. The girl is his sister's daughter.</p></details>
+
+<p><strong>5.</strong> A is the father of B. B is the sister of C. D is the mother of A. How is C related to D?</p>
+<details><summary>Show answer</summary><p><strong>Grandchild (gender cannot be determined).</strong> C is A's child and D is A's mother, but nothing tells us whether C is male or female.</p></details>
+
+<p><strong>6.</strong> P is the husband of Q. R is the mother of S. R is Q's sister. How is P related to S?</p>
+<details><summary>Show answer</summary><p><strong>Uncle.</strong> Q is S's aunt (mother's sister), and P is Q's husband.</p></details>
+
+<p><strong>7.</strong> X's mother is the sister of Y's father. How is X related to Y?</p>
+<details><summary>Show answer</summary><p><strong>Cousin.</strong> X's mother and Y's father are brother and sister, so their children are cousins.</p></details>
+
+<p><strong>8.</strong> Using the codes in section 5, what does P &minus; Q + R mean?</p>
+<details><summary>Show answer</summary><p><strong>P is the mother of R.</strong> P is the wife of Q, and Q is the father of R.</p></details>
+
+<p><strong>9.</strong> Using the same codes, if M &divide; N &times; O, how is M related to O?</p>
+<details><summary>Show answer</summary><p><strong>Niece.</strong> M is the daughter of N, and N is the brother of O, so O is M's aunt or uncle and M is O's niece.</p></details>
+
+<p><strong>10.</strong> Using the same codes, what does J &times; K &divide; L mean?</p>
+<details><summary>Show answer</summary><p><strong>J is the son of L.</strong> J is the brother of K, and K is the daughter of L, so J is L's child and is male.</p></details>
+
+<p><strong>11.</strong> Introducing a man, a woman says, "His wife is the only daughter of my father." How is the man related to the woman?</p>
+<details><summary>Show answer</summary><p><strong>Husband.</strong> The woman is her father's daughter, so his only daughter is the woman herself; the man's wife is the speaker.</p></details>
+
+<p><strong>12.</strong> How is Deepa related to her father's brother's only sister?</p>
+<details><summary>Show answer</summary><p><strong>Niece.</strong> Her father's brother's only sister is her father's sister, that is Deepa's aunt (bua). Deepa is her niece.</p></details>
+
+<p><strong>13.</strong> Q's brother is R. R's father is S. T is S's wife. U is T's mother. How is U related to Q?</p>
+<details><summary>Show answer</summary><p><strong>Grandmother (mother's mother).</strong> S and T are the parents of R and Q, and U is T's mother.</p></details>
+
+<p><strong>14.</strong> A is the son of B. B is the only son of C. D is C's wife. How is A related to D?</p>
+<details><summary>Show answer</summary><p><strong>Grandson.</strong> B is the son of C and D, and A is B's son.</p></details>
+
+<p><strong>15.</strong> Pointing to a girl, Meena says, "She is the daughter of the only child of my father." How is the girl related to Meena?</p>
+<details><summary>Show answer</summary><p><strong>Daughter.</strong> Meena is her father's child, so the only child of her father is Meena herself.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Assuming a gender from a name.</strong> Names in these questions are often deliberately neutral. Use only what the sentence states.</li>
+<li><strong>Reading long chains from the wrong end.</strong> Start from the speaker ("my ...") and work outward.</li>
+<li><strong>Forgetting "only" clues.</strong> "Only son" and "only daughter" usually point back to the speaker or to one specific person.</li>
+<li><strong>Not drawing.</strong> Even a ten-second sketch removes most errors.</li>
+<li><strong>Choosing "cannot be determined" too quickly.</strong> Check whether another statement fixes the gender before picking it.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Do ten questions a day and draw every one, even the easy ones, until drawing becomes automatic. Then mix blood relations with <a href="/content/guides/coding-decoding-reasoning-practice/">coding-decoding</a>, since both often appear in the same section. The <a href="/content/preparation/police/">police exam preparation page</a> lists the other subjects and guides for constable and SI exams.</p>
+""",
+    },
 ]
 
 
@@ -1261,6 +1487,10 @@ class Command(BaseCommand):
     def handle(self, *args, **options):
         created = 0
         for data in SCHEDULED_GUIDES:
+            # Postgres rejects over-long values and would stop the deploy; SQLite does not check
+            if len(data['meta_description']) > 160 or len(data['slug']) > 50:
+                self.stderr.write(f"  Skipped {data['slug']}: meta_description or slug too long")
+                continue
             obj, was_created = upsert(Article, 
                 slug=data['slug'],
                 defaults={
