@@ -1481,13 +1481,13 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
     {
         # Sources: Gujarat Police Recruitment Board Advt GPRB/202627/1 and GPRB/202627/4 (2026); UP Sub-Inspector
         # and Inspector (Civil Police) Service Rules 2015, consolidated to the fourth amendment of 2018
-        # (uppbpb.gov.in); UP Police Constable and Head Constable Service (First Amendment) Rules 2017; UP PAC Subordinate Officers Service Rules 2015 and First Amendment 2016; UKSSSC Advt 84/UKSSSC/2026
-        'title': 'Police Physical Test: Running, Height and Chest Standards from Official Rules (UP Constable and SI, Gujarat, Uttarakhand)',
+        # (uppbpb.gov.in); UP Police Constable and Head Constable Service (First Amendment) Rules 2017; UP PAC Subordinate Officers Service Rules 2015 and First Amendment 2016; CSBC Bihar Advt 01/2025 (constable); UKSSSC Advt 84/UKSSSC/2026
+        'title': 'Police Physical Test: Running, Height and Chest Standards from Official Rules (UP, Bihar, Gujarat, Uttarakhand)',
         'slug': 'police-physical-test-running-height-chest',
         'category': 'preparation',
         'published_date': datetime.date(2026, 12, 7),
-        'excerpt': 'What the police physical test actually asks for, taken from official notices and service rules: running distance and time, height, chest and weight for UP Police constable and SI, Gujarat constable and PSI and Uttarakhand constable, with pacing targets and training advice.',
-        'meta_description': 'Police physical test standards from official rules: running time, height and chest for UP constable and SI, Gujarat constable and PSI, and Uttarakhand.',
+        'excerpt': 'What the police physical test actually asks for, taken from official notices and service rules: running distance and time, height, chest and weight for UP Police constable and SI, Bihar constable, Gujarat constable and PSI and Uttarakhand constable, with pacing targets and training advice.',
+        'meta_description': 'Police physical test standards from official rules: running time, height and chest for UP constable and SI, Bihar, Gujarat and Uttarakhand.',
         'content': """<p>For most police recruitments, the physical test decides who even gets to the written exam, or who stays in the race after it. Yet the standards are often passed around as rumours: "5 km in 25 minutes", "168 cm height". This guide takes the numbers only from <strong>official recruitment notices and service rules</strong>, shows them side by side, and explains how to train for them. We will add more states as their official notices are published.</p>
 <p><strong>Always check the notice for your recruitment.</strong> Standards are set by each state's rules and can change between recruitments. The source for every figure is named below.</p>
 
@@ -1541,7 +1541,30 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
 <p>Under these rules the age limit is 21 to 28 years on 1 July of the recruitment year, with relaxation for reserved categories as the government specifies. The written exam comes first: four objective papers of 100 marks each (general Hindi; basic law, Constitution and general knowledge; numerical and mental ability; and mental aptitude, intelligence and reasoning), and you must score at least 50% in each. Candidates who pass the written test then have their documents checked and the physical standards measured, and finally take the run. A candidate unhappy with a height or chest measurement can appeal on the same day, and is measured again by a separate committee.</p>
 <p><strong>UP PAC (Provincial Armed Constabulary):</strong> under the UP PAC Subordinate Officers Service Rules, 2015, as amended in March 2016, direct recruitment to Sub-Inspector Armed Police / Platoon Commander follows the same process as Sub-Inspector (Civil Police), and PAC constables are recruited by the same process as civil police constables, under the rules in force at the time. So the SI standards above apply to PAC Platoon Commander recruitment as well.</p>
 
-<h2>5. Uttarakhand Uniformed Constable (2026)</h2>
+<h2>5. Bihar Police Constable</h2>
+<p><em>Source: Central Selection Board of Constable (CSBC), Bihar, Advertisement 01/2025 for constables in Bihar Police and Bihar Special Armed Police, the latest regular constable recruitment on csbc.bihar.gov.in. A new advertisement may change these figures.</em></p>
+<table>
+<thead><tr><th>Category</th><th>Height</th><th>Chest (unexpanded / expanded)</th></tr></thead>
+<tbody>
+<tr><td>Men: Unreserved and Backward Class</td><td>165 cm</td><td>81 / 86 cm</td></tr>
+<tr><td>Men: Extremely Backward Class</td><td>160 cm</td><td>81 / 86 cm</td></tr>
+<tr><td>Men: SC and ST</td><td>160 cm</td><td>79 / 84 cm</td></tr>
+<tr><td>Women: all categories</td><td>155 cm</td><td>Not measured; minimum weight 48 kg</td></tr>
+</tbody>
+</table>
+<p>Chest expansion must be at least 5 cm, and transgender candidates have the same standards as women.</p>
+<p>Bihar works differently from the states above. The <strong>written exam only qualifies you</strong>: 100 objective questions in 2 hours at Class 10 level (Hindi, English, mathematics, social science, science, and general knowledge and current affairs), and you need at least 30%. About five times the vacancies in each category are then called to the physical test, and the <strong>final merit list is made from the physical efficiency test marks</strong>, out of 100. Height and chest are measured but carry no marks.</p>
+<table>
+<thead><tr><th>Event</th><th>Men</th><th>Women</th></tr></thead>
+<tbody>
+<tr><td>Run (50 marks)</td><td>1 mile (1.6 km), maximum 6 minutes: under 5:00 = 50; up to 5:20 = 40; up to 5:40 = 30; up to 6:00 = 20</td><td>1 km, maximum 5 minutes: under 4:00 = 50; up to 4:20 = 40; up to 4:40 = 30; up to 5:00 = 20</td></tr>
+<tr><td>Shot put (25 marks)</td><td>16-pound shot, at least 16 feet: 16&ndash;17 ft = 9; up to 18 ft = 13; up to 19 ft = 17; up to 20 ft = 21; over 20 ft = 25</td><td>12-pound shot, at least 12 feet: 12&ndash;13 ft = 9; up to 14 ft = 13; up to 15 ft = 17; up to 16 ft = 21; over 16 ft = 25</td></tr>
+<tr><td>High jump (25 marks)</td><td>At least 4 feet: 4 ft = 13; 4 ft 4 in = 17; 4 ft 8 in = 21; 5 ft = 25</td><td>At least 3 feet: 3 ft = 13; 3 ft 4 in = 17; 3 ft 8 in = 21; 4 ft = 25</td></tr>
+</tbody>
+</table>
+<p>You must pass every event separately. A candidate who does not finish the run in time is not allowed to take the other events, and you get at most three attempts each at the shot put and high jump. Because the PET decides your rank, every extra second and every extra inch counts in Bihar.</p>
+
+<h2>6. Uttarakhand Uniformed Constable (2026)</h2>
 <p><em>Source: UKSSSC Advertisement 84/UKSSSC/2026 (Uttarakhand Police constable, PAC/IRB, fireman, forest constable, jail warder and other posts).</em></p>
 <table>
 <thead><tr><th>Standard</th><th>Men</th><th>Women</th></tr></thead>
@@ -1552,23 +1575,26 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
 </table>
 <p>Uttarakhand's physical efficiency test is <strong>scored</strong>, and you must reach the minimum marks in every event. The events depend on the post; for the Excise Constable post, for example, they include a run (5 km for men, 2 km for women), long jump, cricket ball throw, chin-ups for men and a shuttle race for women. The physical tests come first, followed by a 100-mark objective written test. Details are in our <a href="/content/jobs/?category=police">UKSSSC constable post</a>.</p>
 
-<h2>6. Side by Side</h2>
+<h2>7. Side by Side</h2>
 <table>
 <thead><tr><th>Recruitment</th><th>Men: height / run</th><th>Women: height / run</th></tr></thead>
 <tbody>
 <tr><td>Gujarat constable and PSI (2026)</td><td>165 cm / 5 km in 25 min</td><td>155 cm / 1.6 km in 9 min 30 s</td></tr>
 <tr><td>UP Police constable (rules as amended in 2017)</td><td>168 cm / 4.8 km in 25 min</td><td>152 cm / 2.4 km in 14 min</td></tr>
 <tr><td>UP Police SI (rules 2015, as amended to 2018)</td><td>168 cm / 4.8 km in 28 min</td><td>152 cm / 2.4 km in 16 min</td></tr>
+<tr><td>Bihar constable (Advt 01/2025)</td><td>165 cm / 1.6 km in 6 min (scored)</td><td>155 cm / 1 km in 5 min (scored)</td></tr>
 <tr><td>Uttarakhand constable (2026)</td><td>165 cm / scored events, vary by post</td><td>152 cm / scored events, vary by post</td></tr>
 </tbody>
 </table>
 <p>Heights shown are for General category candidates; reserved and hill-area candidates have the lower limits given above.</p>
 
-<h2>7. What Pace You Need</h2>
+<h2>8. What Pace You Need</h2>
 <p>Turn the time limit into a pace per kilometre and train to beat it comfortably, because on test day nerves, heat, crowding and an unfamiliar track all slow you down.</p>
 <table>
 <thead><tr><th>Test</th><th>Required average pace</th></tr></thead>
 <tbody>
+<tr><td>1.6 km in 6 minutes (Bihar, men; full marks under 5 minutes)</td><td>3 min 45 s per km (3 min 08 s per km for full marks)</td></tr>
+<tr><td>1 km in 5 minutes (Bihar, women; full marks under 4 minutes)</td><td>5 min 00 s per km (4 min 00 s per km for full marks)</td></tr>
 <tr><td>5 km in 25 minutes (Gujarat, men)</td><td>5 min 00 s per km</td></tr>
 <tr><td>4.8 km in 25 minutes (UP constable, men)</td><td>about 5 min 13 s per km</td></tr>
 <tr><td>4.8 km in 28 minutes (UP SI, men)</td><td>5 min 50 s per km</td></tr>
@@ -1579,17 +1605,18 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
 </table>
 <p>A sensible target is to finish your practice runs at least a minute or two inside the limit before the test date.</p>
 
-<h2>8. How to Train for the Run</h2>
+<h2>9. How to Train for the Run</h2>
 <ul>
 <li><strong>Start early.</strong> Begin running training when you apply, not when the admit card comes. Running fitness builds over weeks and months.</li>
 <li><strong>Build gradually.</strong> If you are new to running, start with run-walk sessions and add distance slowly, about 10% a week. Sudden jumps in distance are the most common cause of shin and knee injuries.</li>
 <li><strong>Mix your sessions.</strong> In a week, combine one longer, slow run, one session of faster repeats (for example several 400 m or 1 km efforts with rest in between) and easy runs. Faster repeats teach your body the pace you need.</li>
+<li><strong>Train for the right kind of run.</strong> Bihar's run is short and fast, so speed work (fast 200&ndash;400 m repeats) matters most; the 4.8&ndash;5 km runs in UP and Gujarat need endurance built over long, steady runs.</li>
 <li><strong>Practise the exact distance.</strong> Once a week, time yourself over the full test distance on a measured track or route.</li>
 <li><strong>Do not run on an empty stomach or right after a heavy meal,</strong> drink enough water, and rest at least one day a week.</li>
 <li><strong>See a doctor first</strong> if you have any heart, breathing or joint problem, and stop if you feel chest pain or dizziness while training.</li>
 </ul>
 
-<h2>9. On Measurement Day</h2>
+<h2>10. On Measurement Day</h2>
 <ul>
 <li>Height is measured without shoes, standing straight with heels, back and head against the stand. Practise standing correctly; slouching can cost you a centimetre.</li>
 <li>For the chest, the expansion matters as much as the size: you need at least 5 cm between unexpanded and expanded in every recruitment above. Breathing exercises help.</li>
