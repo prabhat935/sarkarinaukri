@@ -9,15 +9,17 @@
     </div>
     <form class="elig-box-form" method="get" action="{% url 'eligibility_finder' %}">
         <label>Date of birth<input type="date" name="dob" required></label>
-        <label>Qualification
-            <select name="qual">
-                <option value="1">10th pass / ITI</option>
-                <option value="2">12th pass / diploma</option>
-                <option value="3" selected>Graduate / B.Tech</option>
-                <option value="4">Post graduate / MBA / CA</option>
-                <option value="5">Ph.D</option>
-            </select>
-        </label>
+        <fieldset class="elig-box-quals">
+            <legend>Qualifications <small>(tick all you have)</small></legend>
+            <label><input type="checkbox" name="q" value="q10"> 10th</label>
+            <label><input type="checkbox" name="q" value="iti"> ITI</label>
+            <label><input type="checkbox" name="q" value="q12"> 12th</label>
+            <label><input type="checkbox" name="q" value="dip"> Diploma</label>
+            <label><input type="checkbox" name="q" value="grad"> Graduate</label>
+            <label><input type="checkbox" name="q" value="eng"> B.E./B.Tech</label>
+            <label><input type="checkbox" name="q" value="pg"> Post graduate</label>
+            <label><input type="checkbox" name="q" value="ca"> CA/CMA/CS</label>
+        </fieldset>
         <label>Category
             <select name="cat">
                 <option value="gen">General / EWS</option>
@@ -39,4 +41,10 @@
 .elig-box-form input, .elig-box-form select { height: 40px; border: 1px solid #cbd5e1; border-radius: 8px; padding: 0 10px; font-size: 15px; background: #fff; width: 100%; }
 .elig-box-form button { height: 40px; border: 0; border-radius: 8px; background: #1d4ed8; color: #fff; font-weight: 700; font-size: 15px; cursor: pointer; }
 .elig-box-form button:hover { background: #1e40af; }
+.elig-box-quals { grid-column: 1 / -1; border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.elig-box-quals legend { font-size: 13px; font-weight: 600; color: #334155; margin-bottom: 4px; padding: 0; }
+.elig-box-quals legend small { font-weight: 500; color: #64748b; }
+.elig-box-quals label { display: inline-flex; flex-direction: row; align-items: center; gap: 6px; font-size: 14px; font-weight: 500; padding: 6px 10px; border: 1px solid #cbd5e1; border-radius: 999px; background: #fff; cursor: pointer; }
+.elig-box-quals label:has(input:checked) { border-color: #1d4ed8; background: #dbeafe; }
+.elig-box-quals input { width: 16px; height: 16px; margin: 0; padding: 0; flex: none; }
 </style>

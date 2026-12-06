@@ -110,7 +110,7 @@ def eligibility_finder(request):
     age_on_re = re.compile(r'\b[Aa]ge (?:on|as on) (\d{1,2} [A-Z][a-z]+ \d{4})')
     jobs = []
     for j in written_up_jobs(JobPosting.objects.filter(JobPosting.open_q())
-                             .select_related('organization', 'qualification_level', 'state')):
+                             .select_related('organization', 'qualification_level', 'state', 'exam_category')):
         if not j.is_open:
             continue
         text = j.eligibility or ''
@@ -137,6 +137,8 @@ def eligibility_finder(request):
             'ageOnAssumed': assumed,
             'ageRule': age_rule[:600],
             'state': j.state.name if j.state else '',
+            # Engineering posts need an engineering degree or diploma, not just any qualification at that level
+            'eng': bool(j.exam_category and j.exam_category.slug == 'engineering'),
         })
     jobs.sort(key=lambda x: x['last'] or '9999')
     return render(request, 'home/tools/eligibility_finder.html', {'jobs': jobs})

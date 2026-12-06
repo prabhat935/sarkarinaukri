@@ -23,6 +23,12 @@
 .ef-why { font-size: 13.5px; color: #b91c1c; margin-top: 6px; font-weight: 600; }
 .ef-note { font-size: 13.5px; color: #166534; margin-top: 6px; font-weight: 600; }
 .calc select { width: 100%; }
+.ef-label { display: block; font-weight: 700; margin-bottom: 6px; }
+.ef-label small { font-weight: 500; color: #64748b; }
+.ef-quals { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 6px 14px; }
+.ef-quals label { display: flex; align-items: center; gap: 8px; font-weight: 500; margin: 0; padding: 6px 8px; border: 1px solid #e2e8f0; border-radius: 8px; background: #fff; cursor: pointer; }
+.ef-quals label:has(input:checked) { border-color: #1d4ed8; background: #eff6ff; }
+.ef-quals input { width: 18px; height: 18px; }
 </style>
 {% endblock %}
 
@@ -45,8 +51,8 @@
 <div class="page-wrapper">
 <div class="tool-wrap">
     <h1>Job Eligibility Finder</h1>
-    <p class="tool-lead">Which of the open government jobs can you apply for? Enter your date of birth, your highest
-    qualification and your category. For every open post on this site, the finder works out your exact age on that
+    <p class="tool-lead">Which of the open government jobs can you apply for? Enter your date of birth, the
+    qualifications you have and your category. For every open post on this site, the finder works out your exact age on that
     notice's cut-off date, checks the qualification level and the age limits with the usual relaxation for your category,
     and shows each post's own age rules.</p>
 
@@ -57,15 +63,19 @@
             <div class="hint">As on your Class 10 certificate.</div>
         </div>
         <div>
-            <label for="qual">Your highest qualification</label>
-            <select id="qual">
-                <option value="1">10th pass (including 10th + ITI)</option>
-                <option value="2">12th pass (or diploma after 10th)</option>
-                <option value="3" selected>Graduate (including B.E. / B.Tech)</option>
-                <option value="4">Post graduate (including MBA, CA, M.Tech)</option>
-                <option value="5">Ph.D</option>
-            </select>
-            <label class="check"><input type="checkbox" id="final"> I am in the final year of this qualification</label>
+            <span class="ef-label">Your qualifications <small>(tick all you have passed)</small></span>
+            <div class="ef-quals" id="quals">
+                <label><input type="checkbox" value="q10"> 10th pass</label>
+                <label><input type="checkbox" value="iti"> ITI</label>
+                <label><input type="checkbox" value="q12"> 12th pass</label>
+                <label><input type="checkbox" value="dip"> Diploma (polytechnic)</label>
+                <label><input type="checkbox" value="grad"> Graduate (BA, B.Sc, B.Com, BBA...)</label>
+                <label><input type="checkbox" value="eng"> B.E. / B.Tech</label>
+                <label><input type="checkbox" value="pg"> Post graduate (MA, M.Sc, MBA, MCA, M.Tech...)</label>
+                <label><input type="checkbox" value="ca"> CA / CMA / CS</label>
+                <label><input type="checkbox" value="phd"> Ph.D</label>
+            </div>
+            <label class="check"><input type="checkbox" id="final"> I am in the final year of my next qualification</label>
         </div>
         <div>
             <label for="cat">Your category</label>
@@ -154,11 +164,19 @@
     }
 
     var RELAX = { gen: 0, obc: 3, scst: 5 }, CATNAME = { gen: 'General/EWS', obc: 'OBC', scst: 'SC/ST' };
+    // Level each qualification counts as (10th = 1 ... Ph.D = 5)
+    var QLEVEL = { q10: 1, iti: 1, q12: 2, dip: 2, grad: 3, eng: 3, pg: 4, ca: 4, phd: 5 };
+    var LEGACY = { '1': 'q10', '2': 'q12', '3': 'grad', '4': 'pg', '5': 'phd' };
+    function quals() { return Array.prototype.map.call(document.querySelectorAll('#quals input:checked'), function (i) { return i.value; }); }
+    function setQuals(list) {
+        document.querySelectorAll('#quals input').forEach(function (i) { i.checked = list.indexOf(i.value) !== -1; });
+    }
+    function myLevel() { return quals().reduce(function (m, q) { return Math.max(m, QLEVEL[q] || 0); }, 0); }
     var KEY = 'sn_ef_v1';
     function relaxYears() { return RELAX[$('cat').value] + ($('pwbd').checked ? 10 : 0); }
     function save() {
         try {
-            localStorage.setItem(KEY, JSON.stringify({ dob: $('dob').value, qual: $('qual').value, final: $('final').checked,
+            localStorage.setItem(KEY, JSON.stringify({ dob: $('dob').value, quals: quals(), final: $('final').checked,
                                                        cat: $('cat').value, pwbd: $('pwbd').checked }));
         } catch (e) {}
     }
@@ -166,18 +184,23 @@
         var q = new URLSearchParams(location.search), s = null;
         try { s = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) {}
         s = s || {};
-        var dob = q.get('dob') || s.dob, qual = q.get('qual') || s.qual, cat = q.get('cat') || s.cat;
+        var dob = q.get('dob') || s.dob, cat = q.get('cat') || s.cat;
         if (dob && parse(dob)) $('dob').value = dob;
-        if (qual && /^[1-5]$/.test(qual)) $('qual').value = qual;
+        // Qualifications: ?q=q12,iti,grad from the quick form, an older ?qual=3, or the saved list
+        var fromUrl = q.getAll('q').join(',');
+        var list = fromUrl ? fromUrl.split(',') : (q.get('qual') && LEGACY[q.get('qual')]) ? [LEGACY[q.get('qual')]] :
+                   Array.isArray(s.quals) ? s.quals : (s.qual && LEGACY[s.qual]) ? [LEGACY[s.qual]] : [];
+        list = list.filter(function (v) { return QLEVEL.hasOwnProperty(v); });
+        if (list.length) setQuals(list);
         if (cat && RELAX.hasOwnProperty(cat)) $('cat').value = cat;
         if (q.has('final') ? q.get('final') === '1' : s.final) $('final').checked = true;
         if (q.has('pwbd') ? q.get('pwbd') === '1' : s.pwbd) $('pwbd').checked = true;
     }
 
     function run() {
-        var dob = parse($('dob').value);
-        if (!dob) { $('ef-out').innerHTML = '<p class="hint">Enter your date of birth to see the matching jobs. ' + JOBS.length + ' open posts are checked.</p>'; return; }
-        var mine = +$('qual').value, finalYear = $('final').checked;
+        var dob = parse($('dob').value), mine = myLevel();
+        if (!dob || !mine) { $('ef-out').innerHTML = '<p class="hint">Enter your date of birth and tick your qualifications to see the matching jobs. ' + JOBS.length + ' open posts are checked.</p>'; return; }
+        var finalYear = $('final').checked, mq = quals(), hasEng = mq.indexOf('eng') !== -1 || mq.indexOf('dip') !== -1;
         var match = [], check = [], no = [];
         JOBS.forEach(function (j) {
             var on = parse(j.ageOn);
@@ -201,9 +224,11 @@
                   (j.state ? '. In ' + j.state + ' state posts, relaxation usually applies only to the state\'s own residents: check the age rule.' : ': confirm it in the age rule below.')
                 : 'Above the upper age limit of ' + j.maxAge + (r ? ' even with the usual ' + r + '-year relaxation for your category' : ' for General candidates') +
                   '; open to you only if another relaxation in the notice (women, ex-servicemen, state rules and so on) covers it.';
-            if (!need || (finalYear && need === mine + 1) || j.ageOnAssumed || !age || (overMax && !(withinRelax && !j.state))) {
+            var engGap = j.eng && !hasEng;
+            if (!need || (finalYear && need === mine + 1) || j.ageOnAssumed || !age || engGap || (overMax && !(withinRelax && !j.state))) {
                 var note = !need ? 'Qualification level not tagged: check the post.' :
                     (finalYear && need === mine + 1) ? 'Open to you only if the notice accepts final-year candidates.' :
+                    engGap ? 'An engineering post: mostly for B.E./B.Tech or diploma holders in named branches; some posts also take other degrees (such as M.Sc or MCA), so check the eligibility.' :
                     overMax ? relaxNote : '';
                 check.push(card(j, 'check', age, note));
             } else {
@@ -227,7 +252,7 @@
     $('ef-forget').addEventListener('click', function (e) {
         e.preventDefault();
         try { localStorage.removeItem(KEY); } catch (err) {}
-        $('ef').reset(); history.replaceState(null, '', location.pathname); run();
+        $('ef').reset(); setQuals([]); history.replaceState(null, '', location.pathname); run();
     });
     restore();
     if ($('dob').value) save();
