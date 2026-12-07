@@ -5,7 +5,8 @@
 {% endblock %}
 {% block content_title %}
   <h1>Official notices found</h1>
-  <p style="max-width:860px;line-height:1.6">New notices and PDFs found on the IBPS, BPSC, UKSSSC, UPPSC and DSSSB websites.
+  <p style="max-width:860px;line-height:1.6">New notices and PDFs found on {{ covered_sources|length }} official websites
+  ({{ covered_sources|join:", " }}; RPSC and MPPSC often do not answer).
   Open each one, and if it is worth a post, download the PDF and send it for writing, then mark it "Posted / handled".
   Nothing here is published automatically. Not covered, so check by hand (their sites cannot be read automatically):
   <a href="https://upsssc.gov.in/" target="_blank" rel="noopener">UPSSSC</a>,
@@ -13,8 +14,15 @@
   <a href="https://upsc.gov.in/" target="_blank" rel="noopener">UPSC</a>,
   <a href="https://rpsc.rajasthan.gov.in/" target="_blank" rel="noopener">RPSC</a>,
   <a href="https://rssb.rajasthan.gov.in/" target="_blank" rel="noopener">RSSB</a>,
-  <a href="https://mppsc.mp.gov.in/" target="_blank" rel="noopener">MPPSC</a> and
-  <a href="https://uppbpb.gov.in/" target="_blank" rel="noopener">UP Police</a>.
+  <a href="https://mppsc.mp.gov.in/" target="_blank" rel="noopener">MPPSC</a>,
+  <a href="https://uppbpb.gov.in/" target="_blank" rel="noopener">UP Police</a>,
+  <a href="https://www.employmentnews.gov.in/" target="_blank" rel="noopener">Employment News</a>,
+  <a href="https://indianrailways.gov.in/railwayboard/view_section.jsp?lang=0&amp;id=0,7,1281" target="_blank" rel="noopener">RRB websites</a>,
+  <a href="https://careers.ntpc.co.in/" target="_blank" rel="noopener">NTPC</a>,
+  <a href="https://hssc.gov.in/" target="_blank" rel="noopener">HSSC</a>,
+  <a href="https://jssc.jharkhand.gov.in/" target="_blank" rel="noopener">JSSC</a>,
+  <a href="https://esb.mp.gov.in/" target="_blank" rel="noopener">MP ESB</a> and
+  <a href="https://sssb.punjab.gov.in/" target="_blank" rel="noopener">PSSSB</a>.
   UPPSC links open its home page: download UPPSC notices from its What's New list.
   {% if last_run %}<br><strong>Last check:</strong> {{ last_run.started_at|date:"d M Y, H:i" }} (UTC) &ndash; {{ last_run.new_count }} new.{% endif %}</p>
 {% endblock %}

@@ -43,6 +43,18 @@ SOURCES = [
     {'name': 'UPPSC', 'kind': 'links', 'url': 'https://uppsc.up.nic.in/'},
     {'name': 'DSSSB', 'kind': 'links', 'url': 'https://dsssb.delhi.gov.in/'},
     {'name': 'DSSSB', 'kind': 'links', 'url': 'https://dsssb.delhi.gov.in/dsssb-vacancies'},
+    # Added 2026-12-07 after testing that each page can be read with a normal, secure connection
+    {'name': 'CSBC Bihar', 'kind': 'links', 'url': 'https://csbc.bihar.gov.in/'},
+    {'name': 'GPSC Gujarat', 'kind': 'links', 'url': 'https://gpsc.gujarat.gov.in/'},
+    {'name': 'OJAS Gujarat', 'kind': 'links', 'url': 'https://ojas.gujarat.gov.in/'},
+    {'name': 'HPSC Haryana', 'kind': 'links', 'url': 'https://hpsc.gov.in/'},
+    {'name': 'CGPSC', 'kind': 'links', 'url': 'https://psc.cg.gov.in/'},
+    {'name': 'OSSC Odisha', 'kind': 'links', 'url': 'https://www.ossc.gov.in/'},
+    {'name': 'ISRO', 'kind': 'links', 'url': 'https://www.isro.gov.in/Careers.html'},
+    {'name': 'ESIC', 'kind': 'links', 'url': 'https://www.esic.gov.in/recruitments'},
+    {'name': 'NABARD', 'kind': 'links', 'url': 'https://www.nabard.org/careers-notices1.aspx?cid=693&id=26'},
+    {'name': 'LIC', 'kind': 'links', 'url': 'https://licindia.in/careers'},
+    {'name': 'Indian Navy', 'kind': 'links', 'url': 'https://www.joinindiannavy.gov.in/'},
 ]
 
 # Text that marks a link as a recruitment-related notice (English and Hindi)

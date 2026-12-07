@@ -279,6 +279,8 @@ class DetectedNoticeAdmin(admin.ModelAdmin):
             return HttpResponseRedirect(request.path + '?status__exact=new')
         extra_context = extra_context or {}
         extra_context['last_run'] = DetectorRun.objects.first()
+        from .notice_detector import SOURCES
+        extra_context['covered_sources'] = list(dict.fromkeys(s['name'] for s in SOURCES))
         return super().changelist_view(request, extra_context=extra_context)
 
     @admin.display(description='Notice', ordering='title')
