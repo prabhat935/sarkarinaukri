@@ -22,6 +22,13 @@ MATHS = [
 REASONING = [
     'coding-decoding-reasoning-practice',
     'blood-relations-reasoning-practice',
+    'number-series-reasoning-practice',
+    'direction-sense-reasoning-practice',
+]
+
+# General knowledge tutorials
+GK = [
+    'indian-polity-basics-gk-practice',
 ]
 
 EXAM_SKILLS = [
@@ -74,6 +81,7 @@ HUBS = [
             ]),
             ('Maths tutorials (in study order)', MATHS),
             ('Reasoning tutorials', REASONING),
+            ('General knowledge', GK),
             ('Exam day and after', EXAM_SKILLS),
         ],
         'tools': [
@@ -115,6 +123,7 @@ HUBS = [
             ]),
             ('Maths tutorials (in study order)', MATHS),
             ('Reasoning tutorials', REASONING),
+            ('General knowledge', GK),
             ('Skill test and study plan', [
                 'ssc-typing-skill-test-preparation',
                 'current-affairs-government-exams-best-sources',
@@ -160,6 +169,7 @@ HUBS = [
             ]),
             ('Maths tutorials (in study order)', MATHS),
             ('Reasoning tutorials', REASONING),
+            ('General knowledge', GK),
             ('Study plan', [
                 'current-affairs-government-exams-best-sources',
                 'prepare-government-exams-while-working',
@@ -205,6 +215,7 @@ HUBS = [
             ]),
             ('Maths tutorials (in study order)', MATHS),
             ('Reasoning tutorials', REASONING),
+            ('General knowledge', GK),
             ('Study plan', [
                 'exam-study-strategy-prelims-mains',
                 'current-affairs-government-exams-best-sources',
@@ -249,6 +260,7 @@ HUBS = [
                 'upsc-civil-services-2026-guide',
                 'cds-exam-guide-eligibility-pattern-syllabus-ssb',
             ]),
+            ('Polity and general studies', GK),
             ('Strategy and current affairs', [
                 'exam-study-strategy-prelims-mains',
                 'current-affairs-government-exams-best-sources',

@@ -1644,6 +1644,357 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
 <p>Passing the physical test only gets you to (or keeps you in) the merit list; the written test decides your rank. Our <a href="/content/preparation/police/">police exam preparation page</a> brings together the reasoning and maths tutorials, eligibility guides and open police jobs. Use the <a href="/tools/age-eligibility-calculator/">age eligibility calculator</a> to check your age against the cut-off date in your notice.</p>
 """,
     },
+    {
+        'title': 'Number Series Reasoning for SSC, Railway, Bank and Police Exams: Patterns and 15 Practice Questions',
+        'slug': 'number-series-reasoning-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 12),
+        'excerpt': 'Number series questions ask you to find the next or wrong number in a sequence. Learn the eight patterns examiners use, a step-by-step method to spot them, and try 15 exam-style questions with worked answers.',
+        'meta_description': 'Number series for SSC, railway, bank and police exams: differences, multiplication, squares and cubes, alternate series, wrong number and 15 solved questions.',
+        'content': """<p>Number series questions show a sequence of numbers with one missing or one wrong, and ask you to find it. They appear in the reasoning section of SSC, railway and police exams and in the quantitative section of bank exams. Almost every series is built from a small set of patterns, and once you check them in a fixed order you will solve most questions in under a minute. This tutorial explains the patterns, gives a simple method, and ends with fifteen practice questions with worked answers.</p>
+
+<h2>1. The Method: Check in This Order</h2>
+<ol>
+<li><strong>Look at how fast the numbers grow.</strong> Slow, steady growth suggests addition; fast growth (doubling or more) suggests multiplication, squares or cubes.</li>
+<li><strong>Write the differences</strong> between neighbouring numbers. If they are equal, or form a pattern themselves, you have the rule.</li>
+<li><strong>If the differences do not help, try ratios</strong> (divide each number by the one before it).</li>
+<li><strong>Check squares and cubes</strong> near each number (for example 26 = 5&sup2; + 1).</li>
+<li><strong>If nothing fits, split the series into two</strong>: take the 1st, 3rd, 5th terms and the 2nd, 4th, 6th terms separately.</li>
+</ol>
+<p>Knowing the squares up to 30 and the cubes up to 15 by heart makes the fourth step much faster.</p>
+
+<h2>2. Constant Difference</h2>
+<p>The same number is added (or subtracted) each time: 3, 7, 11, 15, ... (+4 each time). Next is 19.</p>
+
+<h2>3. Differences That Form a Pattern</h2>
+<p>When the differences are not equal, look at them as a new series. In 5, 6, 9, 14, 21, the differences are 1, 3, 5, 7: odd numbers. The next difference is 9, so the next term is 30. Sometimes you need to go one level further and take the differences of the differences.</p>
+
+<h2>4. Multiplication and Division</h2>
+<ul>
+<li>A constant ratio: 2, 6, 18, 54 (&times;3 each time).</li>
+<li>An increasing multiplier: 1, 2, 6, 24, 120 (&times;2, &times;3, &times;4, &times;5).</li>
+<li>Multiply then add or subtract: 3, 5, 9, 17, 33 (&times;2 &minus;1 each time).</li>
+</ul>
+
+<h2>5. Squares and Cubes</h2>
+<p>Many series are n&sup2; or n&sup3; with something added or subtracted:</p>
+<ul>
+<li>1, 4, 9, 16, 25 are 1&sup2; to 5&sup2;.</li>
+<li>2, 9, 28, 65 are 1&sup3;+1, 2&sup3;+1, 3&sup3;+1, 4&sup3;+1.</li>
+<li>120, 99, 80, 63 are 11&sup2;&minus;1, 10&sup2;&minus;1, 9&sup2;&minus;1, 8&sup2;&minus;1.</li>
+</ul>
+
+<h2>6. Alternating and Mixed Series</h2>
+<p>Two operations can take turns: 7, 10, 8, 11, 9 goes +3, &minus;2, +3, &minus;2. Or two separate series can be interleaved: in 1, 3, 4, 9, 7, 27, the odd-position terms are 1, 4, 7 (+3) and the even-position terms are 3, 9, 27 (&times;3).</p>
+
+<h2>7. Prime Numbers</h2>
+<p>2, 3, 5, 7, 11, 13 are consecutive primes. Learn the primes up to 100; they appear more often than you might expect.</p>
+
+<h2>8. Find the Wrong Number</h2>
+<p>Here every term but one fits the rule. Find the rule from the majority of terms, then check each term against it. In 2, 5, 10, 17, 26, 38, 50, the rule is n&sup2; + 1 (2, 5, 10, 17, 26, 37, 50), so 38 is wrong.</p>
+
+<h2>Practice Questions</h2>
+<p>Find the missing (or wrong) number. Try each before opening the answer.</p>
+
+<p><strong>1.</strong> 3, 7, 11, 15, ?</p>
+<details><summary>Show answer</summary><p><strong>19.</strong> Add 4 each time.</p></details>
+
+<p><strong>2.</strong> 2, 6, 18, 54, ?</p>
+<details><summary>Show answer</summary><p><strong>162.</strong> Multiply by 3 each time.</p></details>
+
+<p><strong>3.</strong> 5, 6, 9, 14, 21, ?</p>
+<details><summary>Show answer</summary><p><strong>30.</strong> The differences are 1, 3, 5, 7, so the next is 9.</p></details>
+
+<p><strong>4.</strong> 1, 4, 9, 16, 25, ?</p>
+<details><summary>Show answer</summary><p><strong>36.</strong> Squares: 6&sup2; = 36.</p></details>
+
+<p><strong>5.</strong> 2, 9, 28, 65, ?</p>
+<details><summary>Show answer</summary><p><strong>126.</strong> n&sup3; + 1: 5&sup3; + 1 = 126.</p></details>
+
+<p><strong>6.</strong> 3, 5, 9, 17, 33, ?</p>
+<details><summary>Show answer</summary><p><strong>65.</strong> Multiply by 2 and subtract 1: 33 &times; 2 &minus; 1 = 65.</p></details>
+
+<p><strong>7.</strong> 4, 6, 12, 14, 28, 30, ?</p>
+<details><summary>Show answer</summary><p><strong>60.</strong> The steps alternate: +2, &times;2, +2, &times;2, +2, &times;2.</p></details>
+
+<p><strong>8.</strong> 2, 3, 5, 7, 11, 13, ?</p>
+<details><summary>Show answer</summary><p><strong>17.</strong> Consecutive prime numbers.</p></details>
+
+<p><strong>9.</strong> 1, 2, 6, 24, 120, ?</p>
+<details><summary>Show answer</summary><p><strong>720.</strong> Multiply by 2, 3, 4, 5, then 6.</p></details>
+
+<p><strong>10.</strong> 7, 10, 8, 11, 9, 12, ?</p>
+<details><summary>Show answer</summary><p><strong>10.</strong> The steps alternate: +3, &minus;2.</p></details>
+
+<p><strong>11.</strong> 0, 6, 24, 60, 120, ?</p>
+<details><summary>Show answer</summary><p><strong>210.</strong> n&sup3; &minus; n: 6&sup3; &minus; 6 = 216 &minus; 6 = 210.</p></details>
+
+<p><strong>12.</strong> Find the wrong number: 2, 5, 10, 17, 26, 38, 50</p>
+<details><summary>Show answer</summary><p><strong>38.</strong> The rule is n&sup2; + 1, so the sixth term should be 6&sup2; + 1 = 37.</p></details>
+
+<p><strong>13.</strong> 120, 99, 80, 63, 48, ?</p>
+<details><summary>Show answer</summary><p><strong>35.</strong> n&sup2; &minus; 1 counting down from 11: 6&sup2; &minus; 1 = 35.</p></details>
+
+<p><strong>14.</strong> 1, 3, 4, 9, 7, 27, 10, ?</p>
+<details><summary>Show answer</summary><p><strong>81.</strong> Two series: 1, 4, 7, 10 (+3) and 3, 9, 27, 81 (&times;3).</p></details>
+
+<p><strong>15.</strong> 8, 12, 18, 27, ?</p>
+<details><summary>Show answer</summary><p><strong>40.5.</strong> Multiply by 1.5 each time: 27 &times; 1.5 = 40.5.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Stopping at the first rule that fits two terms.</strong> Always check the rule against every term.</li>
+<li><strong>Forgetting to split the series</strong> when the numbers go up and down unevenly.</li>
+<li><strong>Arithmetic slips</strong> in squares and cubes. Learn them by heart instead of working them out each time.</li>
+<li><strong>Spending too long.</strong> If no pattern appears within a minute, move on and come back at the end.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Learn squares to 30, cubes to 15 and primes to 100, then do ten series a day using the order in section 1. For the other reasoning topics, see our <a href="/content/guides/coding-decoding-reasoning-practice/">coding-decoding</a> and <a href="/content/guides/blood-relations-reasoning-practice/">blood relations</a> tutorials, and the <a href="/content/guides/direction-sense-reasoning-practice/">direction sense tutorial</a>. Number series also builds the speed you need for <a href="/content/guides/percentages-government-exams-practice/">percentages</a> and other arithmetic.</p>
+""",
+    },
+    {
+        'title': 'Direction Sense Reasoning for Police, SSC and Railway Exams: Method, Shadows and 15 Practice Questions',
+        'slug': 'direction-sense-reasoning-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 14),
+        'excerpt': 'Direction sense questions ask where a person ends up after a series of turns, or which way they are facing. Learn the eight directions, left and right turns, shadow questions and the shortest-distance trick, then try 15 practice questions.',
+        'meta_description': 'Direction sense for police, SSC and railway exams: eight directions, left and right turns, shortest distance, sun and shadow questions and 15 solved questions.',
+        'content': """<p>Direction sense questions describe someone walking, turning and walking again, and ask how far they are from the start, in which direction, or which way they are now facing. They are a regular part of the reasoning section in police constable and SI exams, SSC and railway papers. Like blood relations, they become easy the moment you start drawing instead of imagining. This tutorial covers the rules you need and ends with fifteen practice questions with worked answers.</p>
+
+<h2>1. The Eight Directions</h2>
+<p>Draw a cross with <strong>north at the top</strong>, south at the bottom, east on the right and west on the left. Between them are the four corner directions: north-east (NE), south-east (SE), south-west (SW) and north-west (NW).</p>
+<p>Going round clockwise from north: N, NE, E, SE, S, SW, W, NW. Each step is 45 degrees.</p>
+
+<h2>2. Left and Right Turns</h2>
+<ul>
+<li>A <strong>right turn is 90 degrees clockwise</strong>; a <strong>left turn is 90 degrees anticlockwise</strong>.</li>
+<li>Facing north, right is east and left is west. Facing south, right is <em>west</em> and left is <em>east</em>; this is where most mistakes happen.</li>
+<li>A 180-degree turn makes you face the opposite way, whichever way you turn.</li>
+</ul>
+<p><strong>Tip:</strong> mark the direction the person is facing on your drawing with an arrow after every turn, then decide left or right from that arrow, not from your own position.</p>
+
+<h2>3. Distance from the Start</h2>
+<p>Track the movement north-south and east-west separately. Steps in opposite directions cancel. If the person ends up some distance east (or west) <em>and</em> some distance north (or south), the straight-line distance is found with Pythagoras: distance = &radic;(a&sup2; + b&sup2;).</p>
+<p><strong>Example:</strong> 4 km east and 3 km north. Distance = &radic;(16 + 9) = 5 km, in the north-east direction. Useful pairs to remember: 3-4-5, 5-12-13, 6-8-10 and 8-15-17.</p>
+
+<h2>4. Sun and Shadows</h2>
+<ul>
+<li>The sun rises in the <strong>east</strong> and sets in the <strong>west</strong>.</li>
+<li>In the <strong>morning</strong>, shadows fall towards the <strong>west</strong>.</li>
+<li>In the <strong>evening</strong>, shadows fall towards the <strong>east</strong>.</li>
+</ul>
+<p>So if someone's shadow falls to their right in the morning, their right side is west, which means they are facing south.</p>
+
+<h2>5. Changed-Direction Questions</h2>
+<p>Some questions rename the directions ("if south-east is called north..."). Work out how far the compass has been rotated, then apply the same rotation to every direction. A quick way is to number the directions in degrees clockwise from north (N = 0, E = 90, S = 180, W = 270) and subtract the same amount from each.</p>
+
+<h2>Practice Questions</h2>
+<p>Draw each one before opening the answer.</p>
+
+<p><strong>1.</strong> Ram walks 5 km north, turns right and walks 3 km. In which direction is he from his starting point?</p>
+<details><summary>Show answer</summary><p><strong>North-east.</strong> He is north and east of the start.</p></details>
+
+<p><strong>2.</strong> Asha walks 4 km east and then 3 km north. How far is she from her starting point?</p>
+<details><summary>Show answer</summary><p><strong>5 km.</strong> &radic;(4&sup2; + 3&sup2;) = 5.</p></details>
+
+<p><strong>3.</strong> A man facing north turns right, then right again, then left. Which direction is he facing now?</p>
+<details><summary>Show answer</summary><p><strong>East.</strong> North &rarr; east &rarr; south &rarr; (left of south) east.</p></details>
+
+<p><strong>4.</strong> A girl facing south turns 90 degrees clockwise twice, then 45 degrees anticlockwise. Which way is she facing?</p>
+<details><summary>Show answer</summary><p><strong>North-west.</strong> South &rarr; west &rarr; north, then 45 degrees anticlockwise from north is north-west.</p></details>
+
+<p><strong>5.</strong> One morning, Vijay's shadow falls exactly to his right. Which direction is he facing?</p>
+<details><summary>Show answer</summary><p><strong>South.</strong> Morning shadows fall to the west, so his right is west, and a person whose right is west faces south.</p></details>
+
+<p><strong>6.</strong> A man walks 10 m south, turns left and walks 20 m, then turns left and walks 10 m. Where is he from the start?</p>
+<details><summary>Show answer</summary><p><strong>20 m east.</strong> Facing south, left is east; facing east, left is north. The 10 m south and 10 m north cancel.</p></details>
+
+<p><strong>7.</strong> Sita walks 6 km west and then 8 km south. How far and in which direction is she from the start?</p>
+<details><summary>Show answer</summary><p><strong>10 km south-west.</strong> &radic;(36 + 64) = 10.</p></details>
+
+<p><strong>8.</strong> Village P is 10 km north of village Q, and village R is 10 km east of Q. In which direction is P from R?</p>
+<details><summary>Show answer</summary><p><strong>North-west.</strong> From R, P lies to the north and to the west.</p></details>
+
+<p><strong>9.</strong> Rahul faces east, turns 180 degrees and then turns right. Which direction is he facing?</p>
+<details><summary>Show answer</summary><p><strong>North.</strong> 180 degrees from east is west; right of west is north.</p></details>
+
+<p><strong>10.</strong> In the evening a man walks towards the sun, then turns left. Which direction is he walking now?</p>
+<details><summary>Show answer</summary><p><strong>South.</strong> The evening sun is in the west; left of west is south.</p></details>
+
+<p><strong>11.</strong> A woman walks 3 km north, 4 km east and then 3 km south. How far is she from the start?</p>
+<details><summary>Show answer</summary><p><strong>4 km (east).</strong> The north and south steps cancel.</p></details>
+
+<p><strong>12.</strong> A is 5 m east of B, and C is 12 m north of B. What is the distance between A and C?</p>
+<details><summary>Show answer</summary><p><strong>13 m.</strong> &radic;(5&sup2; + 12&sup2;) = 13.</p></details>
+
+<p><strong>13.</strong> If south-east is called north and north-east is called west, what is west called?</p>
+<details><summary>Show answer</summary><p><strong>South-east.</strong> South-east (135&deg;) became north (0&deg;), so every direction moves back by 135&deg;. North-east (45&deg;) becomes 270&deg;, west, which checks. West (270&deg;) becomes 135&deg;, south-east.</p></details>
+
+<p><strong>14.</strong> A clock is placed so that at 3:00 its minute hand points north. In which direction does the hour hand point?</p>
+<details><summary>Show answer</summary><p><strong>East.</strong> The minute hand at 12 points north, so 3 o'clock is a quarter turn clockwise: east.</p></details>
+
+<p><strong>15.</strong> A man walks 2 km north, turns right and walks 2 km, turns right and walks 2 km, then turns left and walks 3 km. How far and in which direction is he from the start?</p>
+<details><summary>Show answer</summary><p><strong>5 km east.</strong> North 2, east 2, south 2 (back to the starting level), then left of south is east: 3 km more. 2 + 3 = 5 km east.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Taking left and right from your own view</strong> instead of the walker's. Use the arrow on your drawing.</li>
+<li><strong>Mixing up morning and evening shadows.</strong> Morning: west. Evening: east.</li>
+<li><strong>Answering the distance walked</strong> when the question asks for the distance from the start.</li>
+<li><strong>Forgetting the corner directions.</strong> If someone is both north and east of the start, the answer is north-east, not north or east.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Do ten questions a day, drawing every one. After a week, try solving the simpler ones from the drawing in your head. Our other reasoning tutorials cover <a href="/content/guides/blood-relations-reasoning-practice/">blood relations</a>, <a href="/content/guides/coding-decoding-reasoning-practice/">coding-decoding</a> and <a href="/content/guides/number-series-reasoning-practice/">number series</a>, and the <a href="/content/preparation/police/">police exam preparation page</a> lists everything else for constable and SI exams.</p>
+""",
+    },
+    {
+        'title': 'Indian Polity Basics for SSC, Police, Railway and UPSC Exams: Constitution, Rights, Parliament and 15 Practice Questions',
+        'slug': 'indian-polity-basics-gk-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 16),
+        'excerpt': 'The Indian Constitution is asked about in the general awareness section of almost every government exam. Learn the key facts: how the Constitution was made, the Preamble, Fundamental Rights and Duties, the President, Parliament, courts and emergency provisions, then try 15 questions.',
+        'meta_description': 'Indian polity basics for SSC, police and railway exams: Constitution making, Preamble, Fundamental Rights, Parliament, President, courts and 15 solved MCQs.',
+        'content': """<p>Indian polity, the study of the Constitution and how the government works, is one of the most reliable scoring areas in the general awareness section of SSC, police, railway and state exams, and it is a full subject in the UPSC Civil Services exam. The questions mostly test a fixed set of facts: important articles, amendments, dates and how institutions are formed. This tutorial gathers the core facts every aspirant should know, in plain language, and ends with fifteen practice questions with answers.</p>
+
+<h2>1. How the Constitution Was Made</h2>
+<ul>
+<li>The <strong>Constituent Assembly</strong> met for the first time on <strong>9 December 1946</strong>. Dr Rajendra Prasad was its President.</li>
+<li>The <strong>Drafting Committee</strong> was chaired by <strong>Dr B. R. Ambedkar</strong>.</li>
+<li>The Constitution was <strong>adopted on 26 November 1949</strong> (now celebrated as Constitution Day) and <strong>came into force on 26 January 1950</strong> (Republic Day). It took about two years, eleven months and eighteen days.</li>
+<li>When adopted it had <strong>395 Articles, 22 Parts and 8 Schedules</strong>. It now has <strong>12 Schedules</strong>, and many articles have been added by amendments.</li>
+</ul>
+
+<h2>2. The Preamble</h2>
+<p>The Preamble begins "We, the people of India" and declares India a <strong>Sovereign, Socialist, Secular, Democratic Republic</strong>. It promises citizens <strong>Justice</strong> (social, economic and political), <strong>Liberty</strong>, <strong>Equality</strong> and <strong>Fraternity</strong>. The words <em>socialist</em>, <em>secular</em> and <em>integrity</em> were added by the <strong>42nd Amendment (1976)</strong>.</p>
+
+<h2>3. Borrowed Features</h2>
+<p>The Constitution drew ideas from several countries, and exams often ask which feature came from where:</p>
+<table>
+<thead><tr><th>Feature</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>Parliamentary system, rule of law</td><td>United Kingdom</td></tr>
+<tr><td>Fundamental Rights, judicial review</td><td>United States</td></tr>
+<tr><td>Directive Principles of State Policy</td><td>Ireland</td></tr>
+<tr><td>Fundamental Duties</td><td>Former USSR</td></tr>
+<tr><td>Suspension of Fundamental Rights during emergency</td><td>Germany (Weimar Constitution)</td></tr>
+</tbody>
+</table>
+
+<h2>4. Fundamental Rights (Part III, Articles 12 to 35)</h2>
+<table>
+<thead><tr><th>Right</th><th>Articles</th></tr></thead>
+<tbody>
+<tr><td>Right to Equality (equality before law, abolition of untouchability in Art. 17)</td><td>14&ndash;18</td></tr>
+<tr><td>Right to Freedom (speech and expression in Art. 19, life and personal liberty in Art. 21)</td><td>19&ndash;22</td></tr>
+<tr><td>Right against Exploitation (no forced labour; no child labour under 14 in factories)</td><td>23&ndash;24</td></tr>
+<tr><td>Right to Freedom of Religion</td><td>25&ndash;28</td></tr>
+<tr><td>Cultural and Educational Rights</td><td>29&ndash;30</td></tr>
+<tr><td>Right to Constitutional Remedies</td><td>32</td></tr>
+</tbody>
+</table>
+<p><strong>Article 32</strong> lets a citizen go directly to the Supreme Court if a fundamental right is violated; Dr Ambedkar called it the "heart and soul" of the Constitution. The courts can issue five <strong>writs</strong>: habeas corpus (produce a detained person), mandamus (order a public authority to do its duty), prohibition, certiorari and quo warranto (by what authority a person holds an office).</p>
+<p>The <strong>Right to Property</strong> was removed from the list of fundamental rights by the <strong>44th Amendment (1978)</strong>; it is now a legal right under Article 300A. The <strong>Right to Education</strong> for children aged 6 to 14 was added as <strong>Article 21A</strong> by the <strong>86th Amendment (2002)</strong>.</p>
+
+<h2>5. Directive Principles and Fundamental Duties</h2>
+<ul>
+<li><strong>Directive Principles of State Policy</strong> (Part IV, Articles 36 to 51) guide the government in making laws, for example on equal pay, village panchayats and a uniform civil code. Unlike fundamental rights, they cannot be enforced in court.</li>
+<li><strong>Fundamental Duties</strong> (Part IVA, <strong>Article 51A</strong>) were added by the <strong>42nd Amendment (1976)</strong> with ten duties; the eleventh, about parents providing education to children aged 6 to 14, was added by the 86th Amendment (2002).</li>
+</ul>
+
+<h2>6. The Union Executive</h2>
+<ul>
+<li><strong>President</strong> (Article 52): head of the state, elected for <strong>5 years</strong> by an electoral college of the elected members of both Houses of Parliament and of the state Legislative Assemblies (including Delhi and Puducherry). Minimum age <strong>35</strong>.</li>
+<li><strong>Vice-President</strong> (Article 63): elected by the members of both Houses of Parliament, and the <strong>ex officio Chairman of the Rajya Sabha</strong>.</li>
+<li><strong>Prime Minister</strong> (Article 75): appointed by the President; the Council of Ministers is collectively responsible to the Lok Sabha.</li>
+<li>Other offices often asked: Attorney General (Article 76), Comptroller and Auditor General (Article 148), Election Commission (Article 324), Finance Commission (Article 280).</li>
+</ul>
+
+<h2>7. Parliament</h2>
+<ul>
+<li>Parliament (Article 79) is the <strong>President, the Lok Sabha and the Rajya Sabha</strong>.</li>
+<li><strong>Lok Sabha</strong> (House of the People): members directly elected for 5 years; minimum age 25; presided over by the Speaker. Up to 550 elected members are allowed by the Constitution.</li>
+<li><strong>Rajya Sabha</strong> (Council of States): a permanent house that is never dissolved; one-third of its members retire every two years and each serves 6 years; minimum age 30. Maximum strength <strong>250</strong> (238 elected by the states and union territories, 12 nominated by the President).</li>
+<li>A <strong>money bill</strong> (Article 110) can be introduced only in the Lok Sabha, and the <strong>Speaker</strong> decides whether a bill is a money bill. A <strong>joint sitting</strong> of both Houses (Article 108) is presided over by the Speaker; it cannot be used for money bills or constitutional amendments.</li>
+<li>The Constitution is amended under <strong>Article 368</strong>.</li>
+</ul>
+
+<h2>8. Courts, States and Local Government</h2>
+<ul>
+<li><strong>Supreme Court</strong> (Article 124): judges retire at 65. <strong>High Courts</strong> (Article 214): judges retire at 62.</li>
+<li>Each state has a <strong>Governor</strong> (Article 153), appointed by the President.</li>
+<li>The <strong>73rd Amendment (1992)</strong> gave constitutional status to Panchayati Raj (Part IX); the <strong>74th Amendment</strong> did the same for municipalities (Part IXA).</li>
+</ul>
+
+<h2>9. Emergency Provisions</h2>
+<table>
+<thead><tr><th>Emergency</th><th>Article</th></tr></thead>
+<tbody>
+<tr><td>National emergency (war, external aggression or armed rebellion)</td><td>352</td></tr>
+<tr><td>Failure of constitutional machinery in a state (President's Rule)</td><td>356</td></tr>
+<tr><td>Financial emergency (never declared so far)</td><td>360</td></tr>
+</tbody>
+</table>
+
+<h2>Practice Questions</h2>
+<p>Try each before opening the answer.</p>
+
+<p><strong>1.</strong> On which date did the Constitution of India come into force?</p>
+<details><summary>Show answer</summary><p><strong>26 January 1950.</strong> It was adopted on 26 November 1949.</p></details>
+
+<p><strong>2.</strong> Who was the chairman of the Drafting Committee of the Constitution?</p>
+<details><summary>Show answer</summary><p><strong>Dr B. R. Ambedkar.</strong></p></details>
+
+<p><strong>3.</strong> Which amendment added the words "socialist" and "secular" to the Preamble?</p>
+<details><summary>Show answer</summary><p><strong>The 42nd Amendment (1976).</strong></p></details>
+
+<p><strong>4.</strong> Which article abolishes untouchability?</p>
+<details><summary>Show answer</summary><p><strong>Article 17.</strong></p></details>
+
+<p><strong>5.</strong> Which article gives the right to constitutional remedies, called the "heart and soul" of the Constitution by Dr Ambedkar?</p>
+<details><summary>Show answer</summary><p><strong>Article 32.</strong></p></details>
+
+<p><strong>6.</strong> Which amendment removed the right to property from the list of fundamental rights?</p>
+<details><summary>Show answer</summary><p><strong>The 44th Amendment (1978).</strong> It is now a legal right under Article 300A.</p></details>
+
+<p><strong>7.</strong> Under which article are the Fundamental Duties listed?</p>
+<details><summary>Show answer</summary><p><strong>Article 51A</strong> (Part IVA), added by the 42nd Amendment.</p></details>
+
+<p><strong>8.</strong> What is the minimum age to be elected President of India?</p>
+<details><summary>Show answer</summary><p><strong>35 years.</strong></p></details>
+
+<p><strong>9.</strong> Who is the ex officio Chairman of the Rajya Sabha?</p>
+<details><summary>Show answer</summary><p><strong>The Vice-President of India.</strong></p></details>
+
+<p><strong>10.</strong> Who decides whether a bill is a money bill?</p>
+<details><summary>Show answer</summary><p><strong>The Speaker of the Lok Sabha</strong> (Article 110).</p></details>
+
+<p><strong>11.</strong> Under which article can a national emergency be declared?</p>
+<details><summary>Show answer</summary><p><strong>Article 352.</strong></p></details>
+
+<p><strong>12.</strong> What is the maximum strength of the Rajya Sabha allowed by the Constitution?</p>
+<details><summary>Show answer</summary><p><strong>250</strong> (238 elected and 12 nominated by the President).</p></details>
+
+<p><strong>13.</strong> Which amendment gave constitutional status to Panchayati Raj institutions?</p>
+<details><summary>Show answer</summary><p><strong>The 73rd Amendment (1992).</strong></p></details>
+
+<p><strong>14.</strong> Which writ is issued to free a person who has been detained unlawfully?</p>
+<details><summary>Show answer</summary><p><strong>Habeas corpus.</strong></p></details>
+
+<p><strong>15.</strong> The Right to Education (Article 21A) for children aged 6 to 14 was added by which amendment?</p>
+<details><summary>Show answer</summary><p><strong>The 86th Amendment (2002).</strong></p></details>
+
+<h2>How to Study Polity</h2>
+<ul>
+<li><strong>Make a one-page table</strong> of the important articles in this tutorial and revise it daily for two weeks.</li>
+<li><strong>Learn the amendments with their years</strong> (42nd 1976, 44th 1978, 73rd and 74th 1992, 86th 2002); they are asked again and again.</li>
+<li><strong>Connect facts to the news.</strong> When Parliament passes a bill or a state comes under President's Rule, revise the article involved. Our guide to <a href="/content/guides/current-affairs-government-exams-best-sources/">current affairs sources</a> helps with this.</li>
+<li><strong>Practise MCQs</strong> and note every question you get wrong.</li>
+</ul>
+<p>For full study plans by exam, see the <a href="/content/preparation/police/">police</a>, <a href="/content/preparation/ssc/">SSC</a> and <a href="/content/preparation/upsc-defence/">UPSC and defence</a> preparation pages.</p>
+""",
+    },
 ]
 
 
