@@ -3,12 +3,21 @@
 # If the audit finds an ERROR (or cannot run), the report is also copied to the
 # Desktop and opened in Notepad so it is noticed.
 
+param([switch]$Force)
 $ErrorActionPreference = 'Continue'
 $here = Split-Path -Parent $MyInvocation.MyCommand.Path
 $logDir = Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'adsense-audit'
 New-Item -ItemType Directory -Force -Path $logDir | Out-Null
 $stamp = Get-Date -Format 'yyyy-MM-dd'
 $log = Join-Path $logDir "audit-$stamp.txt"
+
+# The task fires on Monday 9:00 and at login (to catch up when the PC was off on Monday).
+# Run at most once a week: skip if an audit already ran in the last 6 days.
+if (-not $Force) {
+    $recent = Get-ChildItem -Path $logDir -Filter 'audit-*.txt' -ErrorAction SilentlyContinue |
+        Where-Object { $_.LastWriteTime -gt (Get-Date).AddDays(-6) }
+    if ($recent) { exit 0 }
+}
 
 $node = (Get-Command node -ErrorAction SilentlyContinue).Source
 if (-not $node) { $node = 'C:\Program Files\nodejs\node.exe' }
