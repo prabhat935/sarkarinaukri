@@ -168,7 +168,7 @@ VERIFIED_JOBS = [
         'slug': 'asrb-icar-technical-assistant-t3-t4-2026',
         'location': ('Chayan Bhavan, Pusa Campus', 'New Delhi', 'Delhi', '110012'),
         'qualification': 'graduate',
-        'title': 'ASRB ICAR Technical Assistant (T-3) and Senior Technical Assistant (T-4) Recruitment 2026 (1393 Posts)',
+        'title': 'ICAR ASRB Technical Assistant T-3, T-4 Recruitment 2026 (1393 Posts, incl. Senior Technical Assistant)',
         'organization': 'asrb',
         'category': 'ssc-central',
         'vacancies': 1393,
@@ -238,7 +238,7 @@ VERIFIED_JOBS = [
         'slug': 'dsssb-mts-junior-engineer-electrical-2026',
         'location': ('FC-18, Institutional Area, Karkardooma', 'Delhi', 'Delhi', '110092'),
         'qualification': '10th',
-        'title': 'DSSSB MTS and Junior Engineer (Electrical) Recruitment 2026 (1260 Posts, Advt. 06/2026)',
+        'title': 'DSSSB MTS and Junior Engineer Electrical Recruitment 2026 (1260 Posts, Advt. 06/2026)',
         'organization': 'dsssb',
         'category': 'state-psc',
         'state': 'Delhi',
@@ -694,7 +694,7 @@ VERIFIED_JOBS = [
         'slug': 'bhu-non-teaching-medical-advt-06-2026-27',
         'location': ('Banaras Hindu University', 'Varanasi', 'Uttar Pradesh', '221005'),
         'qualification': 'graduate',
-        'title': 'BHU Nursing Officer and Non-Teaching Recruitment 2026 (601 Posts incl. 381 Nursing Officers, Advt 06/2026-27)',
+        'title': 'BHU Nursing Officer / Staff Nurse and Non-Teaching Recruitment 2026 (601 Posts incl. 381 Nursing Officers, Advt 06/2026-27)',
         'organization': 'bhu',
         'category': 'medical',
         'vacancies': 601,
@@ -708,8 +708,8 @@ VERIFIED_JOBS = [
         'application_fee': Decimal('500'),
         'application_link': 'https://www.bhu.ac.in/rac',
         'meta_description': (
-            'BHU Advt 06/2026-27: 601 hospital posts incl. 381 Nursing Officers, Medical Officers, technicians '
-            'and lab attendants. Apply by 15 Dec 2026, 5 pm.'
+            'Banaras Hindu University (BHU) Advt 06/2026-27: 601 posts incl. 381 Nursing Officer (staff nurse) '
+            'posts, medical officers and technicians. Apply by 15 Dec 2026.'
         ),
         'eligibility': (
             'Every post has its own qualification and age limit; check yours in the advertisement. Nursing '
@@ -728,7 +728,8 @@ VERIFIED_JOBS = [
             'Banaras Hindu University has advertised 601 non-teaching posts in its medical sector under '
             'Advertisement No. 06/2026-27, for Sir Sunderlal Hospital, the Trauma Centre, the Institute of '
             'Medical Sciences, the National Centre of Ageing, the Faculty of Ayurveda and the RGSC at '
-            'Barkachha, Mirzapur.\n\n'
+            'Barkachha, Mirzapur. The 381 Nursing Officer posts are what most candidates know as BHU staff nurse '
+            'jobs.\n\n'
             'The big opening is Nursing Officer: 381 posts in all (233 female and 65 male at the hospital '
             'complex, 67 female and 16 male at the National Centre of Ageing), at Level 7 (Rs 44,900 to '
             '1,42,400). Other large groups are Laboratory Attendant 64, Laboratory Attendant (OT-cum-Anaesthesia) '
@@ -1685,7 +1686,7 @@ VERIFIED_JOBS = [
         'slug': 'nhpc-trainee-engineer-civil-electrical-mech-gate',
         'location': ('NHPC Office Complex, Sector 33', 'Faridabad', 'Haryana', '121003'),
         'qualification': 'graduate',
-        'title': 'NHPC Trainee Engineer 2026 via GATE: 205 Civil, Electrical, Mech Posts',
+        'title': 'NHPC Trainee Engineer Recruitment 2026 via GATE: 205 Civil, Electrical, Mech Posts',
         'organization': 'nhpc',
         'category': 'engineering',
         'vacancies': 205,
@@ -1746,7 +1747,7 @@ VERIFIED_JOBS = [
         'slug': 'nhpc-trainee-ec-env-it-geology-gate-2026',
         'location': ('NHPC Office Complex, Sector 33', 'Faridabad', 'Haryana', '121003'),
         'qualification': 'graduate',
-        'title': 'NHPC Trainee E&C, IT, Environment, Geology 2026 via GATE: 45 Posts',
+        'title': 'NHPC Trainee E&C, IT, Environment, Geology Recruitment 2026 via GATE: 45 Posts',
         'organization': 'nhpc',
         'category': 'engineering',
         'vacancies': 45,
@@ -1812,7 +1813,7 @@ VERIFIED_JOBS = [
         'slug': 'nhpc-trainee-officer-hr-pr-law-2026',
         'location': ('NHPC Office Complex, Sector 33', 'Faridabad', 'Haryana', '121003'),
         'qualification': 'pg',
-        'title': 'NHPC Trainee Officer HR, PR, Law 2026 via UGC NET/CLAT PG: 44 Posts',
+        'title': 'NHPC Trainee Officer HR, PR, Law Recruitment 2026 via UGC NET/CLAT PG: 44 Posts',
         'organization': 'nhpc',
         'category': '',
         'vacancies': 44,

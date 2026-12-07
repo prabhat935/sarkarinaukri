@@ -219,8 +219,12 @@ class JobPosting(models.Model):
     @property
     def page_title(self):
         """<title> text kept within about 70 characters so Google shows it whole:
-        the post count and site name are added only while they fit."""
-        t = self.short_title
+        the post count and site name are added only while they fit. The word
+        "Recruitment" is kept when it fits, because that is what people search
+        for (for example "bhu nursing officer recruitment 2026")."""
+        full = self.title.split(' (')[0].strip()
+        # Longest form that fits: full title, then without the ": 241 Posts..." ending
+        t = next((c for c in (full, full.split(':')[0].strip()) if len(c) <= 70), self.short_title)
         if self.vacancies and len(t) + len(f' ({self.vacancy_label})') <= 70:
             t += f' ({self.vacancy_label})'
         if len(t) <= 53:
