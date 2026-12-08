@@ -561,7 +561,24 @@ class ArticleDetailView(DetailView):
         context['related'] = Article.published().exclude(pk=self.object.pk).filter(
             category=self.object.category
         )[:3]
+        context['content_html'] = unlink_unpublished_guides(self.object.content)
         return context
+
+
+def unlink_unpublished_guides(html):
+    """Guides can link to tutorials scheduled for a later date. Until that date
+    the link would be a 404, so it is shown as plain text instead; it becomes
+    a link again by itself once the guide is published."""
+    import re
+    slugs = set(re.findall(r'href="/content/guides/([\w-]+)/"', html))
+    if not slugs:
+        return html
+    live = set(Article.published().filter(slug__in=slugs).values_list('slug', flat=True))
+    missing = slugs - live
+    if not missing:
+        return html
+    pattern = re.compile(r'<a href="/content/guides/(' + '|'.join(map(re.escape, missing)) + r')/">(.*?)</a>', re.S)
+    return pattern.sub(lambda m: m.group(2), html)
 
 
 # ============= FAQ VIEW =============
