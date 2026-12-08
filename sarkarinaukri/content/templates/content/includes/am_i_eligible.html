@@ -1,0 +1,125 @@
+{# "Am I eligible?" for this job. Uses the same saved details as the Job Eligibility Finder; everything runs in the browser. #}
+<div class="ae-box" id="ae">
+    <h4><i class="fas fa-user-check"></i> Am I eligible for this job?</h4>
+    <div id="ae-result" aria-live="polite"></div>
+    <form id="ae-form" class="ae-form">
+        <label>Date of birth <input type="date" id="ae-dob" required></label>
+        <fieldset class="ae-quals">
+            <legend>Qualifications you have passed</legend>
+            <label><input type="checkbox" value="q10"> 10th</label>
+            <label><input type="checkbox" value="iti"> ITI</label>
+            <label><input type="checkbox" value="q12"> 12th</label>
+            <label><input type="checkbox" value="dip"> Diploma</label>
+            <label><input type="checkbox" value="grad"> Graduate</label>
+            <label><input type="checkbox" value="eng"> B.E./B.Tech</label>
+            <label><input type="checkbox" value="pg"> Post graduate</label>
+            <label><input type="checkbox" value="ca"> CA/CMA/CS</label>
+            <label><input type="checkbox" value="phd"> Ph.D</label>
+        </fieldset>
+        <label>Category
+            <select id="ae-cat">
+                <option value="gen">General / EWS</option>
+                <option value="obc">OBC (non-creamy layer)</option>
+                <option value="scst">SC / ST</option>
+            </select>
+        </label>
+        <label class="ae-check"><input type="checkbox" id="ae-pwbd"> I have a benchmark disability (PwBD)</label>
+        <button type="submit"><i class="fas fa-check"></i> Check my eligibility</button>
+    </form>
+    <p class="ae-foot">Checked in your browser; your details are not sent to us. <a href="#" id="ae-edit" hidden>Change my details</a>
+    &middot; <a href="{% url 'eligibility_finder' %}">See every job you can apply for</a></p>
+</div>
+{{ elig_data|json_script:"ae-data" }}
+<style>
+.ae-box { margin-top:16px; border:2px solid #bfdbfe; border-radius:12px; padding:14px 16px; background:#f8fbff; }
+.ae-box h4 { margin:0 0 10px; font-size:1.05rem; font-weight:800; color:#0b2e6b; }
+.ae-form { display:grid; gap:10px; }
+.ae-form > label { display:flex; flex-direction:column; gap:4px; font-size:.85rem; font-weight:700; color:#334155; }
+.ae-form input[type=date], .ae-form select { height:40px; border:1px solid #cbd5e1; border-radius:8px; padding:0 10px; font-size:15px; background:#fff; }
+.ae-quals { border:0; padding:0; margin:0; display:flex; flex-wrap:wrap; gap:6px; }
+.ae-quals legend { font-size:.85rem; font-weight:700; color:#334155; margin-bottom:4px; padding:0; }
+.ae-quals label { display:inline-flex; align-items:center; gap:6px; font-size:.88rem; padding:5px 10px; border:1px solid #cbd5e1; border-radius:999px; background:#fff; cursor:pointer; }
+.ae-quals label:has(input:checked) { border-color:#1d4ed8; background:#dbeafe; }
+.ae-form .ae-check { flex-direction:row; align-items:center; font-weight:500; }
+.ae-form button { height:42px; border:0; border-radius:8px; background:#1d4ed8; color:#fff; font-weight:700; font-size:15px; cursor:pointer; }
+.ae-foot { font-size:.8rem; color:#64748b; margin:10px 0 0; }
+.ae-verdict { display:flex; gap:10px; align-items:flex-start; border-radius:10px; padding:10px 12px; margin-bottom:8px; font-weight:700; }
+.ae-verdict i { font-size:1.3rem; margin-top:1px; }
+.ae-yes { background:#f0fdf4; color:#166534; border:1px solid #86efac; }
+.ae-maybe { background:#fffbeb; color:#92400e; border:1px solid #fcd34d; }
+.ae-no { background:#fef2f2; color:#991b1b; border:1px solid #fca5a5; }
+.ae-lines { margin:0; padding-left:20px; font-size:.9rem; color:#334155; line-height:1.6; }
+</style>
+<script>
+(function () {
+    var J = JSON.parse(document.getElementById('ae-data').textContent);
+    var KEY = 'sn_ef_v1';
+    var LEVEL = { '10th': 1, '12th': 2, 'graduate': 3, 'pg': 4, 'phd': 5 };
+    var LABEL = { 1: '10th pass', 2: '12th pass', 3: 'graduation', 4: 'post graduation', 5: 'a Ph.D' };
+    var QLEVEL = { q10: 1, iti: 1, q12: 2, dip: 2, grad: 3, eng: 3, pg: 4, ca: 4, phd: 5 };
+    var RELAX = { gen: 0, obc: 3, scst: 5 }, CATNAME = { gen: 'General/EWS', obc: 'OBC', scst: 'SC/ST' };
+    var MON = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    var $ = function (id) { return document.getElementById(id); };
+    function parse(v) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(v || ''); return m ? { y: +m[1], m: +m[2], d: +m[3] } : null; }
+    function utc(d) { return Date.UTC(d.y, d.m - 1, d.d); }
+    function dim(y, m) { return new Date(Date.UTC(y, m, 0)).getUTCDate(); }
+    function addMonths(d, n) { var i = d.y * 12 + (d.m - 1) + n, y = Math.floor(i / 12), m = (i % 12) + 1; return { y: y, m: m, d: Math.min(d.d, dim(y, m)) }; }
+    function diff(a, b) {
+        var months = (b.y - a.y) * 12 + (b.m - a.m), anchor = addMonths(a, months);
+        if (utc(anchor) > utc(b)) { months -= 1; anchor = addMonths(a, months); }
+        return { y: Math.floor(months / 12), m: months % 12 };
+    }
+    function fmt(d) { return d.d + ' ' + MON[d.m - 1] + ' ' + d.y; }
+    function load() { try { return JSON.parse(localStorage.getItem(KEY) || 'null'); } catch (e) { return null; } }
+    function save(s) { try { var old = load() || {}; for (var k in s) old[k] = s[k]; localStorage.setItem(KEY, JSON.stringify(old)); } catch (e) {} }
+
+    function check(s) {
+        var dob = parse(s.dob), quals = s.quals || [], cat = RELAX.hasOwnProperty(s.cat) ? s.cat : 'gen';
+        var mine = quals.reduce(function (m, q) { return Math.max(m, QLEVEL[q] || 0); }, 0);
+        var need = LEVEL[J.qual] || 0, on = parse(J.ageOn), lines = [], bad = false, unsure = false;
+        // Qualification
+        if (!need) { unsure = true; lines.push('Qualification: this post does not have one tagged level; read the eligibility section above.'); }
+        else if (need > mine) { bad = true; lines.push('Qualification: this post needs at least ' + LABEL[need] + '.'); }
+        else if (J.eng && quals.indexOf('eng') === -1 && quals.indexOf('dip') === -1) { unsure = true; lines.push('Qualification: an engineering post, mostly for B.E./B.Tech or diploma holders in named branches; check whether your degree is accepted.'); }
+        else lines.push('Qualification: your level (' + LABEL[mine] + ') meets the minimum. Check the subject or branch required above.');
+        // Age
+        if (on && dob) {
+            var a = diff(dob, on), r = RELAX[cat] + (s.pwbd ? 10 : 0);
+            var ageTxt = 'Your age on ' + fmt(on) + (J.ageOnAssumed ? ' (last date; the notice may use another date)' : '') + ': ' + a.y + ' years ' + a.m + (a.m === 1 ? ' month.' : ' months.');
+            if (J.minAge && a.y < J.minAge) { bad = true; lines.push(ageTxt + ' Below the minimum age of ' + J.minAge + '.'); }
+            else if (J.maxAge && a.y > J.maxAge) {
+                if (r && a.y <= J.maxAge + r) {
+                    if (J.state) { unsure = true; lines.push(ageTxt + ' Above the general limit of ' + J.maxAge + ' but within it with the usual ' + r + '-year relaxation for ' + CATNAME[cat] + (s.pwbd ? ' PwBD' : '') + '. In ' + J.state + ' state posts this relaxation is usually only for the state\'s own residents.'); }
+                    else lines.push(ageTxt + ' Within the limit with the usual ' + r + '-year relaxation for ' + CATNAME[cat] + (s.pwbd ? ' PwBD' : '') + ' (general limit ' + J.maxAge + '). Confirm it in the age rules above.');
+                } else { bad = true; lines.push(ageTxt + ' Above the upper age limit of ' + J.maxAge + (r ? ', even with the usual ' + r + '-year relaxation for your category' : '') + '. Only another relaxation in the notice (for example for ex-servicemen or women) could cover this.'); }
+            } else lines.push(ageTxt + (J.maxAge ? ' Within the age limit (up to ' + J.maxAge + ' for General candidates).' : ' No upper age limit is recorded for this post; check the age rules above.'));
+            if (J.ageOnAssumed) unsure = true;
+            lines.push('Age limits can differ between the posts in one notice and by category, so confirm the limit for your exact post in the age rules above.');
+        }
+        var v = bad ? ['ae-no', 'fa-circle-xmark', 'You do not seem to meet this post\'s requirements'] :
+                unsure ? ['ae-maybe', 'fa-circle-question', 'You may be eligible: check the points below'] :
+                         ['ae-yes', 'fa-circle-check', 'You meet the age and qualification level for this post'];
+        $('ae-result').innerHTML = '<div class="ae-verdict ' + v[0] + '"><i class="fas ' + v[1] + '"></i><span>' + v[2] + '</span></div>' +
+            '<ul class="ae-lines">' + lines.map(function (l) { return '<li>' + l.replace(/</g, '&lt;') + '</li>'; }).join('') + '</ul>';
+        $('ae-form').hidden = true; $('ae-edit').hidden = false;
+    }
+
+    function fill(s) {
+        if (!s) return;
+        if (s.dob) $('ae-dob').value = s.dob;
+        document.querySelectorAll('#ae-form .ae-quals input').forEach(function (i) { i.checked = (s.quals || []).indexOf(i.value) !== -1; });
+        if (s.cat && RELAX.hasOwnProperty(s.cat)) $('ae-cat').value = s.cat;
+        $('ae-pwbd').checked = !!s.pwbd;
+    }
+    $('ae-form').addEventListener('submit', function (e) {
+        e.preventDefault();
+        var quals = Array.prototype.map.call(document.querySelectorAll('#ae-form .ae-quals input:checked'), function (i) { return i.value; });
+        if (!quals.length) { $('ae-result').innerHTML = '<p class="ae-lines" style="color:#b91c1c;font-weight:700;padding:0">Please tick at least one qualification.</p>'; return; }
+        var s = { dob: $('ae-dob').value, quals: quals, cat: $('ae-cat').value, pwbd: $('ae-pwbd').checked };
+        save(s); check(s);
+    });
+    $('ae-edit').addEventListener('click', function (e) { e.preventDefault(); fill(load()); $('ae-form').hidden = false; $('ae-edit').hidden = true; $('ae-result').innerHTML = ''; });
+    var saved = load();
+    if (saved && parse(saved.dob) && saved.quals && saved.quals.length) check(saved); else fill(saved);
+})();
+</script>

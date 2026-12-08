@@ -108,42 +108,10 @@ def eligibility_finder(request):
     import re
     from content.models import JobPosting, written_up_jobs
 
-    age_on_re = re.compile(r'\b[Aa]ge (?:on|as on) (\d{1,2} [A-Z][a-z]+ \d{4})')
-    jobs = []
-    for j in written_up_jobs(JobPosting.objects.filter(JobPosting.open_q())
-                             .select_related('organization', 'qualification_level', 'state', 'exam_category')):
-        if not j.is_open:
-            continue
-        text = j.eligibility or ''
-        age_on, assumed = None, False
-        m = age_on_re.search(text)
-        if m:
-            try:
-                age_on = datetime.datetime.strptime(m.group(1), '%d %B %Y').date()
-            except ValueError:
-                age_on = None
-        if age_on is None and j.application_end_date:
-            age_on, assumed = j.application_end_date, True
-        # The paragraph of the eligibility text that sets out the age rules
-        age_rule = next((p.strip() for p in text.split('\n\n') if re.search(r'\b[Aa]ge\b', p)), '')
-        jobs.append({
-            'title': j.short_title,
-            'url': f'/content/job/{j.pk}/',
-            'org': j.organization.name,
-            'last': j.application_end_date.isoformat() if j.application_end_date else '',
-            'qual': j.qualification_level.level if j.qualification_level else '',
-            'minAge': j.min_age or 0,
-            'maxAge': j.max_age or 0,
-            'ageOn': age_on.isoformat() if age_on else '',
-            'ageOnAssumed': assumed,
-            'ageRule': age_rule[:600],
-            'state': j.state.name if j.state else '',
-            # Engineering posts need an engineering degree or diploma, not just any qualification at that level
-            'eng': bool(j.exam_category and j.exam_category.slug == 'engineering'),
-            # Apprenticeships (training with a stipend, not a regular post)
-            'appr': 'apprentice' in j.title.lower(),
-            'sector': j.exam_category.slug if j.exam_category else 'other',
-        })
+    from content.eligibility import job_eligibility_data
+    jobs = [job_eligibility_data(j) for j in written_up_jobs(
+        JobPosting.objects.filter(JobPosting.open_q())
+        .select_related('organization', 'qualification_level', 'state', 'exam_category')) if j.is_open]
     jobs.sort(key=lambda x: x['last'] or '9999')
     from collections import Counter
     from content.models import ExamCategory

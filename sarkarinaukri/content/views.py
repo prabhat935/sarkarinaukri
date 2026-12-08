@@ -133,6 +133,9 @@ class JobDetailView(GoneIfThinMixin, DetailView):
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
         job = self.get_object()
+        if job.is_open:
+            from .eligibility import job_eligibility_data
+            context['elig_data'] = job_eligibility_data(job)
         from .related import related_guides
         context['related_guides'] = related_guides(job.description, job.eligibility)
         

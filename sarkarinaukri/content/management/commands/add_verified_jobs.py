@@ -37,7 +37,7 @@ ORGANIZATIONS = [
 
 VERIFIED_JOBS = [
     {
-        # Source: NLCIL Advt. No. 10/2026 (official PDF on nlcindia.in)
+        'source': 'NLCIL Advt. No. 10/2026 (official PDF on nlcindia.in)',
         'slug': 'nlc-graduate-executive-trainee-gate-2025',
         'location': ('Corporate Office, Block-1', 'Neyveli', 'Tamil Nadu', '607801'),
         'qualification': 'graduate',
@@ -99,7 +99,7 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: SIDBI Advertisement No. 8/Grade 'A' and 'B'/2026-27 (official PDF on sidbi.in)
+        'source': 'SIDBI Advertisement No. 8/Grade \'A\' and \'B\'/2026-27 (official PDF on sidbi.in)',
         'slug': 'sidbi-assistant-manager-grade-a-b-2026',
         'location': ('SIDBI Tower, 15 Ashok Marg', 'Lucknow', 'Uttar Pradesh', '226001'),
         'qualification': 'graduate',
@@ -164,7 +164,7 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: ASRB F. No. 2(2)/2025-Exam dated 11 Nov 2026 (official PDF on asrb.gov.in)
+        'source': 'ASRB F. No. 2(2)/2025-Exam dated 11 Nov 2026 (official PDF on asrb.gov.in)',
         'slug': 'asrb-icar-technical-assistant-t3-t4-2026',
         'location': ('Chayan Bhavan, Pusa Campus', 'New Delhi', 'Delhi', '110012'),
         'qualification': 'graduate',
@@ -234,7 +234,7 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: DSSSB Advertisement No. 06/2026 dated 06 Nov 2026 (official PDF on dsssb.delhi.gov.in)
+        'source': 'DSSSB Advertisement No. 06/2026 dated 06 Nov 2026 (official PDF on dsssb.delhi.gov.in)',
         'slug': 'dsssb-mts-junior-engineer-electrical-2026',
         'location': ('FC-18, Institutional Area, Karkardooma', 'Delhi', 'Delhi', '110092'),
         'qualification': '10th',
@@ -301,7 +301,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: RRC Central Railway Notification No. RRC/CR/AA/2026 dated 03 Nov 2026 (official PDF on rrccr.com)
+        'source': (
+            'RRC Central Railway Notification No. RRC/CR/AA/2026 dated 03 Nov 2026 (official PDF on '
+            'rrccr.com)'
+        ),
         'slug': 'rrc-central-railway-act-apprentice-2026',
         'location': ("Wadi Bunder, P. D'Mello Road", 'Mumbai', 'Maharashtra', '400010'),
         'qualification': '10th',
@@ -360,7 +363,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: RRC Northern Railway Notification No. RRC/NR/03/2026/Act Apprentice dated 06 Nov 2026 (official PDF on rrcnr.org)
+        'source': (
+            'RRC Northern Railway Notification No. RRC/NR/03/2026/Act Apprentice dated 06 Nov 2026 (official '
+            'PDF on rrcnr.org)'
+        ),
         'slug': 'rrc-northern-railway-act-apprentice-2026',
         'location': ('Lajpat Nagar', 'New Delhi', 'Delhi', '110024'),
         'qualification': '10th',
@@ -418,8 +424,15 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: UKSSSC Advt. No. 84/UKSSSC/2026 dated 17 Nov 2026 (official PDF on sssc.uk.gov.in, in Hindi)
+        'source': 'UKSSSC Advt. No. 84/UKSSSC/2026 dated 17 Nov 2026 (official PDF on sssc.uk.gov.in, in Hindi)',
         'slug': 'uksssc-uniformed-constable-1694-posts-2026',
+        'update_date': datetime.date(2026, 12, 4),
+        'update_note': (
+            'Upper age limit raised for Forest Constable (171 posts) and Special Tiger Guard (75 posts): from 25 '
+            'to 28 years on 1 July 2026, so candidates born between 2 July 1998 and 1 July 2008 can now apply. '
+            'For these two posts, apply online from 8 to 30 December 2026; corrections from 31 December 2026 to '
+            '2 January 2027. All other terms of Advertisement 84 are unchanged.'
+        ),
         'location': ('Thano Road, near Maharana Pratap Sports College, Raipur', 'Dehradun', 'Uttarakhand', '248008'),
         'qualification': '12th',
         'title': 'UKSSSC Uniformed Constable Recruitment 2026 (1694 Posts: Police, PAC, Fireman, Forest, Jail and More)',
@@ -488,7 +501,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: Exim Bank Advt. No. HRM/MT/M/2026-27/05 and addendum dated 20 Nov 2026 (official PDFs on eximbankindia.in/careers)
+        'source': (
+            'Exim Bank Advt. No. HRM/MT/M/2026-27/05 and addendum dated 20 Nov 2026 (official PDFs on '
+            'eximbankindia.in/careers)'
+        ),
         'slug': 'exim-bank-management-trainee-manager-2026',
         'location': ('Centre One Building, World Trade Centre Complex, Cuffe Parade', 'Mumbai', 'Maharashtra', '400005'),
         'qualification': 'pg',
@@ -558,7 +574,7 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: NLCIL Advt. No. 11/2026 (official PDF on web.nlcindia.in/rec112026)
+        'source': 'NLCIL Advt. No. 11/2026 (official PDF on web.nlcindia.in/rec112026)',
         'slug': 'nlc-india-executive-recruitment-advt-11-2026',
         'location': ('Corporate Office, Block-1', 'Neyveli', 'Tamil Nadu', '607801'),
         'qualification': 'graduate',
@@ -623,8 +639,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: RRB CEN No. 09/2026 (Isolated Categories) detailed notice, FAQs and corrigendum
-        # (rrb.indianrailways.gov.in; downloaded by the site owner)
+        'source': (
+            'RRB CEN No. 09/2026 (Isolated Categories) detailed notice, FAQs and corrigendum '
+            '(rrb.indianrailways.gov.in; downloaded by the site owner)'
+        ),
         'slug': 'rrb-isolated-categories-cen-09-2026',
         'qualification': 'graduate',
         'title': 'RRB Ministerial and Isolated Categories Recruitment 2026 (CEN 09/2026, 191 Posts)',
@@ -690,7 +708,7 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: BHU Advertisement No. 06/2026-27, Non-Teaching Group A, B & C (Medical Sector), bhu.ac.in
+        'source': 'BHU Advertisement No. 06/2026-27, Non-Teaching Group A, B & C (Medical Sector), bhu.ac.in',
         'slug': 'bhu-non-teaching-medical-advt-06-2026-27',
         'location': ('Banaras Hindu University', 'Varanasi', 'Uttar Pradesh', '221005'),
         'qualification': 'graduate',
@@ -753,8 +771,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: RSSB Advt. No. 10/2026 Junior Engineer combined direct recruitment 2026, revised notice
-        # (rssb.rajasthan.gov.in; downloaded by the site owner; in Hindi)
+        'source': (
+            'RSSB Advt. No. 10/2026 Junior Engineer combined direct recruitment 2026, revised notice '
+            '(rssb.rajasthan.gov.in; downloaded by the site owner; in Hindi)'
+        ),
         'slug': 'rssb-junior-engineer-2026-revised-1909-posts',
         'location': ('State Agriculture Management Institute Campus, Durgapura', 'Jaipur', 'Rajasthan', '302018'),
         'qualification': 'graduate',
@@ -816,8 +836,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: Bihar Vidhan Sabha Secretariat Advt. No. 01/2026 (Junior Secretariat Assistant) and
-        # 02/2026 (Office Attendant), vidhansabha.bihar.gov.in (in Hindi)
+        'source': (
+            'Bihar Vidhan Sabha Secretariat Advt. No. 01/2026 (Junior Secretariat Assistant) and 02/2026 '
+            '(Office Attendant), vidhansabha.bihar.gov.in (in Hindi)'
+        ),
         'slug': 'bihar-vidhan-sabha-jsa-office-attendant-2026',
         'location': ('Bihar Vidhan Sabha Secretariat', 'Patna', 'Bihar', '800015'),
         'qualification': '12th',
@@ -876,7 +898,7 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: UPSC Advertisement No. 13/2026, published 14 Nov 2026 (official PDF on upsc.gov.in)
+        'source': 'UPSC Advertisement No. 13/2026, published 14 Nov 2026 (official PDF on upsc.gov.in)',
         'slug': 'upsc-advt-13-2026-dental-surgeon-ayush-scientist-b',
         'location': ('Dholpur House, Shahjahan Road', 'New Delhi', 'Delhi', '110069'),
         'qualification': 'graduate',
@@ -947,7 +969,7 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: UPSC Advertisement No. 14/2026, uploaded 27 Nov 2026 (official PDF on upsc.gov.in)
+        'source': 'UPSC Advertisement No. 14/2026, uploaded 27 Nov 2026 (official PDF on upsc.gov.in)',
         'slug': 'upsc-advt-14-2026-specialist-microbiology-radio',
         'location': ('Dholpur House, Shahjahan Road', 'New Delhi', 'Delhi', '110069'),
         'qualification': 'pg',
@@ -1010,7 +1032,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: SBI Advertisement No. CRPD/SCO/2026-27/32 (Rajbhasha Adhikari, JMGS-I), official PDF on sbi.bank.in
+        'source': (
+            'SBI Advertisement No. CRPD/SCO/2026-27/32 (Rajbhasha Adhikari, JMGS-I), official PDF on '
+            'sbi.bank.in'
+        ),
         'slug': 'sbi-rajbhasha-adhikari-crpd-sco-2026-27-32',
         'location': ('Central Recruitment & Promotion Department, Corporate Centre', 'Mumbai', 'Maharashtra', '400021'),
         'qualification': 'pg',
@@ -1077,8 +1102,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: Punjab & Sind Bank notification "Lateral Recruitment of Specialist Officers in MMGS II, MMGS III
-        # and SMGS IV" (H.O. HRD Dept., online 01.12.2026 to 15.12.2026), official PDF
+        'source': (
+            'Punjab & Sind Bank notification "Lateral Recruitment of Specialist Officers in MMGS II, MMGS '
+            'III and SMGS IV" (H.O. HRD Dept., online 01.12.2026 to 15.12.2026), official PDF'
+        ),
         'slug': 'punjab-sind-bank-specialist-officers-2026',
         'location': ('H.O. HRD Dept., NBCC Building Block 3, Kidwai Nagar', 'New Delhi', 'Delhi', '110023'),
         'qualification': 'graduate',
@@ -1148,8 +1175,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: UPPSC Advt. No. A-6/E-1/2026 dated 20/11/2026, U.P. Judicial Service Civil Judge (Junior Division)
-        # Examination 2026 (official PDF from uppsc.up.nic.in)
+        'source': (
+            'UPPSC Advt. No. A-6/E-1/2026 dated 20/11/2026, U.P. Judicial Service Civil Judge (Junior '
+            'Division) Examination 2026 (official PDF from uppsc.up.nic.in)'
+        ),
         'slug': 'uppsc-civil-judge-junior-division-2026',
         'location': ('Uttar Pradesh Public Service Commission, 10 Kasturba Gandhi Marg', 'Prayagraj', 'Uttar Pradesh', '211001'),
         'qualification': 'graduate',
@@ -1220,7 +1249,7 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: UPSC Examination Notice No. 4/2027-CDS-I dated 02.12.2026 (official PDF on upsc.gov.in)
+        'source': 'UPSC Examination Notice No. 4/2027-CDS-I dated 02.12.2026 (official PDF on upsc.gov.in)',
         'slug': 'upsc-cds-1-2027',
         'location': ('Dholpur House, Shahjahan Road', 'New Delhi', 'Delhi', '110069'),
         'qualification': 'graduate',
@@ -1289,7 +1318,7 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: UPSC Examination Notice No. 3/2027 NDA-I dated 02.12.2026 (official PDF on upsc.gov.in)
+        'source': 'UPSC Examination Notice No. 3/2027 NDA-I dated 02.12.2026 (official PDF on upsc.gov.in)',
         'slug': 'upsc-nda-na-1-2027',
         'location': ('National Defence Academy, Khadakwasla', 'Pune', 'Maharashtra', '411023'),
         'qualification': '12th',
@@ -1353,8 +1382,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: Gujarat Police Recruitment Board, Advt GPRB/202627/1 (Lokrakshak Cadre), detailed instructions
-        # PDF from ojas.gujarat.gov.in
+        'source': (
+            'Gujarat Police Recruitment Board, Advt GPRB/202627/1 (Lokrakshak Cadre), detailed instructions '
+            'PDF from ojas.gujarat.gov.in'
+        ),
         'slug': 'gujarat-police-lokrakshak-gprb-202627-1',
         'location': ('Bungalow No. G-12, near Sarita Udyan, Sector 9', 'Gandhinagar', 'Gujarat', '382007'),
         'qualification': '12th',
@@ -1423,8 +1454,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: Gujarat Police Recruitment Board, Advt GPRB/202627/4 (PSI Cadre), detailed instructions PDF
-        # from ojas.gujarat.gov.in
+        'source': (
+            'Gujarat Police Recruitment Board, Advt GPRB/202627/4 (PSI Cadre), detailed instructions PDF '
+            'from ojas.gujarat.gov.in'
+        ),
         'slug': 'gujarat-police-psi-jailer-gprb-202627-4',
         'location': ('Bungalow No. G-12, near Sarita Udyan, Sector 9', 'Gandhinagar', 'Gujarat', '382007'),
         'qualification': 'graduate',
@@ -1491,8 +1524,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: BHEL Advt. 02/2026, Engineer/Executive Trainee 2027 Recruitment, detailed advertisement PDF
-        # from careers.bhel.in
+        'source': (
+            'BHEL Advt. 02/2026, Engineer/Executive Trainee 2027 Recruitment, detailed advertisement PDF '
+            'from careers.bhel.in'
+        ),
         'slug': 'bhel-engineer-executive-trainee-2027-advt-02-2026',
         'location': ('BHEL House, Siri Fort', 'New Delhi', 'Delhi', '110049'),
         'qualification': 'graduate',
@@ -1556,8 +1591,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: BHEL Advt. 03/2026, Supervisor Trainee 2027 Recruitment, detailed advertisement PDF from
-        # careers.bhel.in
+        'source': (
+            'BHEL Advt. 03/2026, Supervisor Trainee 2027 Recruitment, detailed advertisement PDF from '
+            'careers.bhel.in'
+        ),
         'slug': 'bhel-supervisor-trainee-2027-advt-03-2026',
         'location': ('BHEL House, Siri Fort', 'New Delhi', 'Delhi', '110049'),
         'title': 'BHEL Supervisor Trainee 2027 Recruitment: 215 Posts for Diploma, BBA and B.Com',
@@ -1615,8 +1652,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: RBI Services Board Advt. No. RBISB/DA/03/2026-27 (Grade 'A' DR General, CSG cadre, PY 2026),
-        # official PDF from opportunities.rbi.org.in
+        'source': (
+            'RBI Services Board Advt. No. RBISB/DA/03/2026-27 (Grade \'A\' DR General, CSG cadre, PY 2026), '
+            'official PDF from opportunities.rbi.org.in'
+        ),
         'slug': 'rbi-grade-a-general-csg-py-2026',
         'location': ('Shahid Bhagat Singh Marg, Fort', 'Mumbai', 'Maharashtra', '400001'),
         'qualification': 'graduate',
@@ -1681,8 +1720,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: NHPC Advt. No. NH/Talent Acquisition/07/2026 (Trainee Engineer Civil, Electrical, Mechanical
-        # through GATE 2025/2026), official PDF from nhpcindia.com
+        'source': (
+            'NHPC Advt. No. NH/Talent Acquisition/07/2026 (Trainee Engineer Civil, Electrical, Mechanical '
+            'through GATE 2025/2026), official PDF from nhpcindia.com'
+        ),
         'slug': 'nhpc-trainee-engineer-civil-electrical-mech-gate',
         'location': ('NHPC Office Complex, Sector 33', 'Faridabad', 'Haryana', '121003'),
         'qualification': 'graduate',
@@ -1742,8 +1783,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: NHPC Advt. No. NH/Talent Acquisition/09/2026 (E&C, Environment, IT, Geology, Geophysicist
-        # through GATE 2026), official PDF from nhpcindia.com
+        'source': (
+            'NHPC Advt. No. NH/Talent Acquisition/09/2026 (E&C, Environment, IT, Geology, Geophysicist '
+            'through GATE 2026), official PDF from nhpcindia.com'
+        ),
         'slug': 'nhpc-trainee-ec-env-it-geology-gate-2026',
         'location': ('NHPC Office Complex, Sector 33', 'Faridabad', 'Haryana', '121003'),
         'qualification': 'graduate',
@@ -1808,8 +1851,10 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        # Source: NHPC Advt. No. NH/Talent Acquisition/08/2026 (Trainee Officer HR and PR through UGC NET June
-        # 2026, Law through CLAT PG 2026), official PDF from nhpcindia.com
+        'source': (
+            'NHPC Advt. No. NH/Talent Acquisition/08/2026 (Trainee Officer HR and PR through UGC NET June '
+            '2026, Law through CLAT PG 2026), official PDF from nhpcindia.com'
+        ),
         'slug': 'nhpc-trainee-officer-hr-pr-law-2026',
         'location': ('NHPC Office Complex, Sector 33', 'Faridabad', 'Haryana', '121003'),
         'qualification': 'pg',
@@ -1920,6 +1965,9 @@ class Command(BaseCommand):
                     'eligibility': data['eligibility'],
                     'description': data['description'],
                     'meta_description': data['meta_description'],
+                    'source_notice': data.get('source', '')[:300],
+                    'update_note': data.get('update_note', ''),
+                    'update_date': data.get('update_date'),
                     'status': 'Active' if end >= datetime.date.today() else 'Closed',
                 },
             )

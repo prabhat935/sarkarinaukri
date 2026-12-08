@@ -184,6 +184,12 @@ class JobPosting(models.Model):
     
     # SEO
     meta_description = models.CharField(max_length=160, blank=True, help_text="Google meta description")
+    # Shown on the job page as proof of where the facts come from
+    source_notice = models.CharField(max_length=300, blank=True,
+                                     help_text="Official notice the post is written from, e.g. 'BPSC Advt 27/2026 dated 4 Dec 2026'")
+    # Latest change to the recruitment (corrigendum, date extension), shown at the top of the job page
+    update_note = models.TextField(blank=True, help_text="What changed, in plain words")
+    update_date = models.DateField(null=True, blank=True)
     meta_keywords = models.CharField(max_length=160, blank=True)
 
     class Meta:

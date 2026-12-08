@@ -89,6 +89,31 @@
                         <div class="detail-card-body">
                             <h1 class="detail-title">{{ job.title }}</h1>
 
+                            {% if job.update_note %}
+                            <div class="upd-note" role="note">
+                                <strong><i class="fas fa-bell"></i> Update{% if job.update_date %} ({{ job.update_date|date:"j M Y" }}){% endif %}:</strong>
+                                {{ job.update_note }}
+                            </div>
+                            {% endif %}
+
+                            <style>
+                            .upd-note { background:#fff7ed; border:1px solid #fdba74; border-left:5px solid #f97316; border-radius:10px; padding:10px 14px; margin:12px 0; color:#7c2d12; line-height:1.6; font-size:.95rem; }
+                            .upd-note strong { color:#c2410c; }
+                            .proof-box { display:flex; gap:10px; align-items:flex-start; background:#f0fdf4; border:1px solid #bbf7d0; border-radius:10px; padding:10px 14px; margin:12px 0 16px; font-size:.88rem; color:#14532d; line-height:1.55; }
+                            .proof-box > i { color:#16a34a; font-size:1.2rem; margin-top:2px; }
+                            .proof-box strong { display:block; color:#166534; }
+                            .proof-box span { display:block; }
+                            .proof-box a { color:#15803d; font-weight:700; }
+                            </style>
+                            <div class="proof-box">
+                                <i class="fas fa-circle-check"></i>
+                                <div>
+                                    <strong>Checked against the official notice</strong>
+                                    {% if job.source_notice %}<span>Source: {{ job.source_notice }}</span>{% endif %}
+                                    <span>Last updated: {{ job.updated_at|date:"j M Y" }}{% if job.application_link %} &middot; Apply only on the <a href="{{ job.application_link }}" target="_blank" rel="noopener nofollow">official website</a>{% endif %}</span>
+                                </div>
+                            </div>
+
                             <div class="info-grid">
                                 {% if job.organization %}
                                 <div class="info-item">
@@ -173,7 +198,7 @@
                             <div class="detail-content-block">
                                 <h3><i class="fas fa-check-circle"></i> Eligibility</h3>
                                 <div class="content-text">{{ job.eligibility|linebreaks }}</div>
-                                {% if job.is_open %}<p style="margin-top:12px"><a href="{% url 'eligibility_finder' %}" style="display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:8px;background:#eff6ff;border:1px solid #bfdbfe;color:#1d4ed8;font-weight:700;text-decoration:none"><i class="fas fa-user-check"></i> Am I eligible? Check this and all other open jobs</a></p>{% endif %}
+                                {% if elig_data %}{% include "content/includes/am_i_eligible.html" %}{% endif %}
                             </div>
                             {% endif %}
 
