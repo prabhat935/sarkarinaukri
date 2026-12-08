@@ -212,7 +212,7 @@ class SyllabusAdmin(IndexNowAdminMixin, admin.ModelAdmin):
     readonly_fields = ('created_at', 'updated_at')
 
 
-@admin.register(AdmissionForm)
+# Hidden from the admin (never used; data kept): admin.register(AdmissionForm)
 class AdmissionFormAdmin(admin.ModelAdmin):
     list_display = ('name', 'institution_name', 'form_start_date', 'form_end_date', 'status')
     search_fields = ('name', 'institution_name')
@@ -232,7 +232,7 @@ class AdmissionFormAdmin(admin.ModelAdmin):
     readonly_fields = ('created_at', 'updated_at')
 
 
-@admin.register(CertificateVerification)
+# Hidden from the admin (never used; data kept): admin.register(CertificateVerification)
 class CertificateVerificationAdmin(admin.ModelAdmin):
     list_display = ('exam_name', 'organization', 'year')
     search_fields = ('exam_name', 'organization__name')
@@ -249,7 +249,7 @@ class CertificateVerificationAdmin(admin.ModelAdmin):
     readonly_fields = ('created_at', 'updated_at')
 
 
-@admin.register(SavedJob)
+# Hidden from the admin (never used; data kept): admin.register(SavedJob)
 class SavedJobAdmin(admin.ModelAdmin):
     list_display = ('user', 'job_title', 'saved_at')
     search_fields = ('user__username', 'user__email', 'job__title')

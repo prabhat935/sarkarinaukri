@@ -57,8 +57,43 @@ class HomePage(Page):
 
         context.update(job_highlights())
         context['guides_by_topic'] = guides_by_topic()
+        context.update(notice_board(listed_admit_cards, listed_results, context['recent_answer_keys']))
 
         return context
+
+
+def notice_board(admit_cards, results, answer_keys, today=None):
+    """The homepage notice board, newest first: latest jobs, admit cards, and
+    results with answer keys, plus a mixed "latest updates" line."""
+    from django.urls import reverse
+    today = today or date.today()
+    jobs = sorted(written_up_jobs(JobPosting.open_jobs().select_related('organization')),
+                  key=lambda j: j.created_at, reverse=True)
+    board_jobs = jobs[:10]
+    for j in board_jobs:
+        j.is_new = (today - j.created_at.date()).days <= 7
+
+    cards = sorted(admit_cards, key=lambda c: c.created_at, reverse=True)[:8]
+    for c in cards:
+        c.is_new = (today - c.created_at.date()).days <= 7
+
+    res = [{'title': r.display_name, 'url': reverse('result_detail', args=[r.pk]), 'kind': 'Result',
+            'date': r.result_date or r.created_at.date(), 'created': r.created_at} for r in results]
+    res += [{'title': f'{a.exam_name} Answer Key', 'url': reverse('answer_key_list'), 'kind': 'Answer Key',
+             'date': a.publication_date, 'created': a.created_at} for a in answer_keys]
+    res.sort(key=lambda x: x['created'], reverse=True)
+    for x in res:
+        x['is_new'] = (today - x['created'].date()).days <= 7
+
+    updates = [{'title': j.short_title, 'label': 'Job', 'url': reverse('job_detail', args=[j.pk]),
+                'created': j.created_at} for j in jobs[:8]]
+    updates += [{'title': c.exam_name, 'label': 'Admit Card', 'url': reverse('admit_card_detail', args=[c.pk]),
+                 'created': c.created_at} for c in cards[:4]]
+    updates += [{'title': x['title'], 'label': x['kind'], 'url': x['url'], 'created': x['created']} for x in res[:4]]
+    updates.sort(key=lambda u: u['created'], reverse=True)
+
+    return {'board_jobs': board_jobs, 'board_admit_cards': cards, 'board_results': res[:8],
+            'latest_updates': updates[:12]}
 
 
 # Homepage qualification buttons: (key, label, icon). "engineering" is matched

@@ -90,6 +90,15 @@
         .sub-nav-more > a:hover, .sub-nav-more > a.show { background:#f97316; color:#fff; }
         @media (max-width: 600px) { .sub-nav-list > li > a { font-size:.85rem; padding:10px 12px; } }
         </style>
+        <style>
+        .util-strip { background:#f1f5f9; border-bottom:1px solid #e2e8f0; font-size:12.5px; color:#334155; }
+        .util-inner { display:flex; justify-content:space-between; align-items:center; gap:10px; padding-top:3px; padding-bottom:3px; }
+        .util-note i { color:#1d4ed8; margin-right:4px; }
+        .util-size { display:inline-flex; gap:4px; flex:none; }
+        .util-size button { border:1px solid #cbd5e1; background:#fff; color:#0b2e6b; font-weight:700; font-size:12px; line-height:1; padding:4px 7px; border-radius:4px; cursor:pointer; }
+        .util-size button.on { background:#0b2e6b; color:#fff; border-color:#0b2e6b; }
+        @media (max-width: 480px) { .util-note { font-size:11px; } .util-long { display:none; } }
+        </style>
         {% block extra_css %}{% endblock %}
 
         {# WebSite JSON-LD with SearchAction #}
@@ -117,6 +126,16 @@
         {% wagtailuserbar %}
 
         {% block header %}
+        <div class="util-strip">
+            <div class="container util-inner">
+                <span class="util-note"><i class="fas fa-circle-info"></i> Independent <span class="util-long">job information </span>website &ndash; not a government site</span>
+                <span class="util-size" role="group" aria-label="Text size">
+                    <button type="button" data-size="0.9" aria-label="Smaller text">A-</button>
+                    <button type="button" data-size="1" aria-label="Normal text">A</button>
+                    <button type="button" data-size="1.12" aria-label="Larger text">A+</button>
+                </span>
+            </div>
+        </div>
         <header class="site-header">
             <nav class="main-nav navbar navbar-expand-lg">
                 <div class="container">
@@ -136,7 +155,7 @@
                         <button type="submit">Search</button>
                     </form>
                     <div class="collapse navbar-collapse" id="baseNavMenu">
-                        <ul class="navbar-nav ms-auto">
+                        <ul class="navbar-nav ms-auto d-lg-none">
                             <li class="nav-item"><a class="nav-link {% block nav_jobs %}{% endblock %}" href="{% url 'job_list' %}"><i class="fas fa-briefcase"></i> Jobs</a></li>
                             {% if results_in_menu %}<li class="nav-item"><a class="nav-link {% block nav_results %}{% endblock %}" href="{% url 'result_list' %}"><i class="fas fa-chart-bar"></i> Results</a></li>{% endif %}
                             {% if admit_cards_in_menu %}<li class="nav-item"><a class="nav-link {% block nav_admit %}{% endblock %}" href="{% url 'admit_card_list' %}"><i class="fas fa-id-card"></i> Admit Cards</a></li>{% endif %}
@@ -160,23 +179,26 @@
                     <ul class="sub-nav-list">
                         <li><a href="/">Home</a></li>
                         <li><a href="{% url 'job_list' %}">Latest Jobs</a></li>
-                        <li><a href="{% url 'preparation_index' %}">Preparation</a></li>
                         {% if admit_cards_in_menu %}<li><a href="{% url 'admit_card_list' %}">Admit Card</a></li>{% endif %}
                         {% if results_in_menu %}<li><a href="{% url 'result_list' %}">Results</a></li>{% endif %}
                         {% if has_answer_keys %}<li><a href="{% url 'answer_key_list' %}">Answer Key</a></li>{% endif %}
+                        <li><a href="{% url 'eligibility_finder' %}">Eligible Jobs</a></li>
+                        <li><a href="{% url 'preparation_index' %}">Preparation</a></li>
                         {% if has_syllabus %}<li><a href="{% url 'syllabus_list' %}">Syllabus</a></li>{% endif %}
-                        {% if has_scholarships %}<li><a href="{% url 'scholarships' %}">Scholarship</a></li>{% endif %}
-                        <li><a href="{% url 'job_list' %}?qualification=10th">10th / ITI Jobs</a></li>
-                        <li><a href="{% url 'job_list' %}?qualification=12th">12th Jobs</a></li>
-                        <li><a href="{% url 'job_list' %}?qualification=graduate">Graduate Jobs</a></li>
-                        <li><a href="{% url 'job_list' %}?qualification=engineering">Engineering Jobs</a></li>
                         <li><a href="{% url 'article_list' %}">Exam Guides</a></li>
                     </ul>
                     <div class="dropdown sub-nav-more">
                         <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">More</a>
                         <ul class="dropdown-menu dropdown-menu-end">
-                            {% if has_faqs %}<li><a class="dropdown-item" href="{% url 'faq' %}">FAQ</a></li>{% endif %}
-                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=pg">PG / CA / MBA Jobs</a></li>                            {% if has_closed_jobs %}<li><a class="dropdown-item" href="{% url 'job_list' %}?status=Closed">Closed Jobs</a></li>{% endif %}
+                            <li><h6 class="dropdown-header">Jobs by qualification</h6></li>
+                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=10th">10th / ITI Jobs</a></li>
+                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=12th">12th Jobs</a></li>
+                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=graduate">Graduate Jobs</a></li>
+                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=engineering">Engineering Jobs</a></li>
+                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=pg">PG / CA / MBA Jobs</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            {% if has_scholarships %}<li><a class="dropdown-item" href="{% url 'scholarships' %}">Scholarships</a></li>{% endif %}
+                            {% if has_faqs %}<li><a class="dropdown-item" href="{% url 'faq' %}">FAQ</a></li>{% endif %}                            {% if has_closed_jobs %}<li><a class="dropdown-item" href="{% url 'job_list' %}?status=Closed">Closed Jobs</a></li>{% endif %}
                             <li><a class="dropdown-item" href="{% url 'about_us' %}">About Us</a></li>
                             <li><a class="dropdown-item" href="{% url 'about_authors' %}">Editorial Team</a></li>
                             <li><a class="dropdown-item" href="{% url 'contact' %}">Contact Us</a></li>
@@ -193,6 +215,25 @@
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
         <script type="text/javascript" src="{% static 'js/sarkarinaukri.js' %}?v={{ static_version }}"></script>
 
+        <script>
+        /* Text size buttons (A- A A+); the choice is remembered in this browser only */
+        (function () {
+            var KEY = 'sn_text_size', btns = document.querySelectorAll('.util-size button');
+            function apply(v) {
+                document.body.style.zoom = v === '1' ? '' : v;
+                btns.forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-size') === v); });
+            }
+            var saved = '1';
+            try { saved = localStorage.getItem(KEY) || '1'; } catch (e) {}
+            apply(saved);
+            btns.forEach(function (b) {
+                b.addEventListener('click', function () {
+                    var v = b.getAttribute('data-size'); apply(v);
+                    try { localStorage.setItem(KEY, v); } catch (e) {}
+                });
+            });
+        })();
+        </script>
         {% block extra_js %}{% endblock %}
 
         {% block footer %}

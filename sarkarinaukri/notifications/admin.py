@@ -4,7 +4,7 @@ from django.contrib import admin
 from .models import UserPreference, NotificationLog, NotificationTemplate, AlertRule
 
 
-@admin.register(UserPreference)
+# Hidden from the admin (never used; data kept): admin.register(UserPreference)
 class UserPreferenceAdmin(admin.ModelAdmin):
     list_display = ('user', 'alert_frequency', 'email_alerts', 'sms_alerts', 'created_at')
     list_filter = ('alert_frequency', 'email_alerts', 'sms_alerts', 'is_verified')
@@ -12,7 +12,7 @@ class UserPreferenceAdmin(admin.ModelAdmin):
     filter_horizontal = ('selected_states', 'selected_categories', 'selected_organizations')
 
 
-@admin.register(NotificationLog)
+# Hidden from the admin (never used; data kept): admin.register(NotificationLog)
 class NotificationLogAdmin(admin.ModelAdmin):
     list_display = ('user', 'channel', 'status', 'subject', 'sent_at', 'created_at')
     list_filter = ('channel', 'status', 'created_at')
@@ -20,14 +20,14 @@ class NotificationLogAdmin(admin.ModelAdmin):
     readonly_fields = ('created_at', 'sent_at')
 
 
-@admin.register(NotificationTemplate)
+# Hidden from the admin (never used; data kept): admin.register(NotificationTemplate)
 class NotificationTemplateAdmin(admin.ModelAdmin):
     list_display = ('name', 'is_active', 'created_at')
     list_filter = ('is_active', 'created_at')
     search_fields = ('name', 'description')
 
 
-@admin.register(AlertRule)
+# Hidden from the admin (never used; data kept): admin.register(AlertRule)
 class AlertRuleAdmin(admin.ModelAdmin):
     list_display = ('name', 'alert_type', 'state', 'exam_category', 'organization', 'is_active')
     list_filter = ('alert_type', 'is_active', 'state', 'exam_category', 'organization')

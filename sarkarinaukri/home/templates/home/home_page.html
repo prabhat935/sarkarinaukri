@@ -2,7 +2,7 @@
 {% load static %}
 
 {% block body_class %}template-homepage{% endblock %}
-{% block title %}Sarkari Naukri 2026: Govt Jobs, Results, Admit Cards and Guides{% endblock %}
+{% block title %}Sarkari Naukri 2026: Latest Govt Jobs, Admit Cards and Results{% endblock %}
 {% block title_suffix %}{% endblock %}
 {% block meta_description %}Open government job vacancies, results and admit cards, plus original guides on eligibility, reservation certificates, salary and exam preparation.{% endblock %}
 
@@ -106,101 +106,174 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
 .tool-desc { font-size:.8rem; color:#64748b; line-height:1.45; }
 @media (max-width: 860px) { .tool-tiles { grid-template-columns:repeat(2,1fr); } }
 @media (max-width: 380px) { .tool-badge { width:62px; height:62px; font-size:26px; } }
+
+/* ===== Notice-board homepage ===== */
+.upd-bar { background:#0b2e6b; color:#fff; border-bottom:3px solid #f97316; }
+.upd-inner { display:flex; align-items:center; gap:12px; padding-top:7px; padding-bottom:7px; }
+.upd-label { flex:none; background:#f97316; color:#fff; font-weight:800; font-size:.8rem; text-transform:uppercase; padding:4px 10px; border-radius:4px; }
+.upd-window { overflow:hidden; flex:1; white-space:nowrap; }
+.upd-track { display:inline-flex; gap:34px; width:max-content; }
+.upd-track.upd-ready { animation: ticker-move 60s linear infinite; }
+.upd-bar:hover .upd-track { animation-play-state: paused; }
+.upd-item { color:#fff; text-decoration:none; font-weight:600; font-size:.95rem; }
+.upd-item:hover { text-decoration:underline; color:#fde68a; }
+.upd-kind { font-size:.68rem; font-weight:800; text-transform:uppercase; background:rgba(255,255,255,.16); padding:1px 6px; border-radius:3px; margin-right:4px; }
+@media (prefers-reduced-motion: reduce) { .upd-track.upd-ready { animation:none; } .upd-window { overflow-x:auto; } }
+.hp-head { background:#fff; border-bottom:1px solid #e5e7eb; }
+.hp-head-inner { display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap; padding-top:12px; padding-bottom:12px; }
+.hp-title { font-size:1.3rem; font-weight:800; color:#0b2e6b; margin:0; line-height:1.3; }
+.hp-sub { margin:4px 0 0; font-size:.85rem; color:#475569; }
+.hp-sub i { color:#16a34a; }
+.hp-cta { display:flex; gap:8px; flex-wrap:wrap; }
+.hp-btn { display:inline-flex; align-items:center; gap:8px; padding:9px 15px; border-radius:8px; font-weight:700; font-size:.9rem; text-decoration:none; color:#fff; }
+.hp-btn-main { background:#1d4ed8; } .hp-btn-main:hover { background:#1e40af; color:#fff; }
+.hp-btn-tg { background:#229ED9; } .hp-btn-tg:hover { background:#1a86ba; color:#fff; }
+.board { background:#f1f5f9; padding:16px 0 8px; }
+.board-grid { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:14px; }
+.board-col { background:#fff; border:1px solid #cbd5e1; border-radius:6px; display:flex; flex-direction:column; overflow:hidden; }
+.board-head { margin:0; padding:10px 12px; font-size:1.05rem; font-weight:800; color:#fff; text-align:center; letter-spacing:.2px; }
+.bh-jobs { background:#0b2e6b; } .bh-admit { background:#9a3412; } .bh-result { background:#166534; }
+.board-list { list-style:none; margin:0; padding:0; flex:1; }
+.board-list li { padding:9px 12px; border-bottom:1px dashed #e2e8f0; line-height:1.4; }
+.board-list li a { color:#0b2e6b; font-weight:600; text-decoration:none; font-size:.92rem; }
+.board-list li a:hover { color:#c2410c; text-decoration:underline; }
+.board-date { display:block; font-size:.75rem; color:#64748b; margin-top:2px; }
+.board-more { display:block; text-align:center; padding:9px; font-weight:700; font-size:.85rem; color:#1d4ed8; background:#f8fafc; border-top:1px solid #e2e8f0; text-decoration:none; }
+.tag-new { display:inline-block; background:#dc2626; color:#fff; font-size:.6rem; font-weight:800; padding:1px 5px; border-radius:3px; vertical-align:middle; animation: newblink 1.6s ease-in-out infinite; }
+@keyframes newblink { 50% { opacity:.45; } }
+@media (prefers-reduced-motion: reduce) { .tag-new { animation:none; } }
+.quick { background:#fff; padding:14px 0 6px; border-bottom:1px solid #e5e7eb; }
+.quick-title { font-size:1.02rem; font-weight:800; color:#0b2e6b; margin:6px 0 10px; }
+.quick-grid { display:grid; grid-template-columns:repeat(6, minmax(0,1fr)); gap:10px; margin-bottom:12px; }
+.quick-item { display:flex; flex-direction:column; align-items:center; gap:4px; text-align:center; padding:12px 6px; border:1px solid #dbeafe; border-radius:8px; background:#f8fbff; color:#0f172a; font-weight:700; font-size:.85rem; text-decoration:none; }
+.quick-item i { font-size:1.25rem; color:#1d4ed8; }
+.quick-item small { font-weight:600; color:#64748b; font-size:.72rem; }
+.quick-item:hover { border-color:#1d4ed8; background:#eff6ff; }
+.quick-qual { grid-template-columns:repeat(5, minmax(0,1fr)); }
+.hp-about { background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:12px 16px; margin:14px 0; }
+.hp-about h2 { font-size:1rem; font-weight:800; color:#0b2e6b; margin:0 0 6px; }
+.hp-about p { margin:0; font-size:.9rem; line-height:1.7; color:#334155; }
+#closing-soon, #exam-dates, #tools { scroll-margin-top:120px; }
+@media (max-width: 900px) {
+  .board-grid { grid-template-columns:1fr; }
+  .quick-grid { grid-template-columns:repeat(3, minmax(0,1fr)); }
+  .quick-qual { grid-template-columns:repeat(3, minmax(0,1fr)); }
+}
+@media (max-width: 600px) {
+  .hp-title { font-size:1.08rem; }
+  .hp-cta { width:100%; } .hp-btn { flex:1; justify-content:center; font-size:.85rem; padding:9px 10px; }
+  .upd-item { font-size:.88rem; }
+}
 </style>
 {% endblock %}
 
 {% block content %}
 
-<!-- Highlight lines: open jobs, three per line, each line scrolling -->
-<div class="hl-bar">
-    <div class="container">
-        {% for line in highlight_lines %}
-        <div class="hl-line">
-            <div class="hl-track{% if forloop.counter|divisibleby:2 %} hl-reverse{% endif %}">
-                
-                {% for job in line %}
-                <a href="{% url 'job_detail' job.pk %}" class="hl-link">{{ job.short_title }}{% if job.vacancies %} ({{ job.vacancy_label }}){% endif %}{% if job.application_end_date %} <span class="hl-date">Last Date {{ job.application_end_date|date:"d M" }}</span>{% endif %}</a>
-                <span class="hl-sep">||</span>
-                {% endfor %}
-                
+<!-- Latest updates: one line, newest first -->
+{% if latest_updates %}
+<div class="upd-bar" aria-label="Latest updates">
+    <div class="container upd-inner">
+        <span class="upd-label"><i class="fas fa-bullhorn"></i> Latest</span>
+        <div class="upd-window">
+            <div class="upd-track">
+                {% for u in latest_updates %}<a href="{{ u.url }}" class="upd-item"><span class="upd-kind">{{ u.label }}</span> {{ u.title }}</a>{% endfor %}
             </div>
         </div>
-        {% empty %}
-        <div class="hl-line"><a href="{% url 'article_list' %}" class="hl-link">New exam guides and preparation tips added regularly</a></div>
-        {% endfor %}
     </div>
 </div>
-
-
 <script>
-/* Each scrolling line holds one copy of its links in the page; copies for the
-   seamless loop are added here, hidden from screen readers and keyboard focus. */
-document.querySelectorAll('.hl-track').forEach(function (track) {
-    var original = Array.prototype.slice.call(track.children);
-    for (var i = 0; i < 3; i++) {
-        original.forEach(function (node) {
-            var copy = node.cloneNode(true);
-            copy.setAttribute('aria-hidden', 'true');
-            if (copy.tagName === 'A') copy.setAttribute('tabindex', '-1');
-            track.appendChild(copy);
-        });
-    }
-    track.classList.add('hl-ready');
-});
+/* Copies of the links for a seamless loop, hidden from screen readers and keyboard focus */
+(function () {
+    var track = document.querySelector('.upd-track'); if (!track) return;
+    Array.prototype.slice.call(track.children).forEach(function (a) {
+        var c = a.cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.setAttribute('tabindex', '-1'); track.appendChild(c);
+    });
+    track.classList.add('upd-ready');
+})();
 </script>
+{% endif %}
 
-<section class="hp-intro">
-    <div class="container">
-        <h1 class="hp-title">Government Jobs, Results and Exam Guides</h1>
-        <p><strong>Sarkari Naukri</strong> covers central and state government jobs, results and admit cards for
-        students across India. Every post is written by our editorial team from the recruiter's official
-        notification: we check the vacancies, eligibility, age limits, fees, selection process and dates, explain
-        what they mean in plain language, and link to the official website to apply. We do not copy other job
-        portals, and we are not connected with any government body. Read <a href="/about-authors/">how we check
-        our posts</a>, browse our <a href="/content/guides/">exam guides</a>, or <a href="/contact/">contact us</a>
-        to report a mistake.</p>
-        <p style="padding-top:0"><a href="https://t.me/sarkari_naukri_results" target="_blank" rel="noopener"
-           style="display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:#229ED9;color:#fff;font-weight:700;text-decoration:none;">
-           <i class="fab fa-telegram-plane"></i> Get new jobs and admit cards on Telegram</a>
-           <a href="{% url 'eligibility_finder' %}"
-           style="display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;background:#1d4ed8;color:#fff;font-weight:700;text-decoration:none;margin-left:6px;margin-top:6px">
-           <i class="fas fa-user-check"></i> Find jobs for my age and qualification</a></p>
+<!-- Header: what the site is -->
+<section class="hp-head">
+    <div class="container hp-head-inner">
+        <div>
+            <h1 class="hp-title">Sarkari Naukri 2026: Latest Govt Jobs, Admit Cards and Results</h1>
+            <p class="hp-sub"><i class="fas fa-circle-check"></i> Independent website &middot; every post written from the official notification &middot; not a government site</p>
+        </div>
+        <div class="hp-cta">
+            <a class="hp-btn hp-btn-main" href="{% url 'eligibility_finder' %}"><i class="fas fa-user-check"></i> Find jobs I can apply for</a>
+            <a class="hp-btn hp-btn-tg" href="https://t.me/sarkari_naukri_results" target="_blank" rel="noopener"><i class="fab fa-telegram-plane"></i> Telegram alerts</a>
+        </div>
     </div>
 </section>
 
+<!-- Notice board: Latest Jobs | Admit Card | Result & Answer Key -->
+<section class="board">
+    <div class="container board-grid">
+        <div class="board-col">
+            <h2 class="board-head bh-jobs"><i class="fas fa-briefcase"></i> Latest Jobs</h2>
+            <ul class="board-list">
+                {% for job in board_jobs %}
+                <li><a href="{% url 'job_detail' job.pk %}">{% if job.is_new %}<span class="tag-new">NEW</span> {% endif %}{{ job.board_name }}</a>
+                    {% if job.application_end_date %}<span class="board-date">Last date {{ job.application_end_date|date:"d M" }}</span>{% endif %}</li>
+                {% empty %}
+                <li><span>New job posts appear here as soon as they are published.</span></li>
+                {% endfor %}
+            </ul>
+            <a class="board-more" href="{% url 'job_list' %}">View all jobs &raquo;</a>
+        </div>
+        <div class="board-col">
+            <h2 class="board-head bh-admit"><i class="fas fa-id-card"></i> Admit Card</h2>
+            <ul class="board-list">
+                {% for card in board_admit_cards %}
+                <li><a href="{% url 'admit_card_detail' card.pk %}">{% if card.is_new %}<span class="tag-new">NEW</span> {% endif %}{{ card.exam_name }}</a>
+                    {% if card.exam_date %}<span class="board-date">Exam {{ card.exam_date|date:"d M" }}</span>{% endif %}</li>
+                {% empty %}
+                <li><span>Admit cards appear here when recruiters release them.</span></li>
+                {% endfor %}
+            </ul>
+            <a class="board-more" href="{% url 'admit_card_list' %}">View all admit cards &raquo;</a>
+        </div>
+        <div class="board-col">
+            <h2 class="board-head bh-result"><i class="fas fa-square-poll-vertical"></i> Result &amp; Answer Key</h2>
+            <ul class="board-list">
+                {% for r in board_results %}
+                <li><a href="{{ r.url }}">{% if r.is_new %}<span class="tag-new">NEW</span> {% endif %}{{ r.title }}</a>
+                    <span class="board-date">{{ r.kind }}{% if r.date %} &middot; {{ r.date|date:"d M" }}{% endif %}</span></li>
+                {% empty %}
+                <li><span>Results and answer keys appear here when they are declared.</span></li>
+                {% endfor %}
+            </ul>
+            {% if results_in_menu %}<a class="board-more" href="{% url 'result_list' %}">View all results &raquo;</a>{% endif %}
+        </div>
+    </div>
+</section>
 
+<!-- Important links -->
+<section class="quick">
+    <div class="container">
+        <h2 class="quick-title"><i class="fas fa-link"></i> Important Links</h2>
+        <div class="quick-grid">
+            <a class="quick-item" href="{% url 'eligibility_finder' %}"><i class="fas fa-user-check"></i><span>Eligibility Finder</span></a>
+            <a class="quick-item" href="#closing-soon"><i class="fas fa-hourglass-half"></i><span>Closing Soon</span></a>
+            <a class="quick-item" href="#exam-dates"><i class="fas fa-calendar-check"></i><span>Exam Dates</span></a>
+            <a class="quick-item" href="{% url 'preparation_index' %}"><i class="fas fa-graduation-cap"></i><span>Exam Preparation</span></a>
+            <a class="quick-item" href="#tools"><i class="fas fa-toolbox"></i><span>Free Tools</span></a>
+            <a class="quick-item" href="{% url 'article_list' %}"><i class="fas fa-book-open"></i><span>Exam Guides</span></a>
+        </div>
+        <h2 class="quick-title"><i class="fas fa-user-graduate"></i> Jobs by Qualification</h2>
+        <div class="quick-grid quick-qual">
+            {% for q in qualification_counts %}
+            <a class="quick-item" href="{% url 'job_list' %}?qualification={{ q.key }}"><i class="fas {{ q.icon }}"></i><span>{{ q.label }}</span><small>{{ q.count }} open</small></a>
+            {% endfor %}
+        </div>
+    </div>
+</section>
 
-<!-- ===== DYNAMIC COLORFUL DATA SECTIONS ===== -->
 <section class="hp-sections">
     <div class="container">
-
-        <!-- LATEST JOBS — full width, 3-column grid of rows -->
-        <div class="section-box sb-jobs">
-            <div class="section-box-header">
-                <h2><i class="fas fa-briefcase"></i> Open Government Jobs</h2>
-                <a href="{% url 'job_list' %}" class="section-box-more">View All Jobs &raquo;</a>
-            </div>
-            {% if latest_jobs %}
-            <div class="sbody-grid-3">
-                <div class="sbody-col">
-                    {% for job in latest_jobs|slice:":4" %}{% include "home/includes/job_row.html" %}{% endfor %}
-                </div>
-                <div class="sbody-col">
-                    {% for job in latest_jobs|slice:"4:8" %}{% include "home/includes/job_row.html" %}{% endfor %}
-                </div>
-                <div class="sbody-col">
-                    {% for job in latest_jobs|slice:"8:12" %}{% include "home/includes/job_row.html" %}{% endfor %}
-                </div>
-            </div>
-            {% else %}
-            <div class="section-box-row"><a href="{% url 'article_list' %}" class="sbr-link">No open vacancies listed right now. Read our exam guides to prepare for upcoming notifications.</a></div>
-            {% endif %}
-        </div>
-
-
-        <!-- Closing soon, newly added and upcoming exams, stacked -->
-        <div class="hp-stack">
-
+        <div class="hp-row-2">
+            <div id="closing-soon">
             <!-- CLOSING SOON -->
             <div class="section-box sb-closing">
                 <div class="section-box-header">
@@ -217,24 +290,8 @@ document.querySelectorAll('.hl-track').forEach(function (track) {
                 <div class="section-box-row"><span class="sbr-link">No deadlines in the next 10 days. See all open jobs for later dates.</span></div>
                 {% endfor %}
             </div>
-
-            <!-- NEWLY ADDED -->
-            <div class="section-box sb-new">
-                <div class="section-box-header">
-                    <h2><i class="fas fa-star"></i> Newly Added</h2>
-                    <a href="{% url 'job_list' %}" class="section-box-more">All Jobs &raquo;</a>
-                </div>
-                {% for job in newly_added %}
-                <div class="section-box-row">
-                    {% if job.is_new %}<span class="tag-new">NEW</span>{% endif %}
-                    <a href="{% url 'job_detail' job.pk %}" class="sbr-link">{{ job.title }}</a>
-                    <span class="sbr-date">{{ job.created_at|date:"d M" }}</span>
-                </div>
-                {% empty %}
-                <div class="section-box-row"><span class="sbr-link">New job posts appear here as soon as they are published.</span></div>
-                {% endfor %}
             </div>
-
+            <div id="exam-dates">
             <!-- UPCOMING EXAM DATES -->
             <div class="section-box sb-exams">
                 <div class="section-box-header">
@@ -251,51 +308,11 @@ document.querySelectorAll('.hl-track').forEach(function (track) {
                 {% endfor %}
                 <div class="section-box-row sbr-note">Dates are as announced in the official notices and can change. Always confirm on the recruiter's website.</div>
             </div>
-
+            </div>
         </div>
 
-        <!-- ROW 2: Results | Admit Cards | Guides -->
-        {% if has_results or has_admit_cards or important_notifications %}
-        <div class="hp-row-3">
-
-            {% if has_results %}
-<!-- RESULTS -->
-            <div class="section-box sb-results">
-                <div class="section-box-header">
-                    <h2><i class="fas fa-chart-bar"></i> Exam Results</h2>
-                    <a href="{% url 'result_list' %}" class="section-box-more">All Results &raquo;</a>
-                </div>
-                {% for result in recent_results %}
-                <div class="section-box-row">
-                    <a href="{% url 'result_detail' result.pk %}" class="sbr-link">{{ result.display_name }}</a>
-                    {% if result.result_date %}<span class="sbr-date">{{ result.result_date|date:"d/m/y" }}</span>{% endif %}
-                </div>
-                {% empty %}
-                <div class="section-box-row"><span class="sbr-link">No results published yet.</span></div>
-                {% endfor %}
-            </div>
-{% endif %}
-
-            {% if has_admit_cards %}
-<!-- ADMIT CARDS -->
-            <div class="section-box sb-admit">
-                <div class="section-box-header">
-                    <h2><i class="fas fa-id-card"></i> Admit Cards</h2>
-                    <a href="{% url 'admit_card_list' %}" class="section-box-more">All Cards &raquo;</a>
-                </div>
-                {% for card in recent_admit_cards %}
-                <div class="section-box-row">
-                    <a href="{% url 'admit_card_detail' card.pk %}" class="sbr-link">{{ card.exam_name }}{% if card.organization %} &mdash; {{ card.organization }}{% endif %}</a>
-                    {% if card.admit_card_date %}<span class="sbr-date">{{ card.admit_card_date|date:"d/m/y" }}</span>{% endif %}
-                </div>
-                {% empty %}
-                <div class="section-box-row"><span class="sbr-link">No admit cards published yet.</span></div>
-                {% endfor %}
-            </div>
-{% endif %}
-
-            {% if important_notifications %}
-            <!-- NOTIFICATIONS -->
+        {% if important_notifications %}
+                        <!-- NOTIFICATIONS -->
             <div class="section-box sb-notify">
                 <div class="section-box-header">
                     <h2><i class="fas fa-bell"></i> Important Notices</h2>
@@ -309,11 +326,7 @@ document.querySelectorAll('.hl-track').forEach(function (track) {
                 </div>
                 {% endfor %}
             </div>
-            {% endif %}
-
-        </div><!-- /hp-row-3 -->
-        {% endif %}
-
+                    {% endif %}
 
         <!-- EXAM GUIDES BY TOPIC -->
         {% if guides_by_topic %}
@@ -353,50 +366,20 @@ document.querySelectorAll('.hl-track').forEach(function (track) {
         </div>
         {% endif %}
 
-        <!-- ROW 3: Answer Keys | More Resources -->
-        <div class="hp-row-2">
-
-            {% if has_answer_keys %}
-<!-- ANSWER KEYS -->
-            <div class="section-box sb-answer">
-                <div class="section-box-header">
-                    <h2><i class="fas fa-key"></i> Answer Keys</h2>
-                    <a href="{% url 'answer_key_list' %}" class="section-box-more">All Keys &raquo;</a>
-                </div>
-                {% for ak in recent_answer_keys %}
-                <div class="section-box-row">
-                    <a href="{% url 'answer_key_list' %}" class="sbr-link">{{ ak.exam_name }}{% if ak.organization %} &mdash; {{ ak.organization }}{% endif %}</a>
-                    {% if ak.publication_date %}<span class="sbr-date">{{ ak.publication_date|date:"d/m/y" }}</span>{% endif %}
-                </div>
-                {% empty %}
-                <div class="section-box-row"><span class="sbr-link">No answer keys published yet.</span></div>
-                {% endfor %}
-            </div>
-{% endif %}
-
-            <!-- MORE RESOURCES -->
-            <div class="section-box sb-more">
-                <div class="section-box-header">
-                    <h2><i class="fas fa-layer-group"></i> More Resources</h2>
-                </div>
-                {% if has_syllabus %}
-<div class="section-box-row"><a href="{% url 'syllabus_list' %}" class="sbr-link">Syllabus &amp; Exam Pattern — SSC, UPSC, Banking</a></div>
-{% endif %}
-                {% if has_board_results %}
-<div class="section-box-row"><a href="{% url 'board_results' %}" class="sbr-link">10th &amp; 12th Board Exam Results — CBSE, UP, Bihar Board</a></div>
-{% endif %}
-                {% if has_faqs %}<div class="section-box-row"><a href="{% url 'faq' %}" class="sbr-link">FAQ — Eligibility, Age Relaxation, Documents &amp; Salary</a></div>{% endif %}
-                {% if has_scholarships %}<div class="section-box-row"><a href="{% url 'scholarships' %}" class="sbr-link">Government Scholarships — SC/ST, OBC, Minority, Merit</a></div>{% endif %}
-                {% if has_online_forms %}<div class="section-box-row"><a href="{% url 'online_forms' %}" class="sbr-link">Active Online Application Forms</a></div>{% endif %}
-            </div>
-
-        </div><!-- /hp-row-2 -->
-
+        <div class="hp-about">
+            <h2>About Sarkari Naukri</h2>
+            <p>Sarkari Naukri covers central and state government jobs, results and admit cards for students across India.
+            Every post is written by our editorial team from the recruiter's official notification: we check the vacancies,
+            eligibility, age limits, fees, selection process and dates, explain what they mean in plain language, and link to
+            the official website to apply. We do not copy other job portals, and we are not connected with any government
+            body. Read <a href="/about-authors/">how we check our posts</a>, or <a href="/contact/">contact us</a> to report
+            a mistake.</p>
+        </div>
     </div>
 </section>
 
 <!-- Free tools: each tool has its own tile and badge -->
-<section class="hp-tools" aria-labelledby="hp-tools-title">
+<section class="hp-tools" id="tools" aria-labelledby="hp-tools-title">
     <div class="container">
         <h2 class="hp-tools-title" id="hp-tools-title"><i class="fas fa-toolbox"></i> Free Tools for Exam Candidates</h2>
         <div class="tool-tiles">

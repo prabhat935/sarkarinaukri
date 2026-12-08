@@ -209,6 +209,13 @@ class JobPosting(models.Model):
         return self.title.split(' (')[0].replace(' Recruitment', '').strip()
 
     @property
+    def board_name(self):
+        """Compact name for notice-board lists: the title up to its first bracket or
+        colon, plus the post count, e.g. 'NHPC Trainee Engineer Recruitment 2026 via GATE (205 Posts)'."""
+        name = self.title.split(' (')[0].split(':')[0].strip()
+        return f'{name} ({self.vacancy_label})' if self.vacancies else name
+
+    @property
     def vacancy_label(self):
         """'2861 Slots' for apprenticeships (training seats, not jobs), else '13 Posts'."""
         if not self.vacancies:
