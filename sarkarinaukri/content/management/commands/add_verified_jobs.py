@@ -32,6 +32,7 @@ ORGANIZATIONS = [
     {'name': 'Bharat Heavy Electricals Limited (BHEL)', 'slug': 'bhel', 'website': 'https://careers.bhel.in'},
     {'name': 'NHPC Limited', 'slug': 'nhpc', 'website': 'https://www.nhpcindia.com'},
     {'name': 'Reserve Bank of India (RBI)', 'slug': 'rbi', 'website': 'https://www.rbi.org.in'},
+    {'name': 'Deendayal Port Authority (DPA)', 'slug': 'deendayal-port-authority', 'website': 'https://www.deendayalport.gov.in'},
 ]
 
 
@@ -1911,6 +1912,76 @@ VERIFIED_JOBS = [
             'no fee.\n\n'
             'Important dates: apply online at nhpcindia.com from 10 am on 27 November 2026 to 5 pm on 26 December '
             '2026.'
+        ),
+    },
+    {
+        'source': (
+            'Deendayal Port Authority Advertisement No. GA/PS/1736/2026/3663, detailed advertisement PDF from '
+            'the Recruitment section of deendayalport.gov.in'
+        ),
+        'slug': 'deendayal-port-aee-atm-recruitment-2026',
+        'location': ('Deendayal Port Authority, New Kandla', 'Kandla', 'Gujarat', '370210'),
+        'qualification': 'graduate',
+        'title': 'Deendayal Port AEE, Traffic Manager Recruitment 2026: 5 Posts, Kandla (DPA)',
+        'organization': 'deendayal-port-authority',
+        'category': 'engineering',
+        'vacancies': 5,
+        'application_start_date': datetime.date(2026, 12, 5),
+        'application_end_date': datetime.date(2027, 1, 4),
+        'exam_date': None,
+        'max_age': 30,
+        'min_age': None,
+        'salary_min': Decimal('50000'),
+        'salary_max': Decimal('160000'),
+        'application_fee': Decimal('485'),
+        'application_link': 'https://www.deendayalport.gov.in',
+        'meta_description': (
+            'Deendayal Port (Kandla) recruitment 2026: Assistant Executive Engineer (Mech, Civil) and '
+            'Assistant Traffic Manager, 5 posts. Apply by 4 Jan 2027.'
+        ),
+        'eligibility': (
+            'Assistant Executive Engineer (Mechanical): a degree or equivalent in Mechanical Engineering from a '
+            'recognised university or institution.\n'
+            'Assistant Executive Engineer (Civil): a degree or equivalent in Civil Engineering from a recognised '
+            'university or institution.\n'
+            'Assistant Traffic Manager Grade I: a degree (any subject) from a recognised university.\n'
+            'Two years of executive-level experience in the relevant field in an industrial, commercial or '
+            'government undertaking is desirable for each post, not essential. Qualifications must be from a '
+            'UGC-recognised university or AICTE-approved institute, and candidates must hold the mark sheet and '
+            'degree by 1 December 2026.\n\n'
+            'Upper age on 1 December 2026: 30 years. Relaxation: 3 years for OBC (NCL) candidates for the OBC '
+            'post of Assistant Executive Engineer (Civil) and the Assistant Traffic Manager post; 10 years for '
+            'PwBD candidates (in addition to the OBC relaxation); ex-servicemen as per Government rules; and up to '
+            '55 years for employees of Major Port Authorities who have the required qualification and experience. '
+            'The Mechanical posts are both unreserved, so no category relaxation applies there except for PwBD and '
+            'ex-servicemen.'
+        ),
+        'description': (
+            'Deendayal Port Authority (DPA), the major port at Kandla in Kutch, Gujarat, under the Ministry of '
+            'Ports, Shipping and Waterways, has advertised five posts by direct recruitment (Advertisement No. '
+            'GA/PS/1736/2026/3663):\n'
+            'Assistant Executive Engineer (Mechanical): 2 posts, both UR.\n'
+            'Assistant Executive Engineer (Civil): 2 posts, UR 1 and OBC (NCL) 1.\n'
+            'Assistant Traffic Manager Grade I: 1 post, OBC (NCL).\n'
+            'The advertisement lists the disability categories each post is suitable for, and says the numbers '
+            'are provisional and may change. All three posts may involve outdoor work needing considerable '
+            'physical effort.\n\n'
+            'Selection: a 90-minute online objective test of 100 marks with no negative marking, in English or '
+            'Hindi, then a personal interview for those shortlisted on merit, and document verification. For the '
+            'two engineer posts the test has 50 questions on the post\'s technical subject plus reasoning (15), '
+            'English (15), quantitative aptitude (10) and general awareness (10). The Traffic Manager test has 25 '
+            'questions each on reasoning, English, quantitative aptitude and general awareness. Exam dates will be '
+            'announced later on the DPA website, and call letters will be downloaded from there.\n\n'
+            'Pay: basic pay of Rs 50,000 in the scale Rs 50,000-1,60,000 (IDA pattern), with industrial DA, HRA, '
+            'cafeteria allowance, gratuity, NPS, group insurance, medical facilities for self and dependants, '
+            'quarters and leave encashment as per DPA rules.\n\n'
+            'Fee (non-refundable): Rs 485 plus GST for most candidates; Rs 100 plus GST (intimation charges only) '
+            'for PwBD candidates and employees of DPA or other major ports. Bank charges are extra. SC/ST '
+            'candidates can claim travel expenses using the form in Annexure I.\n\n'
+            'Government and PSU employees must apply through proper channel or bring an NOC to the interview. Only '
+            'one application per post is kept (the latest complete one).\n\n'
+            'Important dates: apply online through the link on deendayalport.gov.in from 5 December 2026 to 4 '
+            'January 2027 (fee payment in the same window).'
         ),
     },
 ]
