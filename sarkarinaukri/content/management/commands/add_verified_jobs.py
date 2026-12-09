@@ -32,6 +32,7 @@ ORGANIZATIONS = [
     {'name': 'Bharat Heavy Electricals Limited (BHEL)', 'slug': 'bhel', 'website': 'https://careers.bhel.in'},
     {'name': 'NHPC Limited', 'slug': 'nhpc', 'website': 'https://www.nhpcindia.com'},
     {'name': 'Reserve Bank of India (RBI)', 'slug': 'rbi', 'website': 'https://www.rbi.org.in'},
+    {'name': 'Rashtriya Chemicals and Fertilizers (RCF)', 'slug': 'rcf', 'website': 'https://www.rcfltd.com'},
     {'name': 'Deendayal Port Authority (DPA)', 'slug': 'deendayal-port-authority', 'website': 'https://www.deendayalport.gov.in'},
 ]
 
@@ -1982,6 +1983,239 @@ VERIFIED_JOBS = [
             'one application per post is kept (the latest complete one).\n\n'
             'Important dates: apply online through the link on deendayalport.gov.in from 5 December 2026 to 4 '
             'January 2027 (fee payment in the same window).'
+        ),
+    },
+    {
+        'source': (
+            'RCF Ltd Advertisement No. 15072026 (unionised category), revised detailed advertisement of 4 December '
+            '2026 and corrigendum of 4 December 2026, from rcfltd.com HR > Recruitment'
+        ),
+        'slug': 'rcf-technician-trainee-equipment-attendant-2026',
+        'location': ('Administrative Building, Chembur', 'Mumbai', 'Maharashtra', '400074'),
+        'qualification': '10th',
+        'title': 'RCF Technician Trainee, Equipment Attendant Recruitment 2026: 56 Posts, Advt 15072026',
+        'organization': 'rcf',
+        'category': 'engineering',
+        'vacancies': 56,
+        'application_start_date': datetime.date(2026, 12, 5),
+        'application_end_date': datetime.date(2026, 12, 21),
+        'exam_date': None,
+        'max_age': 30,
+        'min_age': None,
+        'salary_min': Decimal('22000'),
+        'salary_max': Decimal('60000'),
+        'application_fee': Decimal('700'),
+        'application_link': 'https://www.rcfltd.com/hrrecruitment/recruitment-1',
+        'update_date': datetime.date(2026, 12, 4),
+        'update_note': (
+            'RCF has cancelled the 25 Junior Fireman Grade II posts from this advertisement (corrigendum of 4 '
+            'December 2026). The remaining 56 posts continue, and a revised detailed advertisement was issued.'
+        ),
+        'meta_description': (
+            'Rashtriya Chemicals and Fertilizers (RCF) recruitment 2026: 56 Technician Trainee and Equipment '
+            'Attendant posts. Apply by 21 Dec 2026.'
+        ),
+        'eligibility': (
+            'Technician Trainee (Mechanical, Electrical or Instrumentation): a full-time three-year diploma in that '
+            'branch (or an allied branch whose name starts with it) from a UGC/AICTE-recognised institution plus '
+            'one-year BOAT apprenticeship training completed after the diploma; or a 3.5 or 4-year sandwich-pattern '
+            'diploma; lateral entry to the second year after HSC (Science) is accepted. At least 55% in the last '
+            'year or the average of the last two semesters (50% for SC/ST).\n'
+            'Instrumentation only: a B.Sc (Physics) with Chemistry as a subject plus the NCVT Instrument Mechanic '
+            '(Chemical Plant) trade passed after the degree, with 55% (50% for SC/ST), is also accepted.\n'
+            'Equipment Attendant Grade II: SSC (10th) passed, a valid heavy motor vehicle driving licence (a '
+            'learner licence is not accepted) and 2 years of experience driving heavy vehicles (training does not '
+            'count).\n'
+            'Ex-servicemen with an equivalent AICTE/MHRD-recognised qualification gained in service need not have a '
+            'full-time course.\n\n'
+            'Upper age on 1 February 2026 (the cut-off date the advertisement gives for qualification, age and '
+            'experience): 30 years for UR, 33 for OBC (NCL) and 35 for SC/ST against reserved posts. PwBD: up to '
+            '10 years (UR/EWS), 13 (OBC) or 15 (SC/ST). Ex-servicemen: military service plus 3 years; children and '
+            'family members of victims of the 1984 riots: 5 more years.'
+        ),
+        'description': (
+            'Rashtriya Chemicals and Fertilizers Limited (RCF), a Navratna central PSU with plants at Trombay '
+            '(Chembur, Mumbai) and Thal (Raigad), is recruiting in the unionised (workman) category under '
+            'Advertisement No. 15072026:\n'
+            'Technician (Mechanical) Trainee: 11 (UR 5, SC 1, ST 1, OBC 3, EWS 1).\n'
+            'Technician (Electrical) Trainee: 20 (UR 10, SC 2, ST 1, OBC 5, EWS 2).\n'
+            'Technician (Instrumentation) Trainee: 9 (UR 4, SC 1, ST 2 backlog, OBC 2).\n'
+            'Equipment Attendant Grade II: 16 (UR 8, SC 1, ST 1, OBC 5, EWS 1).\n'
+            'Six ex-servicemen posts are included across these. Postings can be at Trombay, Thal or any project '
+            'site, with rotating shifts including nights. The Technician jobs need high physical fitness; the '
+            'Equipment Attendant operates pay loaders, dozers, fork lifts, dumpers and similar heavy equipment.\n\n'
+            'Selection: a 90-minute online test of 100 questions (200 marks) with 0.25 negative marking: 80 '
+            'questions on the qualifying course of the discipline and 20 on English, quantitative aptitude, '
+            'reasoning and general awareness. The test is held in Mumbai and Nagpur in Marathi, Hindi and English. '
+            'Candidates are shortlisted 1:7 for document scrutiny and a qualifying skill test; there is no '
+            'interview. Documents must be uploaded with the online application, as no later chance is given.\n\n'
+            'Pay: Technician Trainees get a stipend of Rs 22,000 a month for six months of training, with free '
+            'shared hostel or quarters, then join as Technician Grade II (A6, Rs 22,000-60,000; gross about Rs '
+            '49,080 a month). Equipment Attendant Grade II is grade A3 (Rs 18,000-42,000; gross about Rs 40,100 a '
+            'month). Both get performance pay, free medical care, gratuity and provident fund.\n\n'
+            'Fee: Rs 700 plus bank charges and GST for General, EWS and OBC (NCL). SC, ST, women, PwBD and '
+            'ex-servicemen pay no fee. SC/ST candidates and outstation candidates called for the skill test get '
+            'travel fare reimbursed as set out in the advertisement.\n\n'
+            'Important dates: apply online on rcfltd.com (HR > Recruitment > Apply Online) from 5 pm on 5 '
+            'December 2026 to 5 pm on 21 December 2026. The test date will be given on the admit card.'
+        ),
+    },
+    {
+        'source': 'UKSSSC Advt. No. 85/UKSSSC/2026 dated 25 Nov 2026 (official PDF on sssc.uk.gov.in, in Hindi)',
+        'slug': 'uksssc-sub-inspector-200-posts-2026',
+        'location': ('Thano Road, near Maharana Pratap Sports College, Raipur', 'Dehradun', 'Uttarakhand', '248008'),
+        'qualification': 'graduate',
+        'title': 'UKSSSC Sub Inspector Recruitment 2026: Uttarakhand Police SI, Platoon Commander, Fire Officer (200 Posts)',
+        'organization': 'uksssc',
+        'category': 'police',
+        'state': 'Uttarakhand',
+        'vacancies': 200,
+        'application_start_date': datetime.date(2026, 12, 1),
+        'application_end_date': datetime.date(2026, 12, 31),
+        'exam_date': datetime.date(2027, 4, 18),
+        'max_age': 35,
+        'min_age': 21,
+        'salary_min': Decimal('44900'),
+        'salary_max': Decimal('142400'),
+        'application_fee': Decimal('300'),
+        'application_link': 'https://sssc.uk.gov.in',
+        'meta_description': (
+            'UKSSSC Sub Inspector recruitment 2026: 200 Uttarakhand Police SI, Platoon Commander, Fire Second '
+            'Officer and Excise posts for graduates. Apply by 31 Dec 2026.'
+        ),
+        'eligibility': (
+            'Sub Inspector (Civil Police and Intelligence) and Platoon Commander (PAC/IRB/SDRF): a graduation degree '
+            'from a university established by law in India, or an equivalent qualification.\n'
+            'Fire Second Officer: a graduation degree in science; a computer applications certificate of at least '
+            '6 months from a recognised institution gets preference.\n'
+            'Deputy Excise Inspector: Intermediate (12th) from the Uttarakhand board or an equivalent.\n'
+            'Ex-servicemen need only Intermediate for the police and fire posts. Two years in the Territorial Army or '
+            'an NCC B or C certificate gets preference.\n'
+            'Candidates must meet one of these: registered at an employment office in Uttarakhand by the last date, '
+            'or hold an Uttarakhand domicile/permanent residence certificate, or have passed high school and '
+            'intermediate from recognised institutions in Uttarakhand (with exceptions in the advertisement for '
+            'some serving employees and their families).\n\n'
+            'Age on 1 July 2026: 21 to 35 years for the police and fire posts (born between 2 July 1991 and 1 July '
+            '2005); 21 to 42 years for Deputy Excise Inspector (born between 2 July 1984 and 1 July 2005). '
+            'Relaxation of 5 years for SC, ST and OBC of Uttarakhand and for dependants of Uttarakhand freedom '
+            'fighters; ex-servicemen of Uttarakhand may deduct their military service, and qualify if the result is '
+            'no more than 3 years above the limit. Reservation applies only to residents of Uttarakhand.\n\n'
+            'Physical standards (Appendix 1(a)) for Sub Inspector and Platoon Commander: height for men 167.7 cm '
+            '(General/SC/OBC), 160 cm (ST), 162.6 cm (hill areas); for women 152 cm (General/SC/OBC) and 147 cm '
+            '(ST/hill areas). Men\'s chest 78.8 cm unexpanded and 83.8 cm expanded (76.5/81.5 cm for ST and hill '
+            'candidates). Women must weigh at least 45 kg. Fire Second Officer has the same limits; '
+            'for Deputy Excise Inspector see the appendix. Eyesight 6/6 and 6/9 without glasses; '
+            'knock-knee, flat feet, varicose veins, colour blindness and similar defects disqualify.'
+        ),
+        'description': (
+            'The Uttarakhand Subordinate Service Selection Commission (UKSSSC) has advertised 200 uniformed Sub '
+            'Inspector level (Group C) posts by direct recruitment under Advertisement No. 85/UKSSSC/2026:\n'
+            'Sub Inspector, Civil Police (men and women): 93 posts (UR 52, SC 11, ST 8, OBC 13, EWS 9; 27 for '
+            'Uttarakhand women).\n'
+            'Sub Inspector, Intelligence (men and women): 19 posts (UR 15, EWS 4; 5 for Uttarakhand women).\n'
+            'Platoon Commander (men), PAC/IRB/SDRF: 81 posts (UR 43, SC 14, ST 3, OBC 12, EWS 9).\n'
+            'Fire Second Officer: 5 posts (UR 2, SC 2, OBC 1).\n'
+            'Deputy Excise Inspector (Excise Department): 2 posts (UR).\n'
+            'The police and fire posts are in pay level 7 (Rs 44,900-1,42,400), permanent and pensionable under the '
+            'contributory scheme; Deputy Excise Inspector is level 5 (Rs 29,200-92,300).\n\n'
+            'Selection in two stages: first the physical standard and physical efficiency test under the 2025 '
+            'Uniformed Sub Inspector rules (amended 2026), then a 200-mark objective offline (OMR) written exam '
+            'on subjects related to the post\'s qualification, with 1/4 negative marking. The syllabus will be '
+            'published separately. Minimum qualifying marks in the written exam: 45% for UR, EWS and OBC, 35% for SC '
+            'and ST. The final merit list is based on the written exam.\n\n'
+            'Physical efficiency test for Sub Inspector and Platoon Commander (all events must be passed): men run 5 '
+            'km in 32 minutes, throw a cricket ball 50 m, long jump 13 feet and do 5 chin-ups; women run 2 km in 15 '
+            'minutes, throw 20 m, long jump 8 feet and finish a 25 m x 4 shuttle race in 30 seconds. Fire Second '
+            'Officer candidates instead carry a 65 kg (men) or 45 kg (women) weight 90 m in 1 minute. Hill-area '
+            'and ST candidates must upload their certificates to claim the lower physical standards. Our police '
+            'physical test guide explains how to prepare.\n\n'
+            'Selected police and fire candidates sign a bond to serve at least 5 years from the start of training, '
+            'or repay training costs and stipend.\n\n'
+            'Fee: Rs 300 for UR and Uttarakhand OBC; Rs 150 for Uttarakhand SC, ST and EWS; no fee for orphans. '
+            'Pay online by card, net banking or UPI. Registration uses Aadhaar, and the high school certificate and '
+            'both sides of the Aadhaar card must be uploaded; the photo is taken live by camera.\n\n'
+            'Important dates: apply online on sssc.uk.gov.in from 1 December 2026 to 31 December 2026; correct '
+            'the form from 4 to 6 January 2027; written exam (tentative) 18 April 2027. Admit cards are only on the '
+            'Commission\'s website.'
+        ),
+    },
+    {
+        'source': 'UKSSSC Advt. No. 86/UKSSSC/2026 dated 30 Nov 2026 (official PDF on sssc.uk.gov.in, in Hindi)',
+        'slug': 'uksssc-draftsman-surveyor-cartographer-186-posts',
+        'location': ('Thano Road, near Maharana Pratap Sports College, Raipur', 'Dehradun', 'Uttarakhand', '248008'),
+        'qualification': '10th',
+        'title': 'UKSSSC Draftsman, Surveyor, Cartographer Recruitment 2026: 186 Posts (Advt 86/2026)',
+        'organization': 'uksssc',
+        'category': 'engineering',
+        'state': 'Uttarakhand',
+        'vacancies': 186,
+        'application_start_date': datetime.date(2026, 12, 8),
+        'application_end_date': datetime.date(2027, 1, 7),
+        'exam_date': datetime.date(2027, 5, 2),
+        'max_age': 42,
+        'min_age': 18,
+        'salary_min': Decimal('25500'),
+        'salary_max': Decimal('112400'),
+        'application_fee': Decimal('300'),
+        'application_link': 'https://sssc.uk.gov.in',
+        'meta_description': (
+            'UKSSSC Draftsman, Surveyor and Cartographer recruitment 2026: 186 Group C posts for civil diploma '
+            'and draftsman ITI holders. Apply by 7 Jan 2027.'
+        ),
+        'eligibility': (
+            'Draftsman (Irrigation, 48): any one of a three-year civil engineering diploma (Uttarakhand Board of '
+            'Technical Education or another recognised institution), or a draftsmanship (naksha-navisi) '
+            'certificate from the Uttarakhand board, Roorkee University, BHU (3 years), AMU (2.5 years) or the '
+            'NCVT/ITI.\n'
+            'Surveyor (Forest, 31): a diploma of at least 2 years in surveying, or a civil engineering diploma.\n'
+            'Cartographer (PWD 29, Rural Works 20, Forest 17): PWD - high school plus a cartographer diploma from a '
+            'polytechnic, ITI or university; Rural Works - NCVT certificate in Draughtsman (Civil); Forest - a '
+            'cartography certificate or civil engineering diploma.\n'
+            'Cartographer, Subordinate Agriculture Service Grade 2 (10): high school plus a cartography or '
+            'draftsmanship certificate (Roorkee, Uttarakhand board, BHU, AMU, NCVT) or a civil engineering diploma.\n'
+            'Draftsman (Minor Irrigation, 5): high school plus a draftsman certificate from the Uttarakhand '
+            'technical education board or equivalent.\n'
+            'Technical Manager (Uttarakhand Forest Development Corporation, 4): a cartography certificate or civil '
+            'engineering diploma.\n'
+            'Draftsman (UPCL power corporation, 19): a draftsmanship certificate or civil engineering diploma from '
+            'the institutions listed in the advertisement, or an ITI draftsman certificate.\n'
+            'Draftsman (BRIDCUL, 3): a diploma or certificate in engineering draftsman course plus 2 years of '
+            'experience after qualifying.\n'
+            'Knowledge of Hindi in Devanagari is required for several posts. Candidates must be registered at an '
+            'Uttarakhand employment office, or hold Uttarakhand domicile, or have passed high school and '
+            'intermediate in Uttarakhand.\n\n'
+            'Age on 1 July 2026: 18 to 42 years for most posts (born between 2 July 1984 and 1 July 2008); 21 to 42 '
+            'years for Draftsman (Irrigation), Technical Manager and Draftsman (BRIDCUL). Relaxation: 5 years for '
+            'SC, ST and OBC of Uttarakhand and for dependants of Uttarakhand freedom fighters, 10 years for '
+            'Uttarakhand divyang candidates; ex-servicemen may deduct military service (result within 3 years of '
+            'the limit).'
+        ),
+        'description': (
+            'The Uttarakhand Subordinate Service Selection Commission (UKSSSC) has advertised 186 Group C technical '
+            'posts in Uttarakhand departments under Advertisement No. 86/UKSSSC/2026:\n'
+            'Draftsman, Irrigation Department: 48.\n'
+            'Surveyor, Forest Department: 31.\n'
+            'Cartographer, Public Works Department: 29.\n'
+            'Cartographer, Rural Works Department: 20.\n'
+            'Cartographer, Forest Department: 17.\n'
+            'Cartographer, Subordinate Agriculture Service Grade 2: 10.\n'
+            'Draftsman, Minor Irrigation Department: 5.\n'
+            'Technical Manager, Uttarakhand Forest Development Corporation: 4.\n'
+            'Draftsman, Uttarakhand Power Corporation (UPCL): 19.\n'
+            'Draftsman, BRIDCUL: 3.\n'
+            'Pay: the first seven posts are level 6 (Rs 35,400-1,12,400); Technical Manager level 5 (Rs '
+            '29,200-92,300); UPCL Draftsman level 4 (Rs 27,200-86,100); BRIDCUL Draftsman level 4 (Rs 25,500-81,100). '
+            'The category-wise split of each post, including posts for Uttarakhand women, ex-servicemen and '
+            'divyang candidates, is in the advertisement.\n\n'
+            'Selection: one offline (OMR) objective written exam of 100 marks in 2 hours, on subjects related to the '
+            'qualification for the post, with 1/4 negative marking. Minimum marks: 45% for UR, EWS and OBC; 35% for '
+            'SC and ST. The merit list is made on the written exam marks; the syllabus will be published '
+            'separately.\n\n'
+            'Fee: Rs 300 for UR and Uttarakhand OBC; Rs 150 for Uttarakhand SC, ST, EWS and divyang candidates; no '
+            'fee for orphans. Registration uses Aadhaar; the high school certificate, both sides of the Aadhaar '
+            'card and, for posts that need it, the experience certificate must be uploaded.\n\n'
+            'Important dates: apply online on sssc.uk.gov.in from 8 December 2026 to 7 January 2027; correct the '
+            'form from 11 to 13 January 2027; written exam (tentative) 2 May 2027.'
         ),
     },
 ]
