@@ -57,6 +57,47 @@ RESULTS = [
             'selection process covers the stages in more detail.'
         ),
     },
+    {
+        # Source: DSSSB Result Notice No. 394 dated 09.12.2026 (dsssb.delhi.gov.in circulars-orders/notice_no_394.pdf)
+        'slug': 'dsssb-lab-technician-814-24-result-2026',
+        'exam_name': 'DSSSB Lab Technician (Post Code 814/24) Final Result',
+        'organization': 'dsssb',
+        'category': 'medical',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 9),
+        'total_posts': 55,
+        'result_pdf_link': 'https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/notice_no_394.pdf',
+        'meta_description': (
+            'DSSSB Lab Technician result (post code 814/24, Result Notice 394, 9 Dec 2026): 42 candidates '
+            'nominated for Delhi H&FW, NDMC and Drugs Control. Cut-offs inside.'
+        ),
+        'description': (
+            'The Delhi Subordinate Services Selection Board (DSSSB) published Result Notice No. 394 on 9 December '
+            '2026 for post code 814/24: Lab Technician (Group III) (Cardiology etc.) and Lab Technician (Group IV) '
+            '(Biochemistry etc.) in the Health & Family Welfare department, Lab Technician in NDMC, and Laboratory '
+            'Technician in the Drugs Control Department. These posts were advertised in Advertisement 06/2024 of 5 '
+            'March 2024 with 55 vacancies: 38 for Group III and 6 for Group IV in Health & Family Welfare, 10 in '
+            'NDMC and 1 in Drugs Control.\n\n'
+            'How the result was made: 1,883 candidates took the online Tier I exam on 22 June 2025. Their marks '
+            'were published with Notice No. 313 of 5 February 2026, and 152 qualified candidates were asked to '
+            'upload documents in the e-dossier and give their post preferences in OARS between 10 and 24 February '
+            '2026. Posts and departments were allotted on merit-cum-preference, and DSSSB says an allotment cannot '
+            'be changed.\n\n'
+            'Who was selected: 42 candidates are provisionally nominated, by roll number, in the notice. Lab '
+            'Technician Group III (H&FW): 30 (UR 9, UR ex-serviceman 1, UR PwBD 1, EWS 3, OBC 9, SC 5, ST 3). '
+            'Group IV (H&FW): 3 (UR 1, ST 2). NDMC: 7 (EWS 1, OBC 4, SC 1, ST 1). Drugs Control: 1 (UR). The '
+            'recruitment for this post code is now closed, there is no waiting list, and unfilled vacancies are '
+            'carried forward by the departments.\n\n'
+            'Cut-off marks of the last selected candidate: Group III (H&FW) - UR 122.66, EWS 108.50, OBC 103.43, '
+            'SC 112.26, ST 84.59, PwBD (category c) 70.97, ex-servicemen 109.24. Group IV (H&FW) - UR 158.16, ST '
+            '78.74. NDMC - EWS 125.22, OBC 122.08, SC 142.53, ST 78.26. Drugs Control - UR 160.64.\n\n'
+            'What happens next: DSSSB has not checked the e-dossier documents. Each department will verify '
+            'eligibility as on the cut-off date of 19 April 2024 (qualification, age, experience), caste, OBC '
+            '(Delhi) non-creamy layer, EWS and disability certificates, and identity, before issuing offers of '
+            'appointment. Being named in the result does not by itself give a right to the post. To check: open '
+            'the result notice PDF and search for your roll number.'
+        ),
+    },
 ]
 
 
