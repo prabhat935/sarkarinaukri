@@ -15,6 +15,55 @@ from content.search_ping import SITE_URL, notify
 
 RESULTS = [
     {
+        # Source: UPPRPB notice No. PRPB-B (Aarakshi PAC evam anya sanvarg) 07/2025 dated 16.11.2026, "Uttar Pradesh
+        # Police mein Aarakshi Nagrik Police evam samakaksh padon par seedhi bharti-2025 ... prasamanyikrit ank
+        # prakashan", on uppbpb.gov.in; score link upcons2025.com from the same home page
+        'slug': 'up-police-constable-2025-normalised-score',
+        'exam_name': 'UP Police Constable 2025 Normalised Score Card (32,679 Posts)',
+        'organization': 'upprb',
+        'category': 'police',
+        'exam_year': 2025,
+        'result_date': datetime.date(2026, 11, 16),
+        'total_posts': 32679,
+        'result_pdf_link': 'https://uppbpb.gov.in/',
+        'meta_description': (
+            'UP Police Constable 2025 normalised marks: link open 16 November to 15 December 2026. How to get your '
+            'score by email, and what the notice says.'
+        ),
+        'description': (
+            'The Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB, Lucknow) has opened a link for '
+            'candidates to get their normalised marks (prasamanyikrit ank) in the direct recruitment of Constable '
+            '(Civil Police) and equivalent posts 2025. The recruitment filled 32,679 posts under the advertisement '
+            'of 31 December 2025, and the Board declared the final selection result on its website on 14 October '
+            '2026.\n\n'
+            'Last date: the link is open from 16 November 2026 to 15 December 2026 only. The Board says the '
+            'facility ends on its own after that. In special circumstances, if a candidate applies, the Board may '
+            'send the normalised marks by email.\n\n'
+            'How to get your score: open the link "normalised marks for Constable 2025" on the home page of '
+            'uppbpb.gov.in (it leads to upcons2025.com). Log in with your registration number and date of birth. '
+            'After logging in, click the tab "Click here for normalised Score". The score is then sent to the '
+            'email address you registered with, not shown on screen, so make sure that email account is active.\n\n'
+            'Problems: if you have a technical difficulty seeing your score, use the helpdesk number given on the '
+            'portal.\n\n'
+            'What the Board says about the marks: although care was taken in preparing and uploading them, the '
+            'Board is not responsible for any technical error, and no candidate gets any benefit or right from a '
+            'wrong entry. Requests under the Right to Information Act, 2005 about the information in this notice '
+            'will not be accepted or considered separately.\n\n'
+            'The notice, dated 16 November 2026, is signed by the Additional Secretary (Recruitment) of the Board. '
+            'This is the 2025 recruitment. The Board\'s new UP Police Constable 2026 recruitment (2,954 posts) and SI '
+            '2026 recruitment (1,668 posts) are separate and are open for applications now.'
+        ),
+        'summary_hi': (
+            'भर्ती: उत्तर प्रदेश पुलिस आरक्षी नागरिक पुलिस एवं समकक्ष पद सीधी भर्ती-2025, कुल 32,679 पद\n'
+            'अंतिम परिणाम: 14 अक्टूबर 2026 को घोषित\n'
+            'प्रसामान्यीकृत अंक: लिंक 16 नवंबर से 15 दिसंबर 2026 तक खुला\n'
+            'तरीका: uppbpb.gov.in पर लिंक, पंजीकरण संख्या और जन्मतिथि से लॉगिन\n'
+            'अंक कहाँ मिलेंगे: "Click here for normalised Score" पर क्लिक करने पर पंजीकृत ई-मेल पर\n'
+            'समस्या: पोर्टल पर दिए हेल्पडेस्क नंबर पर संपर्क करें\n'
+            'ध्यान दें: 15 दिसंबर के बाद लिंक अपने आप बंद हो जाएगा'
+        ),
+    },
+    {
         # Source: upessc.up.gov.in/Home/news - "antim chayan parinam" (Principal Exam 2026, Advt No. 02/2026 selection
         # list, 4 pages, 110 names, panel under Rule 30(10) of the UPESSC Rules 2023; PDF created 20.11.2026) and
         # "cutoff" (Male 243.00, Female 243.00); detailed advertisement 02/2026 (dates p.2, 111 posts para 2.1)
