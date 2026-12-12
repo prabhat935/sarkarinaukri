@@ -15,6 +15,122 @@ from content.search_ping import SITE_URL, notify
 
 RESULTS = [
     {
+        # Source: rssb.rajasthan.gov.in/results (Exam Name: UPPER PRIMARY SCHOOL TEACHER), order F.14(162)RSSB/
+        # ARTHANA/SAN.SHI.VI./ADHY/BHARTI/2024 Part File(3) of 09.12.2026 "Final Recommendation and Cut-Off Marks
+        # (Math-SCI)" (8 pages, RajKaj 25804858) and Part File order of 10.12.2026 "Final Recommendation and Cut Off
+        # Marks (ENGLISH)" (2 pages, RajKaj 25826171). The Hindi final recommendation PDF listed on 09.12.2026
+        # returned 404 on the RSSB server, so Hindi figures are not given here.
+        'slug': 'rssb-sanskrit-upper-primary-teacher-2025-result',
+        'exam_name': 'RSSB Upper Primary Teacher (Sanskrit Education) Level-2 2025 Final Result and Cut-off',
+        'organization': 'rssb',
+        'category': 'teaching',
+        'exam_year': 2025,
+        'result_date': datetime.date(2026, 12, 9),
+        'total_posts': 2123,
+        'result_pdf_link': 'https://rssb.rajasthan.gov.in/storage/result_item/1796810591.pdf',
+        'meta_description': (
+            'RSSB Upper Primary Teacher (Sanskrit Education) 2025 final result: 946 selected in Maths-Science, '
+            'category cut-offs, English update.'
+        ),
+        'description': (
+            'The Rajasthan Staff Selection Board (RSSB), Jaipur, has started issuing the final results of the '
+            'Upper Primary School Teacher (Sanskrit Education) Level-2 (classes 6 to 8) Direct Recruitment 2025. '
+            'This is the teacher recruitment for the Sanskrit Education Department of Rajasthan. The Board '
+            'published the Maths-Science and Hindi final recommendations on 9 December 2026 and an English update on '
+            '10 December 2026, in the Result section of rssb.rajasthan.gov.in (choose Exam Name "UPPER PRIMARY '
+            'SCHOOL TEACHER").\n\n'
+            'About the recruitment: 2,123 posts in five subjects under advertisement 09/2025 dated 6 November 2025, '
+            'amended on 7 November 2025 and 19 May 2026.\n\n'
+            'Maths-Science final result: the written exam for this subject was held on 18 January 2026, with 970 '
+            'posts in the non-scheduled area and 74 in the scheduled area. On 4 June 2026 about two times as many '
+            'candidates were shortlisted for document verification. Based on the department\'s verification '
+            'report, the Board has now finally selected 946 candidates, 877 in the non-scheduled area and 69 in the '
+            'scheduled area, and sent their names to the Sanskrit Education Department for appointment. The '
+            'results of 53 candidates (51 non-scheduled, 2 scheduled) have been kept provisional; the Board will '
+            'publish their details separately.\n\n'
+            'Maths-Science cut-off marks, non-scheduled area: General 221.8404, OBC 218.8357, EWS 214.4977 (female '
+            '214.0563), MBC 212.2817 (female 202.6009), SC 202.939 (female 201.0516), ST 195.5962. General widow '
+            '131.7746, divorcee 194.6009, ex-serviceman 111.2113. Persons with disabilities: locomotor/cerebral palsy '
+            '181.5869, blind/low vision 146.6761, intellectual and multiple disabilities 111.7746, hearing impaired '
+            '108.5446; sportsperson 179.8122.\n\n'
+            'Maths-Science cut-off marks, scheduled area: General 205.831 (female 203.3803), SC 199.3803, ST '
+            '173.5869 (female 163.5775); locomotor/cerebral palsy 131.784, blind/low vision 129.2207.\n\n'
+            'English update (10 December 2026): after the English result of 1 December 2026, the Board finally '
+            'selected two more scheduled-area candidates and withdrew the recommendation of two others. The revised '
+            'scheduled-area cut-off is General 164.4218 and ST 130.9388; all other English cut-offs stay the same.\n\n'
+            'To check your name, open the PDF for your subject and area and look for your roll number. The Board '
+            'asks candidates to keep checking rssb.rajasthan.gov.in for further updates.'
+        ),
+        'summary_hi': (
+            'भर्ती: RSSB उच्च प्राथमिक विद्यालय अध्यापक (संस्कृत शिक्षा) लेवल-2, कक्षा 6 से 8, सीधी भर्ती 2025, '
+            'विज्ञापन 09/2025, 5 विषयों में कुल 2123 पद\n'
+            'गणित-विज्ञान अंतिम परिणाम (9 दिसंबर 2026): कुल 946 चयनित (गैर अनुसूचित क्षेत्र 877, अनुसूचित क्षेत्र 69)\n'
+            'कट-ऑफ (गैर अनुसूचित, गणित-विज्ञान): सामान्य 221.8404, OBC 218.8357, EWS 214.4977, MBC 212.2817, '
+            'SC 202.939, ST 195.5962\n'
+            'कट-ऑफ (अनुसूचित क्षेत्र, गणित-विज्ञान): सामान्य 205.831, SC 199.3803, ST 173.5869\n'
+            'प्रोविजनल: 53 अभ्यर्थियों का परिणाम रोका गया\n'
+            'अंग्रेजी (10 दिसंबर): अनुसूचित क्षेत्र में 2 और चयनित, संशोधित कट-ऑफ सामान्य 164.4218, ST 130.9388'
+        ),
+    },
+    {
+        # Source: UPSSSC notice No. 293/07/Computer Anubhag (Barah)/2025-26/11-Pariksha/2024 dated 01.12.2026 signed
+        # by the Secretary (41-page PDF on upsssc.gov.in Notifications/Advertisements: 2-page notice with category
+        # tables, 38-page roll number list, cut-off page No. 1453/Gopan/1/6/2025/2026 dated 01.12.2026)
+        'slug': 'upsssc-female-health-worker-2024-final-result',
+        'exam_name': 'UPSSSC Female Health Worker (ANM) Final Result: 5,261 Selected, Cut-off',
+        'organization': 'upsssc',
+        'category': 'medical',
+        'exam_year': 2024,
+        'result_date': datetime.date(2026, 12, 1),
+        'total_posts': 5272,
+        'result_pdf_link': 'https://upsssc.gov.in/AllNotifications.aspx',
+        'meta_description': (
+            'UPSSSC Swasthya Karyakarta (Mahila) final result: 5,261 selected for 5,272 posts, category-wise '
+            'cut-off marks and selection numbers.'
+        ),
+        'description': (
+            'The Uttar Pradesh Subordinate Services Selection Commission (UPSSSC, Lucknow) has declared the final '
+            'selection result of the Female Health Worker (Swasthya Karyakarta Mahila) Main Exam under '
+            'Advertisement 11-Exam/2024, based on PET 2023. The notice is dated 1 December 2026 and is signed by '
+            'the Commission\'s Secretary. The PDF on upsssc.gov.in (Notifications/Advertisements) has the notice, a '
+            '38-page list of selected roll numbers and a one-page cut-off table.\n\n'
+            'About the recruitment: 5,272 posts under the Directorate General of Family Welfare, Uttar Pradesh: '
+            '4,892 under general selection and 380 under special selection. Applications closed on 27 November '
+            '2024 and the written exam was held on 11 January 2026. Selection was by merit on the written marks, '
+            'with bonus (adhimani) marks added where they applied, after eligibility and record checks.\n\n'
+            'Selected: 5,261 candidates in all, 4,881 against the 4,892 general selection posts and 380 against the '
+            '380 special selection posts. In general selection, 10 ST posts went unfilled for lack of candidates '
+            'and were carried forward, and 1 SC post has been kept vacant under a High Court order.\n\n'
+            'General selection by category (posts / selected): Unreserved 2,399 / 2,399; SC 435 / 434; ST 10 / 0; '
+            'OBC 1,559 / 1,559; EWS 489 / 489. Horizontal reservation: 29 dependants of freedom fighters were '
+            'selected against 97 posts; no ex-servicemen (244 posts) or outstanding sportspersons (97 posts) were '
+            'available, so those posts went to other candidates in merit order. All posts are for women.\n\n'
+            'Special selection: 380 posts were reserved for ST candidates, but only 133 ST candidates were '
+            'available. Under the UP reservation law, the remaining 247 posts went to SC candidates in merit '
+            'order.\n\n'
+            'Cut-off marks, general selection (marks of the last selected candidate): Unreserved 66.25, SC 62.00, '
+            'OBC 61.25, EWS 60.00; no ST candidate available; dependants of freedom fighters 33.75.\n'
+            'Cut-off marks, special selection: ST 31.75; SC (against the remaining ST posts) 60.25; dependants of '
+            'freedom fighters 42.50.\n\n'
+            'Some candidates were included provisionally for various reasons; their final selection depends on '
+            'the Commission or the Family Welfare department. The whole result is also subject to orders in writ '
+            'petitions and special appeals pending in the High Court, and to any future cases.\n\n'
+            'To check your name, open the 1 December 2026 Swasthya Karyakarta (Mahila) notice in the '
+            'Notifications/Advertisements section of upsssc.gov.in and search the list for your roll number.'
+        ),
+        'summary_hi': (
+            'भर्ती: UPSSSC स्वास्थ्य कार्यकर्ता (महिला) मुख्य परीक्षा, विज्ञापन 11-परीक्षा/2024 (PET 2023), '
+            'परिवार कल्याण महानिदेशालय उत्तर प्रदेश\n'
+            'पद: कुल 5272 (सामान्य चयन 4892, विशेष चयन 380)\n'
+            'लिखित परीक्षा: 11 जनवरी 2026; अंतिम परिणाम: 1 दिसंबर 2026\n'
+            'चयनित: कुल 5261 (सामान्य चयन 4881, विशेष चयन 380)\n'
+            'कट-ऑफ (सामान्य चयन): अनारक्षित 66.25, अनुसूचित जाति 62.00, OBC 61.25, EWS 60.00\n'
+            'कट-ऑफ (विशेष चयन): अनुसूचित जनजाति 31.75, अनुसूचित जाति 60.25\n'
+            'विशेष चयन: ST के 133 उम्मीदवार ही उपलब्ध, शेष 247 पदों पर SC उम्मीदवार चयनित\n'
+            'अपना नाम: upsssc.gov.in पर 1 दिसंबर 2026 की सूचना में रोल नंबर देखें'
+        ),
+    },
+    {
         # Source: rssb.rajasthan.gov.in/results (Exam Name: Forester), 08.12.2026 - "Information Regarding Online
         # Scrutiny form of Provisionally Selected Candidates For Document Verification And Cut Off Marks" (3 pages,
         # F29(84)/RSSB/Result_Cell/Forester/2026, cut-off tables, scrutiny portal 10-14.12.2026) and "List of
@@ -1005,6 +1121,102 @@ RESULTS = [
 
 
 ADMIT_CARDS = [
+    {
+        # Source: RSSB notice P.8(163)RSSB/Pa-Aa/Li-Gre-II/Kani-Saha-Sa-Si-Bha-Pariksha/2026, RajKaj 25830302 (4 pages,
+        # rssb.rajasthan.gov.in/storage/news_item/1796901648.pdf) - "LDC Grade II / Junior Assistant 2026: Typing
+        # Test Instructions & Schedule For Candidates"
+        'slug': 'rssb-ldc-junior-assistant-2026-typing-test',
+        'exam_name': 'RSSB LDC Grade II / Junior Assistant 2026 Typing Test (21 to 29 December)',
+        'organization': 'rssb',
+        'category': 'state-psc',
+        'exam_date': datetime.date(2026, 12, 21),
+        'admit_card_date': datetime.date(2026, 12, 14),
+        'download_link': 'https://recruitment.rajasthan.gov.in/rectlogingetadmitcard',
+        'exam_duration': '40 minutes',
+        'description': (
+            'The Rajasthan Staff Selection Board (RSSB), Jaipur, will hold Phase II of the Clerk Grade II (LDC) / '
+            'Junior Assistant Combined Direct Recruitment Exam 2026, the computer-based Hindi and English typing '
+            'speed and efficiency test, in Jaipur district on 21, 22, 23, 24, 26, 28 and 29 December 2026. The '
+            'recruitment was advertised under advertisement 04/2026 dated 12 January 2026, and the written exam '
+            'was held on 5 July 2026. Only candidates shortlisted for Phase II in the result of 28 September 2026 '
+            'can take the typing test.\n\n'
+            'Shift timings: from 21 to 28 December there are three shifts a day, 9 to 10 am, 1 to 2 pm and 5 to 6 '
+            'pm. On 29 December there are two shifts, 9 to 10 am and 1 to 2 pm.\n\n'
+            'Test pattern: four parts of 10 minutes and 25 marks each: Hindi typing speed, English typing speed, '
+            'Hindi efficiency and English efficiency. To qualify you must score at least 9 marks in every one of '
+            'the four parts.\n\n'
+            'Admit card: the Board will not send admit cards separately. Download your provisional e-admit card '
+            'from 14 December 2026 with your SSO ID, or from recruitment.rajasthan.gov.in: open '
+            'recruitment.rajasthan.gov.in/rectlogingetadmitcard, click Get Admit Card, choose this recruitment and '
+            'enter your application number and date of birth. Detailed typing test instructions (22 October 2026) '
+            'and mock test instructions (3 December 2026) are on rssb.rajasthan.gov.in.\n\n'
+            'At the centre: arrive 2 hours before your shift for frisking and face recognition. Entry closes exactly '
+            '1 hour before the test starts, and no one is let in after that. Bring the e-admit card, an original '
+            'photo ID (Aadhaar card with date of birth; in special cases PAN card, passport, driving licence or '
+            'voter ID), a recent 2.5 cm x 2.5 cm colour photo (not older than a month) for the attendance sheet and '
+            'a transparent blue ball pen. Watches, phones, bags, calculators and any electronic device are not '
+            'allowed, and there is no place at the centre to keep them. Follow the Board\'s dress code: men in shirt or '
+            'T-shirt, kurta-pyjama or trousers; women in salwar suit, saree, shirt or kurta; a coat, sweater or '
+            'jersey without metal or big buttons is allowed but may have to be taken off for checking. Jeans are '
+            'not allowed; a candidate who comes in jeans is not turned away but is searched thoroughly first.'
+        ),
+        'instructions': (
+            'Download the e-admit card from 14 December 2026 through SSO ID or recruitment.rajasthan.gov.in '
+            '(application number and date of birth).\n\n'
+            'Reach the centre 2 hours early; the gate closes 1 hour before the test.\n\n'
+            'Carry the admit card, original photo ID (Aadhaar with date of birth), a recent 2.5 x 2.5 cm colour '
+            'photo and a transparent blue ball pen. No watch or electronic device.\n\n'
+            'You need at least 9 out of 25 in each of the four typing parts.'
+        ),
+    },
+    {
+        # Source: five UPSSSC notices dated 11.12.2026 on upsssc.gov.in (Notifications/Advertisements), signed by the
+        # Controller of Examinations: Nos. 302/25 (Advt 20-Exam/2026), 301/24 (18-Exam), 300/23 (17-Exam), 299/10
+        # (09-Exam) and 298/22 (14-Exam); fee and post numbers from the notices of 01.12.2026, Nos. 292/25, 291/24,
+        # 290/23, 289/10 and 288/22
+        'slug': 'upsssc-mains-20-22-dec-2026-exam-district-slip',
+        'exam_name': 'UPSSSC Main Exams 20 to 22 December 2026 (Auditor, Vet Pharmacist, LEO, Computer Operator)',
+        'organization': 'upsssc',
+        'category': 'state-psc',
+        'exam_date': datetime.date(2026, 12, 20),
+        'admit_card_date': datetime.date(2026, 12, 11),
+        'download_link': 'https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=MAIN&L=ac',
+        'exam_duration': '2 hours',
+        'description': (
+            'The Uttar Pradesh Subordinate Services Selection Commission (UPSSSC, Lucknow) has released the advance '
+            'intimation of exam district (pariksha janpad ki agrim suchna) for five main exams held under PET 2025 '
+            'between 20 and 22 December 2026. The Commission announced this in five notices dated 11 December '
+            '2026. The slip only tells you the district where your exam centre will be; it is not the admit card.\n\n'
+            'Exam schedule:\n'
+            'Auditor and Assistant Accountant, Advt 14-Exam/2026 (1,829 posts in various departments): 20 December '
+            '2026, 10 am to 12 noon.\n'
+            'Vidhan Bhawan Rakshak and Vidhan Bhawan Agnik / Agnirakshak, Advt 09-Exam/2026 (170 posts: 120 '
+            'Rakshak and 50 Agnik, Secretariat Administration Department): 20 December 2026, 3 pm to 5 pm.\n'
+            'Livestock Extension Officer (Pashudhan Prasar Adhikari), Advt 17-Exam/2026 (1,251 posts, Directorate '
+            'of Animal Husbandry): 21 December 2026, 10 am to 12 noon.\n'
+            'Veterinary Pharmacist, Advt 18-Exam/2026 (1,308 posts, Directorate of Animal Husbandry): 21 December '
+            '2026, 3 pm to 5 pm.\n'
+            'Computer Operator Grade-A and Assistant Computer Operator, Office of the Advocate General, Allahabad '
+            'High Court, Advt 20-Exam/2026 (12 posts): 22 December 2026, 10 am to 12 noon.\n\n'
+            'Pay the main exam fee first: shortlisted candidates can see the district slip, and later the admit '
+            'card, only after paying the main exam fee. According to the notices of 1 December 2026 the fee is Rs '
+            '200 for unreserved and OBC candidates and Rs 80 for SC and ST candidates; candidates with disabilities '
+            'pay nothing. Pay through the "Main Examination Fee Deposition" option on the UPSSSC home page.\n\n'
+            'How to download the slip: on upsssc.gov.in, under the Examination section, open "Download MAIN Exam '
+            'Advance Intimation of Exam District", then enter your registration number, date of birth, gender and '
+            'the verification code. The same facility is on the Commission\'s official mobile app.\n\n'
+            'Admit card: the Commission says it will announce the admit card date separately on its website. You '
+            'must carry a valid admit card to sit the main exam. When it is out, it will be under "Download MAIN '
+            'Exam Admit Card" on the home page.'
+        ),
+        'instructions': (
+            'Pay the main exam fee first (Rs 200 UR/OBC, Rs 80 SC/ST, nil for PwD); the district slip and the admit '
+            'card open only after payment.\n\n'
+            'Download the exam district slip from upsssc.gov.in with your registration number, date of birth and '
+            'gender. It is not the admit card.\n\n'
+            'Watch upsssc.gov.in for the admit card date and carry a valid admit card to the exam.'
+        ),
+    },
     {
         # Source: rect.crpf.gov.in - "Notice Admit Cards for the post of Constable (Tech & Tradesmen and Pioneer)
         # Examination-2026" (DIG Rectt, 04.12.2026), "Change of Recruitment Centre" notice (07.12.2026) and the
