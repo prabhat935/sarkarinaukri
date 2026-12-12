@@ -34,7 +34,7 @@ Once you clear prelims, shift to 70% mains preparation and 30% revision of preli
 <ul>
 <li>General Studies: Mains GS syllabus includes prelims topics with added depth (e.g., Polity, Economics, History)</li>
 <li>Current Affairs: Equally important for both stages</li>
-<li>Reasoning: Prelims tests basic reasoning; mains requires no reasoning but answer writing skills based on reasoning foundation</li>
+<li>Reasoning: in SSC CGL, reasoning appears in both Tier I and Tier II, so keep practising it throughout. In UPSC, reasoning is tested only in the qualifying CSAT paper at Prelims.</li>
 </ul>
 
 <p><strong>Mains-Only Subjects (Study after clearing prelims):</strong></p>
@@ -98,7 +98,7 @@ These carry absolute credibility and often provide wording that matches exam que
 <ul>
 <li>Environment: Mongabay India, Down to Earth magazine</li>
 <li>Defense & Security: Indian Defense Review, strategic studies publications</li>
-<li>Economy: MOODY's reports, WEF (World Economic Forum) publications</li>
+<li>Economy: the Economic Survey and Union Budget documents (indiabudget.gov.in), and RBI's monetary policy statements</li>
 </ul>
 
 <h2>What to Read vs. What to Skip</h2>
@@ -143,9 +143,9 @@ For each news item, write exactly 3 lines in your notes:</p>
 </ol>
 
 <p>Example:</p>
-<p>Event: PM inaugurated National Hydrogen Mission 2026<br>
-Why: India transitioning from coal to green energy; target of net-zero by 2070<br>
-Exam angle: Probable question about India's renewable energy targets, hydrogen production capacity</p>
+<p>Event: RBI's Monetary Policy Committee keeps the repo rate unchanged at its latest meeting (write the date and the rate from the RBI statement)<br>
+Why: the repo rate sets the cost of bank loans and is the RBI's main tool to control inflation<br>
+Exam angle: what the repo and reverse repo rates are, who sits on the Monetary Policy Committee, and the current rate</p>
 
 <h2>Revision Strategy</h2>
 <p><strong>Weekly Revision:</strong> Every Sunday, spend 30 minutes reviewing notes from the previous week. This ensures facts stay fresh.</p>
@@ -157,7 +157,7 @@ Exam angle: Probable question about India's renewable energy targets, hydrogen p
 <p><strong>1 Month Before Exam:</strong> Focus only on the condensed booklet. Do not read new news actively — just stay updated via headlines.</p>
 
 <h2>How Much Current Affairs to Expect</h2>
-<p>In SSC CGL Tier I, General Awareness has 25 questions, of which 8–10 are typically current affairs. In UPSC Prelims, 15–20 questions from current affairs across both GS Paper I and CSAT. Current affairs is roughly 15–25% of total marks across government exams.</p>
+<p>In SSC CGL Tier I, General Awareness has 25 questions, of which 8–10 are typically current affairs. In UPSC Prelims, current affairs appears in GS Paper I, often linked to static topics; the CSAT paper does not test current affairs. Current affairs is roughly 15–25% of total marks across government exams.</p>
 
 <p>Consistent daily reading for 20–30 minutes is far superior to cramming everything in the last month before the exam. Start your current affairs habit from Day 1 of your preparation and maintain it religiously.</p>
 """,
@@ -234,7 +234,7 @@ Exam angle: Probable question about India's renewable energy targets, hydrogen p
 <li><strong>Photo Identity Proof:</strong> Original and 1 photocopy. Acceptable: Aadhaar, PAN, Voter ID, Driving License, Passport</li>
 <li><strong>Educational Qualification Certificates:</strong> 10th, 12th, Graduation (as per exam requirements). Original + 1 photocopy each</li>
 <li><strong>Birth Certificate:</strong> To verify date of birth. 1 photocopy</li>
-<li><strong>Category Certificate (if applicable):</strong> SC/ST/OBC/EWS certificate issued within 1 year. Original + 1 photocopy</li>
+<li><strong>Category Certificate (if applicable):</strong> SC, ST, OBC or EWS certificate in the format the notice asks for (central format for central jobs). OBC non-creamy layer and EWS certificates must be for the year the notice specifies. Original + 1 photocopy</li>
 <li><strong>Character Certificate:</strong> Issued by previous employer or principal. Some exams waive this</li>
 <li><strong>Medical Certificate:</strong> If you claimed disability relaxation. Original copy of medical certificate from authorized medical board</li>
 </ol>
@@ -254,11 +254,10 @@ Exam angle: Probable question about India's renewable energy targets, hydrogen p
 <li>Scorecard showing aggregate marks</li>
 </ul>
 
-<p><strong>For Defense Forces (SSC, NDA, CDS):</strong></p>
+<p><strong>For Defence officer entries (NDA, CDS):</strong></p>
 <ul>
-<li>Medical examination report (after initial medical)</li>
-<li>Police verification report</li>
-<li>Domicile certificate (for some posts)</li>
+<li>Original Class 10 and Class 12 (or degree) certificates at the SSB interview, as the notice requires</li>
+<li>Documents asked for in the SSB call letter; the medical examination is done by the services themselves</li>
 </ul>
 
 <p><strong>For UPSC and State PSC exams:</strong></p>
@@ -270,8 +269,8 @@ Exam angle: Probable question about India's renewable energy targets, hydrogen p
 </ul>
 
 <h2>Important: Certificate Validity Rules</h2>
-<p><strong>OBC-NCL Certificate:</strong> Valid for 1 year from date of issue. Do not use expired certificates.</p>
-<p><strong>EWS Certificate:</strong> Valid for one financial year. Get renewed if necessary.</p>
+<p><strong>OBC-NCL Certificate:</strong> Must show non-creamy layer status for the financial year or date the notice names. A certificate from an earlier year is often rejected, so read that clause before DV. Our <a href="/content/guides/obc-non-creamy-layer-certificate-central-jobs/">OBC certificate guide</a> explains the central rules.</p>
+<p><strong>EWS Certificate:</strong> Issued for one financial year, based on the previous year's income; the notice says which year it must cover. See our <a href="/content/guides/ews-certificate-central-government-jobs/">EWS certificate guide</a>.</p>
 <p><strong>SC/ST Certificate:</strong> Permanent, but ensure it clearly mentions caste and state.</p>
 <p><strong>Disability Certificate:</strong> Valid as per medical board's recommendation (usually 2–5 years). Check expiry before document verification.</p>
 

@@ -16,14 +16,14 @@ ARTICLES = [
 <p>Applying for government jobs online has become the standard process across India. Whether you are targeting SSC, UPSC, IBPS, or any state recruitment board, the application process follows a broadly similar pattern. This guide walks you through every step so you can apply confidently without missing deadlines or making costly mistakes.</p>
 
 <h2>Step 1: Find the Official Notification</h2>
-<p>Always start by locating the official recruitment notification from the organization's website — SSC.nic.in for SSC exams, upsc.gov.in for UPSC, ibps.in for bank exams. Never rely on third-party websites for notification details, as they may have errors or outdated information.</p>
+<p>Always start by locating the official recruitment notification from the organization's website — ssc.gov.in for SSC exams, upsc.gov.in for UPSC, ibps.in for IBPS bank exams, and the state commission's own site for state jobs. Never rely on third-party websites for notification details, as they may have errors or outdated information.</p>
 <p>Read the official notification PDF from start to finish. It contains everything you need: vacancy count, post details, eligibility criteria, important dates, application fee, selection process, and exam pattern.</p>
 
 <h2>Step 2: Verify Your Eligibility</h2>
 <p>Before starting the application, confirm you meet every eligibility requirement:</p>
 <ul>
 <li><strong>Educational qualification:</strong> Exact degree and subject requirements</li>
-<li><strong>Age limit:</strong> Check the age cutoff date mentioned in the notification (usually January 1 of the year)</li>
+<li><strong>Age limit:</strong> Check the date your age is counted on. Every notification names its own date (for example 1 July 2026 for UKSSSC's 2026 posts and 16 December 2026 for Gujarat Police), so never assume 1 January</li>
 <li><strong>Nationality:</strong> Most posts require Indian citizenship</li>
 <li><strong>Category relaxation:</strong> SC, ST, OBC and disabled candidates usually get extra years on the upper age limit (EWS candidates do not), and fee exemptions differ from one recruiter to another</li>
 </ul>
@@ -133,21 +133,10 @@ ARTICLES = [
 <li>Negative marking: 0.5 marks per wrong answer</li>
 </ul>
 <h3>Tier II — Computer Based Test</h3>
-<ul>
-<li>Paper I (All candidates): Mathematical Abilities + Reasoning &amp; General Intelligence — 3 hours, 390 marks</li>
-<li>Paper II (JSO post candidates): Statistics — 2 hours, 200 marks</li>
-<li>Paper III (AAO post candidates): General Studies (Finance &amp; Economics) — 2 hours, 200 marks</li>
-<li>English Language &amp; Comprehension module within Paper I: 60 minutes, 200 marks</li>
-</ul>
+<p>Candidates who clear Tier I sit Tier II, a longer computer-based exam. Paper I is common to all posts and covers mathematical abilities, reasoning, English and general awareness, with a computer knowledge module and a data entry speed test. Extra papers are set only for specialised posts: Statistics for Junior Statistical Officer and General Studies (Finance and Economics) for Assistant Audit Officer and Assistant Accounts Officer. Section marks, timings and negative marking have changed more than once in recent years, so take the current figures from the year's official notice rather than from any guide, including this one.</p>
 
-<h2>Salary Structure</h2>
-<table>
-<tr><th>Post</th><th>Level</th><th>Basic Pay</th><th>Approx. In-hand (with DA+HRA)</th></tr>
-<tr><td>LDC / DEO</td><td>Level 4</td><td>₹25,500</td><td>₹35,000–40,000</td></tr>
-<tr><td>Postal Inspector / SI</td><td>Level 6</td><td>₹35,400</td><td>₹50,000–58,000</td></tr>
-<tr><td>Income Tax / Excise Inspector</td><td>Level 7</td><td>₹44,900</td><td>₹62,000–72,000</td></tr>
-<tr><td>Assistant Audit Officer</td><td>Level 8</td><td>₹47,600</td><td>₹67,000–78,000</td></tr>
-</table>
+<h2>Pay Levels</h2>
+<p>CGL posts sit at Pay Levels 4 to 8 of the 7th Pay Commission matrix. Inspector posts such as Income Tax, Central Excise and Examiner are at Level 7 (basic pay Rs 44,900), and Assistant Audit Officer and Assistant Accounts Officer at Level 8 (Rs 47,600). The notice lists the level of every post. To estimate take-home pay with DA and HRA for your city, use our <a href="/tools/7th-pay-commission-salary-calculator/">salary calculator</a> or read <a href="/content/guides/7th-pay-commission-in-hand-salary-level-4-to-7/">in-hand salary for Levels 4 to 7</a>.</p>
 
 <h2>Preparation Strategy</h2>
 <p><strong>Month 1–2: Foundation Building</strong><br>Cover all basic concepts in Quantitative Aptitude (percentages, ratio, algebra, geometry, trigonometry), Reasoning (analogies, series, coding-decoding, blood relations), and English Grammar (tenses, subject-verb agreement, vocabulary).</p>
@@ -169,7 +158,7 @@ ARTICLES = [
 <li>Negative marking in Tier I is significant — do not guess randomly</li>
 <li>Solve at least 10 previous year papers for Tier I to understand question patterns</li>
 <li>General Awareness can be the differentiator — review current affairs from the last 6 months before the exam</li>
-<li>Check the official SSC website ssc.nic.in regularly for notification updates</li>
+<li>Check the official SSC website ssc.gov.in regularly for notification updates</li>
 </ul>
 """,
     },
@@ -192,7 +181,7 @@ ARTICLES = [
 <li><strong>Educational Qualification:</strong> A bachelor's degree from any recognized university in any subject</li>
 <li><strong>Age Limit:</strong> Minimum 21 years; Maximum 32 years (General), 35 years (OBC), 37 years (SC/ST)</li>
 <li><strong>Number of Attempts:</strong> 6 attempts (General), 9 attempts (OBC), unlimited until age limit (SC/ST)</li>
-<li><strong>Nationality:</strong> Indian citizen (for IAS and IPS). IFS also accepts Nepal and Bhutan nationals in specific cases</li>
+<li><strong>Nationality:</strong> IAS, IFS and IPS need Indian citizenship. For some other services the notice also allows certain other categories, such as subjects of Nepal or Bhutan; check the nationality clause of the year's notice</li>
 </ul>
 
 <h2>The Three Stages of UPSC CSE</h2>
@@ -327,7 +316,7 @@ ARTICLES = [
 <p>Banking jobs remain one of the top career choices for government job aspirants in India. The IBPS PO and SBI PO examinations are the two most prestigious banking recruitment exams. Both recruit Probationary Officers (POs) for public sector banks, but there are important differences in salary, exam pattern, difficulty level, and career prospects. This comparison will help you decide where to focus your preparation.</p>
 
 <h2>Overview</h2>
-<p><strong>IBPS PO (Institute of Banking Personnel Selection — Probationary Officer):</strong> Recruits POs for 12 public sector banks including Punjab National Bank, Canara Bank, Bank of Baroda, Union Bank of India, Bank of India, and others. IBPS conducts a single common recruitment process, and selected candidates are allotted to different banks based on performance and preference.</p>
+<p><strong>IBPS PO (Institute of Banking Personnel Selection — Probationary Officer):</strong> Recruits POs for the other public sector banks (not SBI), including Punjab National Bank, Canara Bank, Bank of Baroda, Union Bank of India, Bank of India, and others. IBPS conducts a single common recruitment process, and selected candidates are allotted to different banks based on performance and preference.</p>
 <p><strong>SBI PO (State Bank of India — Probationary Officer):</strong> Recruits POs directly for the State Bank of India, India's largest bank with over 22,000 branches. SBI conducts its own independent recruitment process separate from IBPS.</p>
 
 <h2>Eligibility Comparison</h2>
@@ -339,39 +328,13 @@ ARTICLES = [
 <tr><td>SC/ST Age</td><td>Up to 35 years</td><td>Up to 35 years</td></tr>
 </table>
 
-<h2>Exam Pattern Comparison</h2>
+<h2>Selection Process Compared</h2>
+<p><strong>IBPS PO:</strong> an online Preliminary exam (qualifying only), an online Main exam, then an interview held by the participating banks and coordinated by a nodal bank, with candidates' profiles placed before the panel. The final merit list combines the Main exam and the interview in an 80:20 ratio; Preliminary marks do not count. Selected candidates are provisionally allotted to banks by merit and preference. In the CRP PO/MTs-XVI cycle, the Main result came out on 20 November 2026 for 7,565 posts across ten public sector banks. See our <a href="/content/result/126/">IBPS PO-XVI Mains result page</a> for details.</p>
+<p><strong>SBI PO:</strong> SBI runs its own recruitment, with a Preliminary exam, a Main exam and a final phase that includes a group exercise and an interview. Because SBI recruits only for itself, there is no bank allotment stage.</p>
+<p>The Preliminary exams of both test reasoning, quantitative aptitude and English, and the Main exams add data analysis, general and banking awareness and a descriptive English test. Section-wise marks and timings change from year to year, so take them from the current notification. The syllabus overlap means one preparation covers both.</p>
 
-<h3>Prelims (Both Exams — Very Similar)</h3>
-<ul>
-<li>Reasoning Ability: 35 questions, 35 marks, 20 minutes</li>
-<li>English Language: 30 questions, 30 marks, 20 minutes</li>
-<li>Quantitative Aptitude: 35 questions, 35 marks, 20 minutes</li>
-<li>Total: 100 questions, 100 marks, 60 minutes</li>
-</ul>
-
-<h3>IBPS PO Mains</h3>
-<ul>
-<li>Reasoning &amp; Computer: 45Q, 60M, 60 min</li>
-<li>English Language: 35Q, 40M, 40 min</li>
-<li>Data Analysis &amp; Interpretation: 35Q, 60M, 45 min</li>
-<li>General Economy, Banking &amp; Financial Awareness: 40Q, 40M, 35 min</li>
-<li>Descriptive Paper: Letter + Essay, 25M, 30 min (offline)</li>
-<li>Total: 200 objective + 25 descriptive marks</li>
-</ul>
-
-<h3>SBI PO Mains</h3>
-<p>Similar to IBPS PO Mains, but SBI Mains is generally considered harder, especially the Data Analysis section. SBI also includes a Group Exercise (GE) and Personal Interview as the final stage, giving it a more holistic selection process.</p>
-
-<h2>Salary Comparison</h2>
-<table>
-<tr><th>Component</th><th>IBPS PO</th><th>SBI PO</th></tr>
-<tr><td>Basic Pay</td><td>₹36,000/month</td><td>₹41,960/month</td></tr>
-<tr><td>DA (Dearness Allowance)</td><td>Varies with CPI</td><td>Varies with CPI</td></tr>
-<tr><td>HRA (House Rent Allowance)</td><td>7–9% of basic</td><td>7–9% of basic</td></tr>
-<tr><td>Special Allowance</td><td>₹2,837/month</td><td>₹8,000–9,000/month</td></tr>
-<tr><td>Approx. CTC</td><td>₹52,000–56,000/month</td><td>₹65,000–72,000/month</td></tr>
-</table>
-<p>SBI PO has a significantly higher salary due to a higher special allowance, better HRA structure, and additional perquisites like furniture and newspaper allowance.</p>
+<h2>Pay and Allowances</h2>
+<p>Both posts start at the entry officer scale (Scale I in the IBPS banks, Junior Management Grade Scale I in SBI). Pay is set by the bank-level wage settlement, plus DA, HRA or leased accommodation, and other allowances, and these are revised periodically. Each notification states the starting basic pay. SBI generally adds more perquisites, which is one reason SBI PO is often preferred. Rather than rely on figures quoted on websites, including older versions of this page, read the "Pay" section of the notice you are applying under.</p>
 
 <h2>Career Growth</h2>
 <p><strong>IBPS PO Career Path:</strong><br>
@@ -388,7 +351,7 @@ Junior Management Grade Scale I → Middle Management Grade Scale II → Scale I
 <h2>Which Should You Choose?</h2>
 <p><strong>Choose SBI PO if:</strong></p>
 <ul>
-<li>You prioritize salary — SBI PO pays ₹10,000–15,000 more per month</li>
+<li>You prioritise pay and perquisites. Compare the pay sections of the two current notices.</li>
 <li>You value brand recognition and faster career growth</li>
 <li>You are comfortable with transfers across India</li>
 </ul>
@@ -398,7 +361,7 @@ Junior Management Grade Scale I → Middle Management Grade Scale II → Scale I
 <li>You prefer being posted in or near your home state initially</li>
 <li>You want to appear in multiple bank selections with a single preparation</li>
 </ul>
-<p><strong>Best advice:</strong> Prepare for both simultaneously — the syllabus is 90% identical. Give SBI PO priority since the salary is higher. Most serious banking aspirants apply for both and also include IBPS RRB PO, IBPS Clerk, and SBI Clerk as backup options.</p>
+<p><strong>Best advice:</strong> Prepare for both simultaneously — the syllabus is 90% identical.  Most serious banking aspirants apply for both and also include IBPS RRB PO, IBPS Clerk, and SBI Clerk as backup options.</p>
 """,
     },
     {
@@ -417,7 +380,7 @@ Junior Management Grade Scale I → Middle Management Grade Scale II → Scale I
 
 <h2>Step-by-Step Download Process</h2>
 <ol>
-<li>Go to the <strong>official website</strong> of the recruiting organization (e.g., ssc.nic.in for SSC, upsconline.nic.in for UPSC, ibps.in for IBPS)</li>
+<li>Go to the <strong>official website</strong> of the recruiting organization (e.g., ssc.gov.in for SSC, upsc.gov.in for UPSC, ibps.in for IBPS)</li>
 <li>Find the <strong>"Admit Card"</strong>, <strong>"Hall Ticket"</strong>, or <strong>"Call Letter"</strong> link prominently displayed on the homepage during the admit card period</li>
 <li>Click the link corresponding to your specific examination</li>
 <li>Enter your <strong>registration/roll number and password or date of birth</strong> as required</li>
@@ -483,196 +446,123 @@ Junior Management Grade Scale I → Middle Management Grade Scale II → Scale I
 """,
     },
     {
-        'title': 'Railway Jobs 2026: Complete Guide to All RRB Exams, Posts, and Salary',
+        'title': 'Railway Jobs 2026: How RRB and RRC Recruitment Works, With Current Notices',
         'slug': 'railway-jobs-2026-complete-guide',
         'category': 'exam-guide',
-        'published_date': datetime.date(2026, 5, 7),
-        'excerpt': 'A comprehensive guide to Indian Railways recruitment 2026 — covering RRB NTPC, Group D, ALP, JE, and RPF exams with eligibility, salary structure, selection process, and application tips.',
-        'meta_description': 'Railway jobs 2026 guide: RRB NTPC, Group D, ALP, JE, RPF — eligibility, salary, selection process, exam pattern for all railway recruitment exams.',
+        'published_date': datetime.date(2026, 12, 12),
+        'excerpt': 'How railway recruitment actually works in 2026: RRB exams through rrbapply.gov.in, zonal RRC apprenticeships, the one-RRB rule, the refundable fee and the CBT format, explained from the official notices on our site.',
+        'meta_description': 'Railway jobs 2026: how RRB and RRC recruitment works - rrbapply.gov.in, one-RRB rule, refundable fee, CBT format and apprenticeships, from official notices.',
         'content': """
-<p>Indian Railways is the world's fourth-largest railway network and one of India's biggest employers, with over 1.2 million employees. Railway Recruitment Boards (RRBs) conduct several major exams throughout the year across different zones. Railway jobs are highly sought after because of permanent employment status, excellent benefits, free railway passes, and good salary growth. This guide covers all major railway exams you can target in 2026.</p>
+<p>Indian Railways recruits in two quite different ways, and mixing them up is a common source of wasted applications. Railway Recruitment Boards (RRBs) fill permanent posts through computer-based exams announced in Centralised Employment Notifications (CENs). Railway Recruitment Cells (RRCs) of each zone run things like Act Apprentice training, often with no exam at all. This guide explains both, using the official notices we have published as worked examples.</p>
 
-<h2>Types of Railway Recruitment Exams</h2>
-
-<h3>1. RRB NTPC (Non-Technical Popular Categories)</h3>
-<p>One of the most popular railway exams, recruiting for non-technical posts across stations, offices, and yards.</p>
-<p><strong>Posts:</strong> Junior Clerk cum Typist, Station Master, Goods Guard, Senior Commercial cum Ticket Clerk, Junior Account Assistant cum Typist, Senior Time Keeper, Commercial Apprentice, Traffic Apprentice</p>
-<p><strong>Eligibility:</strong> 12th pass for lower posts; Graduation for higher posts (Station Master, Goods Guard)</p>
-<p><strong>Age Limit:</strong> 18–30 years (varies by post)</p>
-<p><strong>Salary:</strong> Level 2 (₹19,900) to Level 6 (₹35,400) depending on post</p>
-<p><strong>Vacancies:</strong> 10,000–35,000 per cycle</p>
-<p><strong>Exam Pattern:</strong> CBT Stage 1 (General Awareness, Mathematics, Reasoning) → CBT Stage 2 (Advanced subject-specific) → Skill Test (Typing/Computer) → Document Verification</p>
-
-<h3>2. RRB Group D</h3>
-<p>Entry-level technical and maintenance posts in Indian Railways. The largest single recruitment in Indian Railways by vacancies.</p>
-<p><strong>Posts:</strong> Track Maintainer Grade IV, Helper in Electrical, Mechanical, Engineering, Signal &amp; Telecom departments, Porter, Pointsman</p>
-<p><strong>Eligibility:</strong> 10th pass or ITI in relevant trade</p>
-<p><strong>Age Limit:</strong> 18–36 years</p>
-<p><strong>Salary:</strong> Level 1, ₹18,000–56,900 per month</p>
-<p><strong>Benefits:</strong> Free railway travel pass for self and family, free medical at railway hospitals, railway colony accommodation</p>
-<p><strong>Vacancies:</strong> Often exceeds 1,00,000 per cycle</p>
-<p><strong>Exam Pattern:</strong> CBT (Computer Based Test) → Physical Efficiency Test (PET) → Document Verification → Medical Examination</p>
-
-<h3>3. RRB ALP (Assistant Loco Pilot)</h3>
-<p>Train drivers and assistants for Indian Railways — one of the most responsible and well-paying technical posts available to ITI/Diploma holders.</p>
-<p><strong>Posts:</strong> Assistant Loco Pilot (ALP)</p>
-<p><strong>Eligibility:</strong> 10th pass + ITI in relevant trade (Electrician, Fitter, Mechanic, etc.) OR Diploma in Engineering OR Degree in Engineering</p>
-<p><strong>Age Limit:</strong> 18–28 years</p>
-<p><strong>Salary:</strong> Level 2, ₹19,900–63,200 per month, growing to Loco Pilot (Senior) at Level 6 with experience</p>
-<p><strong>Exam Pattern:</strong> CBT Stage 1 → CBT Stage 2 → CBAT (Computer Based Aptitude Test — tests cognitive and visual ability) → Document Verification</p>
-
-<h3>4. RRB JE (Junior Engineer)</h3>
-<p>Technical posts for engineering diploma/degree holders in various railway departments.</p>
-<p><strong>Posts:</strong> Junior Engineer in Civil, Electrical, Mechanical, Signal &amp; Telecom, and IT departments</p>
-<p><strong>Eligibility:</strong> Diploma or Degree in Engineering in relevant discipline</p>
-<p><strong>Age Limit:</strong> 18–33 years</p>
-<p><strong>Salary:</strong> Level 6, ₹35,400–1,12,400 per month</p>
-
-<h3>5. RPF (Railway Protection Force) Constable and Sub-Inspector</h3>
-<p>Uniformed police force protecting railway property, passengers, and sensitive installations.</p>
-<p><strong>Posts:</strong> Constable and Sub-Inspector</p>
-<p><strong>Eligibility:</strong> Constable — 10th pass; SI — Graduation</p>
-<p><strong>Age Limit:</strong> Constable 18–25 years; SI 20–25 years</p>
-<p><strong>Salary:</strong> Constable ₹21,700–69,100 (Level 3); SI ₹35,400–1,12,400 (Level 6)</p>
-<p><strong>Selection:</strong> CBT → Physical Measurement Test (PMT) → Physical Efficiency Test (PET) → Document Verification → Medical</p>
-
-<h2>Benefits of Working in Indian Railways</h2>
+<h2>RRB recruitment: one portal, one board</h2>
+<p>RRB posts are notified in CENs, numbered by year (for example CEN 09/2026), and you apply on the common portal <strong>rrbapply.gov.in</strong>. The old zonal RRB websites are not where you apply. Three rules from the CEN 09/2026 notice apply to RRB exams generally, and they trip people up every year:</p>
 <ul>
-<li><strong>Free Railway Pass:</strong> Complimentary travel for self and family across Indian Railways</li>
-<li><strong>Medical Facilities:</strong> Free treatment at railway hospitals for employee and dependents</li>
-<li><strong>Housing:</strong> Subsidized or free accommodation in railway colonies for many posts</li>
-<li><strong>Pension:</strong> National Pension System (NPS) with employer contribution</li>
-<li><strong>Children's Education:</strong> Reimbursement for children's school fees</li>
-<li><strong>Job Security:</strong> Permanent central government employment with full protection</li>
-<li><strong>Leave:</strong> 30 days earned leave + casual leave + medical leave annually</li>
+<li><strong>Apply to only one RRB.</strong> Applying to more than one gets all your applications rejected and can bar you from future RRB exams. The RRB cannot be changed after you choose it.</li>
+<li><strong>The fee is mostly refunded if you sit the exam.</strong> Under CEN 09/2026 the fee is Rs 500, and Rs 400 comes back after you appear in the CBT. SC, ST, ex-servicemen, PwBD, women, transgender, minority and Economically Backward Class candidates pay Rs 250, all of it refunded when they appear. If you apply and then skip the exam, you lose the refund.</li>
+<li><strong>"EBC" is a railway category of its own.</strong> It is not OBC, EWS or a state's "Extremely Backward Class". It needs the railway's EBC income certificate, a BPL card or a similar central scheme certificate, issued by the closing date.</li>
 </ul>
+<p>Corrections are allowed in a paid window after the closing date (Rs 250 each time under CEN 09/2026), but the chosen RRB and account details cannot be changed.</p>
 
-<h2>How to Apply for Railway Jobs</h2>
-<ol>
-<li>Visit the official RRB website for your zone (e.g., rrbahmedabad.gov.in, rrbmumbai.gov.in)</li>
-<li>Create a new registration with your email and mobile number</li>
-<li>Fill the application form with personal and educational details</li>
-<li>Upload photograph and signature as per specifications</li>
-<li>Pay application fee (₹250 for General/OBC; ₹250 refunded after exam for SC/ST/Female/Minority/EWS)</li>
-<li>Submit and download the application form</li>
-</ol>
-<p>You can apply to only one RRB per notification, but you can choose any RRB regardless of your home state. If you have preference for a particular region, apply to that zone's RRB.</p>
+<h2>What an RRB exam looks like</h2>
+<p>The CEN 09/2026 exam (Ministerial and Isolated Categories) is a typical single-stage CBT: 100 questions in 90 minutes, with a third of a mark deducted for each wrong answer. For most posts the paper has professional ability 50, general awareness 15, reasoning 15, mathematics 10 and general science 10 (up to Class 10 level). The minimum marks to be considered are 40% for UR and EWS, 30% for OBC and SC, and 25% for ST. Document verification and a railway medical test follow. Larger exams such as NTPC, Level 1, ALP and JE have more stages (a second CBT, a typing or aptitude test, or a physical test), so read the scheme in the notice for your post.</p>
+<p>The negative marking matters: at minus one third per wrong answer, a blind guess on a four-option question loses marks on average. Our guide on <a href="/content/guides/negative-marking-when-to-guess/">when to guess</a> works through the numbers.</p>
 
-<h2>Preparation Tips</h2>
+<h2>Pay levels</h2>
+<p>Railway posts use the 7th Pay Commission pay matrix. In CEN 09/2026, for example, Lab Assistant Grade III is at Level 2 (Rs 19,900), Junior Translator and Staff and Welfare Inspector at Level 6 (Rs 35,400), and Chief Law Assistant and Public Prosecutor at Level 7 (Rs 44,900). Entry-level (Level 1) posts start at Rs 18,000. To turn a level into monthly take-home pay with DA and HRA, use our <a href="/tools/7th-pay-commission-salary-calculator/">salary calculator</a>.</p>
+
+<h2>RRC apprenticeships: training, selected on marks</h2>
+<p>Zonal RRCs engage Act Apprentices under the Apprentices Act, 1961. These are training places, not permanent posts, and selection is usually on marks alone. The Northern Railway notice of 6 November 2026 shows how it works:</p>
 <ul>
-<li>RRB CBT papers focus on Mathematics (Arithmetic), General Intelligence &amp; Reasoning, and General Awareness — the same core areas as SSC exams, so preparation overlaps significantly</li>
-<li>Previous year RRB papers are excellent practice material — solve 5–10 years of papers</li>
-<li>For ALP, practice the psychometric/aptitude test (CBAT) separately — it tests visual and cognitive ability differently from standard tests</li>
-<li>Physical fitness training should start 3–4 months before Group D and RPF exams</li>
+<li>Eligibility: Class 10 with at least 50% and an ITI in the trade (NCVT or SCVT), with both results already out on the notification date. Age at least 15 and below 24, with the usual relaxations.</li>
+<li>Selection: no written test or interview. Your Class 10 and ITI percentages are averaged with equal weight, and a merit list is made for each cluster, trade and category.</li>
+<li>The trap: choose only a cluster and unit with slots in <em>your</em> trade. An application for a unit with no slots in your trade is rejected and the fee is not refunded, and more than one application gets all of them rejected.</li>
 </ul>
+<p>Central Railway's notice for the same season offered 2,861 places with a stipend of Rs 9,600 a month for one year of training.</p>
+
+<h2>Recent railway notices on our site</h2>
+<table>
+<thead><tr><th>Notice</th><th>Places</th><th>Who</th><th>Closed</th></tr></thead>
+<tbody>
+<tr><td><a href="/content/job/384/">RRB CEN 09/2026, Ministerial and Isolated Categories</a></td><td>191</td><td>Law, Hindi translation, HR/welfare, psychology and science; Lab Assistant needs Class 12 with Physics and Chemistry</td><td>4 Dec 2026</td></tr>
+<tr><td><a href="/content/job/380/">Northern Railway Act Apprentice</a></td><td>4,651</td><td>Class 10 + ITI</td><td>11 Dec 2026</td></tr>
+<tr><td><a href="/content/job/379/">Central Railway Act Apprentice</a></td><td>2,861</td><td>Class 10 + ITI</td><td>2 Dec 2026</td></tr>
+</tbody>
+</table>
+<p>These have closed, but they show what to expect from the next round. New railway notices appear in our <a href="/content/jobs/">latest jobs</a> list as soon as we have read the official PDF.</p>
+
+<h2>How to prepare</h2>
+<p>RRB CBTs test the same core as SSC exams: arithmetic, reasoning, general awareness and basic science. Our free practice guides cover the topics that come up most: <a href="/content/guides/percentages-government-exams-practice/">percentages</a>, <a href="/content/guides/time-and-work-government-exams-practice/">time and work</a>, <a href="/content/guides/number-series-reasoning-practice/">number series</a>, <a href="/content/guides/coding-decoding-reasoning-practice/">coding-decoding</a> and <a href="/content/guides/blood-relations-reasoning-practice/">blood relations</a>. For posts with a physical test, start running months before; our <a href="/content/guides/police-physical-test-running-height-chest/">physical test guide</a> has a training plan.</p>
+
+<h2 lang="hi">हिंदी में सार</h2>
+<ul lang="hi">
+<li><strong>RRB भर्ती:</strong> आवेदन केवल rrbapply.gov.in पर; केवल एक RRB चुनें, एक से अधिक में आवेदन करने पर सभी आवेदन रद्द</li>
+<li><strong>शुल्क (CEN 09/2026):</strong> ₹500, परीक्षा देने पर ₹400 वापस; SC, ST, महिला, दिव्यांग आदि ₹250, परीक्षा देने पर पूरा वापस</li>
+<li><strong>परीक्षा:</strong> 100 प्रश्न, 90 मिनट, हर गलत उत्तर पर 1/3 अंक कटेगा</li>
+<li><strong>अप्रेंटिस (RRC):</strong> 10वीं (50%) + ITI; कोई लिखित परीक्षा नहीं, 10वीं और ITI के अंकों के औसत से मेरिट; यह स्थायी नौकरी नहीं, प्रशिक्षण है</li>
+</ul>
+<p><em>Sources: RRB Centralised Employment Notification 09/2026; RRC Northern Railway Notification RRC/NR/03/2026/Act Apprentice (6 November 2026); RRC Central Railway Act Apprentice notification 2026. Always read the full official notice before applying.</em></p>
 """,
     },
     {
-        'title': 'Best Government Jobs After Graduation in India 2026',
+        'title': 'Government Jobs After Graduation 2026: Open Vacancies Compared and How to Choose',
         'slug': 'best-government-jobs-after-graduation-2026',
         'category': 'career',
-        'published_date': datetime.date(2026, 5, 8),
-        'excerpt': 'A comprehensive list of the top government job opportunities for graduates in India 2026 — from IAS to banking PO, defence officer, RBI Grade B, and teaching — with salary and selection details.',
-        'meta_description': 'Best government jobs for graduates in India 2026. Covers IAS, SSC CGL, IBPS PO, SBI PO, RBI Grade B, CDS, SEBI Grade A, NVS, and more with salary details.',
+        'published_date': datetime.date(2026, 12, 12),
+        'excerpt': 'Graduate-level government vacancies open in December 2026, compared from their official notices: UPSC CDS, RBI Grade A, UPPSC Civil Judge, BHEL trainees, UKSSSC Sub Inspector and Gujarat PSI. Age, qualification, pay and last dates, plus how to pick your path.',
+        'meta_description': 'Government jobs after graduation, Dec 2026: UPSC CDS, RBI Grade A, UPPSC Civil Judge, BHEL, UKSSSC SI and Gujarat PSI compared from official notices.',
         'content': """
-<p>A bachelor's degree opens doors to some of the most prestigious and financially rewarding government jobs in India. Graduate-level government recruitment happens through central commissions, banking bodies, defence, and state PSCs — giving you a very wide choice of career paths. Here is a detailed look at the best government jobs available to graduates in 2026.</p>
+<p>A degree opens the door to officer-level government jobs, but "best jobs after graduation" lists rarely tell you what is actually open or what the notices really ask for. This page compares graduate-level recruitments that are open as of 12 December 2026, with every figure taken from the official notification. Each one links to its full page on our site. We replace entries as they close and new notices come out.</p>
 
-<h2>1. IAS / IPS / IFS via UPSC Civil Services</h2>
-<p><strong>The most prestigious government jobs in India.</strong><br>
-IAS officers serve as District Collectors and senior secretaries. IPS officers head police forces. IFS officers represent India in embassies worldwide.</p>
-<ul>
-<li><strong>Eligibility:</strong> Any graduation from a recognized university</li>
-<li><strong>Age:</strong> 21–32 years (General)</li>
-<li><strong>Salary (IAS):</strong> ₹56,100/month starting, up to ₹2,50,000 at Cabinet Secretary level</li>
-<li><strong>Exam:</strong> UPSC Prelims → Mains → Interview</li>
-</ul>
+<h2>Open now for graduates</h2>
+<table>
+<thead><tr><th>Recruitment</th><th>Posts</th><th>Qualification</th><th>Age</th><th>Pay</th><th>Last date</th></tr></thead>
+<tbody>
+<tr><td><a href="/content/job/396/">Gujarat Police PSI and Jailer Group-2</a></td><td>241</td><td>Any degree</td><td>Up to 35 on 16 Dec 2026</td><td>Rs 49,600 fixed for 5 years, then the regular scale</td><td>16 Dec 2026</td></tr>
+<tr><td><a href="/content/job/392/">UPPSC Civil Judge (Junior Division)</a></td><td>365</td><td>LL.B., enrolled as advocate, 1 year of practice</td><td>22 to 35 on 1 Jul 2027</td><td>Level 10, Rs 77,840 to 1,36,520</td><td>21 Dec 2026</td></tr>
+<tr><td><a href="/content/job/393/">UPSC CDS (I) 2027</a></td><td>451</td><td>Degree; Physics/Maths conditions for Navy and Air Force</td><td>19 to 24 (IMA, INA); up to 25 for OTA</td><td>Rs 56,100 stipend in training, then officer pay</td><td>22 Dec 2026</td></tr>
+<tr><td><a href="/content/job/399/">RBI Grade A (General)</a></td><td>40</td><td>Degree with 55% (45% SC/ST/PwBD), or any PG</td><td>21 to 28 on 1 Dec 2026</td><td>Basic Rs 62,500 (scale Rs 62,500 to 1,26,100)</td><td>24 Dec 2026</td></tr>
+<tr><td><a href="/content/job/397/">BHEL Engineer and Executive Trainee</a></td><td>200</td><td>B.E./B.Tech; CA/CMA for Finance; HR degree plus PG for HR</td><td>Up to 27 (Engineers), 29 (Finance, HR) on 1 Nov 2026</td><td>Rs 50,000 basic in training, Rs 60,000 after</td><td>28 Dec 2026</td></tr>
+<tr><td><a href="/content/job/405/">UKSSSC Sub Inspector</a></td><td>200</td><td>Any degree (science degree for Fire Second Officer)</td><td>21 to 35 on 1 Jul 2026</td><td>Level 7, Rs 44,900 to 1,42,400</td><td>31 Dec 2026</td></tr>
+</tbody>
+</table>
 
-<h2>2. SSC CGL — Income Tax Inspector, Excise Inspector, ASO</h2>
-<p><strong>Most popular route to a central government gazetted post for graduates.</strong></p>
-<ul>
-<li><strong>Eligibility:</strong> Any graduation</li>
-<li><strong>Age:</strong> 18–27 years</li>
-<li><strong>Salary:</strong> ₹44,900–47,600/month basic pay (Level 7–8) plus DA, HRA — total ₹62,000–78,000/month</li>
-<li><strong>Exam:</strong> SSC CGL Tier I and Tier II CBT</li>
-</ul>
+<h2>Five paths, and what each one really asks for</h2>
+<h3>Defence officer: UPSC CDS</h3>
+<p>CDS is the graduate entry to the Indian Military Academy, the Indian Naval Academy, the Air Force Academy and the Officers' Training Academy. The written exam is on 11 April 2027, followed by the SSB interview. The age windows are narrow and depend on the academy: unmarried men born between 1 January 2004 and 1 January 2009 for IMA and the Naval Academy, for example. Final-year students can apply but must show their degree by the date the course starts. If you are still in Class 12 or just finished it, look at <a href="/content/job/394/">NDA</a> instead. Our <a href="/content/guides/cds-exam-guide-eligibility-pattern-syllabus-ssb/">CDS guide</a> covers the papers and the SSB.</p>
 
-<h2>3. SBI PO / IBPS PO — Banking Probationary Officer</h2>
-<p><strong>Among the most popular career choices for commerce and arts graduates.</strong></p>
-<ul>
-<li><strong>Eligibility:</strong> Graduation in any stream, age 20–30 years</li>
-<li><strong>Salary (SBI PO):</strong> ₹41,960 basic + allowances = ₹65,000–72,000/month CTC</li>
-<li><strong>Salary (IBPS PO):</strong> ₹36,000 basic + allowances = ₹52,000–56,000/month CTC</li>
-<li><strong>Exam:</strong> Prelims → Mains → Interview</li>
-</ul>
+<h3>Regulator and bank officer: RBI Grade A</h3>
+<p>RBI's Grade A (General) has one of the highest starting basic pays on this list, at Rs 62,500. It also has a marks condition that many graduates miss: 55% in graduation (45% for SC, ST and PwBD candidates applying against reserved posts), worked out over all semesters, where 54.99% does not count. General and EWS candidates get at most six attempts. Selection is out of 240 marks: a 200-mark online exam on 18 January 2027, then group activities and an interview. For the bank PO route, read our <a href="/content/guides/ibps-po-vs-sbi-po-comparison/">IBPS PO vs SBI PO comparison</a>.</p>
 
-<h2>4. RBI Grade B Officer</h2>
-<p><strong>One of the most prestigious banking jobs — working at the Reserve Bank of India.</strong></p>
-<ul>
-<li><strong>Eligibility:</strong> Graduation with minimum 60% marks (General); 50% (SC/ST). Age 21–30 years.</li>
-<li><strong>Salary:</strong> ₹1,17,000/month including allowances (one of the highest among entry-level government jobs)</li>
-<li><strong>Streams:</strong> General (DR), DEPR (Economics), DSIM (Statistics)</li>
-<li><strong>Exam:</strong> Phase I (Objective) → Phase II (Descriptive + Finance/Economics) → Interview</li>
-</ul>
+<h3>Public sector companies: BHEL and similar trainee schemes</h3>
+<p>PSU trainee posts suit engineering, finance and HR graduates. At BHEL, a computer-based exam (27 January 2027) is followed by an interview for about five candidates per post, and the final merit weights them 75:25. Trainees get one year on a Rs 50,000 basic and are then absorbed at Rs 60,000. Some PSUs, such as NHPC, recruit engineers through GATE scores instead of their own exam, so check which route each notice uses.</p>
 
-<h2>5. UPSC CDS — Combined Defence Services</h2>
-<p><strong>Officer entry into Indian Army, Navy, and Air Force through UPSC.</strong></p>
-<ul>
-<li><strong>Eligibility:</strong> Graduation in any stream (Army); PCM graduation (Navy/Air Force Technical)</li>
-<li><strong>Age:</strong> 19–24 years (varies by service and branch)</li>
-<li><strong>Salary:</strong> ₹56,100/month (Level 10) as Lieutenant, growing to ₹2,50,000 at Army Chief level</li>
-<li><strong>Selection:</strong> CDS Written Exam → SSB Interview → Medical</li>
-</ul>
+<h3>Judiciary: Civil Judge</h3>
+<p>Law graduates can become judges through state judicial service exams. The rules changed in 2026. After the Supreme Court judgment of 21 August 2026, UPPSC asks for enrolment as an advocate and at least one year of legal practice by the date of the advertisement, under a transitional arrangement explained in the notice. The post is Group B gazetted at Pay Level 10. Read the eligibility section of your state's notice closely, because other states may apply the new practice rule differently.</p>
 
-<h2>6. NABARD Grade A</h2>
-<p><strong>Officer at the National Bank for Agriculture and Rural Development.</strong></p>
-<ul>
-<li><strong>Eligibility:</strong> Graduation in Agriculture, Economics, Engineering, Computer Science, or other streams (specific to post)</li>
-<li><strong>Salary:</strong> ₹82,000/month (basic + DA + allowances)</li>
-<li><strong>Exam:</strong> Phase I CBT → Phase II (Descriptive + Interview)</li>
-</ul>
+<h3>State police officer: Sub Inspector</h3>
+<p>SI posts need only a degree, but a physical test comes first. UKSSSC asks men to run 5 km in 32 minutes, and Gujarat 5 km in 25 minutes. Both also set height and chest standards. Our <a href="/content/guides/police-jobs-india-2026-guide/">police constable and SI comparison</a> puts the two side by side.</p>
 
-<h2>7. SEBI Grade A — Securities Regulator</h2>
-<p><strong>Regulates capital markets at the Securities and Exchange Board of India.</strong></p>
-<ul>
-<li><strong>Eligibility:</strong> Graduation in Law, Engineering, Commerce, CA/CFA (stream-specific posts)</li>
-<li><strong>Salary:</strong> ₹1,00,000+/month (one of the highest among government officer jobs)</li>
-<li><strong>Exam:</strong> Phase I (MCQ) → Phase II (Descriptive) → Interview</li>
-</ul>
+<h2>Central exams to plan for</h2>
+<p>Two big graduate exams are not on the list above only because their next notice is not out yet. <strong>SSC CGL</strong> fills Inspector, Assistant Section Officer and audit posts at Pay Levels 4 to 8; see our <a href="/content/guides/ssc-cgl-2026-complete-guide/">SSC CGL guide</a>. <strong>UPSC Civil Services</strong> fills the IAS, IPS, IFS and other services; see our <a href="/content/guides/upsc-civil-services-2026-guide/">Civil Services guide</a>. Both share a syllabus core with state PSC exams, so preparing for one helps with the others.</p>
 
-<h2>8. State PSC — State Civil Services (PCS)</h2>
-<p><strong>State equivalent of the IAS — powerful and prestigious posts at the state level.</strong></p>
-<ul>
-<li><strong>Examples:</strong> UPPSC PCS, BPSC CCE, MPPSC, RPSC, KPSC</li>
-<li><strong>Posts:</strong> Deputy Collector, DSP, Block Development Officer, Treasury Officer</li>
-<li><strong>Salary:</strong> ₹50,000–1,00,000/month depending on state and post</li>
-<li><strong>Exam:</strong> State-specific Prelims → Mains → Interview</li>
-</ul>
+<h2>Check these before you apply</h2>
+<ol>
+<li><strong>Marks conditions:</strong> some posts need a minimum percentage, like RBI's 55%. Others need specific subjects, like Physics and Maths for the Navy and Air Force through CDS.</li>
+<li><strong>Final-year status:</strong> CDS and BHEL accept final-year students, with proof of passing later. Many other notices do not.</li>
+<li><strong>Age date and attempts:</strong> each notice has its own date (1 December 2026 for RBI, 1 July 2027 for UPPSC), and some limit attempts. Our <a href="/tools/age-eligibility-calculator/">age calculator</a> and <a href="/content/guides/age-relaxation-government-jobs-2026/">age relaxation guide</a> help here.</li>
+<li><strong>Certificates:</strong> OBC-NCL and EWS certificates must be dated as the notice requires (on or before 24 December 2026 for RBI). See our <a href="/content/guides/document-verification-government-exams-checklist/">document checklist</a>.</li>
+</ol>
+<p>To see every open job that fits your age and qualification, use the <a href="/tools/job-eligibility-finder/">job eligibility finder</a>.</p>
 
-<h2>9. KVS / NVS — Trained Graduate Teacher (TGT)</h2>
-<p><strong>Teaching in Kendriya Vidyalayas and Navodaya Vidyalayas — excellent work-life balance.</strong></p>
-<ul>
-<li><strong>Eligibility:</strong> Graduation in relevant subject + B.Ed</li>
-<li><strong>Salary:</strong> ₹44,900/month (Level 7) — same as Income Tax Inspector</li>
-<li><strong>Benefits:</strong> 60 days summer vacation, stable 9-5 working hours, housing in school campus for some posts</li>
+<h2 lang="hi">हिंदी में सार</h2>
+<ul lang="hi">
+<li><strong>स्नातकों के लिए खुली भर्तियाँ (12 दिसंबर 2026):</strong> गुजरात PSI 241 पद (16 दिसंबर), UPPSC सिविल जज 365 पद (21 दिसंबर), UPSC CDS 451 पद (22 दिसंबर), RBI ग्रेड A 40 पद (24 दिसंबर), BHEL ट्रेनी 200 पद (28 दिसंबर), उत्तराखण्ड उप निरीक्षक 200 पद (31 दिसंबर)</li>
+<li><strong>RBI ग्रेड A:</strong> स्नातक में 55% अंक (SC, ST, दिव्यांग 45%) ज़रूरी; आयु 21–28 वर्ष; मूल वेतन ₹62,500</li>
+<li><strong>सिविल जज (UPPSC):</strong> LL.B., अधिवक्ता के रूप में नामांकन और कम से कम 1 वर्ष की प्रैक्टिस; लेवल-10</li>
+<li><strong>ध्यान दें:</strong> हर अधिसूचना में आयु गणना की तारीख, अंक प्रतिशत और प्रयासों की सीमा अलग होती है</li>
 </ul>
-
-<h2>10. High Court / District Court Judicial Services</h2>
-<p><strong>Law graduates can enter the judiciary through state judicial services exams.</strong></p>
-<ul>
-<li><strong>Post:</strong> Civil Judge (Junior Division) / Judicial Magistrate</li>
-<li><strong>Eligibility:</strong> LLB degree (3-year or 5-year), enrolled as advocate</li>
-<li><strong>Salary:</strong> ₹77,840/month as Civil Judge</li>
-<li><strong>Selection:</strong> State Judicial Services Exam (Prelims + Mains + Interview)</li>
-</ul>
-
-<h2>How to Plan After Graduation</h2>
-<ul>
-<li>Identify 1–2 primary target exams and 2–3 backup exams with overlapping syllabi</li>
-<li>Attempt as many exams as possible while within the age limit — every attempt builds experience</li>
-<li>UPSC preparation foundation (History, Polity, Economy, Geography) is useful for SSC CGL, State PSC, and NABARD too</li>
-<li>Banking preparation (Quantitative Aptitude, Reasoning, English, Financial Awareness) covers IBPS PO, SBI PO, RBI, and NABARD</li>
-<li>Consider state PSC exams as parallel preparation — they have different timelines and often lower competition than central exams</li>
-</ul>
+<p><em>Sources: Gujarat Police Recruitment Board Advt GPRB/202627/4; UPPSC Advt A-6/E-1/2026; UPSC Examination Notice 4/2027-CDS-I; RBI Advt RBISB/DA/03/2026-27; BHEL Advt 02/2026; UKSSSC Advt 85/2026. Always read the full official notice before applying.</em></p>
 """,
     },
     {
@@ -713,7 +603,7 @@ IAS officers serve as District Collectors and senior secretaries. IPS officers h
 <li>Trigonometry (values, identities, heights &amp; distances)</li>
 <li>Statistics (mean, median, mode, bar graphs, pie charts)</li>
 </ul>
-<p><strong>Approach:</strong> Learn the concept and standard formulas first, then practice 20–30 questions daily. Focus on shortcuts and fast calculation techniques — SSC gives you just over 1 minute per question.</p>
+<p><strong>Approach:</strong> Learn the concept and standard formulas first, then practice 20–30 questions daily. Focus on shortcuts and fast calculation techniques. SSC CGL Tier I has 100 questions in 60 minutes, which is about 36 seconds per question across all four sections.</p>
 <p><strong>Books:</strong> Rakesh Yadav 7300 Chapterwise Questions, R.S. Aggarwal Quantitative Aptitude</p>
 <p><strong>Time allocation:</strong> 30–35% of total study time</p>
 
@@ -732,7 +622,7 @@ IAS officers serve as District Collectors and senior secretaries. IPS officers h
 <li>Non-verbal Reasoning (Mirror Images, Paper Folding, Figure Completion)</li>
 <li>Venn Diagrams</li>
 </ul>
-<p><strong>Approach:</strong> Reasoning can be mastered through pattern recognition. Solve topic-wise questions first, then full mock papers. Speed is key — target 30 minutes for this section in Tier I.</p>
+<p><strong>Approach:</strong> Reasoning can be mastered through pattern recognition. Solve topic-wise questions first, then full mock papers. Speed is key. In CGL Tier I the whole paper is 60 minutes, so aim to finish the 25 reasoning questions in about 12 to 15 minutes.</p>
 <p><strong>Books:</strong> M.K. Pandey (BSC Publication), R.S. Aggarwal Verbal &amp; Non-Verbal Reasoning</p>
 <p><strong>Time allocation:</strong> 20–25% of total study time</p>
 
