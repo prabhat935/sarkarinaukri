@@ -15,6 +15,121 @@ from content.search_ping import SITE_URL, notify
 
 RESULTS = [
     {
+        # Source: rssb.rajasthan.gov.in/results (Exam Name: Forester), 08.12.2026 - "Information Regarding Online
+        # Scrutiny form of Provisionally Selected Candidates For Document Verification And Cut Off Marks" (3 pages,
+        # F29(84)/RSSB/Result_Cell/Forester/2026, cut-off tables, scrutiny portal 10-14.12.2026) and "List of
+        # Provisionally Selected Candidate's for Document Verification" (15 pages, 608 rows, top 91.3333); Forest
+        # Department office order F15(05)2026/17204 (DV 17-18.12.2026, 9.30 am, RWFTI Jaipur, documents to bring)
+        'slug': 'rssb-forester-2026-dv-list-cut-off',
+        'exam_name': 'RSSB Forester 2026 Result: Document Verification List and Cut-off',
+        'organization': 'rssb',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 8),
+        'total_posts': 259,
+        'result_pdf_link': 'https://rssb.rajasthan.gov.in/storage/result_item/1796732365.pdf',
+        'meta_description': (
+            'RSSB Forester 2026: 608 shortlisted for document verification on 17-18 Dec 2026, scrutiny form '
+            '10-14 Dec, category-wise cut-off marks.'
+        ),
+        'description': (
+            'The Rajasthan Staff Selection Board (RSSB), Jaipur, has published the list of candidates provisionally '
+            'shortlisted for eligibility checking and document verification in the Forester (Vanpal) Direct '
+            'Recruitment 2026, together with the cut-off marks. Both PDFs were released on 8 December 2026 and are '
+            'in the Result section of rssb.rajasthan.gov.in (choose Exam Name "Forester").\n\n'
+            'About the recruitment: 259 Forester posts in the Rajasthan Forest Department, 213 in the non-scheduled '
+            'area (NTSP) and 46 in the scheduled area (TSP), under advertisement 01/2026 dated 5 January 2026. Only '
+            'candidates who had qualified in the Common Eligibility Test (Senior Secondary level) 2024 could apply. '
+            'The written exam was held on 28 June 2026 (morning shift) and the merit-wise result came out on 14 '
+            'August 2026, when about five times the posts in each category were called for the physical '
+            'measurement and efficiency test.\n\n'
+            'Who is in the new list: from the candidates the Forest Department declared qualified in the physical '
+            'tests, about two times the posts in each category in the non-scheduled area, and all qualified '
+            'candidates in the scheduled area, have been shortlisted. The list has 608 names in merit order with '
+            'rank, application number, roll number, category and marks. The highest marks in the list are '
+            '91.3333.\n\n'
+            'Cut-off marks, non-scheduled area (general / female): General 80.0000 / 74.3333; OBC 79.0000 / '
+            '73.3333; MBC 78.3333 / 67.6667; EWS 77.6667 / 68.0000; SC 71.3333 / 64.3333; ST 69.0000 / 62.6667. '
+            'General widow 41.6667, divorcee 62.0000, ex-serviceman 57.0000; acid attack victim 30.3333.\n\n'
+            'Cut-off marks, scheduled area (general / female): General 69.6667 / 59.6667; SC 64.0000 / 52.3333; ST '
+            '57.0000 / 51.0000.\n\n'
+            'Step 1, detailed form cum scrutiny form (10 to 14 December 2026): log in with your SSO ID, open the '
+            'Recruitment Portal, go to My Recruitment, then Detailed Form cum Scrutiny, and click Apply Now against '
+            'Forester 2026. The document verification fee is also paid online. Print two copies of the completed '
+            'form and a copy of the fee receipt.\n\n'
+            'Step 2, document verification (17 and 18 December 2026, from 9.30 am): at the Rajasthan Forestry and '
+            'Wildlife Training Institute (RWFTI), opposite Jawahar Kala Kendra, JLN Marg, Jaipur. The Forest '
+            'Department\'s order lists which roll numbers come on which day. Bring the two printed copies of the '
+            'detailed form, the fee receipt, original certificates (education, age, caste, domicile, character, '
+            'special qualification, marriage, sports, nationality and in-service, as they apply to you), two '
+            'self-attested copies of each, a photo identity card and two passport-size colour photos.\n\n'
+            'Being on this list is not final selection. The Board can remove a candidate at any stage if wrong '
+            'information or unfair means comes to light.'
+        ),
+        'summary_hi': (
+            'भर्ती: RSSB वनपाल (Forester) सीधी भर्ती 2026, वन विभाग राजस्थान, कुल 259 पद (गैर अनुसूचित 213, '
+            'अनुसूचित 46), विज्ञापन 01/2026\n'
+            'सूची: 8 दिसंबर 2026 को दस्तावेज सत्यापन के लिए 608 उम्मीदवारों की अस्थायी सूची और कट-ऑफ\n'
+            'कट-ऑफ (गैर अनुसूचित क्षेत्र): सामान्य 80.0000, OBC 79.0000, MBC 78.3333, EWS 77.6667, SC 71.3333, '
+            'ST 69.0000\n'
+            'कट-ऑफ (अनुसूचित क्षेत्र): सामान्य 69.6667, SC 64.0000, ST 57.0000\n'
+            'विस्तृत आवेदन सह संवीक्षा प्रपत्र: 10 से 14 दिसंबर 2026, SSO ID से Recruitment Portal पर\n'
+            'दस्तावेज सत्यापन: 17 और 18 दिसंबर 2026, सुबह 9:30 बजे, RWFTI, जवाहर कला केंद्र के सामने, '
+            'JLN मार्ग, जयपुर\n'
+            'साथ लाएं: विस्तृत आवेदन की 2 प्रतियां, शुल्क रसीद, मूल प्रमाण पत्र और उनकी 2 स्वप्रमाणित प्रतियां, '
+            'फोटो पहचान पत्र, 2 रंगीन फोटो'
+        ),
+    },
+    {
+        # Source: rssb.rajasthan.gov.in/results (Exam Name: Jamadar Grade II), 08.12.2026 - "Information Regarding
+        # Online Scrutiny form of Provisionally Selected Candidates For Document Verification" (2 pages,
+        # F29(37)/RSSB/Result_Cell/JAMADAR_GR_II/2025; 89 posts, advt 07/2025, exam 27.12.2025, scrutiny portal
+        # 10-14.12.2026) and "List of Provisionally Selected Candidate's for Document Verification" (3 pages, 89 rows)
+        'slug': 'rssb-jamadar-grade-2-2025-dv-list',
+        'exam_name': 'RSSB Jamadar Grade II 2025 Result: Document Verification List',
+        'organization': 'rssb',
+        'category': 'state-psc',
+        'exam_year': 2025,
+        'result_date': datetime.date(2026, 12, 8),
+        'total_posts': 89,
+        'result_pdf_link': 'https://rssb.rajasthan.gov.in/storage/result_item/1796731971.pdf',
+        'meta_description': (
+            'RSSB Jamadar Grade II 2025 (Excise Department, 89 posts): document verification list out 8 Dec '
+            '2026. Fill the scrutiny form from 10 to 14 Dec.'
+        ),
+        'description': (
+            'The Rajasthan Staff Selection Board (RSSB), Jaipur, has published the list of candidates provisionally '
+            'shortlisted for eligibility checking and document verification in the Jamadar Grade II Direct '
+            'Recruitment 2025. The list and the notice with it were released on 8 December 2026 in the Result '
+            'section of rssb.rajasthan.gov.in (choose Exam Name "Jamadar Grade II").\n\n'
+            'About the recruitment: 89 posts of Jamadar Grade II in the preventive branch of the Rajasthan Excise '
+            'Department, Udaipur, 80 in the non-scheduled area and 9 in the scheduled area. The advertisement, '
+            'number 07/2025, was issued on 16 October 2025 and amended on 25 November and 22 December 2025. The '
+            'written exam was held on 27 December 2025 (11 am to 1 pm). The merit-wise result came out on 17 '
+            'February 2026, when about three times the posts in each category were called for the physical '
+            'fitness and physical efficiency test.\n\n'
+            'Who is in the new list: all candidates the Excise Department declared qualified in the physical tests '
+            'have been provisionally shortlisted for document verification. The list has 89 names in merit order '
+            'with rank, application number, roll number, category, whether scheduled area, and marks. The highest '
+            'marks in the list are 80.8081.\n\n'
+            'What to do now: fill the online detailed application cum scrutiny form between 10 and 14 December '
+            '2026. Log in with your SSO ID and open the Recruitment Portal; the form is under My Recruitment. The '
+            'date and place of document verification will be announced separately, so keep checking '
+            'rssb.rajasthan.gov.in.\n\n'
+            'Being on this list is not final selection. The Board can remove a candidate at any stage if wrong '
+            'information or unfair means comes to light.'
+        ),
+        'summary_hi': (
+            'भर्ती: RSSB जमादार ग्रेड-II सीधी भर्ती 2025, आबकारी विभाग राजस्थान, कुल 89 पद (गैर अनुसूचित 80, '
+            'अनुसूचित 9), विज्ञापन 07/2025\n'
+            'परीक्षा: 27 दिसंबर 2025; वरीयतानुसार परिणाम 17 फरवरी 2026\n'
+            'सूची: 8 दिसंबर 2026 को दस्तावेज सत्यापन के लिए 89 उम्मीदवारों की अस्थायी सूची\n'
+            'उच्चतम अंक: 80.8081\n'
+            'विस्तृत आवेदन सह संवीक्षा प्रपत्र: 10 से 14 दिसंबर 2026, SSO ID से Recruitment Portal पर\n'
+            'दस्तावेज सत्यापन की तारीख: बोर्ड की वेबसाइट पर अलग से जारी होगी'
+        ),
+    },
+    {
         # Source: aiimsexams.ac.in Results - "Result of Online Seat Allocation of NORCET-11", Result Notification No.
         # 317/2026 dated 02.12.2026 (36 pages, 2,131 allocations counted: UR 459, OBC 870, EWS 292, SC 351, ST 159;
         # general rules 1-19 on pp.34-36), issued in supersession of No. 314/2026 dated 01.12.2026
