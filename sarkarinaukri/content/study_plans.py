@@ -116,7 +116,7 @@ SSC = {
 RAILWAY = {
     'hub': 'railway',
     'exam': 'RRB NTPC and Group D (CBT)',
-    'title': 'RRB NTPC and Group D 12-Week Study Plan: Weekly Timetable',
+    'title': 'RRB NTPC and Group D 12-Week Study Plan',
     'meta': 'Week-by-week RRB NTPC and Group D study plan: maths, reasoning, general science and general awareness topics for each week, daily timetable and mock tests.',
     'weeks_total': 12,
     'intro': (
@@ -224,7 +224,7 @@ BANKING = {
     'hub': 'banking',
     'exam': 'IBPS PO, IBPS Clerk and SBI (Prelims and Mains)',
     'title': 'Bank Exam 12-Week Study Plan: IBPS PO, Clerk and SBI',
-    'meta': 'Week-by-week bank exam study plan for IBPS PO, Clerk and SBI: quant, reasoning, English and banking awareness topics each week, daily timetable and sectional mocks.',
+    'meta': 'Week-by-week bank exam study plan for IBPS PO, Clerk and SBI: quant, reasoning, English and banking awareness topics, daily timetable and sectional mocks.',
     'weeks_total': 12,
     'intro': (
         '<p>Bank prelims test Reasoning, Quantitative Aptitude and English, each with its own time limit. The '
@@ -328,7 +328,7 @@ BANKING = {
 POLICE = {
     'hub': 'police',
     'exam': 'State Police Constable and SSC GD',
-    'title': 'Police Constable 10-Week Study Plan with Running Practice',
+    'title': 'Police Constable 10-Week Study Plan and Running',
     'meta': 'Week-by-week police constable and SSC GD study plan: GK, reasoning, maths and language topics each week, with a daily routine that includes running practice.',
     'weeks_total': 10,
     'intro': (
