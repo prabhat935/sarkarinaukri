@@ -61,6 +61,14 @@
                 {% endfor %}
             </div>
 
+            <h2 class="prep-section-title">Week-by-Week Study Plans</h2>
+            <p class="prep-intro">Like a coaching batch timetable: which topic of each subject to study in which week, a test every Sunday, and revision and mock tests at the end.</p>
+            <ol class="prep-list">
+                {% for p in plans %}
+                <li><a href="{% url 'study_plan' p.hub %}"><span class="prep-step-no"><i class="fas fa-calendar-alt"></i></span><span>{{ p.title }}</span></a></li>
+                {% endfor %}
+            </ol>
+
             {% if maths %}
             <h2 class="prep-section-title">Maths Tutorials for All Exams</h2>
             <p class="prep-intro">Arithmetic appears in almost every government exam. Study these in order: each one builds on the one before, and each ends with 15 practice questions with worked answers.</p>

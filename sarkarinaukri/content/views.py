@@ -607,6 +607,9 @@ def _hub_articles(slugs):
     return [found[s] for s in slugs if s in found]
 
 
+from .study_plans import PLANS, WEEK_RHYTHM  # noqa: E402
+
+
 def preparation_index(request):
     """Landing page for exam-wise preparation: one card per exam group."""
     from .prep_hubs import HUBS, MATHS
@@ -617,6 +620,7 @@ def preparation_index(request):
     return render(request, 'content/prep_index.html', {
         'hubs': hubs,
         'maths': _hub_articles(MATHS),
+        'plans': list(PLANS.values()),
     })
 
 
@@ -641,4 +645,28 @@ def preparation_hub(request, slug):
         'tools': tools,
         'jobs': jobs[:10],
         'other_hubs': [h for h in HUBS if h['slug'] != slug],
+        'has_plan': slug in PLANS,
+    })
+
+
+def study_plan(request, slug):
+    """Coaching-style week-by-week timetable for one exam group."""
+    from django.http import Http404
+    from .prep_hubs import HUBS_BY_SLUG
+    plan = PLANS.get(slug)
+    if plan is None:
+        raise Http404('No study plan for this exam group')
+    weeks = []
+    for n, (focus, cells, reads) in enumerate(plan['weeks'], 1):
+        weeks.append({
+            'n': n, 'focus': focus,
+            'cells': list(zip(plan['subjects'], cells)),
+            'reads': _hub_articles(reads),
+        })
+    return render(request, 'content/study_plan.html', {
+        'plan': plan,
+        'hub': HUBS_BY_SLUG[slug],
+        'weeks': weeks,
+        'rhythm': WEEK_RHYTHM,
+        'other_plans': [HUBS_BY_SLUG[k] for k in PLANS if k != slug],
     })

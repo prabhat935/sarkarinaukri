@@ -31,6 +31,12 @@
 .prep-side-box a { text-decoration: none; color: #1e293b; }
 .prep-side-box a:hover { color: #1d4ed8; }
 .prep-job-date { display: block; font-size: 12px; color: #b45309; }
+.prep-plan-cta { display: flex; align-items: center; gap: 14px; margin: 20px 0 0; padding: 14px 18px; border-radius: 12px; background: var(--hub-color); color: #fff; text-decoration: none; }
+.prep-plan-cta:hover { color: #fff; filter: brightness(1.08); }
+.prep-plan-cta > i { font-size: 26px; }
+.prep-plan-cta strong { display: block; font-size: 17px; }
+.prep-plan-cta span span { font-size: 14px; opacity: .92; }
+.prep-plan-go { margin-left: auto; font-size: 22px; }
 .prep-empty { font-size: 14px; color: #64748b; margin: 0; }
 </style>
 {% endblock %}
@@ -58,6 +64,15 @@
         <div class="container prep-layout">
             <div>
                 <div class="prep-intro">{{ hub.intro|safe }}</div>
+
+                {% if has_plan %}
+                <a class="prep-plan-cta" href="{% url 'study_plan' hub.slug %}">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span><strong>Week-by-week study plan</strong>
+                    <span>Which topic to study in which week, a daily timetable, Sunday tests and revision weeks</span></span>
+                    <span class="prep-plan-go">&rarr;</span>
+                </a>
+                {% endif %}
 
                 <div class="prep-steps">
                     <h2>Suggested study order</h2>

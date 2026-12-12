@@ -165,11 +165,15 @@ class PreparationSitemap(HttpsSitemap):
 
     def items(self):
         from content.prep_hubs import HUBS
-        return [''] + [h['slug'] for h in HUBS]
+        from content.study_plans import PLANS
+        return ([''] + [h['slug'] for h in HUBS]
+                + ['plan:' + k for k in PLANS])
 
     def location(self, slug):
         if not slug:
             return reverse('preparation_index')
+        if slug.startswith('plan:'):
+            return reverse('study_plan', args=[slug[5:]])
         return reverse('preparation_hub', args=[slug])
 
 

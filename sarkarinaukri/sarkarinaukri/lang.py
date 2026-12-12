@@ -178,6 +178,18 @@ HI = {
     'Selected': 'चयनित',
     'Result Declared': 'परिणाम घोषित',
     'About This Result': 'इस परिणाम के बारे में',
+    # Study plans
+    'Study Plan': 'अध्ययन योजना',
+    'weeks': 'सप्ताह',
+    'Week': 'सप्ताह',
+    'How each week runs': 'हर सप्ताह कैसे पढ़ें',
+    'Week-by-week timetable': 'सप्ताह-वार समय सारणी',
+    'Daily timetable': 'रोज़ की समय सारणी',
+    'Sunday test': 'रविवार टेस्ट',
+    'Mock tests': 'मॉक टेस्ट',
+    'Study plans for other exams': 'अन्य परीक्षाओं की अध्ययन योजना',
+    'Back to': 'वापस',
+    'Read this week': 'इस सप्ताह पढ़ें',
 }
 
 

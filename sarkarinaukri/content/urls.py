@@ -23,4 +23,5 @@ urlpatterns = [
     path('faq/', views.faq_list, name='faq'),
     path('preparation/', views.preparation_index, name='preparation_index'),
     path('preparation/<slug:slug>/', views.preparation_hub, name='preparation_hub'),
+    path('preparation/<slug:slug>/study-plan/', views.study_plan, name='study_plan'),
 ]
