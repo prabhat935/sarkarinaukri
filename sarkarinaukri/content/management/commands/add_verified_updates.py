@@ -15,6 +15,119 @@ from content.search_ping import SITE_URL, notify
 
 RESULTS = [
     {
+        # Source: aiimsexams.ac.in Results - "Result of Online Seat Allocation of NORCET-11", Result Notification No.
+        # 317/2026 dated 02.12.2026 (36 pages, 2,131 allocations counted: UR 459, OBC 870, EWS 292, SC 351, ST 159;
+        # general rules 1-19 on pp.34-36), issued in supersession of No. 314/2026 dated 01.12.2026
+        'slug': 'aiims-norcet-11-seat-allocation-result',
+        'exam_name': 'AIIMS NORCET-11 Seat Allocation Result: Nursing Officer Institute Allotment',
+        'organization': 'aiims',
+        'category': 'medical',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 2),
+        'total_posts': None,
+        'result_pdf_link': 'https://www.aiimsexams.ac.in/landingpage/result',
+        'meta_description': (
+            'AIIMS NORCET-11 seat allocation: 2,131 Nursing Officer candidates allotted to AIIMS and other '
+            'hospitals. Acceptance window, documents, rules.'
+        ),
+        'description': (
+            'AIIMS New Delhi has announced the provisional seat (institute) allocation for the Nursing Officer '
+            'Recruitment Common Eligibility Test, NORCET-11, in Result Notification No. 317/2026 dated 2 December '
+            '2026. It replaces notification No. 314/2026 of 1 December 2026, in view of a corrigendum on the '
+            'reservation of vacancies. The allocation is based on each candidate\'s NORCET-11 Stage-II rank and the '
+            'choices they filled online from 30 October to 6 November 2026, after the qualified list of 9 October '
+            '2026 (notice No. 287/2026).\n\n'
+            'The list: a 36-page PDF, in order of overall rank, giving roll number, category, gender, PwBD status, '
+            'rank, the allotted institute or hospital, and remarks such as "On Merit" or "On PWBD seat". By our count '
+            'it allocates 2,131 candidates: UR 459, OBC 870, EWS 292, SC 351 and ST 159. Allotted institutes include '
+            'AIIMS Madurai, Rewari, Avantipora, Kalyani, Raipur, Bathinda, Bilaspur, Raebareli and Nagpur, JIPMER '
+            'Puducherry, CAPFIMS Maidangarhi, Dr RML Hospital, SJH Hospital, ESIC New Delhi and AIIMS '
+            'Vijaypur, Jammu.\n\n'
+            'Acceptance window: every allotted candidate had to log in through My Page on the NORCET portal, accept '
+            'the allotment and upload coloured scans of the required documents as an e-dossier between 3 December '
+            'and 12 December 2026 (5 pm). AIIMS says a candidate who did not accept within that time is treated as '
+            'having refused, and the candidature is cancelled. There will be no further round of allocation and no '
+            'waiting list.\n\n'
+            'Documents for the e-dossier: proof of date of birth or class 10 certificate; the essential '
+            'qualification with proof of the result date; registration as a Grade "A" nurse or midwife with a State '
+            'or Indian Nursing Council; for GNM diploma holders, an experience certificate showing the number of beds '
+            'and the duration; an NOC if working in a Central or State government body, public sector bank or PSU; '
+            'a PwBD certificate where claimed; a government photo ID; Standard Declaration (Form A); and an address '
+            'proof.\n\n'
+            'What happens next: each institute verifies documents, online or offline as it chooses, and then '
+            'issues appointment letters. Institutes may start verification straight away and will give reporting '
+            'dates directly to candidates. A candidate who does not report within the time an institute sets loses '
+            'the seat. Category certificates must be valid in the format of the NORCET-11 advertisement, or the '
+            'candidature is cancelled. Being on the list is not a right to employment, and AIIMS sends further '
+            'messages only by email and SMS to the registered contacts.'
+        ),
+        'summary_hi': (
+            'परीक्षा: AIIMS नर्सिंग ऑफिसर भर्ती कॉमन एलिजिबिलिटी टेस्ट NORCET-11\n'
+            'परिणाम: संस्थान आवंटन (सीट अलॉटमेंट), अधिसूचना 317/2026, दिनांक 2 दिसंबर 2026\n'
+            'आवंटित उम्मीदवार: हमारी गिनती में 2,131 (UR 459, OBC 870, EWS 292, SC 351, ST 159)\n'
+            'आधार: स्टेज-II रैंक और 30 अक्टूबर से 6 नवंबर 2026 तक भरी गई पसंद\n'
+            'स्वीकृति: 3 से 12 दिसंबर 2026 (शाम 5 बजे) तक My Page पर स्वीकार करना और दस्तावेज अपलोड करना था\n'
+            'ध्यान दें: आगे कोई और आवंटन राउंड या प्रतीक्षा सूची नहीं होगी\n'
+            'आगे: आवंटित संस्थान दस्तावेज सत्यापन करके नियुक्ति पत्र देंगे; रिपोर्टिंग की तारीख संस्थान बताएगा'
+        ),
+    },
+    {
+        # Source: kvsangathan.nic.in recruitment page and navodaya.gov.in notices - select panels under Recruitment
+        # Notification No. 01/2025: PGT (Physics, Chemistry, Biology) KVS & NVS, notice F.No. 11053/16/2026/KVS(HQ)/RPS
+        # dated 11.12.2026 (29 pages); Principal KVS & NVS, F.No. 11053/04/2026/KVS(HQ)/RPS/2128 dated 11.12.2026
+        # (8 pages); Vice Principal KVS (uploaded 11.12.2026); Assistant Commissioner KVS & NVS (07.12.2026); PGT
+        # (Biotechnology) KVS (05.12.2026); Finance Officer KVS (04.12.2026); NVS PGT (regional languages) 05.12.2026;
+        # NVS Tier-II result notices 28.08, 05.09 and 14.09.2026. Each panel is split by organisation and category.
+        'slug': 'kvs-nvs-recruitment-01-2025-select-panels',
+        'exam_name': 'KVS and NVS Recruitment 01/2025 Final Result: Select Panels for Principal, PGT and Other Posts',
+        'organization': 'kvs',
+        'category': 'teaching',
+        'exam_year': 2025,
+        'result_date': datetime.date(2026, 12, 11),
+        'total_posts': None,
+        'result_pdf_link': 'https://kvsangathan.nic.in/en/recruitment/',
+        'meta_description': (
+            'KVS and NVS Recruitment 01/2025 final select panels: Principal, Vice Principal, PGT Physics, Chemistry, '
+            'Biology and more, December 2026.'
+        ),
+        'description': (
+            'Kendriya Vidyalaya Sangathan (KVS) and Navodaya Vidyalaya Samiti (NVS) are publishing the final select '
+            'panels of their joint direct recruitment under Recruitment Notification No. 01/2025, post by post. '
+            'Each panel is a PDF on the KVS recruitment page (kvsangathan.nic.in), and NVS posts the same notices '
+            'on navodaya.gov.in. The panels list Tier-2 roll number and name, grouped first by organisation (KVS or '
+            'NVS) and then by category (UR, OBC, EWS, SC, ST), with a column for horizontal reservation where it '
+            'applies.\n\n'
+            'Panels published in December 2026:\n'
+            'Post Graduate Teacher (Physics, Chemistry, Biology), KVS and NVS: notice dated 11 December 2026, a '
+            '29-page panel.\n'
+            'Principal, KVS and NVS: notice dated 11 December 2026, an 8-page panel.\n'
+            'Vice Principal, KVS: posted on 11 December 2026.\n'
+            'Assistant Commissioner, KVS and NVS: posted on 7 December 2026.\n'
+            'PGT (Biotechnology), KVS: posted on 5 December 2026.\n'
+            'PGT in regional languages (such as Assamese, Bangla and Garo), NVS: posted on 5 December 2026.\n'
+            'Finance Officer, KVS: posted on 4 December 2026.\n\n'
+            'What the notices say: selected candidates should check their email and the KVS, NVS and CBSE websites '
+            'regularly for further updates. The selection is provisional and subject to the final outcome of any '
+            'court cases on the subject pending before any court in India. The notices are signed by the '
+            'Additional Commissioner (Administration), KVS headquarters, New Delhi.\n\n'
+            'Earlier stages: NVS published Tier-II exam results under the same notification on 28 August 2026, on 5 '
+            'September 2026 (PGT Hindi, TGT Hindi and Principal) and on 14 September 2026 (Junior Secretariat '
+            'Assistant).\n\n'
+            'How to check: open the KVS recruitment page, find the panel for your post and search the PDF for your '
+            'Tier-2 roll number. Make sure you look under the right organisation (KVS or NVS), because the two '
+            'lists are separate.'
+        ),
+        'summary_hi': (
+            'भर्ती: केंद्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय समिति (NVS), भर्ती अधिसूचना 01/2025\n'
+            'परिणाम: पद-वार अंतिम चयन पैनल दिसंबर 2026 में जारी हो रहे हैं\n'
+            'जारी पैनल: प्राचार्य और PGT (भौतिकी, रसायन, जीव विज्ञान) 11 दिसंबर; उप प्राचार्य 11 दिसंबर; सहायक आयुक्त 7 दिसंबर\n'
+            'अन्य: PGT (बायोटेक्नोलॉजी) 5 दिसंबर, NVS PGT (क्षेत्रीय भाषाएँ) 5 दिसंबर, वित्त अधिकारी 4 दिसंबर\n'
+            'सूची में: टियर-2 रोल नंबर और नाम, KVS और NVS अलग-अलग, श्रेणी-वार\n'
+            'शर्त: चयन अनंतिम है और अदालत में लंबित मामलों के अंतिम निर्णय के अधीन है\n'
+            'आगे: चयनित उम्मीदवार अपना ई-मेल और KVS, NVS, CBSE वेबसाइट देखते रहें'
+        ),
+    },
+    {
         # Source: UPPRPB notice No. PRPB-B (Aarakshi PAC evam anya sanvarg) 07/2025 dated 16.11.2026, "Uttar Pradesh
         # Police mein Aarakshi Nagrik Police evam samakaksh padon par seedhi bharti-2025 ... prasamanyikrit ank
         # prakashan", on uppbpb.gov.in; score link upcons2025.com from the same home page
@@ -1341,7 +1454,8 @@ ADMIT_CARDS = [
 
 
 ORG_NAMES = {'ssc': 'Staff Selection Commission', 'nta': 'NTA',
-             'cbse': 'Central Board of Secondary Education (CBSE)'}
+             'cbse': 'Central Board of Secondary Education (CBSE)',
+             'kvs': 'Kendriya Vidyalaya Sangathan (KVS)'}
 
 
 def org_for(slug):
@@ -1372,7 +1486,8 @@ class Command(BaseCommand):
                                     ('nta', 'NTA', 'https://nta.ac.in'),
                                     ('cbse', 'Central Board of Secondary Education (CBSE)', 'https://www.cbse.gov.in'),
                                     ('nicl', 'National Insurance Company Limited (NICL)', 'https://nationalinsurance.nic.co.in'),
-                                    ('upessc', 'Uttar Pradesh Education Service Selection Commission (UPESSC)', 'https://upessc.up.gov.in')]:
+                                    ('upessc', 'Uttar Pradesh Education Service Selection Commission (UPESSC)', 'https://upessc.up.gov.in'),
+                                    ('kvs', 'Kendriya Vidyalaya Sangathan (KVS)', 'https://kvsangathan.nic.in')]:
             if not Organization.objects.filter(slug=slug).exists() and \
                     not Organization.objects.filter(name__iexact=name).exists():
                 Organization.objects.create(slug=slug, name=name, website=website)
