@@ -625,6 +625,100 @@ RESULTS = [
 
 ADMIT_CARDS = [
     {
+        # Source: rect.crpf.gov.in - "Notice Admit Cards for the post of Constable (Tech & Tradesmen and Pioneer)
+        # Examination-2026" (DIG Rectt, 04.12.2026), "Change of Recruitment Centre" notice (07.12.2026) and the
+        # Recruitment Notice dated 08.04.2026 (stages para 2, pay para 3, vacancy tables para 4, PET/PST para 15)
+        'slug': 'crpf-constable-tech-tradesmen-2026-pet-pst-admit',
+        'exam_name': 'CRPF Constable (Technical, Tradesmen and Pioneer) 2026 PET and PST',
+        'organization': 'crpf',
+        'category': 'police',
+        'exam_date': datetime.date(2026, 12, 14),
+        'admit_card_date': datetime.date(2026, 12, 4),
+        'download_link': 'https://rect.crpf.gov.in/',
+        'exam_duration': '',
+        'description': (
+            'The Central Reserve Police Force (CRPF, Ministry of Home Affairs) has released e-admit cards for the '
+            'Physical Efficiency Test (PET) and Physical Standard Test (PST) of its Constable (Technical and '
+            'Tradesmen and Pioneer) Recruitment 2026, advertised on 8 April 2026. According to the notice of 4 '
+            'December 2026 signed by the DIG (Recruitment), PET and PST will run from 14 December 2026 to 13 January '
+            '2027, including a reserve day. Your own venue, date and time are printed on your e-admit card.\n\n'
+            'How to download: log in at recruitment.crpf.gov.in (the dashboard or login page), or go through the '
+            'CRPF recruitment website rect.crpf.gov.in. CRPF does not send admit cards by post, and asks candidates '
+            'to keep checking its website for updates.\n\n'
+            'Centre change: by a notice of 7 December 2026, the PET/PST centre at 44th Bn SSB, Narkatiaganj has been '
+            'moved for administrative reasons. Candidates whose admit card shows SSB Narkatiaganj must now report to '
+            'Group Centre, CRPF, Mokamaghat, Patna, Bihar-803303, on the same date and time.\n\n'
+            'Posts: the advertisement lists 9,096 vacancies for men and 79 for women in the technical and tradesmen '
+            'trades (among them driver, cook, water carrier, carpenter, motor mechanic, barber, cobbler, tailor, '
+            'painter, gardener, washerman, safai karmchari and the brass, pipe and bugle bands), filled state-wise, '
+            'plus 20 posts for men in the Pioneer Wing (such as mason and electrician), filled on an all-India basis. '
+            'Pay is Level 3 (Rs 21,700 to 69,100).\n\n'
+            'PET (race), from the advertisement: driver, motor mechanic, gardener, painter, carpenter, band, cobbler, '
+            'tailor and bugler trades: men 5 km in 24 minutes, women 1.6 km in 8 minutes 30 seconds. Cook, water '
+            'carrier, barber and hair dresser, washerman and safai karmchari: men 1.6 km in 10 minutes, women 1.6 km '
+            'in 12 minutes. Pioneer Wing (mason, electrician): 1.6 km in 9 minutes. The race is timed with RFID '
+            'equipment; there is no appeal against a race result, and anyone who fails it is out of the process.\n\n'
+            'PST: only those who clear the race are measured. Minimum height is 170 cm for men and 157 cm for women, '
+            'with lower limits for Scheduled Tribe candidates, candidates from the North-Eastern states and some '
+            'other groups listed in the advertisement (for example 162.5 cm for ST men). Men need a chest of 80 cm '
+            'unexpanded with at least 5 cm expansion; chest is not measured for women.\n\n'
+            'After PET and PST: everyone who qualifies both is called for the Computer Based Test (CBT), whose '
+            'centres are fixed later. Then come the trade or skill test, document verification and the medical '
+            'examination. Selection is on CBT merit, subject to qualifying all the other stages.'
+        ),
+        'instructions': (
+            'Download the e-admit card from recruitment.crpf.gov.in and check your centre, date and reporting time. '
+            'If your card shows 44th Bn SSB, Narkatiaganj, go to Group Centre, CRPF, Mokamaghat, Patna instead.\n\n'
+            'Carry the admit card and at least one original photo ID such as a driving licence, voter card, Aadhaar, '
+            'school or college ID, PAN card or passport. Biometric data is captured before the PET/PST.\n\n'
+            'Wear suitable clothes and shoes for the race; there is no appeal against a failed race.'
+        ),
+    },
+    {
+        # Source: UPESSC notice No. 3950/22(2026)/Adhiyachan(Vigyapan)/2026-27 dated 03.12.2026 (PGT city slip and
+        # admit card) on upessc.up.gov.in; the Assistant Teacher (Advt 05/2026) notice No. 3681/27(2026) dated
+        # 23.11.2026 for the 3 December exam is mentioned for context
+        'slug': 'up-pgt-lecturer-advt-06-2026-admit-card',
+        'exam_name': 'UP PGT (Lecturer) Exam 2026, UPESSC Advt 06/2026 (15 and 16 December)',
+        'organization': 'upessc',
+        'category': 'teaching',
+        'exam_date': datetime.date(2026, 12, 15),
+        'admit_card_date': datetime.date(2026, 12, 12),
+        'download_link': 'https://upessc.up.gov.in/',
+        'exam_duration': '2 hours',
+        'description': (
+            'The Uttar Pradesh Education Service Selection Commission (UPESSC, Prayagraj) is holding the written '
+            'exam for Pravakta (Lecturer, PGT) under its Advertisement No. 06/2026, published on 15 September 2026, '
+            'on 15 and 16 December 2026. According to the Commission\'s notice of 3 December 2026, the exam will be '
+            'held in 17 districts of Uttar Pradesh in two shifts each day: 9:30 to 11:30 am and 2:30 to 4:30 pm.\n\n'
+            'Admit card: the Commission says the admit card (pravesh patra) will be available on its website from '
+            '12 December 2026. Log in with your OTR (One Time Registration) number to download it, and reach the '
+            'centre printed on it on the date and time given. Use the "PGT City Slip" and admit card links on the '
+            'UPESSC home page, which lead to the candidate portal apply.upessc.org.\n\n'
+            'District information slip: since 3 December 2026 candidates have been able to download a District '
+            'Information Slip with the same OTR login. It shows only the district where your centre is, to help you '
+            'plan travel; the Commission says clearly that it is not an admit card.\n\n'
+            'Entry timing: candidates will be let into the centre 1 hour 30 minutes before the exam starts, and '
+            'entry closes 45 minutes before the start. For the morning shift that means the gate closes at 8:45 am, '
+            'and for the afternoon shift at 1:45 pm.\n\n'
+            'Warning in the notice: under the Uttar Pradesh Public Examinations (Prevention of Unfair Means) Act, '
+            '2024 (UP Act No. 8 of 2024, published 6 August 2024), using unfair means, copying or helping someone '
+            'copy, and leaking a question paper or conspiring to do so are punishable offences, with a fine of up to '
+            'one crore rupees and imprisonment up to life, or both.\n\n'
+            'Other UPESSC exams: the Assistant Teacher exam under Advertisement No. 05/2026 (aided secondary schools '
+            'with primary sections, and urban schools of the Basic Education Department) was held on 3 December 2026 '
+            'in 48 districts, and the Commission has posted a question objection link for it. The Assistant '
+            'Professor exam (Advt 04/2026) was held on 19 and 20 November 2026.'
+        ),
+        'instructions': (
+            'Download the admit card with your OTR number from upessc.up.gov.in (candidate portal apply.upessc.org) '
+            'from 12 December 2026, and check your shift, date and centre.\n\n'
+            'Reach the centre early: entry opens 1 hour 30 minutes before the exam and closes 45 minutes before it '
+            'starts (8:45 am for the morning shift, 1:45 pm for the afternoon shift).\n\n'
+            'The district information slip only shows your exam district; it is not the admit card.'
+        ),
+    },
+    {
         # Source: five UPPSC notices on uppsc.up.nic.in - No. 09/17/E-2/2026-27 (Inspector of Drugs), 08/11/E-2/
         # 2026-27 dated 08.12.2026 (Assistant Architect), 08/12/E-2/2026-27 dated 08.12.2026 (Chikitsadhikari Unani),
         # 08/14/E-2/2026-27 dated 10.12.2026 (MO Community Health) and 03/13/E-2/2026-27 dated 11.12.2026
@@ -1124,7 +1218,8 @@ class Command(BaseCommand):
                                     ('nabard', 'NABARD', 'https://www.nabard.org'),
                                     ('nta', 'NTA', 'https://nta.ac.in'),
                                     ('cbse', 'Central Board of Secondary Education (CBSE)', 'https://www.cbse.gov.in'),
-                                    ('nicl', 'National Insurance Company Limited (NICL)', 'https://nationalinsurance.nic.co.in')]:
+                                    ('nicl', 'National Insurance Company Limited (NICL)', 'https://nationalinsurance.nic.co.in'),
+                                    ('upessc', 'Uttar Pradesh Education Service Selection Commission (UPESSC)', 'https://upessc.up.gov.in')]:
             if not Organization.objects.filter(slug=slug).exists() and \
                     not Organization.objects.filter(name__iexact=name).exists():
                 Organization.objects.create(slug=slug, name=name, website=website)
