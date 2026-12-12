@@ -15,6 +15,123 @@ from content.search_ping import SITE_URL, notify
 
 RESULTS = [
     {
+        # Source: sbi.bank.in/web/careers/recruitment-results - "Candidates provisionally selected in second wait
+        # list" (Junior_Associates-WL-2-2025, dated 25.11.2026, 335 roll numbers) and first wait list (WL-1-2025,
+        # dated 18.06.2026, 2,106 roll numbers), Advt CRPD/CR/2025-26/06; detailed advertisement JA 2025
+        # (vacancy table total, pay clause 6, emoluments clause 7, local language test)
+        'slug': 'sbi-clerk-2025-second-wait-list',
+        'exam_name': 'SBI Clerk (Junior Associates) 2025 Second Wait List',
+        'organization': 'sbi',
+        'category': 'bank',
+        'exam_year': 2025,
+        'result_date': datetime.date(2026, 11, 25),
+        'total_posts': None,
+        'result_pdf_link': 'https://sbi.bank.in/web/careers/recruitment-results',
+        'meta_description': (
+            'SBI Clerk (Junior Associates) 2025 second wait list: 335 roll numbers selected against non-joining and '
+            'resignation, dated 25 November 2026.'
+        ),
+        'description': (
+            'State Bank of India has released a second wait list for its Junior Associates (Customer Support and '
+            'Sales) recruitment, Advertisement No. CRPD/CR/2025-26/06, whose main examination was held on 21 '
+            'November 2025. The list, dated 25 November 2026 and signed by the General Manager of the Central '
+            'Recruitment and Promotion Department in Mumbai, gives the roll numbers of candidates now selected '
+            'provisionally from the waiting list to fill places left by candidates who did not join or who resigned. '
+            'By our count it has 335 roll numbers. It is on the SBI careers site under Recruitment Results, as '
+            '"Candidates provisionally selected in second wait list".\n\n'
+            'This is the second such list for this recruitment. The first wait list, dated 18 June 2026, had 2,106 '
+            'roll numbers by our count. The main exam result itself was published earlier in 2026.\n\n'
+            'SBI says the selection is provisional and depends on three things: qualifying the proficiency test in '
+            'the local language of the state, meeting the eligibility criteria and conditions of the advertisement '
+            'dated 6 August 2025, and the information you gave at registration being correct. Selected candidates '
+            'should wait for further instructions from the SBI Local Head Office of their state.\n\n'
+            'About the language test: under the advertisement, a candidate who has studied the opted local language '
+            'in class 10 or 12 and produces that mark sheet or certificate does not take the test. Everyone else '
+            'takes it after provisional selection but before joining, and a candidate who fails it is not offered '
+            'appointment.\n\n'
+            'About the job: the advertisement listed 5,180 regular vacancies across states, plus backlog vacancies. '
+            'The starting basic pay is Rs 26,730 (Rs 24,050 plus two advance increments for graduates) in the scale '
+            '24050-1340/3-28070-1650/3-33020-2000/4-41020-2340/7-57400-4400/1-61800-2680/1-64480, and total starting '
+            'emoluments in a metro such as Mumbai are about Rs 46,000 a month including DA and allowances. New '
+            'Junior Associates are on probation for at least six months and must complete the e-lessons the bank '
+            'prescribes to be confirmed.\n\n'
+            'Note: this list is for the 2025 recruitment. The SBI Junior Associates 2026 recruitment is a separate '
+            'process with its own mains exam and call letters.'
+        ),
+        'summary_hi': (
+            'भर्ती: SBI जूनियर एसोसिएट (क्लर्क) 2025, विज्ञापन CRPD/CR/2025-26/06\n'
+            'सूची: दूसरी प्रतीक्षा सूची, दिनांक 25 नवंबर 2026; हमारी गिनती में 335 रोल नंबर\n'
+            'कारण: जॉइन न करने और इस्तीफे से खाली हुई जगहों के लिए\n'
+            'पहली प्रतीक्षा सूची: 18 जून 2026, 2,106 रोल नंबर\n'
+            'शर्तें: स्थानीय भाषा परीक्षा पास करना, विज्ञापन की पात्रता और पंजीकरण की जानकारी सही होना\n'
+            'भाषा परीक्षा: 10वीं या 12वीं में वह भाषा पढ़ी हो तो छूट\n'
+            'आगे: अपने राज्य के SBI लोकल हेड ऑफिस के निर्देशों की प्रतीक्षा करें\n'
+            'वेतन: शुरुआती मूल वेतन ₹26,730; मुंबई जैसे मेट्रो में कुल लगभग ₹46,000 प्रति माह'
+        ),
+    },
+    {
+        # Source: nationalinsurance.nic.co.in/recruitment - "Notice - Publication of Result of Phase I Examination -
+        # (Administrative Officers 2026-27)" and "LIST OF ROLL NUMBERS OF PROVISIONALLY SHORTLISTED CANDIDATES FOR
+        # PHASE II (MAIN) EXAMINATION" (23 pages, 5,581 roll numbers), both dated 09.12.2026; detailed
+        # advertisement for 321 AOs (Scale I) 2026-27 dated 07.10.2026 (vacancy table, exam pattern, pay)
+        'slug': 'nicl-ao-2026-27-phase-1-result',
+        'exam_name': 'NICL AO (Scale I) 2026-27 Phase I Result: Shortlist for Main Exam',
+        'organization': 'nicl',
+        'category': 'insurance',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 9),
+        'total_posts': 321,
+        'result_pdf_link': 'https://nationalinsurance.nic.co.in/recruitment',
+        'meta_description': (
+            'NICL AO 2026-27 Phase I result: 5,581 roll numbers shortlisted for the main exam on 22 December 2026. '
+            'Posts, main exam pattern and next steps.'
+        ),
+        'description': (
+            'National Insurance Company Limited (NICL, head office Kolkata) published the result of the Phase I '
+            '(preliminary) examination for its recruitment of 321 Administrative Officers (Generalists and '
+            'Specialists) in Scale I on 9 December 2026. The result is a list of roll numbers of candidates '
+            'provisionally shortlisted for the Phase II (Main) examination. The preliminary exam was held online on '
+            '17 November 2026 at centres across the country. By our count the list, 23 pages long, has 5,581 roll '
+            'numbers. Find yours in the PDF "List of Roll Numbers of Provisionally Shortlisted Candidates for Phase '
+            'II (Main) Examination" in the Recruitment section of nationalinsurance.nic.co.in.\n\n'
+            'Main exam date: Tuesday 22 December 2026. NICL says call letters showing the date and venue will be '
+            'available to download shortly on the same Recruitment page. The cut-offs used for shortlisting will be '
+            'published on the website in due course, and candidates will get their marks only after the final '
+            'selection list is out.\n\n'
+            'NICL asks shortlisted candidates to make sure, before the main exam, that they meet the age, '
+            'qualification and caste (category) requirements, because a candidate found ineligible can have the '
+            'candidature cancelled at any stage, even later. NICL may also correct errors in the list.\n\n'
+            'Posts (advertisement of 7 October 2026): Generalist 200 (UR 80, OBC 55, SC 30, ST 15, EWS 20). '
+            'Specialists 121: Finance (CA and CMA) 20, Legal 20, Information Technology 10 plus 1 backlog, '
+            'Automobile Engineers 20, Risk Engineers 28, Company Secretaries 2 and Agriculture 20. Starting basic '
+            'pay is Rs 82,485 in the scale 82485-4050(14)-139185-4390(4)-156745, with total emoluments of about Rs '
+            '1,14,000 a month in metropolitan cities.\n\n'
+            'Main exam pattern: an online objective test of 250 marks in 3 hours, then straight after it an online '
+            'descriptive English test of 30 marks in 30 minutes (essay 10, precis 10, comprehension 10), typed on '
+            'the computer. Generalists have five sections of 50 questions each: Reasoning (40 min), General '
+            'Awareness (30 min), Quantitative Aptitude (40 min), English Language (40 min) and Computer Knowledge (30 '
+            'min). Specialists have the same five sections with 40 questions each, plus a 50-mark test of '
+            'professional knowledge in their discipline (35 min). A quarter of the marks of a question is deducted '
+            'for each wrong answer; a blank question loses nothing.\n\n'
+            'The descriptive test is qualifying only: it is marked only for those who clear the sectional minimums '
+            'in the objective test, and its marks do not count for the interview shortlist or the final merit. '
+            'Candidates are called for interview on their main exam marks, and the final merit list is made from '
+            'the online test and interview marks together. NICL may also keep a waiting list of up to half the '
+            'number of vacancies.'
+        ),
+        'summary_hi': (
+            'भर्ती: नेशनल इंश्योरेंस कंपनी लिमिटेड (NICL) प्रशासनिक अधिकारी (स्केल I) 2026-27, कुल 321 पद\n'
+            'परिणाम: चरण I (प्रारंभिक) परीक्षा का परिणाम 9 दिसंबर 2026 को जारी\n'
+            'प्रारंभिक परीक्षा: 17 नवंबर 2026 (ऑनलाइन)\n'
+            'शॉर्टलिस्ट: मुख्य परीक्षा के लिए 5,581 रोल नंबर (23 पेज की PDF, हमारी गिनती)\n'
+            'मुख्य परीक्षा: 22 दिसंबर 2026; कॉल लेटर जल्द nationalinsurance.nic.co.in पर\n'
+            'पद: जनरलिस्ट 200, स्पेशलिस्ट 121 (फाइनेंस, लीगल, IT, ऑटोमोबाइल, रिस्क इंजीनियर, CS, कृषि)\n'
+            'मुख्य परीक्षा: 250 अंक का वस्तुनिष्ठ टेस्ट (3 घंटे) + 30 अंक का अंग्रेजी वर्णनात्मक टेस्ट (केवल क्वालिफाइंग)\n'
+            'कट-ऑफ और अंक: कट-ऑफ बाद में वेबसाइट पर; अंक अंतिम चयन सूची के बाद मिलेंगे\n'
+            'वेतन: शुरुआती मूल वेतन ₹82,485; महानगर में कुल लगभग ₹1,14,000 प्रति माह'
+        ),
+    },
+    {
         # Source: rpsc.rajasthan.gov.in home page, subject main lists for "Assistant Professor (College
         # Education Department) Competitive Exam 2025" dated 30.11.2026 (Economics, plus court-order preamble
         # 10.12.2026), 08.12.2026 (Physics, Business Admin, Botany), 09.12.2026 (Political Science, Public
@@ -946,7 +1063,8 @@ class Command(BaseCommand):
         for slug, name, website in [('ssc', 'Staff Selection Commission', 'https://ssc.gov.in'),
                                     ('nabard', 'NABARD', 'https://www.nabard.org'),
                                     ('nta', 'NTA', 'https://nta.ac.in'),
-                                    ('cbse', 'Central Board of Secondary Education (CBSE)', 'https://www.cbse.gov.in')]:
+                                    ('cbse', 'Central Board of Secondary Education (CBSE)', 'https://www.cbse.gov.in'),
+                                    ('nicl', 'National Insurance Company Limited (NICL)', 'https://nationalinsurance.nic.co.in')]:
             if not Organization.objects.filter(slug=slug).exists() and \
                     not Organization.objects.filter(name__iexact=name).exists():
                 Organization.objects.create(slug=slug, name=name, website=website)
