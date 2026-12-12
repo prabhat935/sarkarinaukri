@@ -15,6 +15,98 @@ from content.search_ping import SITE_URL, notify
 
 RESULTS = [
     {
+        # Source: psc.uk.gov.in/candidate-corner/results, UKPSC notices dated 10.12.2026 signed by the Secretary:
+        # No. 137/04/Adhinasth Shiksha Pravakta/G-2/2026-27 (press note) and No. 136/... (document verification list,
+        # 2 pages: Lecturer Hindi general branch TOTAL = 247, women branch TOTAL = 36, note on 7 pending writ petitions)
+        'slug': 'ukpsc-lecturer-hindi-2025-dv-list',
+        'exam_name': 'UKPSC Lecturer (Pravakta) Hindi Group C Exam 2025: Document Verification List',
+        'organization': 'ukpsc',
+        'category': 'teaching',
+        'exam_year': 2025,
+        'result_date': datetime.date(2026, 12, 10),
+        'total_posts': None,
+        'result_pdf_link': 'https://psc.uk.gov.in/candidate-corner/results',
+        'meta_description': (
+            'UKPSC Lecturer Hindi (general and women branch) 2025: 247 and 36 roll numbers called for document '
+            'verification on 10 Dec 2026.'
+        ),
+        'description': (
+            'The Uttarakhand Public Service Commission (UKPSC), Haridwar, has issued the document verification list '
+            'for Lecturer (Pravakta) Hindi in the Uttarakhand Special Subordinate Education (Lecturer Cadre, Group '
+            'C) Service (General Branch and Women Branch) Exam 2025. The list and a press note are dated 10 December '
+            '2026 and are in the Results section of psc.uk.gov.in.\n\n'
+            'About the exam: the recruitment was advertised under advertisement A-3/S-1/DR(L.I.C)/2025 dated 30 '
+            'December 2025, with corrigenda dated 31 December 2025 and 24 September 2026. The written (objective) '
+            'exam for Lecturer Hindi was held in two sessions on 30 May 2026.\n\n'
+            'Who is on the list: candidates were taken in order of merit from the total of their marks in the '
+            'written papers, three times the number of vacancies, and five times for vacancies for persons with '
+            'disabilities. The list gives roll numbers only, in roll number order, and is provisional.\n'
+            'Lecturer Hindi (General Branch): 247 roll numbers.\n'
+            'Lecturer Hindi (Women Branch): 36 roll numbers.\n\n'
+            'What happens next: the claims made in each candidate\'s online application will be checked against the '
+            'original documents. If a claim cannot be confirmed from the certificates, the candidature will be '
+            'cancelled under the rules. The Commission will publish the dates and detailed instructions for document '
+            'verification separately on its website. The final answer key and cut-off marks will be released only '
+            'after the final selection result, and marks will be given under the RTI Act only after that.\n\n'
+            'Court cases: the list is subject to the final decision of the Uttarakhand High Court, Nainital, in seven '
+            'pending writ petitions (Nos. 2316, 2073, 2084, 2113, 2093 and 2109 (S/S) of 2024 and 44 (M/B) of '
+            '2025).'
+        ),
+        'summary_hi': (
+            'परीक्षा: UKPSC उत्तराखंड विशेष अधीनस्थ शिक्षा (प्रवक्ता संवर्ग समूह-ग) सेवा (सामान्य एवं महिला शाखा) '
+            'परीक्षा 2025, प्रवक्ता हिंदी\n'
+            'लिखित परीक्षा: 30 मई 2026 (दो सत्र)\n'
+            'अभिलेख सत्यापन सूची (10 दिसंबर 2026): सामान्य शाखा 247, महिला शाखा 36 अनुक्रमांक\n'
+            'आधार: रिक्तियों के तीन गुना (दिव्यांग रिक्तियों के पांच गुना) अभ्यर्थी, मेरिट के अनुसार\n'
+            'आगे: अभिलेख सत्यापन की तिथि आयोग की वेबसाइट पर अलग से जारी होगी\n'
+            'अंतिम उत्तर कुंजी और कट-ऑफ: अंतिम चयन परिणाम के बाद'
+        ),
+    },
+    {
+        # Source: psc.uk.gov.in/candidate-corner/results, three UKPSC notices dated 10.12.2026 signed by the Secretary:
+        # No. 65/36/AGO(RO/ARO-2024)/G-1/2025-26 (selection result, 4 RO and 3 ARO with roll numbers and categories),
+        # No. 66/... (press note: written exam 31.01.2026, marks list on the website) and No. 67/... (cut-off marks)
+        'slug': 'ukpsc-ro-aro-advocate-general-office-2024-result',
+        'exam_name': 'UKPSC RO / ARO (Advocate General Office, Nainital) Exam 2024 Final Result',
+        'organization': 'ukpsc',
+        'category': 'state-psc',
+        'exam_year': 2024,
+        'result_date': datetime.date(2026, 12, 10),
+        'total_posts': None,
+        'result_pdf_link': 'https://psc.uk.gov.in/candidate-corner/results',
+        'meta_description': (
+            'UKPSC Review Officer and Assistant Review Officer (Advocate General Office, Nainital) 2024 final '
+            'result: 7 selected, cut-off marks.'
+        ),
+        'description': (
+            'The Uttarakhand Public Service Commission (UKPSC), Haridwar, has declared the final selection result of '
+            'the Review Officer / Assistant Review Officer Exam 2024 for the office of the Advocate General, '
+            'Nainital, on 10 December 2026. The posts were advertised under advertisement A-2/E-2/DR/AGO(RO/ARO)/'
+            '2024-25 dated 6 September 2024.\n\n'
+            'How the selection was made: the main (written) exam was held on 31 January 2026. Candidates were then '
+            'selected on merit, after the Hindi and English typing test and document verification.\n\n'
+            'Selected candidates:\n'
+            'Review Officer (4): roll numbers 503977 and 500556 (unreserved), 502227 and 503387 (Scheduled Caste).\n'
+            'Assistant Review Officer (3): roll numbers 502286 and 501298 (unreserved) and 504442 (Scheduled '
+            'Caste).\n\n'
+            'Cut-off marks (marks of the last selected candidate):\n'
+            'Review Officer: unreserved 273, Scheduled Caste 237.\n'
+            'Assistant Review Officer: unreserved 232, Scheduled Caste 189.\n\n'
+            'The Commission has also put up a roll-number-wise list of written exam marks with the typing test '
+            'qualified or not qualified status for every candidate who appeared. All three PDFs are in the Results '
+            'section of psc.uk.gov.in.'
+        ),
+        'summary_hi': (
+            'परीक्षा: UKPSC समीक्षा अधिकारी / सहायक समीक्षा अधिकारी परीक्षा 2024, महाधिवक्ता कार्यालय, नैनीताल\n'
+            'मुख्य/लिखित परीक्षा: 31 जनवरी 2026; अंतिम परिणाम: 10 दिसंबर 2026\n'
+            'चयन: मेरिट, हिंदी/अंग्रेजी टंकण परीक्षा और अभिलेख सत्यापन के आधार पर\n'
+            'चयनित: समीक्षा अधिकारी 4, सहायक समीक्षा अधिकारी 3\n'
+            'कट-ऑफ: समीक्षा अधिकारी अनारक्षित 273, अनुसूचित जाति 237; सहायक समीक्षा अधिकारी अनारक्षित 232, '
+            'अनुसूचित जाति 189\n'
+            'अंक सूची: psc.uk.gov.in के Results सेक्शन में'
+        ),
+    },
+    {
         # Source: rssb.rajasthan.gov.in/results (Exam Name: UPPER PRIMARY SCHOOL TEACHER), order F.14(162)RSSB/
         # ARTHANA/SAN.SHI.VI./ADHY/BHARTI/2024 Part File(3) of 09.12.2026 "Final Recommendation and Cut-Off Marks
         # (Math-SCI)" (8 pages, RajKaj 25804858) and Part File order of 10.12.2026 "Final Recommendation and Cut Off
@@ -1782,7 +1874,8 @@ ADMIT_CARDS = [
 
 ORG_NAMES = {'ssc': 'Staff Selection Commission', 'nta': 'NTA',
              'cbse': 'Central Board of Secondary Education (CBSE)',
-             'kvs': 'Kendriya Vidyalaya Sangathan (KVS)'}
+             'kvs': 'Kendriya Vidyalaya Sangathan (KVS)',
+             'ukpsc': 'Uttarakhand Public Service Commission (UKPSC)'}
 
 
 def org_for(slug):
@@ -1814,7 +1907,8 @@ class Command(BaseCommand):
                                     ('cbse', 'Central Board of Secondary Education (CBSE)', 'https://www.cbse.gov.in'),
                                     ('nicl', 'National Insurance Company Limited (NICL)', 'https://nationalinsurance.nic.co.in'),
                                     ('upessc', 'Uttar Pradesh Education Service Selection Commission (UPESSC)', 'https://upessc.up.gov.in'),
-                                    ('kvs', 'Kendriya Vidyalaya Sangathan (KVS)', 'https://kvsangathan.nic.in')]:
+                                    ('kvs', 'Kendriya Vidyalaya Sangathan (KVS)', 'https://kvsangathan.nic.in'),
+                                    ('ukpsc', 'Uttarakhand Public Service Commission (UKPSC)', 'https://psc.uk.gov.in')]:
             if not Organization.objects.filter(slug=slug).exists() and \
                     not Organization.objects.filter(name__iexact=name).exists():
                 Organization.objects.create(slug=slug, name=name, website=website)
