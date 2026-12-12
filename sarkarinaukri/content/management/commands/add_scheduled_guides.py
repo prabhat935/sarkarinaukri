@@ -1995,6 +1995,357 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
 <p>For full study plans by exam, see the <a href="/content/preparation/police/">police</a>, <a href="/content/preparation/ssc/">SSC</a> and <a href="/content/preparation/upsc-defence/">UPSC and defence</a> preparation pages.</p>
 """,
     },
+    {
+        'title': 'Number System, HCF and LCM for SSC, Railway and Bank Exams: Rules, Shortcuts and 15 Practice Questions',
+        'slug': 'number-system-hcf-lcm-government-exams-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 18),
+        'excerpt': 'Number system, divisibility, HCF, LCM and simplification come first in every maths syllabus for SSC, railway, bank and CDS exams. Learn the rules and shortcuts, then try 15 practice questions with worked answers.',
+        'meta_description': 'Number system, HCF and LCM for SSC, railway and bank exams: types of numbers, divisibility rules, unit digits, BODMAS and 15 practice questions with answers.',
+        'content': """<p>Number system is the first topic in the maths syllabus of almost every government exam. The SSC CGL and CHSL notices list "computation of whole numbers, decimals, fractions and relationships between numbers", the railway notices list "number system, BODMAS, decimals, fractions, LCM, HCF", and the CDS notice has a full section on elementary number theory. The questions are short and quick to solve once you know the rules, which makes this topic a reliable source of marks. This tutorial covers the types of numbers, divisibility rules, unit digits, factors, HCF and LCM and simplification, and ends with fifteen exam-style questions with worked answers.</p>
+
+<h2>1. Types of Numbers</h2>
+<ul>
+<li><strong>Natural numbers:</strong> 1, 2, 3, 4 and so on. <strong>Whole numbers</strong> add 0 to these.</li>
+<li><strong>Integers:</strong> whole numbers and their negatives: ..., &minus;2, &minus;1, 0, 1, 2, ...</li>
+<li><strong>Rational numbers:</strong> numbers that can be written as p/q, where p and q are integers and q is not 0. Every terminating decimal (0.25) and every repeating decimal (0.333...) is rational.</li>
+<li><strong>Irrational numbers:</strong> numbers that cannot be written as p/q, such as &radic;2, &radic;3 and &pi;. Their decimals never end and never repeat.</li>
+<li><strong>Real numbers:</strong> all rational and irrational numbers together.</li>
+<li><strong>Prime numbers</strong> have exactly two factors, 1 and themselves (2, 3, 5, 7, 11, ...). <strong>Composite numbers</strong> have more than two. The number 1 is neither prime nor composite, and 2 is the only even prime. There are 25 primes between 1 and 100.</li>
+</ul>
+<p><strong>To test whether a number is prime</strong>, divide it by the primes up to its square root. For 97, &radic;97 is a little under 10, so try 2, 3, 5 and 7. None divides 97, so it is prime.</p>
+
+<h2>2. Divisibility Rules</h2>
+<ul>
+<li><strong>2:</strong> the last digit is even.</li>
+<li><strong>3:</strong> the sum of the digits is divisible by 3.</li>
+<li><strong>4:</strong> the number formed by the last two digits is divisible by 4.</li>
+<li><strong>5:</strong> the last digit is 0 or 5.</li>
+<li><strong>6:</strong> the number is divisible by both 2 and 3.</li>
+<li><strong>8:</strong> the number formed by the last three digits is divisible by 8.</li>
+<li><strong>9:</strong> the sum of the digits is divisible by 9.</li>
+<li><strong>11:</strong> add the digits in odd places and the digits in even places separately; the difference is 0 or a multiple of 11.</li>
+</ul>
+<p><strong>Example:</strong> is 4,83,516 divisible by 11? Digits in odd places from the right: 6 + 5 + 8 = 19. Digits in even places: 1 + 3 + 4 = 8. The difference is 11, so yes.</p>
+
+<h2>3. Unit Digit of a Power</h2>
+<p>The last digit of a power repeats in a cycle. Digits 0, 1, 5 and 6 always end in themselves. 4 and 9 have a cycle of 2 (4, 6 and 9, 1). 2, 3, 7 and 8 have a cycle of 4:</p>
+<ul>
+<li>2: 2, 4, 8, 6</li>
+<li>3: 3, 9, 7, 1</li>
+<li>7: 7, 9, 3, 1</li>
+<li>8: 8, 4, 2, 6</li>
+</ul>
+<p>Divide the power by 4 and use the remainder (a remainder of 0 means the 4th value in the cycle). For 7<sup>95</sup>, 95 &divide; 4 leaves 3, so the unit digit is the third value, 3.</p>
+
+<h2>4. Number of Factors</h2>
+<p>Write the number as a product of prime powers, N = p<sup>a</sup> &times; q<sup>b</sup> &times; r<sup>c</sup>. The number of factors is <strong>(a + 1)(b + 1)(c + 1)</strong>. For 72 = 2<sup>3</sup> &times; 3<sup>2</sup>, the number of factors is 4 &times; 3 = 12.</p>
+
+<h2>5. HCF and LCM</h2>
+<p>The <strong>HCF</strong> (highest common factor) is the largest number that divides all the given numbers. The <strong>LCM</strong> (lowest common multiple) is the smallest number that all of them divide.</p>
+<p><strong>Prime factor method:</strong> for the HCF take each common prime with its <em>lowest</em> power; for the LCM take every prime with its <em>highest</em> power. For 36 = 2<sup>2</sup> &times; 3<sup>2</sup> and 84 = 2<sup>2</sup> &times; 3 &times; 7: HCF = 2<sup>2</sup> &times; 3 = 12 and LCM = 2<sup>2</sup> &times; 3<sup>2</sup> &times; 7 = 252.</p>
+<p><strong>Division method</strong> (Euclid's algorithm, named in the CDS syllabus): divide the larger number by the smaller, then the divisor by the remainder, and repeat until the remainder is 0. The last divisor is the HCF. This is the fastest way for large numbers.</p>
+<p><strong>Key rules:</strong></p>
+<ul>
+<li>For two numbers, <strong>HCF &times; LCM = product of the numbers</strong>. (This does not hold for three numbers.)</li>
+<li>HCF of fractions = HCF of the numerators / LCM of the denominators.</li>
+<li>LCM of fractions = LCM of the numerators / HCF of the denominators.</li>
+</ul>
+
+<h2>6. How HCF and LCM Questions Are Asked</h2>
+<p>The trick is to see which one the question wants. <strong>"Greatest", "largest", "maximum size"</strong> of something that divides or fits exactly is an HCF question. <strong>"Least", "smallest", "again together", "first time"</strong> is an LCM question.</p>
+<ul>
+<li><strong>Least number that leaves the same remainder r</strong> when divided by a, b and c: LCM(a, b, c) + r.</li>
+<li><strong>Greatest number that leaves remainders r<sub>1</sub> and r<sub>2</sub></strong> when it divides x and y: HCF(x &minus; r<sub>1</sub>, y &minus; r<sub>2</sub>).</li>
+<li><strong>Greatest number that leaves the same remainder</strong> when it divides x, y and z: HCF of the differences (y &minus; x), (z &minus; y), (z &minus; x).</li>
+<li><strong>Bells, lights or runners meeting again:</strong> LCM of their intervals.</li>
+<li><strong>Largest tile, rope piece or container:</strong> HCF of the lengths or volumes.</li>
+</ul>
+
+<h2>7. Simplification and BODMAS</h2>
+<p>Work in this order: <strong>B</strong>rackets, <strong>O</strong>f, <strong>D</strong>ivision, <strong>M</strong>ultiplication, <strong>A</strong>ddition, <strong>S</strong>ubtraction. Division and multiplication have equal priority, so do them from left to right; the same applies to addition and subtraction. "Of" means multiply, and it is done before division.</p>
+<p><strong>Example:</strong> 18 &divide; 3 &times; 2 + 4 &minus; 6 &divide; 2 = 6 &times; 2 + 4 &minus; 3 = 12 + 4 &minus; 3 = 13.</p>
+<p>Simplification questions in bank prelims also ask you to <strong>approximate</strong>: round each number to something easy (49.8% of 601 becomes 50% of 600 = 300) and pick the closest option.</p>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer.</p>
+
+<p><strong>1.</strong> Which of these is a prime number: 91, 87, 97 or 51?</p>
+<details><summary>Show answer</summary><p><strong>97.</strong> 91 = 7 &times; 13, 87 = 3 &times; 29 and 51 = 3 &times; 17. None of 2, 3, 5 or 7 divides 97.</p></details>
+
+<p><strong>2.</strong> What digit must replace * so that 53*4 is divisible by 9?</p>
+<details><summary>Show answer</summary><p><strong>6.</strong> 5 + 3 + 4 = 12. The next multiple of 9 is 18, so * = 6. (5364 &divide; 9 = 596.)</p></details>
+
+<p><strong>3.</strong> Is 4,83,516 divisible by 11?</p>
+<details><summary>Show answer</summary><p><strong>Yes.</strong> Odd places from the right: 6 + 5 + 8 = 19; even places: 1 + 3 + 4 = 8; the difference 11 is a multiple of 11.</p></details>
+
+<p><strong>4.</strong> How many factors does 72 have?</p>
+<details><summary>Show answer</summary><p><strong>12.</strong> 72 = 2<sup>3</sup> &times; 3<sup>2</sup>, so (3 + 1)(2 + 1) = 12.</p></details>
+
+<p><strong>5.</strong> Find the HCF and LCM of 36 and 84.</p>
+<details><summary>Show answer</summary><p><strong>HCF 12, LCM 252.</strong> Check: 12 &times; 252 = 3,024 = 36 &times; 84.</p></details>
+
+<p><strong>6.</strong> The HCF of two numbers is 12 and their LCM is 360. One number is 72. Find the other.</p>
+<details><summary>Show answer</summary><p><strong>60.</strong> 12 &times; 360 / 72 = 60.</p></details>
+
+<p><strong>7.</strong> What is the least number which, when divided by 6, 8 and 12, leaves a remainder of 5 in each case?</p>
+<details><summary>Show answer</summary><p><strong>29.</strong> LCM of 6, 8 and 12 is 24; 24 + 5 = 29.</p></details>
+
+<p><strong>8.</strong> What is the greatest number that divides 43, 91 and 183 leaving the same remainder in each case?</p>
+<details><summary>Show answer</summary><p><strong>4.</strong> The differences are 48, 92 and 140, and their HCF is 4. (Each number leaves remainder 3.)</p></details>
+
+<p><strong>9.</strong> Three bells ring at intervals of 12, 15 and 20 minutes. They ring together at 9:00 am. When will they next ring together?</p>
+<details><summary>Show answer</summary><p><strong>10:00 am.</strong> LCM of 12, 15 and 20 is 60 minutes.</p></details>
+
+<p><strong>10.</strong> A floor is 6 m 24 cm long and 4 m 80 cm wide. What is the largest square tile that fits it exactly, and how many such tiles are needed?</p>
+<details><summary>Show answer</summary><p><strong>48 cm tiles, 130 of them.</strong> HCF of 624 and 480 is 48. Tiles: (624 / 48) &times; (480 / 48) = 13 &times; 10 = 130.</p></details>
+
+<p><strong>11.</strong> Find the greatest number that divides 1657 and 2037 leaving remainders 6 and 5 respectively.</p>
+<details><summary>Show answer</summary><p><strong>127.</strong> Find the HCF of 1651 and 2032. 2032 &minus; 1651 = 381; 1651 = 4 &times; 381 + 127; 381 = 3 &times; 127. So the HCF is 127.</p></details>
+
+<p><strong>12.</strong> What is the unit digit of 7<sup>95</sup>?</p>
+<details><summary>Show answer</summary><p><strong>3.</strong> The cycle of 7 is 7, 9, 3, 1. 95 &divide; 4 leaves 3, so take the third value.</p></details>
+
+<p><strong>13.</strong> Simplify: 18 &divide; 3 &times; 2 + 4 &minus; 6 &divide; 2.</p>
+<details><summary>Show answer</summary><p><strong>13.</strong> Left to right for &divide; and &times;: 6 &times; 2 = 12; then 12 + 4 &minus; 3 = 13.</p></details>
+
+<p><strong>14.</strong> Simplify: 1/2 of 48 &divide; 4 + 3 &times; 5 &minus; 7.</p>
+<details><summary>Show answer</summary><p><strong>14.</strong> "Of" first: 24; then 24 &divide; 4 = 6; 6 + 15 &minus; 7 = 14.</p></details>
+
+<p><strong>15.</strong> Find the HCF and LCM of the fractions 2/3, 4/9 and 8/15.</p>
+<details><summary>Show answer</summary><p><strong>HCF 2/45, LCM 8/3.</strong> HCF = HCF(2, 4, 8) / LCM(3, 9, 15) = 2/45. LCM = LCM(2, 4, 8) / HCF(3, 9, 15) = 8/3.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Calling 1 a prime number.</strong> It has only one factor.</li>
+<li><strong>Using HCF &times; LCM = product for three numbers.</strong> The rule works only for two.</li>
+<li><strong>Mixing up HCF and LCM questions.</strong> "Greatest that divides" is HCF; "least that is divisible by" is LCM.</li>
+<li><strong>Doing multiplication before division</strong> in 18 &divide; 3 &times; 2. They have equal priority; go left to right.</li>
+<li><strong>Forgetting to convert units</strong> (metres to centimetres) before finding an HCF of lengths.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Learn the squares up to 30 and cubes up to 15; they make factor and simplification questions much faster. Do twenty simplification questions a day against the clock for two weeks. Then move on to <a href="/content/guides/percentages-government-exams-practice/">percentages</a>, the next topic in our <a href="/content/preparation/ssc/study-plan/">week-by-week study plans</a>.</p>
+""",
+    },
+    {
+        'title': 'Average for SSC, Railway and Bank Exams: Formulas, Shortcuts and 15 Practice Questions',
+        'slug': 'average-government-exams-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 20),
+        'excerpt': 'Average questions on ages, marks, cricket scores, replacements and wrong entries appear in every SSC, railway and bank exam. Learn the shortcuts that avoid long sums, then try 15 practice questions with worked answers.',
+        'meta_description': 'Average for SSC, railway and bank exams: sum formula, deviation method, replacement and wrong-entry shortcuts, weighted average and 15 solved questions.',
+        'content': """<p>Averages are named in the maths syllabus of the SSC CGL, CHSL and GD exams and appear in every railway and bank paper, either as direct questions or inside data interpretation sets. Almost every average question can be solved with one idea: <strong>sum = average &times; number of items</strong>. This tutorial shows how to use that idea quickly for ages, marks, cricket scores, replacements and wrong entries, and ends with fifteen exam-style questions with worked answers.</p>
+
+<h2>1. The Basic Formula</h2>
+<p><strong>Average = sum of the items / number of items</strong>, so <strong>sum = average &times; number</strong>.</p>
+<p>Most questions give you averages and ask for one missing value. Turn every average into a sum, add or subtract the sums, and only divide at the very end.</p>
+<p><strong>Example:</strong> the average of 5 numbers is 40. When one number is removed, the average of the rest is 38. The removed number = 5 &times; 40 &minus; 4 &times; 38 = 200 &minus; 152 = 48.</p>
+
+<h2>2. Shortcuts for Number Patterns</h2>
+<ul>
+<li><strong>Numbers in equal steps</strong> (consecutive numbers, consecutive even numbers, an arithmetic series): the average is the middle term, or the average of the first and last terms.</li>
+<li><strong>First n natural numbers:</strong> average = (n + 1) / 2.</li>
+<li><strong>First n even numbers:</strong> average = n + 1.</li>
+<li><strong>First n odd numbers:</strong> average = n.</li>
+</ul>
+<p><strong>Example:</strong> the average of 12, 15, 18, 21 and 24 is the middle term, 18.</p>
+
+<h2>3. The Deviation Method</h2>
+<p>For a list of large numbers, guess an average close to them, find how far each number is above or below the guess, and correct the guess by the average of those differences.</p>
+<p><strong>Example:</strong> 48, 52, 55, 45, 50. Guess 50. Differences: &minus;2, +2, +5, &minus;5, 0. Their total is 0, so the average is exactly 50.</p>
+
+<h2>4. Someone Joins, Leaves or Is Replaced</h2>
+<p>When a person joins a group, their value = new average &times; new number &minus; old average &times; old number.</p>
+<p>When one person is <strong>replaced</strong>, the number stays the same, so:</p>
+<p><strong>new person = person who left + (change in average &times; number in the group)</strong></p>
+<p><strong>Example:</strong> the average weight of 8 people rises by 2.5 kg when a new person replaces one weighing 60 kg. The new person weighs 60 + 8 &times; 2.5 = 80 kg.</p>
+
+<h2>5. Wrong Entries</h2>
+<p>If a value was copied wrongly, the sum is off by (correct value &minus; wrong value). The average is off by that difference divided by the number of items.</p>
+<p><strong>Example:</strong> the average of 20 numbers was found to be 45, but 64 was read as 46. The correct average is 45 + (64 &minus; 46) / 20 = 45 + 0.9 = 45.9.</p>
+
+<h2>6. Weighted Average of Groups</h2>
+<p>When two groups of different sizes are combined, you cannot simply average the two averages. Multiply each average by its group size, add, and divide by the total size.</p>
+<p><strong>Example:</strong> 40 students average 60 marks and 60 students average 70. The combined average is (40 &times; 60 + 60 &times; 70) / 100 = 6,600 / 100 = 66.</p>
+
+<h2>7. Average Speed</h2>
+<p>Average speed is total distance / total time, not the average of the speeds. When equal distances are covered at speeds x and y, the average speed is <strong>2xy / (x + y)</strong>. Problems on speed are covered in the time and distance topic of our study plans.</p>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer.</p>
+
+<p><strong>1.</strong> Find the average of 12, 15, 18, 21 and 24.</p>
+<details><summary>Show answer</summary><p><strong>18.</strong> The numbers go up in equal steps, so the average is the middle term.</p></details>
+
+<p><strong>2.</strong> What is the average of the first 50 natural numbers?</p>
+<details><summary>Show answer</summary><p><strong>25.5.</strong> (50 + 1) / 2.</p></details>
+
+<p><strong>3.</strong> The average of 5 numbers is 40. If one number is removed, the average of the rest becomes 38. Find the removed number.</p>
+<details><summary>Show answer</summary><p><strong>48.</strong> 200 &minus; 152.</p></details>
+
+<p><strong>4.</strong> The average age of 30 students is 14 years. When the teacher's age is included, the average becomes 15 years. How old is the teacher?</p>
+<details><summary>Show answer</summary><p><strong>45 years.</strong> 31 &times; 15 &minus; 30 &times; 14 = 465 &minus; 420.</p></details>
+
+<p><strong>5.</strong> The average weight of 8 people increases by 2.5 kg when a new person comes in place of one who weighs 60 kg. Find the weight of the new person.</p>
+<details><summary>Show answer</summary><p><strong>80 kg.</strong> 60 + 8 &times; 2.5.</p></details>
+
+<p><strong>6.</strong> The average of 11 results is 50. The average of the first six is 49 and of the last six is 52. Find the sixth result.</p>
+<details><summary>Show answer</summary><p><strong>56.</strong> The sixth result is counted in both groups: 6 &times; 49 + 6 &times; 52 &minus; 11 &times; 50 = 294 + 312 &minus; 550 = 56.</p></details>
+
+<p><strong>7.</strong> Section A has 40 students with an average of 60 marks; section B has 60 students with an average of 70. Find the average of all 100 students.</p>
+<details><summary>Show answer</summary><p><strong>66.</strong> (2,400 + 4,200) / 100.</p></details>
+
+<p><strong>8.</strong> A batsman scores 87 runs in his 17th innings, which raises his average by 3. What is his average after the 17th innings?</p>
+<details><summary>Show answer</summary><p><strong>39.</strong> If the old average is x, then 16x + 87 = 17(x + 3), so x = 36 and the new average is 39. Shortcut: 87 &minus; 17 &times; 3 = 36 was the old average.</p></details>
+
+<p><strong>9.</strong> The average of 20 numbers is 45, but 64 was wrongly read as 46. Find the correct average.</p>
+<details><summary>Show answer</summary><p><strong>45.9.</strong> 45 + 18 / 20.</p></details>
+
+<p><strong>10.</strong> The average of three consecutive even numbers is 24. Find the largest.</p>
+<details><summary>Show answer</summary><p><strong>26.</strong> The numbers are 22, 24 and 26.</p></details>
+
+<p><strong>11.</strong> The average monthly income of A and B is &#8377;5,050, of B and C is &#8377;6,250, and of A and C is &#8377;5,200. Find A's income.</p>
+<details><summary>Show answer</summary><p><strong>&#8377;4,000.</strong> A + B = 10,100, B + C = 12,500, A + C = 10,400. Adding gives 2(A + B + C) = 33,000, so A + B + C = 16,500 and A = 16,500 &minus; 12,500.</p></details>
+
+<p><strong>12.</strong> The average of 7 consecutive numbers is 20. Find the largest of them.</p>
+<details><summary>Show answer</summary><p><strong>23.</strong> 20 is the middle (4th) number, so the numbers are 17 to 23.</p></details>
+
+<p><strong>13.</strong> A car goes from P to Q at 60 km/h and returns at 40 km/h. Find its average speed for the whole journey.</p>
+<details><summary>Show answer</summary><p><strong>48 km/h.</strong> 2 &times; 60 &times; 40 / (60 + 40).</p></details>
+
+<p><strong>14.</strong> At the time of their marriage, the average age of a husband and wife was 25 years. Five years later they have a child aged 3. What is the average age of the family now?</p>
+<details><summary>Show answer</summary><p><strong>21 years.</strong> The couple's total was 50; five years later it is 60. With the child: 63 / 3 = 21.</p></details>
+
+<p><strong>15.</strong> Use the deviation method to find the average of 48, 52, 55, 45 and 50.</p>
+<details><summary>Show answer</summary><p><strong>50.</strong> Taking 50 as the guess, the differences &minus;2, +2, +5, &minus;5 and 0 add to 0.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Averaging two averages of groups of different sizes.</strong> Always weight by the group size.</li>
+<li><strong>Averaging two speeds.</strong> For equal distances use 2xy / (x + y).</li>
+<li><strong>Using the wrong count</strong> after someone joins or leaves. Write the old and new numbers down before you start.</li>
+<li><strong>Forgetting to add the change in average for the whole group</strong> in replacement questions.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Do ten average questions a day for a week, always turning averages into sums first. Average questions often appear alongside <a href="/content/guides/ratio-proportion-government-exams-practice/">ratio and proportion</a> and <a href="/content/guides/percentages-government-exams-practice/">percentages</a>, and inside data interpretation sets in bank exams. See our <a href="/content/preparation/">preparation pages</a> for week-by-week study plans for each exam.</p>
+""",
+    },
+    {
+        'title': 'Time, Speed and Distance for SSC, Railway and Bank Exams: Trains, Boats and 15 Practice Questions',
+        'slug': 'time-speed-distance-government-exams-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 22),
+        'excerpt': 'Time, speed and distance, including problems on trains and boats and streams, is in the syllabus of every SSC, railway, bank and CDS exam. Learn the formulas and the relative speed idea, then try 15 practice questions.',
+        'meta_description': 'Time, speed and distance for SSC, railway and bank exams: unit conversion, average speed, relative speed, trains, boats and streams and 15 solved questions.',
+        'content': """<p>Time and distance is named in the maths syllabus of SSC CGL, CHSL and GD, the railway exams and the CDS exam, and bank exams ask it through trains and boats. The whole topic rests on one formula, <strong>distance = speed &times; time</strong>, and one idea, <strong>relative speed</strong>. This tutorial covers unit conversion, average speed, relative speed, problems on trains and boats and streams, and ends with fifteen exam-style questions with worked answers. It uses <a href="/content/guides/ratio-proportion-government-exams-practice/">ratio and proportion</a> in several places, so revise that first if it feels slow.</p>
+
+<h2>1. The Basic Formula and Units</h2>
+<p><strong>Distance = Speed &times; Time</strong>, so Speed = Distance / Time and Time = Distance / Speed.</p>
+<ul>
+<li>To change km/h into m/s, multiply by <strong>5/18</strong>. 72 km/h = 72 &times; 5/18 = 20 m/s.</li>
+<li>To change m/s into km/h, multiply by <strong>18/5</strong>. 15 m/s = 54 km/h.</li>
+</ul>
+<p>Always bring all quantities to the same units before you calculate. Train questions usually give speed in km/h and lengths in metres, so convert the speed to m/s.</p>
+
+<h2>2. Speed and Time Are in Inverse Proportion</h2>
+<p>For the same distance, if the speed ratio is 3 : 4, the time ratio is 4 : 3. Many questions become one-line ratio questions this way.</p>
+<p><strong>Example:</strong> a person walking at 4 km/h is 10 minutes late, and at 5 km/h is 5 minutes early. The time difference is 15 minutes = 1/4 hour. So d/4 &minus; d/5 = 1/4, which gives d/20 = 1/4 and d = 5 km.</p>
+
+<h2>3. Average Speed</h2>
+<p><strong>Average speed = total distance / total time.</strong> It is not the average of the speeds.</p>
+<ul>
+<li>For two equal distances at speeds x and y: average speed = <strong>2xy / (x + y)</strong>.</li>
+<li>For equal times at speeds x and y: average speed = (x + y) / 2.</li>
+</ul>
+
+<h2>4. Relative Speed</h2>
+<ul>
+<li>Two objects moving in <strong>opposite directions</strong>: relative speed = sum of their speeds.</li>
+<li>Two objects moving in the <strong>same direction</strong>: relative speed = difference of their speeds.</li>
+</ul>
+<p>Use relative speed whenever one object chases, meets or overtakes another. The distance to close is the gap between them, and the time = gap / relative speed.</p>
+
+<h2>5. Problems on Trains</h2>
+<p>A train has length, so it must travel its own length to pass a point.</p>
+<ul>
+<li>Passing a pole, a person standing still or a signal: time = <strong>length of train / speed</strong>.</li>
+<li>Passing a platform, bridge or tunnel: time = <strong>(length of train + length of platform) / speed</strong>.</li>
+<li>Two trains passing each other: time = <strong>(sum of their lengths) / relative speed</strong>.</li>
+<li>A train passing a person walking: use the relative speed of the train and the person, and the length of the train only.</li>
+</ul>
+<p><strong>Example:</strong> a train 200 m long at 72 km/h (20 m/s) crosses a 300 m platform in (200 + 300) / 20 = 25 seconds.</p>
+
+<h2>6. Boats and Streams</h2>
+<p>If a boat's speed in still water is u and the stream's speed is v:</p>
+<ul>
+<li><strong>Downstream</strong> (with the current) speed = u + v.</li>
+<li><strong>Upstream</strong> (against the current) speed = u &minus; v.</li>
+<li>So u = (downstream + upstream) / 2 and v = (downstream &minus; upstream) / 2.</li>
+</ul>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer.</p>
+
+<p><strong>1.</strong> Convert 72 km/h into metres per second.</p>
+<details><summary>Show answer</summary><p><strong>20 m/s.</strong> 72 &times; 5/18.</p></details>
+
+<p><strong>2.</strong> A car covers 300 km in 5 hours. How long will it take to cover 420 km at the same speed?</p>
+<details><summary>Show answer</summary><p><strong>7 hours.</strong> Speed 60 km/h; 420 / 60 = 7.</p></details>
+
+<p><strong>3.</strong> Walking at 4 km/h, a student reaches school 10 minutes late; at 5 km/h, 5 minutes early. How far is the school?</p>
+<details><summary>Show answer</summary><p><strong>5 km.</strong> d/4 &minus; d/5 = 15/60, so d/20 = 1/4.</p></details>
+
+<p><strong>4.</strong> A bus travels for 2 hours at 50 km/h and then for 3 hours at 60 km/h. Find its average speed.</p>
+<details><summary>Show answer</summary><p><strong>56 km/h.</strong> Distance 100 + 180 = 280 km in 5 hours.</p></details>
+
+<p><strong>5.</strong> A train 150 m long runs at 54 km/h. How long does it take to pass a pole?</p>
+<details><summary>Show answer</summary><p><strong>10 seconds.</strong> 54 km/h = 15 m/s; 150 / 15 = 10.</p></details>
+
+<p><strong>6.</strong> A train 200 m long runs at 72 km/h. How long does it take to cross a platform 300 m long?</p>
+<details><summary>Show answer</summary><p><strong>25 seconds.</strong> 500 m at 20 m/s.</p></details>
+
+<p><strong>7.</strong> Two trains 120 m and 180 m long run in opposite directions at 50 km/h and 40 km/h. How long do they take to cross each other?</p>
+<details><summary>Show answer</summary><p><strong>12 seconds.</strong> Relative speed 90 km/h = 25 m/s; 300 / 25 = 12.</p></details>
+
+<p><strong>8.</strong> A train 240 m long at 60 km/h overtakes a man walking at 6 km/h in the same direction. How long does it take to pass him?</p>
+<details><summary>Show answer</summary><p><strong>16 seconds.</strong> Relative speed 54 km/h = 15 m/s; 240 / 15 = 16.</p></details>
+
+<p><strong>9.</strong> A train passes a pole in 15 seconds and a platform 100 m long in 25 seconds. Find the length of the train.</p>
+<details><summary>Show answer</summary><p><strong>150 m.</strong> L/15 = (L + 100)/25, so 25L = 15L + 1,500 and L = 150. (Its speed is 10 m/s, or 36 km/h.)</p></details>
+
+<p><strong>10.</strong> A boat's speed in still water is 10 km/h and the stream flows at 2 km/h. How long does it take to go 36 km downstream?</p>
+<details><summary>Show answer</summary><p><strong>3 hours.</strong> Downstream speed 12 km/h.</p></details>
+
+<p><strong>11.</strong> A boat goes downstream at 16 km/h and upstream at 10 km/h. Find the speed of the boat in still water and of the stream.</p>
+<details><summary>Show answer</summary><p><strong>Boat 13 km/h, stream 3 km/h.</strong> (16 + 10)/2 and (16 &minus; 10)/2.</p></details>
+
+<p><strong>12.</strong> A boat goes 30 km downstream in 2 hours and returns in 3 hours. Find the speed of the boat in still water and of the stream.</p>
+<details><summary>Show answer</summary><p><strong>Boat 12.5 km/h, stream 2.5 km/h.</strong> Downstream 15 km/h, upstream 10 km/h.</p></details>
+
+<p><strong>13.</strong> A thief runs away at 8 km/h. A policeman starts chasing him 15 minutes later at 10 km/h. How long after starting will the policeman catch him?</p>
+<details><summary>Show answer</summary><p><strong>1 hour.</strong> The thief's lead is 8 &times; 1/4 = 2 km; the gap closes at 10 &minus; 8 = 2 km/h.</p></details>
+
+<p><strong>14.</strong> The speeds of A and B are in the ratio 3 : 4. A takes 20 minutes more than B to cover a distance. How long does B take?</p>
+<details><summary>Show answer</summary><p><strong>60 minutes.</strong> Times are in the ratio 4 : 3; the difference of 1 part is 20 minutes, so B takes 3 parts.</p></details>
+
+<p><strong>15.</strong> A man rows to a place 48 km away and back in 14 hours. He can row 4 km downstream in the same time as 3 km upstream. Find the speed of the stream.</p>
+<details><summary>Show answer</summary><p><strong>1 km/h.</strong> Downstream and upstream speeds are 4k and 3k. 48/4k + 48/3k = 28/k = 14, so k = 2: downstream 8 km/h, upstream 6 km/h, stream (8 &minus; 6)/2 = 1 km/h.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Mixing km/h and metres.</strong> Convert the speed to m/s whenever lengths are in metres.</li>
+<li><strong>Leaving out the train's own length</strong> when it crosses a platform or another train.</li>
+<li><strong>Adding speeds for the same direction.</strong> Same direction means subtract; opposite means add.</li>
+<li><strong>Averaging two speeds directly.</strong> Use total distance / total time.</li>
+<li><strong>Swapping downstream and upstream.</strong> Downstream is faster: the current helps.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Learn the 5/18 conversions of common speeds (36, 54, 72 and 90 km/h are 10, 15, 20 and 25 m/s) so that train questions take seconds. Do ten questions a day, mixing trains, boats and chase questions so that you learn to recognise each type. Our <a href="/content/guides/time-and-work-government-exams-practice/">time and work tutorial</a> uses the same rate idea, and our <a href="/content/preparation/railway/study-plan/">railway study plan</a> shows where this topic fits week by week.</p>
+""",
+    },
 ]
 
 

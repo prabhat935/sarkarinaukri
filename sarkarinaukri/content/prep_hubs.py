@@ -11,11 +11,14 @@ from django.db.models import Q
 
 # Arithmetic tutorials shared by most exams, in study order
 MATHS = [
+    'number-system-hcf-lcm-government-exams-practice',
     'percentages-government-exams-practice',
     'ratio-proportion-government-exams-practice',
+    'average-government-exams-practice',
     'profit-loss-discount-government-exams-practice',
     'simple-compound-interest-government-exams',
     'time-and-work-government-exams-practice',
+    'time-speed-distance-government-exams-practice',
 ]
 
 # Reasoning tutorials, in study order
