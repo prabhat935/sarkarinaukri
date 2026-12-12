@@ -15,6 +15,66 @@ from content.search_ping import SITE_URL, notify
 
 RESULTS = [
     {
+        # Source: indianbank.bank.in/en/career, "Recruitment of Specialist Officers 2026" - List of Provisionally
+        # Selected Candidates (2 pages, Chennai, 29.10.2026, Deputy General Manager HRM; 129 registration numbers
+        # counted across 31 post codes); score notice for the online exam of 31.05.2026; detailed advertisement
+        # dated 08.04.2026 (registration 08.04-28.04.2026, pay scales, selection procedure p.32)
+        'slug': 'indian-bank-specialist-officer-2026-final-result',
+        'exam_name': 'Indian Bank Specialist Officer (SO) 2026 Final Result: Provisionally Selected List',
+        'organization': 'indian-bank',
+        'category': 'bank',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 10, 29),
+        'total_posts': None,
+        'result_pdf_link': 'https://indianbank.bank.in/en/career',
+        'meta_description': (
+            'Indian Bank SO 2026 final result: 129 candidates provisionally selected across 31 specialist posts. '
+            'Post-wise selections, pay scales and next steps.'
+        ),
+        'description': (
+            'Indian Bank (head office Chennai) has published the list of provisionally selected candidates for its '
+            'Recruitment of Specialist Officers 2026, advertised on 8 April 2026 with online registration from 8 to '
+            '28 April 2026. The list is dated 29 October 2026 and signed by the Deputy General Manager (HRM). It '
+            'gives registration numbers, not names, post by post. By our count 129 candidates were selected across '
+            'the 31 post codes. The online examination was held on 31 May 2026, followed by interviews.\n\n'
+            'Selections by post (number of registration numbers in the list): Manager-DC Operations 4; '
+            'Manager-DBA 5; Manager-Network Operations 3; Manager-Application Developer 3; Manager-API Developer 3; '
+            'Manager-Data Analyst 3; Manager-Chartered Accountant 10; Senior Manager-Credit 5; Manager-Credit 18; '
+            'Senior Manager-Finance 1; Senior Manager-Financial Analyst 5; Manager-Financial Analyst 18; Senior '
+            'Manager-Model Validator 1; Senior Manager-IT Risk Management 1; Senior Manager-Data Analyst 1; Senior '
+            'Manager-Risk Management 6; Senior Manager-Forex Dealer 3; Senior Manager-Domestic Dealer (Equity/MFs) '
+            '1; Senior Manager-Domestic Dealer (SLR) 1; Manager-Wealth Management 5; Manager-HR 10; '
+            'Manager-Marketing 9; Assistant Manager-Security 9; Assistant Manager-Civil Engineer 4.\n\n'
+            'No one was selected (NIL) for Manager-Information Security Operations, Manager-Finance, Senior '
+            'Manager-Climate Risk, Senior Manager-Forex Dealer (Cross-Currency), Senior Manager-Domestic Dealer '
+            '(Rupee Derivatives), Senior Manager-Domestic Dealer (NSLR) and Assistant Manager-Architect.\n\n'
+            'What to do if selected: the bank asks provisionally selected candidates to check their registered '
+            'email ID for further details. It says the notice is the only intimation to everyone who took part, '
+            'and no separate letter goes to candidates who were not selected. Indian Bank may correct inadvertent '
+            'errors found later.\n\n'
+            'How the selection worked (advertisement, page 32): an online test of 120 questions for 180 marks in '
+            'two hours (English 20 marks, Professional Knowledge 120 marks, Reasoning 20, Quantitative Aptitude '
+            '20), with a quarter mark cut for each wrong answer. Candidates were called for a 100-mark interview at '
+            'about 3 times the vacancies for unreserved and 5 times for reserved categories. The minimum to qualify '
+            'in the test and the interview is 40% for UR and EWS and 35% for SC, ST, OBC and PwBD, and the final '
+            'merit uses the test and interview in the ratio 80:20.\n\n'
+            'Pay scales (advertisement): Scale I (Assistant Manager posts) Rs 48,480 to 85,920; Scale II (Manager '
+            'posts) Rs 64,820 to 93,960; Scale III (Senior Manager posts) Rs 85,920 to 1,05,280.\n\n'
+            'Candidates who were not shortlisted for interview can see their online exam score through the link '
+            'Indian Bank has posted with the same recruitment on its career page.'
+        ),
+        'summary_hi': (
+            'भर्ती: इंडियन बैंक स्पेशलिस्ट ऑफिसर (SO) 2026, विज्ञापन 8 अप्रैल 2026\n'
+            'परिणाम: अस्थायी रूप से चयनित उम्मीदवारों की सूची, दिनांक 29 अक्टूबर 2026\n'
+            'चयनित: हमारी गिनती में 31 पोस्ट कोड में कुल 129 रजिस्ट्रेशन नंबर\n'
+            'सबसे अधिक: मैनेजर-क्रेडिट 18, मैनेजर-फाइनेंशियल एनालिस्ट 18, मैनेजर-CA 10, मैनेजर-HR 10\n'
+            'NIL: 7 पदों पर कोई चयन नहीं (जैसे मैनेजर-फाइनेंस, असिस्टेंट मैनेजर-आर्किटेक्ट)\n'
+            'चयन प्रक्रिया: ऑनलाइन परीक्षा (31 मई 2026, 180 अंक) + 100 अंक का इंटरव्यू, अनुपात 80:20\n'
+            'आगे: चयनित उम्मीदवार अपना रजिस्टर्ड ईमेल देखें; अलग से पत्र नहीं भेजा जाएगा\n'
+            'वेतनमान: स्केल I ₹48,480 से, स्केल II ₹64,820 से, स्केल III ₹85,920 से शुरू'
+        ),
+    },
+    {
         # Source: sbi.bank.in/web/careers/recruitment-results - "Candidates provisionally selected in second wait
         # list" (Junior_Associates-WL-2-2025, dated 25.11.2026, 335 roll numbers) and first wait list (WL-1-2025,
         # dated 18.06.2026, 2,106 roll numbers), Advt CRPD/CR/2025-26/06; detailed advertisement JA 2025
