@@ -37,10 +37,164 @@ ORGANIZATIONS = [
     {'name': 'Rashtriya Chemicals and Fertilizers (RCF)', 'slug': 'rcf', 'website': 'https://www.rcfltd.com'},
     {'name': 'Deendayal Port Authority (DPA)', 'slug': 'deendayal-port-authority', 'website': 'https://www.deendayalport.gov.in'},
     {'name': 'Bihar Public Service Commission (BPSC)', 'slug': 'bpsc', 'website': 'https://bpsc.bihar.gov.in'},
+    {'name': 'UP Police (UPPRB)', 'slug': 'upprb', 'website': 'https://uppbpb.gov.in'},
 ]
 
 
 VERIFIED_JOBS = [
+    {
+        'source': (
+            'UPPRPB notice PRPB-B (Constable cadre)-18/2026 dated 10.12.2026, "Direct Recruitment-2026 for Constable '
+            'Civil Police and equivalent posts", from uppbpb.gov.in (in Hindi)'
+        ),
+        'slug': 'up-police-constable-2026-2954-posts',
+        'summary_hi': (
+            'पद: आरक्षी नागरिक पुलिस (पुरुष/महिला) 2060 और आरक्षी विशेष सुरक्षा बल (केवल पुरुष) 894, कुल 2954\n'
+            'नागरिक पुलिस वर्गवार: अनारक्षित 825, SC 432, ST 41, OBC 556, EWS 206\n'
+            'योग्यता: इंटरमीडिएट (12वीं) पास\n'
+            'आयु (1 जुलाई 2026 को): पुरुष 18–22 वर्ष, महिला 18–25 वर्ष; उ.प्र. के SC/ST/OBC और राज्य कर्मचारियों को 5 वर्ष की छूट\n'
+            'वेतन: पे लेवल-3, ₹21,700–69,100\n'
+            'चयन: लिखित परीक्षा (150 प्रश्न, 300 अंक, 2 घंटे), अभिलेखों की संवीक्षा व शारीरिक मानक परीक्षण, फिर दौड़ (पुरुष 4.8 किमी 25 मिनट, महिला 2.4 किमी 14 मिनट)\n'
+            'ऊँचाई: पुरुष 168 सेमी (ST 160), महिला 152 सेमी (ST 147); महिला वजन कम से कम 40 किलो\n'
+            'शुल्क: सामान्य/EWS/OBC ₹500, SC/ST ₹400\n'
+            'तिथियाँ: आवेदन 11 दिसंबर 2026 से 10 जनवरी 2027 तक, uppbpb.gov.in पर OTR के बाद'
+        ),
+        'location': ('Tulsi Ganga Complex, 19-C Vidhan Sabha Marg', 'Lucknow', 'Uttar Pradesh', '226001'),
+        'qualification': '12th',
+        'state': 'Uttar Pradesh',
+        'title': 'UP Police Constable Recruitment 2026: 2954 Civil Police and SSF Posts (UPPRPB)',
+        'organization': 'upprb',
+        'category': 'police',
+        'vacancies': 2954,
+        'application_start_date': datetime.date(2026, 12, 11),
+        'application_end_date': datetime.date(2027, 1, 10),
+        'exam_date': None,
+        'max_age': 22,
+        'min_age': 18,
+        'salary_min': Decimal('21700'),
+        'salary_max': Decimal('69100'),
+        'application_fee': Decimal('500'),
+        'application_link': 'https://uppbpb.gov.in',
+        'meta_description': (
+            'UP Police Constable 2026: 2954 posts (2060 Civil Police, 894 SSF), 12th pass, age 18-22 for men and '
+            '18-25 for women. Apply by 10 Jan 2027.'
+        ),
+        'eligibility': (
+            'Education: Intermediate (Class 12) from a board established by law in India, or an equivalent '
+            'qualification recognised by the government. You must already have passed when you apply; candidates '
+            'who have appeared or are appearing in the exam are not eligible.\n\n'
+            'Preferential qualifications (no marks, used only to break ties): a DOEACC/NIELIT "O" level computer '
+            'certificate, at least two years in the Territorial Army, or an NCC "B" certificate. Only one counts.\n\n'
+            'Age on 1 July 2026: men 18 to 22 years (born between 2 July 2004 and 1 July 2008); women 18 to 25 '
+            'years (born between 2 July 2001 and 1 July 2008). SC, ST and OBC candidates who are natives of Uttar '
+            'Pradesh and UP state government employees get 5 years more (men born on or after 2 July 1999, women '
+            'on or after 2 July 1996). UP ex-servicemen get 3 years after deducting their army service from their '
+            'age. The Special Security Force posts are for men only.\n\n'
+            'Physical standards: height at least 168 cm for General, OBC and SC men and 160 cm for ST men; 152 cm '
+            'for General, OBC and SC women and 147 cm for ST women. Men need a chest of 79 cm unexpanded and 84 cm '
+            'expanded (ST: 77 and 82 cm), with at least 5 cm expansion. Women must weigh at least 40 kg. Only the '
+            'measurement taken by the board\'s team counts; earlier measurements are not accepted.'
+        ),
+        'description': (
+            'The Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) has published the notice for Direct '
+            'Recruitment 2026 to 2,954 Constable posts in UP Police (notice dated 10 December 2026).\n\n'
+            'Posts:\n'
+            'Constable Civil Police (men and women): 2,060 - Unreserved 825, SC 432, ST 41, OBC 556, EWS 206.\n'
+            'Constable, Special Security Force (men only): 894 - Unreserved 360, SC 187, ST 17, OBC 241, EWS 89.\n'
+            'The number of posts can change before the exam. Selection is on written exam merit and the order of '
+            'preference you give for the posts in the form; preferences cannot be changed later.\n\n'
+            'Pay: Pay Level 3, Rs 21,700 to 69,100 (old Pay Band 5200-20200, Grade Pay 2000).\n\n'
+            'Written exam: an offline OMR test of 150 objective questions for 300 marks (2 marks each) in 2 hours, '
+            'covering General Knowledge, General Hindi, Numerical and Mental Ability, and Mental Aptitude, IQ and '
+            'Reasoning. Each question has four options. Minimum marks: 30% for Unreserved, 25% for EWS and OBC, and '
+            '20% for SC and ST. If the exam is held in more than one shift, marks are normalised. The board '
+            'publishes an answer key and takes objections online before the final key.\n\n'
+            'After the written exam: candidates who pass are called for document verification and the physical '
+            'standards test, and those who pass that take the physical efficiency test, a run of 4.8 km in 25 '
+            'minutes for men and 2.4 km in 14 minutes for women. The run is qualifying only. A medical test follows '
+            'for those in the selection list.\n\n'
+            'Fee: Rs 500 for General, EWS and OBC candidates and Rs 400 for SC and ST candidates.\n\n'
+            'How to apply: complete the One Time Registration (OTR) and then apply online on uppbpb.gov.in from 11 '
+            'December 2026 to 10 January 2027. The fee can be paid in the same period, and fee reconciliation runs '
+            'until 13 January 2027. Upload your education, reservation and other certificates with the form; '
+            'documents sent any other way are not accepted. Admit cards and exam dates will be put on the board\'s '
+            'website.'
+        ),
+    },
+    {
+        'source': (
+            'UPPRPB notice PRPB-B (Sub Inspector cadre)-25/2026 dated 04.12.2026, "Direct Recruitment-2026 for Sub '
+            'Inspector Civil Police and equivalent posts", from uppbpb.gov.in (in Hindi)'
+        ),
+        'slug': 'up-police-si-2026-1668-posts',
+        'summary_hi': (
+            'पद: उप निरीक्षक नागरिक पुलिस (पुरुष/महिला) 115, प्लाटून कमाण्डर PAC / उप निरीक्षक सशस्त्र पुलिस (पुरुष) 1513, प्लाटून कमाण्डर / उप निरीक्षक विशेष सुरक्षा बल (पुरुष) 40; कुल 1668\n'
+            'योग्यता: किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक\n'
+            'आयु (1 जुलाई 2026 को): 21–28 वर्ष; उ.प्र. के SC/ST/OBC और राज्य कर्मचारियों को 5 वर्ष की छूट\n'
+            'वेतन: पे लेवल-6, ₹35,400–1,12,400\n'
+            'लिखित परीक्षा: 160 प्रश्न, 400 अंक, 2 घंटे – सामान्य हिंदी, मूलविधि/संविधान/सामान्य ज्ञान, संख्यात्मक व मानसिक योग्यता, मानसिक अभिरुचि/तार्किक (हर भाग 100 अंक); हर भाग में 35% और कुल 50% ज़रूरी\n'
+            'शारीरिक: ऊँचाई पुरुष 168 सेमी (ST 160), महिला 152 सेमी (ST 147); दौड़ पुरुष 4.8 किमी 28 मिनट, महिला 2.4 किमी 16 मिनट\n'
+            'शुल्क: सामान्य/EWS/OBC ₹500, SC/ST ₹400\n'
+            'तिथियाँ: आवेदन 5 दिसंबर 2026 से 4 जनवरी 2027 तक, uppbpb.gov.in पर OTR के बाद'
+        ),
+        'location': ('Tulsi Ganga Complex, 19-C Vidhan Sabha Marg', 'Lucknow', 'Uttar Pradesh', '226001'),
+        'qualification': 'graduate',
+        'state': 'Uttar Pradesh',
+        'title': 'UP Police SI Recruitment 2026: 1668 Sub Inspector and Platoon Commander Posts',
+        'organization': 'upprb',
+        'category': 'police',
+        'vacancies': 1668,
+        'application_start_date': datetime.date(2026, 12, 5),
+        'application_end_date': datetime.date(2027, 1, 4),
+        'exam_date': None,
+        'max_age': 28,
+        'min_age': 21,
+        'salary_min': Decimal('35400'),
+        'salary_max': Decimal('112400'),
+        'application_fee': Decimal('500'),
+        'application_link': 'https://uppbpb.gov.in',
+        'meta_description': (
+            'UP Police SI 2026: 1668 Sub Inspector, PAC and SSF Platoon Commander posts, graduates aged 21-28, Level '
+            '6 pay. Apply on uppbpb.gov.in by 4 Jan 2027.'
+        ),
+        'eligibility': (
+            'Education: a bachelor\'s degree from a university established by law in India, or an equivalent '
+            'qualification recognised by the government. You must already have passed when you apply.\n\n'
+            'Preferential qualifications (no marks, used only to break ties): a DOEACC/NIELIT "O" level computer '
+            'certificate, at least two years in the Territorial Army, or an NCC "B" certificate.\n\n'
+            'Age on 1 July 2026: 21 to 28 years (born between 2 July 1998 and 1 July 2005). SC, ST and OBC '
+            'candidates who are natives of Uttar Pradesh and UP state government employees get 5 years more (born '
+            'on or after 2 July 1993). UP ex-servicemen get 3 years after deducting their army service from their '
+            'age. The Platoon Commander PAC / SI Armed Police and Special Security Force posts are for men only.\n\n'
+            'Physical standards: height at least 168 cm for General, OBC and SC men and 160 cm for ST men; 152 cm '
+            'for General, OBC and SC women and 147 cm for ST women. Men need a chest of 79 cm unexpanded and 84 cm '
+            'expanded (ST: 77 and 82 cm), with at least 5 cm expansion. Women must weigh at least 40 kg.'
+        ),
+        'description': (
+            'The Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) has published the notice for Direct '
+            'Recruitment 2026 to 1,668 Sub Inspector and equivalent posts (notice dated 4 December 2026).\n\n'
+            'Posts (Unreserved, EWS, OBC, SC, ST):\n'
+            'Sub Inspector Civil Police (men and women): 115 - 47, 11, 31, 24, 2.\n'
+            'Platoon Commander PAC / Sub Inspector Armed Police (men only): 1,513 - 607, 151, 408, 317, 30.\n'
+            'Platoon Commander / Sub Inspector, Special Security Force (men only): 40 - 18, 4, 10, 8, 0.\n'
+            'The number of posts can change before the exam. Selection is on written exam merit and the order of '
+            'preference you give for the posts in the form; preferences cannot be changed later.\n\n'
+            'Pay: Pay Level 6, Rs 35,400 to 1,12,400 (old Pay Band 9300-34800, Grade Pay 4200).\n\n'
+            'Written exam: an offline OMR test of 160 objective questions for 400 marks in 2 hours, in four '
+            'sections of 40 questions and 100 marks each: General Hindi; Basic Law, Constitution and General '
+            'Knowledge; Numerical and Mental Ability; and Mental Aptitude, IQ and Reasoning. Each question has four '
+            'options. You need at least 35% in each section and 50% overall. Marks are normalised if the exam is '
+            'held in more than one shift.\n\n'
+            'After the written exam: document verification and the physical standards test, then the physical '
+            'efficiency test, a run of 4.8 km in 28 minutes for men and 2.4 km in 16 minutes for women. The run is '
+            'qualifying only, and no extra chance is given after the last PET date.\n\n'
+            'Fee: Rs 500 for General, EWS and OBC candidates and Rs 400 for SC and ST candidates.\n\n'
+            'How to apply: complete the One Time Registration (OTR) and then apply online on uppbpb.gov.in from 5 '
+            'December 2026 to 4 January 2027. The fee can be paid in the same period, and fee reconciliation runs '
+            'until 7 January 2027. Upload all certificates with the form. Admit cards and exam dates will be put on '
+            'the board\'s website.'
+        ),
+    },
     {
         'source': (
             'BPSC Advt No. 16/2026 dated 26.11.2026 (Assistant Education Development Officer, Education Department, '
