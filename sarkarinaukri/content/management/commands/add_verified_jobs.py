@@ -36,10 +36,380 @@ ORGANIZATIONS = [
     {'name': 'Reserve Bank of India (RBI)', 'slug': 'rbi', 'website': 'https://www.rbi.org.in'},
     {'name': 'Rashtriya Chemicals and Fertilizers (RCF)', 'slug': 'rcf', 'website': 'https://www.rcfltd.com'},
     {'name': 'Deendayal Port Authority (DPA)', 'slug': 'deendayal-port-authority', 'website': 'https://www.deendayalport.gov.in'},
+    {'name': 'Bihar Public Service Commission (BPSC)', 'slug': 'bpsc', 'website': 'https://bpsc.bihar.gov.in'},
 ]
 
 
 VERIFIED_JOBS = [
+    {
+        'source': (
+            'BPSC Advt No. 16/2026 dated 26.11.2026 (Assistant Education Development Officer, Education Department, '
+            'Bihar) and its Important Notice, from bpsc.bihar.gov.in (in Hindi)'
+        ),
+        'slug': 'bpsc-aedo-advt-16-2026',
+        'summary_hi': (
+            'पद: सहायक शिक्षा विकास पदाधिकारी (AEDO), शिक्षा विभाग, बिहार, कुल 935 (विज्ञापन 16/2026; पुराना विज्ञापन 87/2025 रद्द)\n'
+            'वर्गवार: अनारक्षित 374, EWS 93, SC 150, ST 10, EBC 168, BC 112, पिछड़े वर्ग की महिलाएँ 28; बिहार की मूल निवासी महिलाओं के लिए 35% (319 पद)\n'
+            'योग्यता: किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक\n'
+            'आयु: न्यूनतम 21 वर्ष (1 अगस्त 2026 को); अधिकतम (1 अगस्त 2025 को) अनारक्षित पुरुष 37, BC/EBC व अनारक्षित महिला 40, SC/ST 42 वर्ष\n'
+            'वेतन: वेतन स्तर-5, मूल वेतन ₹29,200\n'
+            'चयन: प्रारंभिक परीक्षा (150 प्रश्न, 2 घंटे) और मुख्य परीक्षा (सामान्य भाषा क्वालीफाइंग, सामान्य अध्ययन 100, सामान्य योग्यता 100); गलत उत्तर पर 1/3 अंक कटेगा\n'
+            'शुल्क: सभी के लिए ₹100; आधार नंबर न देने पर ₹200 बायोमेट्रिक शुल्क अतिरिक्त\n'
+            'अंतिम तिथि: 31 दिसंबर 2026 (शुल्क 30 दिसंबर तक), bpsconline.bihar.gov.in पर OTR के बाद'
+        ),
+        'location': ('15, Nehru Path (Bailey Road)', 'Patna', 'Bihar', '800001'),
+        'qualification': 'graduate',
+        'state': 'Bihar',
+        'title': 'BPSC AEDO Recruitment 2026: 935 Assistant Education Development Officer Posts, Advt 16/2026',
+        'organization': 'bpsc',
+        'category': 'state-psc',
+        'vacancies': 935,
+        'application_start_date': datetime.date(2026, 12, 1),
+        'application_end_date': datetime.date(2026, 12, 31),
+        'exam_date': None,
+        'max_age': 37,
+        'min_age': 21,
+        'salary_min': Decimal('29200'),
+        'salary_max': None,
+        'application_fee': Decimal('100'),
+        'application_link': 'https://bpsconline.bihar.gov.in',
+        'meta_description': (
+            'BPSC AEDO 2026: 935 Assistant Education Development Officer posts in Bihar (Advt 16/2026), any '
+            'graduate, Level 5 pay. Apply by 31 Dec 2026.'
+        ),
+        'eligibility': (
+            'Education: a bachelor\'s degree or equivalent from a recognised university, in any subject.\n\n'
+            'Age: at least 21 years on 1 August 2026. The upper age limit is counted on 1 August 2025: 37 years '
+            'for unreserved men; 40 years for BC and EBC candidates (men and women) and unreserved women; 42 years '
+            'for SC and ST candidates (men and women). Candidates with disabilities get 10 more years. '
+            'Ex-servicemen get their defence service plus 3 years, as long as their actual age on the last date of '
+            'application is not over 57. Regular employees of the Bihar government get up to 5 years, but can use '
+            'this relaxation for at most 5 attempts in BPSC exams counted from 12 December 2022.\n\n'
+            'Reservation is only for natives of Bihar. The 35% reservation for women is only for women who are '
+            'natives of Bihar. Certificates for reservation and other claims must be issued on or before 31 '
+            'December 2026.'
+        ),
+        'description': (
+            'The Bihar Public Service Commission (BPSC) is recruiting 935 Assistant Education Development Officers '
+            '(AEDO) for the Education Department, Government of Bihar, under Advertisement No. 16/2026 dated 26 '
+            'November 2026. This advertisement replaces the earlier Advertisement No. 87/2025 of 22 August 2025, '
+            'which has been cancelled, so candidates must apply again.\n\n'
+            'Posts by category: Unreserved 374, EWS 93, SC 150, ST 10, EBC 168, BC 112 and Backward Class women 28. '
+            'Out of these, 319 posts are reserved for women (35%), 19 for grandchildren of freedom fighters (2%), '
+            'and 37 for candidates with disabilities (10 visually impaired, 9 deaf and hard of hearing, 9 locomotor '
+            'disability, 9 mental illness or multiple disabilities). The number of posts may change.\n\n'
+            'Selection has two stages. The preliminary exam is a 2-hour objective paper on general studies, with '
+            '150 questions for 150 marks: general science, current events, history of India and Bihar, geography, '
+            'Indian polity and economy, the national movement and mental ability. It is a screening test only; ten '
+            'times as many candidates as posts are called to the main exam, and they apply again for it. The main '
+            'exam has three objective papers of 100 questions in 2 hours each: General Language (English 30 marks '
+            'and Hindi 70 marks, qualifying, with at least 30% needed), General Studies (100 marks) and General '
+            'Aptitude (100 marks). Each question has five options, with option E for "not attempted"; a third of a '
+            'mark is deducted for each wrong answer and for each question left completely blank. Minimum qualifying '
+            'marks are 40% for General, 36.5% for BC, 34% for EBC and 32% for SC, ST, women and candidates with '
+            'disabilities. The merit list is made on main exam marks after document verification. There is no '
+            're-evaluation.\n\n'
+            'Pay: Pay Level 5, starting basic pay Rs 29,200 a month, plus allowances as revised by the state '
+            'government.\n\n'
+            'Fee: Rs 100 for every candidate, plus bank charges. Candidates who do not give their Aadhaar number as '
+            'identity proof in the online form pay Rs 200 more as a biometric fee.\n\n'
+            'How to apply: first do the One Time Registration (OTR) on bpsconline.bihar.gov.in, then fill the AEDO '
+            'form. Online applications and fee payment open on 1 December 2026. The last date to pay the fee is 30 '
+            'December 2026 and the last date to submit the form is 31 December 2026. Do not send a hard copy to the '
+            'Commission.'
+        ),
+    },
+    {
+        'source': (
+            'BPSC Advt No. 17/2026 to 21/2026 dated 26.11.2026 (Agriculture Department, Bihar: Assistant Director '
+            'Agri Engineering, Statistics, Chemistry, Plant Protection and Assistant Controller Weights and Measures) '
+            'and its Important Notice, from bpsc.bihar.gov.in (in Hindi)'
+        ),
+        'slug': 'bpsc-agriculture-advt-17-21-2026',
+        'summary_hi': (
+            'पद: कृषि विभाग, बिहार में कुल 147 पद (विज्ञापन 17/2026 से 21/2026)\n'
+            'पदवार: सहायक निदेशक (कृषि अभियंत्रण) 50, सहायक निदेशक (सांख्यिकी) 36, सहायक नियंत्रक (माप एवं तौल) 26, सहायक निदेशक (रसायन) 21, सहायक निदेशक (पौधा संरक्षण) 14\n'
+            'योग्यता: पद के अनुसार कृषि अभियंत्रण, सांख्यिकी/गणित, विज्ञान (भौतिकी के साथ)/अभियंत्रण, कृषि विज्ञान/रसायन, या पौधा संरक्षण के साथ कृषि में स्नातक\n'
+            'आयु (1 अगस्त 2026 को): 21 से 37 वर्ष (अनारक्षित पुरुष); BC/EBC व अनारक्षित महिला 40, SC/ST 42 वर्ष; संविदा कर्मियों को छूट\n'
+            'वेतन: वेतन स्तर-9\n'
+            'चयन: लिखित परीक्षा (सामान्य हिंदी क्वालीफाइंग 100, सामान्य ज्ञान 100, विषय के दो पत्र 200-200) और 50 अंक का साक्षात्कार; संविदा अनुभव पर अधिकतम 25 अंक की वरीयता\n'
+            'शुल्क: सभी के लिए ₹100; आधार न देने पर ₹200 अतिरिक्त\n'
+            'तिथियाँ: आवेदन 15 दिसंबर 2026 से 12 जनवरी 2027 तक (शुल्क 11 जनवरी तक), bpsconline.bihar.gov.in'
+        ),
+        'location': ('15, Nehru Path (Bailey Road)', 'Patna', 'Bihar', '800001'),
+        'qualification': 'graduate',
+        'state': 'Bihar',
+        'title': 'BPSC Agriculture Department Recruitment 2026: 147 Assistant Director Posts, Advt 17-21/2026',
+        'organization': 'bpsc',
+        'category': 'state-psc',
+        'vacancies': 147,
+        'application_start_date': datetime.date(2026, 12, 15),
+        'application_end_date': datetime.date(2027, 1, 12),
+        'exam_date': None,
+        'max_age': 37,
+        'min_age': 21,
+        'salary_min': Decimal('53100'),
+        'salary_max': None,
+        'application_fee': Decimal('100'),
+        'application_link': 'https://bpsconline.bihar.gov.in',
+        'meta_description': (
+            'BPSC Agriculture 2026: 147 Assistant Director and Assistant Controller posts in Bihar (Advt 17-21/2026), '
+            'Level 9. Apply 15 Dec 2026 to 12 Jan 2027.'
+        ),
+        'eligibility': (
+            'Education, by post:\n'
+            'Assistant Director (Agriculture Engineering), Bihar Agriculture Service Category-2: a bachelor\'s degree '
+            'in Agricultural Engineering from a recognised agricultural university, institute or central university '
+            '(agriculture faculty).\n'
+            'Assistant Director (Statistics), Category-9: a bachelor\'s degree in Statistics or Mathematics, or in '
+            'Agriculture Statistics in Agriculture Science, from a recognised agricultural university, institute or '
+            'central university.\n'
+            'Assistant Controller (Weights and Measures), Category-8: a bachelor\'s degree in Science with Physics, '
+            'or in Engineering or Technology, from a recognised university, institute or national university.\n'
+            'Assistant Director (Chemistry), Category-3: a bachelor\'s degree in Agriculture Science, or in Science '
+            'with Chemistry.\n'
+            'Assistant Director (Plant Protection), Category-5: a bachelor\'s degree in Agriculture with Plant '
+            'Protection as an elective, from a recognised agricultural university, institute or central university.\n\n'
+            'Age on 1 August 2026: at least 21 years. Upper limit 37 years for unreserved men; 40 for BC and EBC '
+            'candidates and unreserved women; 42 for SC and ST candidates. Contract staff working on the same post '
+            'under the Bihar government get as many years of relaxation as they have worked, up to an age of 60 on '
+            '1 August 2026. Candidates who were within the age limit at any time between 1 August 2024 (Advt 17 '
+            'and 21), 1 August 1992 (Advt 18 and 19) or 1 August 2015 (Advt 20) and 1 August 2026 are also eligible. '
+            'Disabled candidates get 10 more years, ex-servicemen their defence service plus 3 years (actual age up '
+            'to 57), and regular Bihar government employees up to 5 years for at most 5 attempts.'
+        ),
+        'description': (
+            'The Bihar Public Service Commission (BPSC) has advertised 147 posts in the Agriculture Department, '
+            'Government of Bihar, under Advertisement Nos. 17/2026 to 21/2026 dated 26 November 2026. All posts are '
+            'in Pay Level 9.\n\n'
+            'Posts (Unreserved, SC, ST, EBC, BC, EWS, BC women):\n'
+            'Advt 17/2026, Assistant Director (Agriculture Engineering): 50 posts - 25, 4, 0, 7, 9, 5, 0.\n'
+            'Advt 18/2026, Assistant Director (Statistics): 36 posts - 14, 6, 1, 7, 4, 3, 1.\n'
+            'Advt 19/2026, Assistant Controller (Weights and Measures): 26 posts - 10, 4, 1, 4, 3, 3, 1.\n'
+            'Advt 20/2026, Assistant Director (Chemistry): 21 posts - 8, 4, 0, 2, 4, 2, 1.\n'
+            'Advt 21/2026, Assistant Director (Plant Protection): 14 posts - 10, 0, 1, 1, 1, 1, 0.\n'
+            '35% of posts in each category are for women who are natives of Bihar, and 4% for candidates with '
+            'disabilities. The numbers may change.\n\n'
+            'Selection: a written exam and an interview. The written exam has four objective papers, each with '
+            '100 questions in 2 hours: General Hindi (100 marks, qualifying with at least 30 marks, not counted in '
+            'merit), General Knowledge (100 marks) and two papers on the subject of the post (200 marks each). '
+            'Each question has five options, with E for "not attempted"; a third of a mark is cut for each wrong or '
+            'fully blank answer. Minimum qualifying marks in the written exam are 40% for General, 36.5% for BC, '
+            '34% for EBC and 32% for SC, ST, women and disabled candidates. Two and a half times as many candidates '
+            'as posts are called for an interview of 50 marks. The final merit list gives up to 75 marks for the '
+            'written and interview score and up to 25 marks for contract service on the same post under the Bihar '
+            'government (5 marks per year). There is no re-evaluation.\n\n'
+            'Fee: Rs 100 for every candidate, plus bank charges; Rs 200 more as a biometric fee if you do not give '
+            'your Aadhaar number in the form.\n\n'
+            'How to apply: complete the One Time Registration (OTR) on bpsconline.bihar.gov.in and then apply '
+            'online between 15 December 2026 and 12 January 2027. The fee must be paid by 11 January 2027. The '
+            'syllabus for each subject is on bpsc.bihar.gov.in.'
+        ),
+    },
+    {
+        'source': (
+            'BPSC Advt No. 22/2026 dated 27.11.2026 (Assistant Government Examiner of Questioned Documents, Home '
+            'Department, Police Branch, Bihar) and its Important Notice, from bpsc.bihar.gov.in (in Hindi)'
+        ),
+        'slug': 'bpsc-ageqd-advt-22-2026',
+        'summary_hi': (
+            'पद: सहायक राजकीय संदिग्ध लेख्य परीक्षक, गृह विभाग (आरक्षी शाखा), बिहार, कुल 6 (विज्ञापन 22/2026)\n'
+            'वर्गवार: अनारक्षित 2, EWS 1, SC 1, EBC 1, BC 1\n'
+            'योग्यता: रसायन विज्ञान, भौतिकी, गणित या फॉरेंसिक विज्ञान में स्नातकोत्तर (M.Sc.)\n'
+            'आयु (1 अगस्त 2026 को): 21 से 37 वर्ष (अनारक्षित पुरुष); BC/EBC व अनारक्षित महिला 40, SC/ST 42 वर्ष\n'
+            'वेतन: पे लेवल-8\n'
+            'चयन: शैक्षणिक योग्यता के अंक (अधिकतम 80) और 20 अंक का साक्षात्कार; पदों के पाँच गुना अभ्यर्थी साक्षात्कार के लिए बुलाए जाएँगे\n'
+            'शुल्क: सभी के लिए ₹100; आधार न देने पर ₹200 अतिरिक्त\n'
+            'तिथियाँ: आवेदन 15 दिसंबर 2026 से 14 जनवरी 2027 तक (शुल्क 13 जनवरी तक), bpsconline.bihar.gov.in'
+        ),
+        'location': ('15, Nehru Path (Bailey Road)', 'Patna', 'Bihar', '800001'),
+        'qualification': 'pg',
+        'state': 'Bihar',
+        'title': 'BPSC AGEQD Recruitment 2026: 6 Questioned Documents Examiner Posts, Advt 22/2026',
+        'organization': 'bpsc',
+        'category': 'state-psc',
+        'vacancies': 6,
+        'application_start_date': datetime.date(2026, 12, 15),
+        'application_end_date': datetime.date(2027, 1, 14),
+        'exam_date': None,
+        'max_age': 37,
+        'min_age': 21,
+        'salary_min': Decimal('47600'),
+        'salary_max': None,
+        'application_fee': Decimal('100'),
+        'application_link': 'https://bpsconline.bihar.gov.in',
+        'meta_description': (
+            'BPSC AGEQD 2026 (Advt 22/2026): 6 Assistant Government Examiner of Questioned Documents posts, M.Sc. '
+            'needed, no written exam. Apply by 14 Jan 2027.'
+        ),
+        'eligibility': (
+            'Education: a master\'s degree in Chemistry, Physics, Mathematics or Forensic Science from a recognised '
+            'university, or an equivalent. An equivalent means a postgraduate degree in one of these subjects '
+            'earned through 10+2+3+2, 10+2+4+1 or 10+2+5 (integrated master\'s) years of study.\n\n'
+            'Age on 1 August 2026: at least 21 years. Upper limit 37 years for unreserved men; 40 for BC and EBC '
+            'candidates and unreserved women; 42 for SC and ST candidates. Candidates who were within the age limit '
+            'at any time between 1 August 2010 and 1 August 2026 are also eligible. Disabled candidates get 10 more '
+            'years, ex-servicemen their defence service plus 3 years (actual age up to 57), and regular Bihar '
+            'government employees up to 5 years for at most 5 attempts. Reservation is only for natives of Bihar.'
+        ),
+        'description': (
+            'The Bihar Public Service Commission (BPSC) is recruiting 6 Assistant Government Examiners of Questioned '
+            'Documents (Sahayak Rajkiya Sandigdh Lekhya Parikshak) for the Home Department (Police Branch), '
+            'Government of Bihar, under Advertisement No. 22/2026 dated 27 November 2026. The examiner checks '
+            'disputed handwriting, signatures and documents for police and court cases.\n\n'
+            'Posts: Unreserved 2, EWS 1, SC 1, EBC 1 and BC 1. No posts are reserved for women, freedom fighters\' '
+            'grandchildren or disabled candidates in this advertisement. The number may change. Pay: Pay Level 8.\n\n'
+            'Selection: there is no written exam. Candidates are ranked on marks for their academic record (up to '
+            '80) and an interview (20 marks). Academic marks depend on the division in each exam: Matric 15, 13 or '
+            '11; Intermediate (I.Sc.) 18, 16 or 14; B.Sc. 22, 20 or 18; and M.Sc. 25, 23 or 21 for first, second or '
+            'third division. CGPA is converted to percentage using the university\'s own formula, so keep that '
+            'formula ready. Five times as many candidates as posts are called for document verification and the '
+            'interview, and the merit list is made on the total.\n\n'
+            'Fee: Rs 100 for every candidate, plus bank charges; Rs 200 more as a biometric fee if you do not give '
+            'your Aadhaar number in the form.\n\n'
+            'How to apply: complete the One Time Registration (OTR) on bpsconline.bihar.gov.in and apply online '
+            'between 15 December 2026 and 14 January 2027. The fee must be paid by 13 January 2027.'
+        ),
+    },
+    {
+        'source': (
+            'BPSC Advt No. 26/2026 dated 07.12.2026 (District Art and Culture Officer, Bihar Art and Culture Service, '
+            'Art and Culture Department) and its Important Notice, from bpsc.bihar.gov.in (in Hindi)'
+        ),
+        'slug': 'bpsc-district-art-culture-officer-26-2026',
+        'summary_hi': (
+            'पद: जिला कला एवं संस्कृति पदाधिकारी (बिहार कला एवं संस्कृति सेवा), कुल 4 (विज्ञापन 26/2026)\n'
+            'वर्गवार: अनारक्षित 1 (मूक बधिर दिव्यांग के लिए), SC 2, EBC 1\n'
+            'योग्यता: स्नातक के साथ नाट्यकला में स्नातकोत्तर/PG डिप्लोमा, या नृत्य/संगीत में स्नातकोत्तर, या ललित कला/कला इतिहास में मास्टर डिग्री\n'
+            'आयु (1 अगस्त 2026 को): 21 से 37 वर्ष (अनारक्षित पुरुष); BC/EBC व अनारक्षित महिला 40, SC/ST 42 वर्ष\n'
+            'वेतन: वेतन स्तर-6, ₹35,400–1,12,400\n'
+            'चयन: प्रारंभिक परीक्षा (150 अंक), मुख्य परीक्षा (सामान्य हिंदी क्वालीफाइंग, सामान्य अध्ययन 2 पत्र, कला इतिहास, कला प्रबंधन) और 100 अंक का साक्षात्कार\n'
+            'शुल्क: सभी के लिए ₹100; आधार न देने पर ₹200 अतिरिक्त\n'
+            'तिथियाँ: आवेदन 23 दिसंबर 2026 से 22 जनवरी 2027 तक (शुल्क 21 जनवरी तक), bpsconline.bihar.gov.in'
+        ),
+        'location': ('15, Nehru Path (Bailey Road)', 'Patna', 'Bihar', '800001'),
+        'qualification': 'pg',
+        'state': 'Bihar',
+        'title': 'BPSC District Art and Culture Officer Recruitment 2026: 4 Posts, Advt 26/2026',
+        'organization': 'bpsc',
+        'category': 'state-psc',
+        'vacancies': 4,
+        'application_start_date': datetime.date(2026, 12, 23),
+        'application_end_date': datetime.date(2027, 1, 22),
+        'exam_date': None,
+        'max_age': 37,
+        'min_age': 21,
+        'salary_min': Decimal('35400'),
+        'salary_max': Decimal('112400'),
+        'application_fee': Decimal('100'),
+        'application_link': 'https://bpsconline.bihar.gov.in',
+        'meta_description': (
+            'BPSC District Art and Culture Officer 2026: 4 posts (Advt 26/2026), PG in drama, dance, music or fine '
+            'arts, Level 6 pay. Apply 23 Dec 2026 to 22 Jan 2027.'
+        ),
+        'eligibility': (
+            'Education: a graduation degree from a recognised university, and in addition a postgraduate diploma in '
+            'Dramatic Arts or a PG in Theatre or Dramatics, or a postgraduate or equivalent degree in dance, music, '
+            'fine arts or art history.\n\n'
+            'Age on 1 August 2026: at least 21 years. Upper limit 37 years for unreserved men; 40 for BC and EBC '
+            'candidates and unreserved women; 42 for SC and ST candidates. Candidates who were within the age limit '
+            'at any time between 1 August 2021 and 1 August 2026 are also eligible. Disabled candidates get 10 more '
+            'years, ex-servicemen their defence service plus 3 years (actual age up to 57), and regular Bihar '
+            'government employees up to 5 years for at most 5 attempts. Reservation is only for natives of Bihar.'
+        ),
+        'description': (
+            'The Bihar Public Service Commission (BPSC) is recruiting 4 District Art and Culture Officers (Bihar Art '
+            'and Culture Service) for the Art and Culture Department, Government of Bihar, under Advertisement No. '
+            '26/2026 dated 7 December 2026.\n\n'
+            'Posts: Unreserved 1, SC 2 and EBC 1. The one unreserved post is for a deaf or hard of hearing '
+            'candidate. The number may change. Pay: Pay Level 6, Rs 35,400 to 1,12,400.\n\n'
+            'Selection has three stages. The preliminary exam is a 2-hour objective paper on general studies for 150 '
+            'marks, at the level of the BPSC combined competitive exam; it is only a screening test, and ten times '
+            'as many candidates as posts go to the main exam. A third of a mark is cut for each wrong or fully '
+            'blank answer. The main (written, descriptive) exam has General Hindi (100 marks in 3 hours, qualifying '
+            'with at least 30%: essay 30, grammar 30, sentence structure 25, precis 15), General Studies Paper 1 and '
+            'Paper 2 (100 marks each, 3 hours each), History of Art and the Art Tradition of Bihar (100 marks) and '
+            'Art Management (100 marks). Minimum qualifying marks are 40% for General, 36.5% for BC, 34% for EBC and '
+            '32% for SC, ST, women and disabled candidates. Two and a half times as many candidates as posts are '
+            'called for an interview of 100 marks, and the final list is made on main exam plus interview marks.\n\n'
+            'Fee: Rs 100 for every candidate, plus bank charges; Rs 200 more as a biometric fee if you do not give '
+            'your Aadhaar number in the form.\n\n'
+            'How to apply: complete the One Time Registration (OTR) on bpsconline.bihar.gov.in and apply online '
+            'between 23 December 2026 and 22 January 2027. The fee must be paid by 21 January 2027. The detailed '
+            'syllabus is on bpsc.bihar.gov.in.'
+        ),
+    },
+    {
+        'source': (
+            'BPSC Advt No. 27/2026 dated 07.12.2026 (Exploration and Excavation Officer / Assistant Director '
+            '(Conservation) / Conservation Officer, Bihar Archaeology Service, Art and Culture Department) and its '
+            'Important Notice, from bpsc.bihar.gov.in (in Hindi)'
+        ),
+        'slug': 'bpsc-exploration-excavation-officer-27-2026',
+        'summary_hi': (
+            'पद: अन्वेषण एवं उत्खनन पदाधिकारी / सहायक निदेशक (संरक्षण) / संरक्षण पदाधिकारी (बिहार पुरातत्व सेवा), कुल 2 – अनारक्षित 1, पिछड़ा वर्ग 1 (विज्ञापन 27/2026)\n'
+            'योग्यता: प्राचीन भारतीय इतिहास एवं संस्कृति/पुरातत्व या प्राचीन भारतीय एवं एशियाई अध्ययन/प्राचीन भारतीय इतिहास एवं कला इतिहास में स्नातकोत्तर; साथ में म्यूज़ियोलॉजी/पुरातत्व में PG डिप्लोमा (कम से कम 55%) या उत्खनन/संरक्षण/संग्रहालय में 3 वर्ष का अनुभव\n'
+            'आयु (1 अगस्त 2026 को): 21 से 37 वर्ष (अनारक्षित पुरुष); BC/EBC व अनारक्षित महिला 40, SC/ST 42 वर्ष\n'
+            'वेतन: वेतन स्तर-6, ₹35,400–1,12,400\n'
+            'चयन: लिखित परीक्षा (दो वस्तुनिष्ठ पत्र, 45-45 अंक, 1-1 घंटा) और 10 अंक का साक्षात्कार\n'
+            'शुल्क: सभी के लिए ₹100; आधार न देने पर ₹200 अतिरिक्त\n'
+            'तिथियाँ: आवेदन 23 दिसंबर 2026 से 22 जनवरी 2027 तक (शुल्क 21 जनवरी तक), bpsconline.bihar.gov.in'
+        ),
+        'location': ('15, Nehru Path (Bailey Road)', 'Patna', 'Bihar', '800001'),
+        'qualification': 'pg',
+        'state': 'Bihar',
+        'title': 'BPSC Exploration and Excavation Officer / Assistant Director (Conservation) Recruitment 2026',
+        'organization': 'bpsc',
+        'category': 'state-psc',
+        'vacancies': 2,
+        'application_start_date': datetime.date(2026, 12, 23),
+        'application_end_date': datetime.date(2027, 1, 22),
+        'exam_date': None,
+        'max_age': 37,
+        'min_age': 21,
+        'salary_min': Decimal('35400'),
+        'salary_max': Decimal('112400'),
+        'application_fee': Decimal('100'),
+        'application_link': 'https://bpsconline.bihar.gov.in',
+        'meta_description': (
+            'BPSC Exploration and Excavation Officer 2026 (Advt 27/2026): 2 Bihar Archaeology Service posts, PG in '
+            'ancient history or archaeology. Apply by 22 Jan 2027.'
+        ),
+        'eligibility': (
+            'Essential qualifications:\n'
+            '(a) A postgraduate degree in Ancient Indian History and Culture or Archaeology, or in Ancient Indian '
+            'and Asian Studies or Ancient Indian History and Art History; and\n'
+            '(b) a postgraduate diploma in Museology or in Archaeology with at least 55% marks, or three years of '
+            'work experience in excavation, conservation or a museum. Experience on any post in excavation, '
+            'conservation or a museum counts, and the experience certificate must come from the head of the museum '
+            'or archaeology office. If the diploma is graded in CGPA, the conversion formula of the board or '
+            'university is needed, otherwise the AICTE formula is used.\n\n'
+            'Age on 1 August 2026: at least 21 years. Upper limit 37 years for unreserved men; 40 for BC and EBC '
+            'candidates and unreserved women; 42 for SC and ST candidates. Candidates who were within the age limit '
+            'at any time between 1 August 1979 and 1 August 2026 are also eligible. Disabled candidates get 10 more '
+            'years, ex-servicemen their defence service plus 3 years (actual age up to 57), and regular Bihar '
+            'government employees up to 5 years for at most 5 attempts. Reservation is only for natives of Bihar.'
+        ),
+        'description': (
+            'The Bihar Public Service Commission (BPSC) is recruiting for 2 posts of Exploration and Excavation '
+            'Officer / Assistant Director (Conservation) / Conservation Officer in the Bihar Archaeology Service, '
+            'under the Art and Culture Department, Government of Bihar. The advertisement is No. 27/2026 dated 7 '
+            'December 2026.\n\n'
+            'Posts: 2 in all, 1 Unreserved and 1 Backward Class (BC). The number may change. Pay: Pay Level 6, Rs '
+            '35,400 to 1,12,400.\n\n'
+            'Selection: a written exam and an interview. The written exam has two objective papers of 45 questions '
+            'and 45 marks each, 1 hour each. Paper 1 covers ancient Indian political and cultural history up to 1206 '
+            'AD; Paper 2 covers iconography, epigraphy, numismatics, museology and archaeology. Each question has '
+            'five options, with E for "not attempted"; a third of a mark is cut for each wrong or fully blank '
+            'answer. Minimum qualifying marks are 40% for General, 36.5% for BC, 34% for EBC and 32% for SC, ST, '
+            'women and disabled candidates. Two and a half times as many candidates as posts are called for an '
+            'interview of 10 marks, and the merit list is made on the total. There is no re-evaluation.\n\n'
+            'Fee: Rs 100 for every candidate, plus bank charges; Rs 200 more as a biometric fee if you do not give '
+            'your Aadhaar number in the form.\n\n'
+            'How to apply: complete the One Time Registration (OTR) on bpsconline.bihar.gov.in and apply online '
+            'between 23 December 2026 and 22 January 2027. The fee must be paid by 21 January 2027.'
+        ),
+    },
     {
         'source': (
             'GSSSB Advt No. 465/202627 and 466/202627 (Food Safety Officer, Class-3), detailed instructions of '
