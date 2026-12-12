@@ -114,6 +114,25 @@
                                 </div>
                             </div>
 
+                            {% if job.summary_hi %}
+                            <style>
+                            .hi-box { border:1px solid #fed7aa; background:#fffbf5; border-radius:10px; padding:12px 16px; margin:0 0 16px; }
+                            .hi-box h2 { font-size:1.1rem; font-weight:800; color:#9a3412; margin:0 0 8px; }
+                            .hi-box ul { margin:0; padding-left:20px; line-height:1.75; font-size:1rem; color:#1f2937; }
+                            .hi-box li { margin-bottom:4px; }
+                            .hi-box strong { color:#7c2d12; }
+                            .hi-box .hi-foot { font-size:.85rem; color:#78716c; margin:8px 0 0; }
+                            </style>
+                            <section class="hi-box" lang="hi" aria-labelledby="hi-head">
+                                <h2 id="hi-head">हिंदी में मुख्य जानकारी</h2>
+                                <ul>
+                                    {% for label, text in job.summary_hi_lines %}<li>{% if label %}<strong>{{ label }}:</strong> {% endif %}{{ text }}</li>
+                                    {% endfor %}
+                                </ul>
+                                <p class="hi-foot">यह सार आधिकारिक अधिसूचना से लिखा गया है। आवेदन से पहले पूरी अधिसूचना ज़रूर पढ़ें।</p>
+                            </section>
+                            {% endif %}
+
                             <div class="info-grid">
                                 {% if job.organization %}
                                 <div class="info-item">

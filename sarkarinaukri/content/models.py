@@ -190,6 +190,9 @@ class JobPosting(models.Model):
     # Latest change to the recruitment (corrigendum, date extension), shown at the top of the job page
     update_note = models.TextField(blank=True, help_text="What changed, in plain words")
     update_date = models.DateField(null=True, blank=True)
+    # Key facts in Hindi, written from the notice (not machine-translated). One point per line,
+    # "label: text"; shown as a box on the job page
+    summary_hi = models.TextField(blank=True, help_text="Hindi summary, one point per line as 'लेबल: जानकारी'")
     meta_keywords = models.CharField(max_length=160, blank=True)
 
     class Meta:
@@ -228,6 +231,18 @@ class JobPosting(models.Model):
             return ''
         word = 'Slots' if 'slots' in self.title.lower() else ('Post' if self.vacancies == 1 else 'Posts')
         return f'{self.vacancies} {word}'
+
+    @property
+    def summary_hi_lines(self):
+        """The Hindi summary as (label, text) pairs; label is '' for a line without one."""
+        rows = []
+        for line in (self.summary_hi or '').splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            label, sep, text = line.partition(':')
+            rows.append((label.strip(), text.strip()) if sep and len(label) <= 40 else ('', line))
+        return rows
 
     @property
     def page_title(self):
