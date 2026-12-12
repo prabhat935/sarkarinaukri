@@ -40,10 +40,167 @@ ORGANIZATIONS = [
     {'name': 'UP Police (UPPRB)', 'slug': 'upprb', 'website': 'https://uppbpb.gov.in'},
     {'name': 'Punjab State Power Corporation Limited (PSPCL)', 'slug': 'pspcl', 'website': 'https://pspcl.in'},
     {'name': 'National Seeds Corporation Limited (NSCL)', 'slug': 'nscl', 'website': 'https://www.indiaseeds.com'},
+    {'name': 'Coconut Development Board', 'slug': 'coconut-development-board', 'website': 'https://coconutboard.gov.in'},
+    {'name': 'Electronics Corporation of India Limited (ECIL)', 'slug': 'ecil', 'website': 'https://www.ecil.co.in'},
 ]
 
 
 VERIFIED_JOBS = [
+    {
+        'source': (
+            'ECIL Advt. No. 12/2026 dated 24.11.2026 (Engagement of Graduate Engineer Apprentices and Technician '
+            '(Diploma) Apprentices for 2026-27 at ECIL Hyderabad), from ecil.co.in Careers'
+        ),
+        'slug': 'ecil-graduate-diploma-apprentice-advt-12-2026',
+        'summary_hi': (
+            'भर्ती: ECIL हैदराबाद (परमाणु ऊर्जा विभाग का उपक्रम) में अप्रेंटिसशिप, विज्ञापन 12/2026 – ग्रेजुएट इंजीनियर अप्रेंटिस 200 और डिप्लोमा (टेक्नीशियन) अप्रेंटिस 42, कुल 242 सीटें\n'
+            'ब्रांच: ECE, CSE/IT, मैकेनिकल, EEE, EIE, सिविल, केमिकल\n'
+            'योग्यता: इन ब्रांच में 1 अप्रैल 2024 या उसके बाद पास B.E./B.Tech (GEA) या 3 वर्षीय डिप्लोमा (TA); पहले अप्रेंटिसशिप कर चुके अभ्यर्थी पात्र नहीं\n'
+            'आयु: 31 दिसंबर 2026 को अधिकतम 25 वर्ष; SC/ST 5, OBC 3, दिव्यांग 10 वर्ष छूट\n'
+            'स्टाइपेंड: GEA ₹12,300, डिप्लोमा ₹10,900 प्रति माह; अवधि 1 वर्ष (1 जनवरी 2027 से); नौकरी की गारंटी नहीं\n'
+            'चयन: कोई परीक्षा नहीं – डिग्री/डिप्लोमा के अंकों की मेरिट और दस्तावेज़ सत्यापन (17–19 दिसंबर 2026, हैदराबाद)\n'
+            'आवेदन: पहले nats.education.gov.in पर पंजीकरण, फिर ecil.co.in पर ऑनलाइन आवेदन; कोई शुल्क नहीं बताया गया\n'
+            'अंतिम तिथि: 13 दिसंबर 2026, रात 11:59 बजे'
+        ),
+        'location': ('CLDC, Nalanda Complex, ECIL (PO)', 'Hyderabad', 'Telangana', '500062'),
+        'qualification': 'engineering',
+        'state': '',
+        'title': 'ECIL Graduate and Diploma Apprentice 2026-27: 242 Seats at Hyderabad, Advt 12/2026',
+        'organization': 'ecil',
+        'category': 'engineering',
+        'vacancies': 242,
+        'application_start_date': datetime.date(2026, 11, 24),
+        'application_end_date': datetime.date(2026, 12, 13),
+        'exam_date': None,
+        'max_age': 25,
+        'min_age': None,
+        'salary_min': Decimal('10900'),
+        'salary_max': Decimal('12300'),
+        'application_fee': None,
+        'application_link': 'https://www.ecil.co.in',
+        'meta_description': (
+            'ECIL Apprentice 2026-27 (Advt 12/2026): 200 Graduate Engineer and 42 Diploma apprentice seats at '
+            'Hyderabad, merit-based, no exam. Apply by 13 Dec 2026.'
+        ),
+        'eligibility': (
+            'Education: Graduate Engineer Apprentice - a B.E. or B.Tech in ECE, CSE/IT, Mechanical, EEE, EIE, Civil '
+            'or Chemical Engineering, passed on or after 1 April 2024 from an AICTE-approved college or recognised '
+            'Indian university. Technician (Diploma) Apprentice - a three-year diploma in one of these branches, '
+            'passed on or after 1 April 2024.\n\n'
+            'Age: at most 25 years on 31 December 2026; 5 years more for SC/ST, 3 for OBC (non-creamy layer) and 10 '
+            'for persons with 40% or more disability.\n\n'
+            'Not eligible: anyone who has already done, or is now doing, an apprenticeship under the Apprentices Act '
+            'in any government, PSU or private organisation. Candidates from all over India can apply.'
+        ),
+        'description': (
+            'Electronics Corporation of India Limited (ECIL), a Miniratna public sector company under the '
+            'Department of Atomic Energy, is engaging apprentices for one year of training at Hyderabad under the '
+            'Apprentices Act, 1961 (Advt. No. 12/2026 dated 24 November 2026).\n\n'
+            'Seats: 200 for Graduate Engineer Apprentices (GEA) and 42 for Technician (Diploma) Apprentices (TA), '
+            'across ECE, CSE/IT, Mechanical, EEE, EIE, Civil and Chemical. Reservation for SC, ST, OBC, EWS and PwD '
+            'follows government rules. If not enough graduates join, the seats can go to diploma holders, and the '
+            'other way round.\n\n'
+            'Stipend: Rs 12,300 a month for GEA and Rs 10,900 a month for TA. Training starts on 1 January 2027 and '
+            'lasts one year. ECIL has no obligation to employ apprentices after training.\n\n'
+            'Selection: there is no written test. Shortlisted candidates are called for document verification at '
+            'ECIL\'s Corporate Learning and Development Centre, Hyderabad, from 17 to 19 December 2026, and selection '
+            'is on the merit of consolidated marks in the degree or diploma (with a CGPA conversion certificate if '
+            'needed). Offer letters go out by email on 23-24 December 2026. Selected apprentices must give a '
+            'character certificate, police verification and a fitness certificate when joining. No TA/DA is paid.\n\n'
+            'How to apply: first register on the National Apprenticeship Training Scheme portal '
+            '(nats.education.gov.in), then submit the online application on ecil.co.in under Careers > Current Job '
+            'Openings by 11:59 pm on 13 December 2026. Only applications made on the ECIL website are considered. '
+            'The advertisement does not mention any application fee.'
+        ),
+    },
+    {
+        'source': (
+            'Coconut Development Board Recruitment Notice dated 06.11.2026 (direct recruitment, 13 posts), published in '
+            'Employment News 21-27 November 2026, and the online application link with last date 21.12.2026, from '
+            'coconutboard.gov.in Vacancy page'
+        ),
+        'slug': 'coconut-development-board-recruitment-2026',
+        'summary_hi': (
+            'भर्ती: नारियल विकास बोर्ड (कृषि एवं किसान कल्याण मंत्रालय, भारत सरकार), कोच्चि – सीधी भर्ती, 13 प्रकार के पद, कुल 35 रिक्तियाँ\n'
+            'मुख्य पद: निम्न श्रेणी लिपिक 13, क्षेत्र अधिकारी 5, उप निदेशक (विकास) 4, विकास अधिकारी 2, विकास अधिकारी (प्रौद्योगिकी) 2, आशुलिपिक ग्रेड-II 2, और अन्य पदों पर 1-1\n'
+            'योग्यता: पद के अनुसार – LDC के लिए 12वीं व टाइपिंग (अंग्रेज़ी 35 / हिंदी 30 शब्द प्रति मिनट), क्षेत्र अधिकारी के लिए विज्ञान सहित 12वीं व कृषि/बागवानी में डिप्लोमा, अधिकारी पदों के लिए स्नातक/स्नातकोत्तर व अनुभव\n'
+            'आयु: LDC, क्षेत्र अधिकारी, DEO – अधिकतम 27 वर्ष; अधिकांश ग्रुप B पद – 30 वर्ष; सहायक निदेशक 35; उप निदेशक 40; SC/ST 5, OBC 3, दिव्यांग 10 वर्ष छूट\n'
+            'वेतन: लेवल-2 (₹19,900–63,200) से लेवल-11 (₹67,700–2,08,700) तक, पद के अनुसार\n'
+            'शुल्क: ₹300 (SBI Collect); SC/ST/दिव्यांग/पूर्व सैनिक/महिला के लिए कोई शुल्क नहीं\n'
+            'अंतिम तिथि: 21 दिसंबर 2026, coconutboard.gov.in के Vacancy पेज से ऑनलाइन आवेदन'
+        ),
+        'location': ('Kera Bhavan, SRV Road', 'Kochi', 'Kerala', '682011'),
+        'qualification': '12th',
+        'state': '',
+        'title': 'Coconut Development Board Recruitment 2026: 35 LDC, Field Officer and Other Posts',
+        'organization': 'coconut-development-board',
+        'category': 'ssc-central',
+        'vacancies': 35,
+        'application_start_date': datetime.date(2026, 11, 21),
+        'application_end_date': datetime.date(2026, 12, 21),
+        'exam_date': None,
+        'max_age': 27,
+        'min_age': None,
+        'salary_min': Decimal('19900'),
+        'salary_max': Decimal('208700'),
+        'application_fee': Decimal('300'),
+        'application_link': 'https://coconutboard.gov.in/vacancy.aspx',
+        'meta_description': (
+            'Coconut Development Board 2026: 35 posts incl. 13 LDC and 5 Field Officers, 12th pass to PG, Level 2 '
+            'to 11 pay. Apply online by 21 Dec 2026.'
+        ),
+        'eligibility': (
+            'Education and experience, by post:\n'
+            'Lower Division Clerk: Higher Secondary (Class 12) pass and computer typing speed of 35 words per minute '
+            'in English or 30 in Hindi. A degree is desirable.\n'
+            'Field Officer: Intermediate or Class 12 with science, and a diploma or certificate in Agriculture or '
+            'Horticulture.\n'
+            'Data Entry Operator: a bachelor\'s degree and a speed of 15,000 key depressions per hour.\n'
+            'Stenographer Grade II: a degree, with shorthand at 120 words per minute and typing at 45 words per '
+            'minute.\n'
+            'Development Officer: a degree in Agriculture or Horticulture and two years of experience in '
+            'agriculture or horticulture development.\n'
+            'Development Officer (Technology): B.Tech in Food Processing or Food Technology, or a master\'s in Food '
+            'and Nutrition, with two years of food processing experience.\n'
+            'Assistant: a degree in Arts, Science or Commerce with three years of experience in a government office, '
+            'autonomous body or PSU.\n'
+            'Auditor, Accounts Officer, Administrative Officer and Junior Translation Officer: degree or '
+            'postgraduate qualifications (M.Com, CA/CMA Inter or Associate, PG, or Hindi with translation diploma) '
+            'plus the experience given in the notice.\n'
+            'Assistant Director (Development) and Deputy Director (Development): a master\'s in Horticulture, '
+            'Agriculture or Plant Sciences with 3 to 7 years of experience at the pay levels given in the notice.\n\n'
+            'Upper age limit on the last date of application: 27 years for LDC, Field Officer and Data Entry '
+            'Operator; 30 years for Administrative Officer, Accounts Officer, both Development Officer posts, '
+            'Assistant, Auditor, Junior Translation Officer and Stenographer; 35 years for Assistant Director; 40 '
+            'years for Deputy Director. SC/ST candidates get 5 years and OBC candidates 3 years against reserved '
+            'posts, PwBD candidates 10 years, and ex-servicemen and government servants as per central rules.'
+        ),
+        'description': (
+            'The Coconut Development Board, a statutory body under the Ministry of Agriculture and Farmers Welfare, '
+            'Government of India, with its head office in Kochi, is filling 35 vacancies in 13 posts by direct '
+            'recruitment (notice dated 6 November 2026, published in Employment News of 21-27 November 2026). The '
+            'job is transferable anywhere in India.\n\n'
+            'Posts and vacancies:\n'
+            'Deputy Director (Development), Group A, Level 11 (Rs 67,700-2,08,700): 4 (UR 2, OBC 1 backlog, SC 1).\n'
+            'Assistant Director (Development), Group A, Level 10 (Rs 56,100-1,77,500): 1 (OBC).\n'
+            'Administrative Officer, Accounts Officer: 1 each (UR); Development Officer: 2 (UR 1, OBC 1); '
+            'Development Officer (Technology): 2 (UR) - all Group B, Level 7 (Rs 44,900-1,42,400).\n'
+            'Assistant: 1 (ST); Auditor: 1 (UR); Junior Translation Officer: 1 (UR); Stenographer Grade II: 2 (UR 1, '
+            'OBC 1; one for a candidate with locomotor disability) - all Group B, Level 6 (Rs 35,400-1,12,400).\n'
+            'Field Officer: 5 (UR 3, OBC 2) and Data Entry Operator: 1 (UR) - Group C, Level 4 (Rs 25,500-81,100).\n'
+            'Lower Division Clerk: 13 (UR 8, OBC 3, SC 2; 2 for ex-servicemen) - Group C, Level 2 (Rs '
+            '19,900-63,200).\n'
+            'The numbers include expected vacancies and may change, and more vacancies arising while the panel is '
+            'valid may be filled from it.\n\n'
+            'Selection: the notice does not set out the selection method in detail; it refers to a written test or '
+            'interview, at which candidates working in government, PSUs or autonomous bodies must produce a '
+            'no-objection certificate. Check the Board\'s website for updates.\n\n'
+            'Fee: Rs 300 through SBI Collect only. No fee for SC, ST, PwBD, ex-servicemen and women candidates.\n\n'
+            'How to apply: online through the Vacancy page of coconutboard.gov.in. The last date for online '
+            'applications is 21 December 2026, and the upper age limit is counted on that date. Incomplete or late '
+            'applications are rejected.'
+        ),
+    },
     {
         'source': (
             'National Seeds Corporation Ltd detailed advertisement No. RECTT/2/NSC/2026 (published 9 December 2026), '
