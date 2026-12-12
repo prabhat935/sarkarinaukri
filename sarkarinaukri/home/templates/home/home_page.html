@@ -250,27 +250,6 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
     </div>
 </section>
 
-<!-- Important links -->
-<section class="quick">
-    <div class="container">
-        <h2 class="quick-title"><i class="fas fa-link"></i> {% t "Important Links" %}</h2>
-        <div class="quick-grid">
-            <a class="quick-item" href="{% url 'eligibility_finder' %}"><i class="fas fa-user-check"></i><span>{% t "Eligibility Finder" %}</span></a>
-            <a class="quick-item" href="#closing-soon"><i class="fas fa-hourglass-half"></i><span>{% t "Closing Soon" %}</span></a>
-            <a class="quick-item" href="#exam-dates"><i class="fas fa-calendar-check"></i><span>{% t "Exam Dates" %}</span></a>
-            <a class="quick-item" href="{% url 'preparation_index' %}"><i class="fas fa-graduation-cap"></i><span>{% t "Exam Preparation" %}</span></a>
-            <a class="quick-item" href="#tools"><i class="fas fa-toolbox"></i><span>{% t "Free Tools" %}</span></a>
-            <a class="quick-item" href="{% url 'article_list' %}"><i class="fas fa-book-open"></i><span>{% t "Exam Guides" %}</span></a>
-        </div>
-        <h2 class="quick-title"><i class="fas fa-user-graduate"></i> {% t "Jobs by Qualification" %}</h2>
-        <div class="quick-grid quick-qual">
-            {% for q in qualification_counts %}
-            <a class="quick-item" href="{% url 'job_list' %}?qualification={{ q.key }}"><i class="fas {{ q.icon }}"></i><span>{% t q.label %}</span><small>{{ q.count }} {% t "open" %}</small></a>
-            {% endfor %}
-        </div>
-    </div>
-</section>
-
 <section class="hp-sections">
     <div class="container">
         <div class="hp-row-2">

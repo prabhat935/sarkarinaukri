@@ -83,7 +83,7 @@
         .sub-nav-list > li > a { display:block; color:#fff; font-weight:600; font-size:.92rem; padding:11px 16px; text-decoration:none; white-space:nowrap; border-right:1px solid #333; }
         .sub-nav-list > li:first-child > a { border-left:1px solid #333; }
         .sub-nav-list > li > a:hover { background:#f97316; color:#fff; }
-        .sub-nav .dropdown-menu { font-size:.9rem; }
+        .sub-nav .dropdown-menu { font-size:.9rem; max-height:75vh; overflow-y:auto; }
         .sub-nav-inner { display:flex; align-items:stretch; }
         .sub-nav-list { flex:1; min-width:0; }
         .sub-nav-more > a { display:block; color:#fff; font-weight:600; font-size:.92rem; padding:11px 16px; text-decoration:none; white-space:nowrap; background:#222; border-left:1px solid #333; }
@@ -197,6 +197,14 @@
                     <div class="dropdown sub-nav-more">
                         <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">{% t "More" %}</a>
                         <ul class="dropdown-menu dropdown-menu-end">
+                            <li><h6 class="dropdown-header">{% t "Important Links" %}</h6></li>
+                            <li><a class="dropdown-item" href="{% url 'eligibility_finder' %}">{% t "Eligibility Finder" %}</a></li>
+                            <li><a class="dropdown-item" href="/#closing-soon">{% t "Closing Soon" %}</a></li>
+                            <li><a class="dropdown-item" href="/#exam-dates">{% t "Exam Dates" %}</a></li>
+                            <li><a class="dropdown-item" href="{% url 'preparation_index' %}">{% t "Exam Preparation" %}</a></li>
+                            <li><a class="dropdown-item" href="/#tools">{% t "Free Tools" %}</a></li>
+                            <li><a class="dropdown-item" href="{% url 'article_list' %}">{% t "Exam Guides" %}</a></li>
+                            <li><hr class="dropdown-divider"></li>
                             <li><h6 class="dropdown-header">{% t "Jobs by qualification" %}</h6></li>
                             <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=10th">{% t "10th / ITI Jobs" %}</a></li>
                             <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=12th">{% t "12th Jobs" %}</a></li>
