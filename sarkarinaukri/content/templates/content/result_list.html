@@ -55,8 +55,21 @@
     <section class="list-section">
         <div class="container">
             <div class="list-header">
-                <h1 class="list-title"><i class="fas fa-chart-bar"></i> Exam Results</h1>
+                <h2 class="list-title"><i class="fas fa-chart-bar"></i> Exam Results</h2>
                 <span class="list-count">{{ paginator.count }} Results Found</span>
+            </div>
+            <div class="list-intro" style="background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:14px 16px;margin:0 0 16px;line-height:1.75;color:#334155;font-size:15.5px;">
+                <p style="margin:0 0 8px">Each result post below is written from the conducting body's own result notice.
+                It gives the date the result was declared, what the result covers (a prelims shortlist, a mains list or the
+                final merit list), cut-off marks where the commission has published them, and what happens next, such as an
+                interview, document verification or a medical test. Every post links to the official website, where the
+                result PDF or the login to see your own marks is hosted. We do not publish roll numbers or marks of
+                individual candidates.</p>
+                <p style="margin:0">To find your name, open the official PDF and search it for your roll number (Ctrl+F on a
+                computer, "Find in page" on a phone), because many lists are arranged by roll number, not by name. If you
+                have qualified, save the PDF and note the dates for the next stage, as call letters often come out within a
+                few weeks. Keep your certificates ready using our
+                <a href="/content/guides/document-verification-government-exams-checklist/">document verification checklist</a>.</p>
             </div>
 
             {% if results %}

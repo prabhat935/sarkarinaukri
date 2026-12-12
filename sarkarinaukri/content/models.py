@@ -1,5 +1,7 @@
 # content/models.py
 
+import re
+
 from django.db import models
 from django.utils import timezone
 from django.contrib.auth.models import User
@@ -110,6 +112,16 @@ def written_up_jobs(queryset):
         _len_description__gte=MIN_INDEXABLE_WORDS * 2
     )
     return [j for j in qs if j.is_written_up]
+
+
+def short_title(name, limit=60):
+    """Shorten a long page title for search results: keep the part before a colon,
+    then drop bracketed notes such as (Advt 78/2026) if it is still too long."""
+    if len(name) > limit and ':' in name:
+        name = name.split(':')[0].strip()
+    if len(name) > limit:
+        name = re.sub(r'\s*\([^)]*\)', '', name).strip()
+    return name
 
 
 def hindi_lines(text):
@@ -351,6 +363,16 @@ class ExamResult(models.Model):
         return hindi_lines(self.summary_hi)
 
     @property
+    def seo_title(self):
+        """Exam name, year and 'Result', short enough to show in full on Google."""
+        name = short_title(self.exam_name)
+        if str(self.exam_year) not in name:
+            name = f"{name} {self.exam_year}"
+        if 'Result' not in name:
+            name = f"{name} Result"
+        return name
+
+    @property
     def is_indexable(self):
         return word_count(self.description) >= MIN_INDEXABLE_WORDS
 
@@ -388,6 +410,10 @@ class AdmitCard(models.Model):
 
     def __str__(self):
         return f"{self.exam_name} - Admit Card"
+
+    @property
+    def seo_title(self):
+        return f"{short_title(self.exam_name)} Admit Card"
 
     @property
     def is_indexable(self):
