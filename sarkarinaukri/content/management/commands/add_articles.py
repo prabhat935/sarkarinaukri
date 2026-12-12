@@ -259,96 +259,61 @@ ARTICLES = [
 """,
     },
     {
-        'title': 'Top 10 Government Jobs After 12th Pass in India 2026',
+        'title': 'Government Jobs After 12th Pass 2026: Vacancies Open in December and How to Choose',
         'slug': 'top-government-jobs-after-12th-pass-2026',
         'category': 'career',
-        'published_date': datetime.date(2026, 5, 4),
-        'excerpt': 'Discover the best government job opportunities available to 12th pass candidates in India in 2026, including SSC CHSL, Railway Group D, Army, Police, and more — with eligibility and salary details.',
-        'meta_description': 'Top 10 government jobs after 12th pass in India 2026. Covers SSC CHSL, Railway Group D, Army, CRPF, India Post GDS, state police and more with salary details.',
+        'published_date': datetime.date(2026, 12, 12),
+        'excerpt': 'Real government vacancies a Class 12 pass candidate can apply for in December 2026, with dates, age limits and pay from the official notices: UPSC NDA, UKSSSC Constable, Gujarat Lokrakshak and more, plus how to choose between officer, uniformed and office jobs.',
+        'meta_description': 'Government jobs after 12th, Dec 2026: UPSC NDA, UKSSSC Constable, Gujarat Lokrakshak and more, with age, pay and last dates from the official notices.',
         'content': """
-<p>Completing Class 12 opens the door to many stable and well-paying government jobs in India. You do not always need a degree to start your government career — dozens of central and state government organizations recruit candidates with 12th pass qualification. Here are the best government job options for 12th pass candidates in 2026.</p>
+<p>Lists of "top 10 jobs after 12th" are everywhere, and most of them repeat numbers that nobody has checked against a notice. This page takes a different approach. It lists only government recruitments open to Class 12 pass candidates that we have read in full from the official notification, with the dates that matter. Each one links to its full page. We update this page as new notices come out. The list below is current as of 12 December 2026.</p>
 
-<h2>1. SSC CHSL — Combined Higher Secondary Level</h2>
-<p><strong>Conducting Body:</strong> Staff Selection Commission<br>
-<strong>Posts:</strong> Lower Division Clerk (LDC), Data Entry Operator (DEO), Postal Assistant, Sorting Assistant, Junior Secretariat Assistant<br>
-<strong>Eligibility:</strong> 12th pass from a recognized board<br>
-<strong>Age Limit:</strong> 18–27 years<br>
-<strong>Salary:</strong> ₹25,500–29,200 per month (Level 4–5) plus DA, HRA, and other allowances<br>
-<strong>Selection Process:</strong> Tier I CBT, Tier II (Descriptive + Skill Test)</p>
-<p>SSC CHSL is one of the most popular exams for 12th pass candidates. A Postal Assistant or Data Entry Operator job in a central government ministry offers excellent career stability and regular promotions through departmental exams.</p>
+<h2>Open now for Class 12 pass candidates</h2>
+<table>
+<thead><tr><th>Recruitment</th><th>Posts</th><th>Who can apply</th><th>Pay</th><th>Last date</th></tr></thead>
+<tbody>
+<tr><td><a href="/content/job/395/">Gujarat Police Lokrakshak and Jail Sepoy</a></td><td>12,752</td><td>Class 12; age 18 to 33 on 16 Dec 2026</td><td>Rs 26,000 fixed for the first 5 years</td><td>16 Dec 2026</td></tr>
+<tr><td><a href="/content/job/394/">UPSC NDA and Naval Academy (I) 2027</a></td><td>394</td><td>Class 12 (Physics, Chemistry and Maths for Navy, Air Force and Naval Academy); unmarried; born between 1 Jul 2008 and 1 Jul 2011</td><td>Rs 56,100 stipend during service academy training, then Pay Level 10 on commissioning</td><td>22 Dec 2026, 6 pm</td></tr>
+<tr><td><a href="/content/job/381/">UKSSSC Uniformed Constable</a></td><td>1,694</td><td>Class 12; age band by post, from 18-25 up to 21-35, on 1 Jul 2026</td><td>Level 3, Rs 21,700 to 69,100</td><td>25 Dec 2026</td></tr>
+<tr><td><a href="/content/job/405/">UKSSSC Deputy Excise Inspector</a> (part of Advt 85/2026)</td><td>2</td><td>Class 12; age 21 to 42 on 1 Jul 2026</td><td>Level 5, Rs 29,200 to 92,300</td><td>31 Dec 2026</td></tr>
+</tbody>
+</table>
+<p>A recently closed example shows what office jobs at this level look like. <a href="/content/job/387/">Bihar Vidhan Sabha</a> recruited 15 Junior Secretariat Assistants at Pay Level 2 (Rs 19,900 to 63,200). It asked for Class 12, a 400-mark preliminary exam and a typing test of 30 words a minute in both Hindi (Kruti Dev font) and English, and applications closed on 6 December 2026.</p>
 
-<h2>2. Railway Group D — Track Maintainer and Helper Posts</h2>
-<p><strong>Conducting Body:</strong> Railway Recruitment Boards (RRB)<br>
-<strong>Posts:</strong> Track Maintainer Grade IV, Helper in Electrical/Engineering/Signal &amp; Telecom, Porter<br>
-<strong>Eligibility:</strong> 10th pass (ITI preferred for some trades)<br>
-<strong>Age Limit:</strong> 18–36 years<br>
-<strong>Salary:</strong> ₹18,000–56,900 per month (Level 1) with free railway pass and other benefits<br>
-<strong>Vacancies:</strong> Typically 50,000–1,00,000 per recruitment cycle</p>
-<p>Railway Group D is the largest recruitment in terms of vacancies and is one of the most accessible central government jobs.</p>
+<h2>Three kinds of job, three kinds of preparation</h2>
+<h3>1. Officer entry: NDA</h3>
+<p>NDA is the only route on this list that leads straight to an officer's commission. You train for three years at the National Defence Academy in Khadakwasla, Pune, and earn a degree from Jawaharlal Nehru University. The written exam (11 April 2027) has two papers: Mathematics for 300 marks and the General Ability Test for 600 marks (English 200, General Knowledge 400). One third of a question's marks is deducted for a wrong answer, and the SSB interview carries another 900 marks. Two conditions rule many people out, so check them first. You must be born within the window (1 July 2008 to 1 July 2011, taken from your Class 10 certificate), and you must stay unmarried until training ends. Students now in Class 12 can apply. If you are older or already a graduate, read our <a href="/content/guides/cds-exam-guide-eligibility-pattern-syllabus-ssb/">CDS guide</a> instead.</p>
 
-<h2>3. SSC Stenographer Grade C and D</h2>
-<p><strong>Conducting Body:</strong> Staff Selection Commission<br>
-<strong>Posts:</strong> Stenographer Grade C (Level 6) and Grade D (Level 4) in central government ministries<br>
-<strong>Eligibility:</strong> 12th pass with stenography speed of 100 wpm (Grade C) or 80 wpm (Grade D)<br>
-<strong>Salary:</strong> Grade C: ₹44,900/month; Grade D: ₹25,500/month<br>
-<strong>Selection:</strong> CBT + Skill Test in Stenography</p>
+<h3>2. Uniformed jobs: police constable</h3>
+<p>Both the Gujarat and Uttarakhand constable recruitments start with a physical test, and only those who pass it take the written exam. For Gujarat, men must run 5,000 metres in 25 minutes and women 1,600 metres in 9 minutes 30 seconds. The minimum height is 165 cm for men and 155 cm for women, lower for Scheduled Tribe candidates originally from Gujarat. The UKSSSC constable exam is a 100-mark OMR paper with a quarter mark deducted per wrong answer. Gujarat's is 200 marks, and it includes Gujarati comprehension. Our <a href="/content/guides/police-jobs-india-2026-guide/">police jobs comparison</a> puts all the physical and exam rules side by side, and the <a href="/content/guides/police-physical-test-running-height-chest/">physical test guide</a> covers training.</p>
 
-<h2>4. India Post GDS — Gramin Dak Sevak</h2>
-<p><strong>Conducting Body:</strong> India Post (Department of Posts)<br>
-<strong>Posts:</strong> Branch Postmaster, Assistant Branch Postmaster, Dak Sevak in rural areas<br>
-<strong>Eligibility:</strong> 10th pass (selection based on 10th marks — no written exam)<br>
-<strong>Vacancies:</strong> 30,000–50,000 per cycle, across all states<br>
-<strong>Salary:</strong> ₹10,000–14,500 per month (Time Related Continuity Allowance)</p>
-<p>GDS is unique because selection is merit-based on 10th board exam marks, making it accessible without extensive exam preparation.</p>
+<h3>3. Office jobs: clerk, assistant, data entry</h3>
+<p>Office jobs at the 12th level are mostly filled through written exams followed by a typing or skill test. The Bihar Vidhan Sabha example above is typical. At central level, the main exam is the SSC Combined Higher Secondary Level exam; our <a href="/content/guides/ssc-chsl-2026-exam-pattern-syllabus/">SSC CHSL guide</a> explains its pattern. If you are aiming for office jobs, start typing practice early. Speed takes months to build, and Hindi typing in Kruti Dev uses a different layout from phonetic Hindi keyboards. Our <a href="/content/guides/ssc-typing-skill-test-preparation/">typing test guide</a> has a practice plan.</p>
 
-<h2>5. CRPF / BSF / CISF — Constable GD</h2>
-<p><strong>Conducting Bodies:</strong> CRPF, BSF, CISF, SSB, ITBP (Central Armed Police Forces)<br>
-<strong>Eligibility:</strong> 10th pass for Constable GD; 12th pass for Head Constable and Constable Technical<br>
-<strong>Age Limit:</strong> 18–23 years (with category relaxation)<br>
-<strong>Salary:</strong> ₹21,700–69,100 per month (Level 3) plus free accommodation, medical, and pension<br>
-<strong>Selection:</strong> Written Test, Physical Efficiency Test (PET), Physical Standard Test (PST), Medical Examination</p>
+<h2>Read these four things in every notice</h2>
+<ol>
+<li><strong>The age cut-off date.</strong> It is different in every notice: 16 December 2026 for Gujarat, 1 July 2026 for UKSSSC, a birth-date window for NDA, and 1 August 2026 for the Bihar Vidhan Sabha posts. Use our <a href="/tools/age-eligibility-calculator/">age calculator</a> with the date in the notice.</li>
+<li><strong>Which Class 12.</strong> Some posts need particular subjects (Physics, Chemistry and Maths for the NDA Navy and Air Force wings). Some name a board "or equivalent" (the Uttarakhand board for UKSSSC).</li>
+<li><strong>State conditions.</strong> UKSSSC posts need an Uttarakhand domicile, an Uttarakhand employment office registration, or Class 10 and 12 from Uttarakhand. State reservation usually applies only to the state's own residents.</li>
+<li><strong>The skill or physical test.</strong> Typing speed or a timed run can decide the result as much as the written exam.</li>
+</ol>
+<p>Our guide on <a href="/content/guides/how-to-read-government-job-notification/">how to read a government job notification</a> walks through a real notice section by section. To see every open job you qualify for in one go, enter your age and qualification in the <a href="/tools/job-eligibility-finder/">job eligibility finder</a>.</p>
 
-<h2>6. Indian Army — Soldier (Technical, Clerk, General Duty)</h2>
-<p><strong>Post:</strong> Soldier Technical (PCM in 12th), Soldier Clerk/SKT (Commerce/Arts 12th pass), General Duty (45% in 12th)<br>
-<strong>Age Limit:</strong> 17.5–23 years<br>
-<strong>Salary:</strong> ₹25,500–81,100 per month (Level 3) plus Military Service Pay ₹5,200 and allowances<br>
-<strong>Selection:</strong> Rally-based physical test, Common Entrance Exam (CEE), Medical</p>
+<h2>Jobs that ask for Class 10 only</h2>
+<p>If you have Class 12, you can also apply for posts that need only Class 10. These include Multi-Tasking Staff, office attendant and railway apprentice positions. They usually pay less (Pay Level 1, Rs 18,000 to 56,900, for the Bihar Vidhan Sabha Office Attendant, for example), but they have less competition at the skill stage. Browse the <a href="/content/jobs/">latest jobs</a> list and filter by qualification.</p>
 
-<h2>7. Indian Navy / Air Force — Civilian Tradesman and MTS</h2>
-<p><strong>Posts:</strong> Tradesman Mate, Multi-Tasking Staff, Civilian Clerk, Fireman<br>
-<strong>Eligibility:</strong> 10th/12th pass with ITI for technical posts<br>
-<strong>Salary:</strong> ₹18,000–56,900 per month (Level 1–2)<br>
-<strong>Selection:</strong> Written exam and trade test</p>
+<h2>Army soldier entry</h2>
+<p>Soldier-level entry into the Army is through the Agnipath scheme (Agniveer), run by the Army itself. We have not yet posted a current Agniveer notification, so check joinindianarmy.nic.in for the current schedule rather than relying on old figures.</p>
 
-<h2>8. State Police Constable</h2>
-<p><strong>Conducting Bodies:</strong> State Police Recruitment Boards (UP Police, Bihar Police, Rajasthan Police, etc.)<br>
-<strong>Eligibility:</strong> 12th pass from recognized board<br>
-<strong>Age Limit:</strong> 18–25 years (varies by state)<br>
-<strong>Salary:</strong> ₹20,000–35,000 per month (varies by state Pay Commission)<br>
-<strong>Selection:</strong> Written Test, Physical Fitness Test, Medical Examination</p>
-<p>State police jobs are among the highest-volume recruitments — some states announce 20,000–50,000+ vacancies in a single cycle.</p>
-
-<h2>9. Banking Sector — IBPS RRB Office Assistant</h2>
-<p><strong>Post:</strong> Office Assistant (Multipurpose) in Regional Rural Banks<br>
-<strong>Eligibility:</strong> 12th pass; proficiency in local language preferred<br>
-<strong>Salary:</strong> ₹15,000–19,000 per month initially, growing with annual increments<br>
-<strong>Selection:</strong> Preliminary and Mains CBT</p>
-
-<h2>10. NDA — National Defence Academy</h2>
-<p><strong>Post:</strong> Officer Cadet training for Indian Army, Navy, and Air Force<br>
-<strong>Eligibility:</strong> Male candidates; 12th pass with PCM (Physics, Chemistry, Maths) for Navy/Air Force; 12th pass in any stream for Army<br>
-<strong>Age Limit:</strong> 16.5–19.5 years<br>
-<strong>Stipend during training:</strong> ₹56,100 per month<br>
-<strong>Selection:</strong> NDA Written Exam (UPSC) + SSB Interview + Medical</p>
-
-<h2>How to Decide Which Job to Target</h2>
-<ul>
-<li>Match your stream (PCM, Commerce, Arts) with eligibility requirements</li>
-<li>Consider physical standards if targeting defence or police — start fitness training early</li>
-<li>Check age limits — most exams have an upper age limit of 18–23 years, so act quickly after 12th</li>
-<li>Apply to multiple exams simultaneously; the syllabus for SSC, Railways, and Police often overlaps</li>
-<li>Prepare early — many candidates miss the age window by delaying their first application</li>
+<h2 lang="hi">हिंदी में सार</h2>
+<ul lang="hi">
+<li><strong>अभी खुली भर्तियाँ (12वीं पास):</strong> गुजरात लोकरक्षक 12,752 पद (16 दिसंबर तक), UPSC NDA 394 पद (22 दिसंबर शाम 6 बजे तक), उत्तराखण्ड वर्दीधारी आरक्षी 1,694 पद (25 दिसंबर तक), उत्तराखण्ड उप आबकारी निरीक्षक 2 पद (31 दिसंबर तक)</li>
+<li><strong>NDA:</strong> अविवाहित, जन्म 1 जुलाई 2008 से 1 जुलाई 2011 के बीच; नौसेना व वायुसेना के लिए 12वीं में भौतिकी, रसायन और गणित ज़रूरी</li>
+<li><strong>पुलिस:</strong> पहले शारीरिक परीक्षा, फिर लिखित परीक्षा</li>
+<li><strong>कार्यालय नौकरियाँ:</strong> लिखित परीक्षा के बाद टाइपिंग टेस्ट; हिंदी टाइपिंग (कृति देव) का अभ्यास जल्दी शुरू करें</li>
+<li><strong>ध्यान दें:</strong> हर अधिसूचना में आयु गणना की तारीख अलग होती है</li>
 </ul>
+<p><em>Sources: UPSC Examination Notice No. 3/2027 (NDA and NA I), UKSSSC Advertisements 84/2026 and 85/2026, Gujarat Police Recruitment Board Advertisement GPRB/202627/1, and Bihar Vidhan Sabha Advertisements 01/2026 and 02/2026. Always read the full official notice before applying.</em></p>
 """,
     },
     {
@@ -826,118 +791,85 @@ IAS officers serve as District Collectors and senior secretaries. IPS officers h
 """,
     },
     {
-        'title': 'Complete Guide to Police Jobs in India 2026: Central Forces, State Police, and Selection Process',
+        'title': 'Police Constable and Sub Inspector Jobs 2026: Open Vacancies Compared Side by Side',
         'slug': 'police-jobs-india-2026-guide',
         'category': 'career',
-        'published_date': datetime.date(2026, 5, 10),
-        'excerpt': 'Everything you need to know about police and paramilitary jobs in India 2026 — central armed forces, state police, physical standards, selection process stages, salary, and how to prepare.',
-        'meta_description': 'Police jobs India 2026: CRPF, CISF, BSF, ITBP, SSB Constable and SI, state police constable — eligibility, physical standards, selection process, salary.',
+        'published_date': datetime.date(2026, 12, 12),
+        'excerpt': 'Four police recruitments are open in December 2026: UKSSSC Constable (1,694), Gujarat Lokrakshak (12,752), UKSSSC Sub Inspector (200) and Gujarat PSI (241). Age, height, running test, written exam and pay compared from the official advertisements.',
+        'meta_description': 'Police jobs Dec 2026: UKSSSC Constable, Gujarat Lokrakshak, UKSSSC SI and Gujarat PSI compared - age, height, running test, exam and pay from official notices.',
         'content': """
-<p>Police and paramilitary jobs in India are among the most respected and stable government career options. They offer permanent employment, a regular salary with allowances, free housing, medical benefits, and the satisfaction of serving the nation. This guide covers both Central Armed Police Forces (CAPFs) and state police recruitment — helping you understand which post to target and how to prepare.</p>
+<p>Most "police jobs" guides list every force in India with rough numbers. This one does something narrower and, we think, more useful: it compares the police recruitments that are <strong>open right now</strong>, using only what their official advertisements say. As of 12 December 2026 there are four, two for Class 12 pass candidates (constable level) and two for graduates (sub inspector level). Each one has a full page on our site with the complete details.</p>
 
-<h2>Central Armed Police Forces (CAPFs)</h2>
-<p>Central Armed Police Forces are paramilitary organizations under the Ministry of Home Affairs. They are distinct from the Indian Army (which is under the Ministry of Defence). Major CAPFs include:</p>
-
-<h3>CRPF — Central Reserve Police Force</h3>
-<p>India's largest paramilitary force, deployed primarily for internal security, counter-insurgency, Left Wing Extremism areas, and election duty across India.</p>
-<ul>
-<li><strong>Posts Recruited:</strong> Constable GD, Head Constable (Ministerial, Weaponry), ASI (Steno), SI (GD, Staff Nurse, Communication)</li>
-<li><strong>Eligibility (Constable GD):</strong> 10th pass; age 18–23 years</li>
-<li><strong>Salary (Constable):</strong> ₹21,700–69,100/month (Level 3) + DA + free accommodation + free medical</li>
-</ul>
-
-<h3>CISF — Central Industrial Security Force</h3>
-<p>Protects government infrastructure — airports, nuclear plants, space installations, major PSU factories, and heritage sites.</p>
-<ul>
-<li><strong>Posts:</strong> Constable (Fire/Tradesman/GD), Head Constable, ASI, SI</li>
-<li><strong>Eligibility (Constable):</strong> 10th pass; age 18–23 years</li>
-<li><strong>Salary:</strong> ₹21,700–69,100/month (Level 3)</li>
-</ul>
-
-<h3>BSF — Border Security Force</h3>
-<p>Guards India's borders with Pakistan (Western border) and Bangladesh (Eastern border). Longest peacetime deployment in the world.</p>
-<ul>
-<li><strong>Posts:</strong> Constable GD, Head Constable, SI (Works, Water Wing), ASI, Commandant (UPSC)</li>
-<li><strong>Eligibility (Constable GD):</strong> 10th pass; age 18–23 years</li>
-<li><strong>Salary:</strong> ₹21,700–81,100/month (Level 3 with deployment allowance)</li>
-</ul>
-
-<h3>ITBP — Indo-Tibetan Border Police</h3>
-<p>Specializes in high-altitude deployment along the India-China (Tibet) border in the Himalayas. Known for rigorous physical standards.</p>
-<ul>
-<li><strong>Posts:</strong> Constable GD, Head Constable (Communications, Education), ASI, SI</li>
-<li><strong>Eligibility:</strong> 10th pass (Constable GD); age 18–23 years</li>
-<li><strong>Salary:</strong> ₹21,700 base + special high altitude allowance</li>
-</ul>
-
-<h3>SSB — Sashastra Seema Bal</h3>
-<p>Manages India's borders with Nepal and Bhutan. Also works on border community development.</p>
-<ul>
-<li><strong>Posts:</strong> Constable GD, Head Constable, SI</li>
-<li><strong>Eligibility:</strong> 10th pass (Constable); age 18–23 years</li>
-</ul>
-
-<h2>State Police Recruitment</h2>
-<p>Each state has its own police force with independent recruitment. Popular state police recruitments include:</p>
-<ul>
-<li><strong>UP Police Constable:</strong> 40,000–60,000+ vacancies per cycle; 12th pass; age 18–22 years; salary ₹25,000–30,000/month</li>
-<li><strong>Bihar Police Constable:</strong> Conducted by CSBC; 10th/12th pass; large vacancies</li>
-<li><strong>Rajasthan Police Constable:</strong> Conducted by Rajasthan Police Recruitment Board; 10th pass</li>
-<li><strong>Delhi Police Constable:</strong> Conducted by SSC; 12th pass; age 18–25 years; salary Level 3</li>
-<li><strong>MP Police Constable:</strong> Conducted by MPPEB; 12th pass; very large annual vacancies</li>
-</ul>
-
-<h2>Physical Standards for Central Forces (General Male)</h2>
+<h2>The four open police recruitments at a glance</h2>
 <table>
-<tr><th>Standard</th><th>Requirement</th><th>Relaxation</th></tr>
-<tr><td>Height</td><td>170 cm</td><td>165 cm for hilly regions, certain tribal areas, SC/ST</td></tr>
-<tr><td>Chest (Unexpanded)</td><td>80 cm</td><td>77 cm for relaxed categories</td></tr>
-<tr><td>Chest (Expanded)</td><td>85 cm (5 cm expansion)</td><td>—</td></tr>
-<tr><td>Weight</td><td>Proportionate to height as per medical standards</td><td>—</td></tr>
-<tr><td>Vision (Distance)</td><td>6/6 or 6/9 (unaided)</td><td>Varies by post</td></tr>
+<thead><tr><th>Recruitment</th><th>Posts</th><th>Qualification</th><th>Age</th><th>Pay</th><th>Last date</th></tr></thead>
+<tbody>
+<tr><td><a href="/content/job/395/">Gujarat Police Lokrakshak</a> (GPRB/202627/1)</td><td>12,752</td><td>Class 12</td><td>18 to 33 on 16 Dec 2026</td><td>Rs 26,000 fixed for 5 years</td><td>16 Dec 2026</td></tr>
+<tr><td><a href="/content/job/381/">UKSSSC Uniformed Constable</a> (Advt 84/2026)</td><td>1,694</td><td>Class 12</td><td>18 to 25 for police, PAC and fireman; other posts up to 28, 30 or 35</td><td>Level 3, Rs 21,700 to 69,100</td><td>25 Dec 2026 (Forest Constable and Tiger Guard: 30 Dec)</td></tr>
+<tr><td><a href="/content/job/396/">Gujarat Police PSI and Jailer Group-2</a> (GPRB/202627/4)</td><td>241</td><td>Graduate</td><td>Up to 35 on 16 Dec 2026</td><td>Rs 49,600 fixed for 5 years</td><td>16 Dec 2026</td></tr>
+<tr><td><a href="/content/job/405/">UKSSSC Sub Inspector</a> (Advt 85/2026)</td><td>200</td><td>Graduate</td><td>21 to 35 on 1 Jul 2026</td><td>Level 7, Rs 44,900 to 1,42,400</td><td>31 Dec 2026</td></tr>
+</tbody>
 </table>
+<p>The two Gujarat recruitments close first. If you are applying there, note that the General category fee of Rs 100 must be paid online by 19 December 2026, three days after the form closes; EWS, SC, ST, SEBC and ex-servicemen candidates pay nothing.</p>
 
-<h2>Physical Efficiency Test (PET) Events</h2>
+<h2>Constable or sub inspector: what actually changes</h2>
+<p>The constable posts ask for Class 12. The sub inspector posts ask for a degree (the one exception is UKSSSC's two Deputy Excise Inspector posts, which accept Class 12). In return the starting pay roughly doubles: Level 3 against Level 7 in Uttarakhand, and Rs 26,000 against Rs 49,600 a month in Gujarat. The sub inspector written exams are also harder. Gujarat PSI adds a descriptive language paper, and UKSSSC SI has a 200-mark paper where the constable paper has 100 marks. If you are a graduate, you can usually apply for both levels in the same year, because the physical test is similar and the written syllabus overlaps.</p>
+
+<h2>Physical standards compared</h2>
+<p>All four recruitments test your physique before the written exam. If you fail the physical stage, your written score never counts.</p>
+<table>
+<thead><tr><th></th><th>Height (men)</th><th>Height (women)</th><th>Chest (men)</th><th>Running test</th></tr></thead>
+<tbody>
+<tr><td>Gujarat Lokrakshak and PSI</td><td>165 cm (162 cm for ST originally from Gujarat)</td><td>155 cm (150 cm ST)</td><td>79 cm, 84 cm expanded, at least 5 cm expansion</td><td>Men 5,000 m in 25 min; women 1,600 m in 9 min 30 s; ex-servicemen 2,400 m in 12 min 30 s</td></tr>
+<tr><td>UKSSSC Constable</td><td>165 cm (160 cm hill areas, 157.5 cm ST)</td><td>152 cm (147 cm ST and hill areas)</td><td>78.8 cm, 83.8 cm expanded (76.5/81.5 ST and hill)</td><td>Scored efficiency test; events and distances depend on the post</td></tr>
+<tr><td>UKSSSC Sub Inspector</td><td>167.7 cm (162.6 cm hill areas, 160 cm ST)</td><td>152 cm (147 cm ST and hill areas); minimum weight 45 kg</td><td>78.8 cm, 83.8 cm expanded (76.5/81.5 ST and hill)</td><td>Men 5 km in 32 min; women 2 km in 15 min</td></tr>
+</tbody>
+</table>
+<p>The Gujarat run is the toughest of the three: 5 km in 25 minutes is a pace of 5 minutes per kilometre, against 6 min 24 s per kilometre for the UKSSSC SI run. The UKSSSC SI test also has a cricket ball throw (50 m men, 20 m women), a long jump (13 feet men, 8 feet women), 5 chin-ups for men and a 25 m x 4 shuttle race in 30 seconds for women, and you must pass every event. Gujarat also rejects candidates with knock knee, flat feet, squint eye, varicose veins or colour blindness (colour blindness does not apply to jail sepoy posts). Our <a href="/content/guides/police-physical-test-running-height-chest/">police physical test guide</a> has a training plan for the run, and for measuring height and chest at home.</p>
+<p>Hill-area and ST candidates in Uttarakhand get lower height limits only if they upload the certificate when they apply. Do not leave it for later.</p>
+
+<h2>Written exams compared</h2>
 <ul>
-<li><strong>1.6 km Run:</strong> Male — 6.5 minutes; Female — 8.5 minutes</li>
-<li><strong>Long Jump:</strong> Male — 11 feet (3 attempts); Female — 9 feet</li>
-<li><strong>High Jump:</strong> Male — 3.5 feet (3 attempts); Female — 3 feet</li>
-<li>Some forces also include 100-metre sprint or 800-metre run</li>
+<li><strong>Gujarat Lokrakshak:</strong> 200 objective questions, 200 marks, 3 hours. Part A (80 marks) is reasoning and data interpretation 30, quantitative aptitude 30 and Gujarati comprehension 20. Part B (120 marks) is the Constitution 30, current affairs, science and general knowledge 40, and the history, culture and geography of Gujarat and India 50. You need 40% in each part. A wrong answer or a blank costs 0.25 marks, but marking option E ("not attempted") costs nothing.</li>
+<li><strong>Gujarat PSI:</strong> Paper 1 is a 200-mark general studies MCQ (reasoning and quantitative aptitude 100, then the Constitution and public administration, history and geography, current affairs, and environment, science and economics at 25 each). It has the same 40% per part and option E rules. Paper 2 is a 100-mark descriptive paper in Gujarati and English (essay, precis, comprehension, letter writing and translation), which you must pass with 40%.</li>
+<li><strong>UKSSSC Constable:</strong> 100 marks, 2 hours, offline on an OMR sheet, with a quarter mark deducted for each wrong answer. You need 45% (UR, EWS, OBC) or 35% (SC, ST) to qualify. The exam is provisionally on 4 April 2027.</li>
+<li><strong>UKSSSC Sub Inspector:</strong> 200 marks, offline on OMR, with the same quarter-mark negative marking and the same 45%/35% minimums. It is tentatively on 18 April 2027, and UKSSSC will publish the syllabus separately. The final merit list is based on the written exam.</li>
 </ul>
-<p><strong>Tip:</strong> Begin physical training at least 4–5 months before the exam. The 1.6 km run is the most difficult for candidates who are not regular runners. Start running daily from Day 1 of preparation.</p>
+<p>Negative marking changes how you should guess. Our guide on <a href="/content/guides/negative-marking-when-to-guess/">when to guess under negative marking</a> works through the 0.25 and one-third penalties.</p>
 
-<h2>Complete Selection Process</h2>
+<h2>Pay: fixed pay in Gujarat, regular pay scale in Uttarakhand</h2>
+<p>The two states pay very differently in the first years. Gujarat appoints both constables and PSIs on a <strong>five-year contract at a fixed monthly amount</strong> (Rs 26,000 and Rs 49,600). Only after satisfactory service do they move to the regular pay scale of the post. Uttarakhand appoints straight into the pay matrix, at Level 3 for constables and Level 7 for sub inspectors, where dearness allowance and HRA are added to basic pay. To see roughly what Level 3 or Level 7 means in hand, use our <a href="/tools/7th-pay-commission-salary-calculator/">salary calculator</a>, or read <a href="/content/guides/7th-pay-commission-in-hand-salary-level-4-to-7/">in-hand salary for Levels 4 to 7</a>. Note that state DA rates can differ from the central rate.</p>
+
+<h2>State rules that catch candidates out</h2>
+<ul>
+<li><strong>Uttarakhand link:</strong> for both UKSSSC recruitments you need one of these: an Uttarakhand domicile or permanent residence certificate, registration at an employment office in Uttarakhand by the last date, or Class 10 and 12 passed from schools in Uttarakhand. Reservation applies only to residents of Uttarakhand.</li>
+<li><strong>Gujarat reservation:</strong> reservation and age relaxation are only for SC, ST, SEBC and EWS candidates originally from Gujarat, with certificates issued by the Gujarat Government by 16 December 2026. Lokrakshak candidates also need basic computer knowledge and a working knowledge of Gujarati, Hindi or both.</li>
+<li><strong>Service bond:</strong> UKSSSC Civil Police, PAC/IRB and Fireman constables, and the SI-level police and fire posts, sign a bond to serve at least five years after training, or repay the training cost and stipend.</li>
+<li><strong>Driving licence:</strong> Gujarat requires selected constables and PSIs to obtain a light or heavy motor vehicle licence during the contract period.</li>
+<li><strong>Age band of your exact post:</strong> in the UKSSSC constable advertisement the band runs from 18-25 (Civil Police, PAC/IRB, Fireman) to 21-35 (Jail Warder). Forest Constable and Special Tiger Guard were raised to 18-28 on 4 December 2026. Our <a href="/content/guides/age-relaxation-government-jobs-2026/">age relaxation guide</a> explains how the category relaxations are added.</li>
+</ul>
+
+<h2>Before you submit the form</h2>
 <ol>
-<li><strong>Written Examination (CBT):</strong> General Knowledge, Mathematics, Reasoning, English/Hindi. Duration: 2 hours. Negative marking applies.</li>
-<li><strong>Physical Standard Test (PST):</strong> Height, chest, and weight measurement. This is a Go/No-Go gate — fail and you are eliminated.</li>
-<li><strong>Physical Efficiency Test (PET):</strong> Running, long jump, high jump. Another Go/No-Go gate.</li>
-<li><strong>Medical Examination:</strong> Comprehensive medical check including vision, hearing, general health.</li>
-<li><strong>Document Verification:</strong> Originals of all educational and identity documents checked.</li>
+<li>Check your age on the advertisement's cut-off date, not today's date: 16 December 2026 for Gujarat and 1 July 2026 for UKSSSC. Our <a href="/tools/age-eligibility-calculator/">age calculator</a> does this in a second.</li>
+<li>For UKSSSC, keep your high school certificate and both sides of your Aadhaar card ready to upload; they are compulsory.</li>
+<li>Upload every certificate you are claiming (category, hill area, ex-serviceman) with the form. Our <a href="/content/guides/document-verification-government-exams-checklist/">document verification checklist</a> lists what is checked later.</li>
+<li>Start running now. The physical stage comes first, and the Gujarat dates can be announced at short notice on gprb.gujarat.gov.in.</li>
 </ol>
+<p>Not sure which of these you qualify for? Our <a href="/tools/job-eligibility-finder/">job eligibility finder</a> checks your age and qualification against every open job on the site.</p>
 
-<h2>Benefits of Central Force Jobs</h2>
-<ul>
-<li>Permanent central government employment with lifetime job security</li>
-<li>Government accommodation in force colonies or rent allowance</li>
-<li>Free medical treatment for self and family in government/force hospitals</li>
-<li>Group Insurance Scheme (CGEIS)</li>
-<li>National Pension System with government contribution</li>
-<li>Leave Travel Concession (LTC) for home travel</li>
-<li>Post-retirement benefits including pension and ex-serviceman status</li>
+<h2>What about CRPF, BSF and the other central forces?</h2>
+<p>Constable (GD) and sub inspector posts in the central armed police forces are filled through Staff Selection Commission exams. We write about a recruitment only once its official notice is out, so check ssc.gov.in for the current calendar, and come back here. We will add the next notification to this comparison when it is published.</p>
+
+<h2 lang="hi">हिंदी में सार</h2>
+<ul lang="hi">
+<li><strong>खुली भर्तियाँ (12 दिसंबर 2026):</strong> गुजरात लोकरक्षक 12,752 पद (अंतिम तिथि 16 दिसंबर), उत्तराखण्ड वर्दीधारी आरक्षी 1,694 पद (25 दिसंबर), गुजरात PSI 241 पद (16 दिसंबर), उत्तराखण्ड उप निरीक्षक 200 पद (31 दिसंबर)</li>
+<li><strong>योग्यता:</strong> आरक्षी/लोकरक्षक के लिए 12वीं; उप निरीक्षक/PSI के लिए स्नातक</li>
+<li><strong>दौड़:</strong> गुजरात में पुरुष 5,000 मीटर 25 मिनट में, महिला 1,600 मीटर 9 मिनट 30 सेकंड में; उत्तराखण्ड SI में पुरुष 5 किमी 32 मिनट में, महिला 2 किमी 15 मिनट में</li>
+<li><strong>वेतन:</strong> गुजरात में पहले 5 वर्ष नियत वेतन (₹26,000 और ₹49,600); उत्तराखण्ड में सीधे लेवल-3 और लेवल-7</li>
+<li><strong>ध्यान दें:</strong> उत्तराखण्ड की भर्तियों के लिए मूल निवास, वहाँ के सेवायोजन कार्यालय में पंजीकरण, या 10वीं-12वीं उत्तराखण्ड से होना ज़रूरी है</li>
 </ul>
-
-<h2>Career Progression</h2>
-<p>Constable → Head Constable → ASI → SI → Inspector → DSP/ACP (through departmental promotion exam or UPSC/State PSC)</p>
-<p>Most central forces provide opportunities to write internal promotion exams for Head Constable and ASI. For SI and above, UPSC or Staff Selection Commission exams are the route. Outstanding performers can be nominated for officer-level promotions (Limited Departmental Competitive Examination).</p>
-
-<h2>How to Prepare</h2>
-<ul>
-<li>Start physical fitness training immediately — do not wait until the notification is released</li>
-<li>The written exam syllabus overlaps heavily with SSC — use SSC preparation material</li>
-<li>Study previous year papers of the specific force you are targeting</li>
-<li>For Delhi Police Constable, the exam is conducted by SSC and the standard is similar to SSC MTS</li>
-<li>Focus on current affairs related to national security, border news, and government schemes for GK</li>
-</ul>
+<p><em>Sources: Gujarat Police Recruitment Board advertisements GPRB/202627/1 and GPRB/202627/4, and UKSSSC Advertisements 84/2026 (with the amendment of 4 December 2026) and 85/2026. Always read the full official notice before applying.</em></p>
 """,
     },
 ]
