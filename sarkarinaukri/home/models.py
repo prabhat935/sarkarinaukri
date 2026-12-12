@@ -85,7 +85,8 @@ def notice_board(admit_cards, results, answer_keys, today=None):
         c.is_new = c.is_new and not c.exam_held
 
     res = [{'title': r.display_name, 'url': reverse('result_detail', args=[r.pk]), 'kind': 'Result',
-            'date': r.result_date or r.created_at.date(), 'created': r.created_at} for r in results]
+            'date': r.result_date or r.created_at.date(), 'created': r.created_at,
+             'has_hi': bool(r.summary_hi)} for r in results]
     res += [{'title': f'{a.exam_name} Answer Key', 'url': reverse('answer_key_list'), 'kind': 'Answer Key',
              'date': a.publication_date, 'created': a.created_at} for a in answer_keys]
     res.sort(key=lambda x: x['created'], reverse=True)

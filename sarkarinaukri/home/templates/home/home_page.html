@@ -142,6 +142,7 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
 .tag-new { display:inline-block; background:#dc2626; color:#fff; font-size:.6rem; font-weight:800; padding:1px 5px; border-radius:3px; vertical-align:middle; animation: newblink 1.6s ease-in-out infinite; }
 @keyframes newblink { 50% { opacity:.45; } }
 @media (prefers-reduced-motion: reduce) { .tag-new { animation:none; } }
+.tag-hi { display:inline-block; margin-left:6px; background:#ecfdf5; color:#047857; border:1px solid #a7f3d0; font-size:.68rem; font-weight:700; padding:0 6px; border-radius:3px; vertical-align:middle; }
 .quick { background:#fff; padding:14px 0 6px; border-bottom:1px solid #e5e7eb; }
 .quick-title { font-size:1.02rem; font-weight:800; color:#0b2e6b; margin:6px 0 10px; }
 .quick-grid { display:grid; grid-template-columns:repeat(6, minmax(0,1fr)); gap:10px; margin-bottom:12px; }
@@ -215,7 +216,7 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
             <ul class="board-list">
                 {% for job in board_jobs %}
                 <li><a href="{% url 'job_detail' job.pk %}">{% if job.is_new %}<span class="tag-new">NEW</span> {% endif %}{{ job.board_name }}</a>
-                    {% if job.application_end_date %}<span class="board-date">Last date {{ job.application_end_date|date:"d M" }}</span>{% endif %}</li>
+                    {% if job.application_end_date %}<span class="board-date">Last date {{ job.application_end_date|date:"d M" }}</span>{% endif %}{% if job.summary_hi %}<span class="tag-hi" lang="hi" title="Hindi summary on this page">हिंदी सार</span>{% endif %}</li>
                 {% empty %}
                 <li><span>New job posts appear here as soon as they are published.</span></li>
                 {% endfor %}
@@ -239,7 +240,7 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
             <ul class="board-list">
                 {% for r in board_results %}
                 <li><a href="{{ r.url }}">{% if r.is_new %}<span class="tag-new">NEW</span> {% endif %}{{ r.title }}</a>
-                    <span class="board-date">{{ r.kind }}{% if r.date %} &middot; {{ r.date|date:"d M" }}{% endif %}</span></li>
+                    <span class="board-date">{{ r.kind }}{% if r.date %} &middot; {{ r.date|date:"d M" }}{% endif %}</span>{% if r.has_hi %}<span class="tag-hi" lang="hi" title="Hindi summary on this page">हिंदी सार</span>{% endif %}</li>
                 {% empty %}
                 <li><span>Results and answer keys appear here when they are declared.</span></li>
                 {% endfor %}
