@@ -145,7 +145,7 @@ RESULTS = [
 ADMIT_CARDS = [
     {
         # Source: UKSSSC notice No. 357/Gopan/2026-25 dated 11.12.2026 (sssc.uk.gov.in, in Hindi)
-        'slug': 'uksssc-high-court-junior-assistant-steno-admit-card',
+        'slug': 'uksssc-high-court-ja-steno-admit-card-2026',
         'exam_name': 'UKSSSC High Court Junior Assistant, Stenographer Grade 1 (Advt 78/2026)',
         'organization': 'uksssc',
         'category': 'state-psc',
@@ -374,6 +374,14 @@ def org_for(slug):
 class Command(BaseCommand):
     help = 'Add results and admit cards written from official notices'
 
+    def too_long(self, model, data):
+        """Postgres rejects over-long values and would stop the deploy; SQLite does not check."""
+        limits = {f.name: f.max_length for f in model._meta.fields if f.max_length}
+        bad = [k for k, v in data.items() if isinstance(v, str) and limits.get(k) and len(v) > limits[k]]
+        if bad:
+            self.stderr.write(f"  Skipped {data['slug']}: too long for the database: {', '.join(bad)}")
+        return bool(bad)
+
     def handle(self, *args, **options):
         new_urls = []
         # Conducting bodies these posts need, in case the database does not have them yet
@@ -384,6 +392,8 @@ class Command(BaseCommand):
                 Organization.objects.create(slug=slug, name=name, website=website)
 
         for data in RESULTS:
+            if self.too_long(ExamResult, data):
+                continue
             org = org_for(data['organization'])
             if org is None:
                 self.stdout.write(self.style.WARNING(f"  SKIP (no org {data['organization']}): {data['slug']}"))
@@ -408,6 +418,8 @@ class Command(BaseCommand):
                 new_urls.append(f'{SITE_URL}/content/result/{obj.pk}/')
 
         for data in ADMIT_CARDS:
+            if self.too_long(AdmitCard, data):
+                continue
             org = org_for(data['organization'])
             if org is None:
                 self.stdout.write(self.style.WARNING(f"  SKIP (no org {data['organization']}): {data['slug']}"))

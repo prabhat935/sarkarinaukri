@@ -728,8 +728,8 @@ VERIFIED_JOBS = [
         'application_fee': Decimal('500'),
         'application_link': 'https://www.bhu.ac.in/rac',
         'meta_description': (
-            'Banaras Hindu University (BHU) Advt 06/2026-27: 601 posts incl. 381 Nursing Officer (staff nurse) '
-            'posts, medical officers and technicians. Apply by 15 Dec 2026.'
+            'BHU staff nurse vacancy 2026: Banaras Hindu University Advt 06/2026-27 has 381 Nursing Officer '
+            'posts among 601. Last date 15 Dec 2026.'
         ),
         'eligibility': (
             'Every post has its own qualification and age limit; check yours in the advertisement. Nursing '
