@@ -20,10 +20,11 @@ SSC = {
         'Intelligence and Reasoning, English, and General Awareness. It runs for 12 weeks. In each week you '
         'study one block of topics in every subject from Monday to Saturday, and on Sunday you take a test on '
         'that week\'s topics. Weeks 11 and 12 are kept only for revision and full mock tests.</p>'
-        '<p>CHSL maths is a little lighter than CGL (less advanced geometry and trigonometry), but the topics '
-        'are the same, so one plan works for both. MTS candidates can follow the same order and skip the '
-        'trigonometry and data interpretation topics. Always check the current notice for the exact syllabus '
-        'and marks of your exam.</p>'
+        '<p>The topics below are taken from the indicative Tier 1 syllabus in the SSC CGL 2025 and CHSL 2025 '
+        'notices. Both notices list the same maths topics (arithmetic, algebra, geometry, mensuration, '
+        'trigonometry and statistical charts); CGL questions are set at graduation level and CHSL at 10+2 '
+        'level. CGL Tier 1 has 25 questions of 2 marks in each of the four subjects, with 0.50 marks cut for '
+        'a wrong answer. Always check the current notice for the exact syllabus and marks of your exam.</p>'
     ),
     'subjects': ['Quantitative Aptitude', 'Reasoning', 'English', 'General Awareness'],
     'weeks': [
@@ -41,7 +42,7 @@ SSC = {
          ['percentages-government-exams-practice', 'ratio-proportion-government-exams-practice',
           'number-series-reasoning-practice']),
         ('Commercial maths',
-         ['Average, profit, loss and discount',
+         ['Average, profit, loss and discount, partnership business',
           'Coding-decoding, mathematical operations',
           'Error spotting and sentence improvement practice',
           'Modern history: 1757 to 1857, revolt of 1857'],
@@ -56,38 +57,38 @@ SSC = {
         ('Speed and distance',
          ['Time, speed and distance, trains, boats and streams, mixture and alligation',
           'Syllogism, Venn diagrams',
-          'Synonyms, antonyms (learn 20 words a day from now on), idioms and phrases',
+          'Synonyms, homonyms, antonyms (learn 20 words a day from now on), idioms and phrases',
           'Polity: making of the Constitution, Preamble, Fundamental Rights and Duties, DPSP'],
          ['indian-polity-basics-gk-practice']),
         ('Algebra',
-         ['Algebra: identities, linear equations, surds and indices',
-          'Mirror and water images, paper folding and cutting, embedded figures',
+         ['Algebra: basic identities, elementary surds, graphs of linear equations',
+          'Space orientation: mirror and water images, punched hole and paper folding and unfolding, embedded figures',
           'One-word substitution, spelling errors',
           'Polity: Parliament, President, Prime Minister, judiciary, important amendments'],
          []),
         ('Geometry',
          ['Geometry: lines and angles, triangles, congruence and similarity, centres of a triangle',
-          'Counting figures, dice and cubes',
+          'Figural analogy, figural classification, figural series, figure completion, dice (space visualisation)',
           'Cloze test, fill in the blanks',
-          'Geography of India: physical features, rivers, soils, climate, crops'],
+          'Geography of India and its neighbouring countries: physical features, rivers, soils, climate, crops'],
          []),
         ('Circles and mensuration',
          ['Circles, quadrilaterals, polygons; mensuration of 2D figures',
-          'Seating arrangement, statement and conclusion',
+          'Drawing inferences, statement and conclusion, syllogistic reasoning, problem solving',
           'Reading comprehension: two passages every day',
           'World geography, solar system, Indian economy basics: GDP, inflation, budget'],
          []),
         ('Trigonometry',
-         ['Mensuration of 3D figures; trigonometric ratios and identities',
-          'Dictionary order, matrix, mixed reasoning sets',
+         ['Mensuration of 3D figures (prism, cone, cylinder, sphere, hemisphere, cuboid, pyramid); trigonometric ratios, degree and radian measure, standard identities, complementary angles',
+          'Word building, indexing (dictionary order), address and date-city matching, small and capital letter coding',
           'Para jumbles and sentence rearrangement',
           'Physics and chemistry: motion, light, electricity, acids and bases, metals'],
          []),
         ('Data and science',
-         ['Heights and distances, data interpretation (tables, bar and pie charts), mean, median, mode',
+         ['Heights and distances; statistical charts: histogram, frequency polygon, bar diagram, pie chart (CGL Tier 2 adds mean, median, mode, standard deviation and probability)',
+          'Critical thinking, emotional intelligence and social intelligence questions; trends',
           'Mixed sets of 25 questions in 20 minutes',
-          'Mixed sets of 25 questions in 20 minutes',
-          'Biology, computer basics, static GK: awards, books, sports, dances, important days'],
+          'Biology, scientific research and space missions, culture; static GK: awards, books, sports, important days'],
          []),
         ('Revision 1',
          ['Full mock test every second day; redo every wrong question',
@@ -123,6 +124,11 @@ RAILWAY = {
         'General Awareness. In the Group D (Level 1) and ALP exams, General Science up to class 10 is a large '
         'separate section, and in NTPC science questions also come inside general awareness. This plan gives '
         'each of these four areas its own column, week by week, for 12 weeks.</p>'
+        '<p>The topics below follow the syllabus printed in the RRB Level 1 (Group D) notice CEN 08/2024: its '
+        'test has 100 questions in 90 minutes (General Science 25, Mathematics 25, Reasoning 30, General '
+        'Awareness and Current Affairs 20) with one third of a mark cut for a wrong answer. NTPC uses the same '
+        'maths and reasoning topics plus map and graph reading, and its general awareness also covers '
+        'history, geography, polity and the economy. Check the notice of your own CEN for the exact pattern.</p>'
         '<p>Study the week\'s topics from Monday to Saturday and take a topic test on Sunday. Railway questions '
         'are often close to NCERT class 9 and 10 science and to previous railway papers, so read NCERT for '
         'science and solve old papers in the last two weeks.</p>'
@@ -130,7 +136,7 @@ RAILWAY = {
     'subjects': ['Mathematics', 'Reasoning', 'General Science', 'General Awareness'],
     'weeks': [
         ('Foundation',
-         ['Number system, HCF and LCM, simplification, decimals and fractions',
+         ['Number system, BODMAS, decimals and fractions, LCM and HCF',
           'Analogy, classification, alphabet and number series',
           'Physics: units, motion, force and laws of motion',
           'Railway and Indian general knowledge: zones, firsts, national symbols'],
@@ -157,31 +163,31 @@ RAILWAY = {
          ['time-and-work-government-exams-practice', 'indian-polity-basics-gk-practice']),
         ('Speed and distance',
          ['Time, speed and distance, problems on trains, boats and streams',
-          'Statement and conclusion, statement and assumption',
+          'Conclusions and decision making, statement with arguments and assumptions',
           'Chemistry: matter, atoms and molecules, structure of the atom',
           'Indian geography: rivers, mountains, states and capitals'],
          []),
         ('Algebra and geometry',
-         ['Algebra, linear equations, square roots and cubes',
-          'Seating arrangement (linear and circular)',
+         ['Algebra, square roots, calendar and clock',
+          'Analytical reasoning: seating arrangement and puzzles',
           'Chemistry: chemical reactions, acids, bases and salts',
           'Economy: budget, RBI, banking terms, government schemes'],
          []),
         ('Mensuration',
          ['Mensuration of 2D and 3D figures, geometry of triangles and circles',
-          'Puzzles, data sufficiency',
+          'Data interpretation and data sufficiency',
           'Chemistry: metals and non-metals, carbon compounds, periodic table',
           'Sports, awards, books and authors, important days'],
          []),
         ('Trigonometry and statistics',
          ['Elementary trigonometry, heights and distances, mean, median, mode',
-          'Mirror and water images, paper folding, embedded figures',
+          'Jumbling, classification, similarities and differences, relationships',
           'Biology: cell, tissues, human body systems',
           'Art and culture: dances, festivals, monuments, UNESCO sites'],
          []),
         ('Data interpretation',
          ['Data interpretation: tables, bar and pie charts; mixed arithmetic',
-          'Analytical reasoning, mixed sets',
+          'Mixed sets; for NTPC, maps and interpretation of graphs',
           'Biology: nutrition, diseases and vaccines, environment and ecology',
           'Science and technology: ISRO missions, computers and the internet'],
          []),
@@ -189,7 +195,7 @@ RAILWAY = {
          ['Mixed maths sets: 25 questions in 20 minutes',
           'Mixed reasoning sets: 30 questions in 20 minutes',
           'Revise all physics and chemistry formulas and definitions',
-          'Current affairs of the last 6 months'],
+          'Current affairs of the last 6 months: science and technology, sports, culture, personalities, economy, politics'],
          ['current-affairs-government-exams-best-sources']),
         ('Revision 1',
          ['Full mock test every second day; analyse every mistake',
@@ -209,7 +215,7 @@ RAILWAY = {
         ('8:00 to 10:00 am', 'Mathematics: concept of the day and 30 questions'),
         ('10:30 am to 12:00 pm', 'Reasoning: 40 questions on the week\'s topics'),
         ('2:00 to 3:30 pm', 'General Science: one NCERT chapter and its questions'),
-        ('5:00 to 6:00 pm', 'Physical practice if your post has a physical test (Group D)'),
+        ('5:00 to 6:00 pm', 'Group D only: running and weight-carry practice (the CEN 08/2024 test was 1000 m in 4 min 15 s and 35 kg carried 100 m in 2 min for men; 1000 m in 5 min 40 s and 20 kg for women)'),
         ('7:00 to 8:00 pm', 'Revise the day\'s notes and formulas'),
     ],
 }
@@ -226,6 +232,10 @@ BANKING = {
         'posts a descriptive English paper. This 12-week plan builds the prelims topics in the first eight '
         'weeks, moves to mains-level puzzles and data interpretation in weeks 9 and 10, and keeps the last two '
         'weeks for sectional and full mock tests.</p>'
+        '<p>IBPS and SBI notices name the sections of each paper but do not print a topic-wise syllabus, so '
+        'the topics below follow what these exams have asked in past papers. In recent IBPS PO notices the '
+        'mains reasoning test also checks aptitude for working with computers, and the awareness test covers '
+        'general, economy, banking, digital and financial awareness.</p>'
         '<p>Because each section is timed separately, practise every topic against the clock from the first '
         'week. Banking awareness should be read daily from week 1, not left for the end.</p>'
     ),
@@ -266,7 +276,7 @@ BANKING = {
          ['Data interpretation: table, bar graph, pie chart, line graph',
           'Floor and box puzzles, scheduling puzzles',
           'Vocabulary: word usage, phrase replacement',
-          'Payment systems: UPI, NEFT, RTGS, IMPS, cheque types'],
+          'Digital and financial awareness: UPI, NEFT, RTGS, IMPS, cheque types, cyber fraud safety'],
          []),
         ('Mixture and probability',
          ['Mixture and alligation, probability, permutation and combination, mensuration',
@@ -282,7 +292,7 @@ BANKING = {
          ['current-affairs-government-exams-best-sources']),
         ('Mains puzzles',
          ['Caselet and missing data DI, data sufficiency',
-          'Input-output, critical reasoning (statement, assumption, inference)',
+          'Input-output, critical reasoning; computer aptitude basics: hardware, software, internet, MS Office, networks and security',
           'Long reading comprehension (economy and banking topics)',
           'Static GK: headquarters, currencies, CEOs of banks'],
          []),
@@ -326,6 +336,11 @@ POLICE = {
         'general knowledge, reasoning, elementary mathematics and a language (Hindi or English), followed by a '
         'physical test. This 10-week plan gives each written subject a topic for every week and adds a '
         'running and fitness column, because the physical test cannot be prepared in the last few days.</p>'
+        '<p>The written topics below follow the SSC GD Constable 2026 notice: 80 questions in 60 minutes, 20 '
+        'each in reasoning (mostly non-verbal), general knowledge, elementary mathematics and English or Hindi, '
+        'at matriculation level, with 0.25 marks cut for a wrong answer. Its race is 5 km in 24 minutes for men '
+        'and 1.6 km in 8 and a half minutes for women. State police papers are similar but add questions on '
+        'your state.</p>'
         '<p>The running distance, time limit and height and chest rules differ between states and between men '
         'and women. Read your recruitment notice for the exact rules, and build up your running slowly. If you '
         'have any health problem, speak to a doctor before starting hard training.</p>'
@@ -370,13 +385,13 @@ POLICE = {
          ['simple-compound-interest-government-exams']),
         ('Science',
          ['General science: human body, diseases, everyday physics and chemistry',
-          'Syllogism, statement and conclusion',
+          'Non-verbal series, figural classification, visual memory; syllogism for state exams that ask it',
           'Time and work',
           'Fill in the blanks, error spotting',
           'Run your test distance at an easy pace twice a week'],
          ['time-and-work-government-exams-practice']),
         ('Law and current affairs',
-         ['Basic law awareness, police ranks, important acts; current affairs',
+         ['Indian Constitution and general polity revision, India\'s neighbouring countries, current affairs',
           'Mirror images, paper folding, counting figures',
           'Time, speed and distance',
           'Vocabulary revision',
@@ -385,7 +400,7 @@ POLICE = {
         ('Mensuration',
          ['Sports, awards, books, important days; state current affairs',
           'Mixed reasoning sets',
-          'Mensuration, data from simple tables',
+          'Mensuration: area, perimeter and volume',
           'Previous year language questions',
           'Keep the weekly timed run; rest one day a week'],
          []),
@@ -425,6 +440,10 @@ CDS = {
         'Candidates for the Officers\' Training Academy write only English and General Knowledge. This 12-week '
         'plan sets a topic in each paper for every week and keeps the last two weeks for full papers and '
         'revision. After the written exam comes the SSB interview, which needs its own preparation.</p>'
+        '<p>The maths topics below are those printed in the CDS-II 2026 notice, whose maths paper is of '
+        'matriculation level. The notice describes English only as a test of understanding and workmanlike use '
+        'of words, and General Knowledge as current events, everyday science, and the history and geography '
+        'of India, so those two columns follow what past papers have asked.</p>'
         '<p>NDA candidates can follow the English and General Knowledge columns, but NDA mathematics is at '
         'class 11 and 12 level and needs a separate plan. Civil Services preparation takes far longer than 12 '
         'weeks; see the Civil Services guide on the preparation page.</p>'
@@ -432,12 +451,12 @@ CDS = {
     'subjects': ['Elementary Mathematics', 'English', 'General Knowledge'],
     'weeks': [
         ('Foundation',
-         ['Number system, HCF and LCM, decimals and fractions',
+         ['Number system (natural, integer, rational, real numbers), decimal fractions, square roots; number theory: division algorithm, primes, divisibility tests by 2, 3, 4, 5, 9 and 11, factorisation, HCF and LCM, Euclidean algorithm',
           'Grammar basics: parts of speech, tenses',
           'Ancient and medieval history'],
          []),
         ('Arithmetic 1',
-         ['Percentages, ratio and proportion, average',
+         ['Unitary method, percentages, ratio and proportion, variation; logarithms to base 10 and their laws',
           'Spotting errors',
           'Modern history and freedom struggle'],
          ['percentages-government-exams-practice', 'ratio-proportion-government-exams-practice']),
@@ -453,27 +472,27 @@ CDS = {
           'Physical geography of India and the world'],
          ['time-and-work-government-exams-practice']),
         ('Algebra',
-         ['Algebra: factors, linear and quadratic equations, logarithms',
+         ['Algebra: basic operations, factors, remainder theorem, HCF and LCM of polynomials, quadratic equations and the relation between roots and coefficients, laws of indices',
           'Ordering of words in a sentence and of sentences in a passage',
           'Economy: GDP, budget, banking, planning'],
          []),
-        ('Geometry',
-         ['Geometry: lines, triangles, circles, quadrilaterals',
+        ('Equations and geometry',
+         ['Simultaneous linear equations and inequations in two variables (analytical and graphical), sets, rational expressions; geometry: lines, angles, parallel lines',
           'Reading comprehension: two passages daily',
           'Physics: motion, heat, light, electricity'],
          []),
-        ('Mensuration',
-         ['Mensuration: areas and volumes',
+        ('Geometry and mensuration',
+         ['Geometry theorems: triangles, congruence, similarity, medians and altitudes, parallelogram, rectangle, square, circles with tangents and normals, loci; mensuration: areas, field book, cuboid, cone, cylinder, sphere',
           'Cloze test',
           'Chemistry and biology basics'],
          []),
         ('Trigonometry',
-         ['Trigonometric ratios and identities, heights and distances',
+         ['Trigonometry: sin, cos and tan for 0 to 90 degrees, standard values, simple identities, trigonometric tables, simple heights and distances',
           'Idioms and phrases, one-word substitution',
           'Defence GK: ranks, exercises, commands, weapons and missions'],
          []),
         ('Statistics',
-         ['Statistics: mean, median, mode, graphs and charts',
+         ['Statistics: collection and tabulation of data, frequency polygon, histogram, bar and pie charts, measures of central tendency',
           'Mixed English sets under time',
           'Art and culture, sports, awards'],
          []),
