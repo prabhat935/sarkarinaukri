@@ -15,6 +15,65 @@ from content.search_ping import SITE_URL, notify
 
 RESULTS = [
     {
+        # Source: ibps.in/index.php/rural-bank-xv/ ("Result Status of Online Preliminary Examination for
+        # CRP-RRBs-XV-Officer Scale-I", 11 Dec 2026) and Notification for CRP RRBs XV (revised, 01.09.2026):
+        # schedule p.1, age clause B.II, exam structure pp.20-22, penalty clause E, interview clause J,
+        # Annexure I Officer Scale I vacancies (indicative)
+        'slug': 'ibps-rrb-po-officer-scale-1-prelims-result-2026',
+        'exam_name': 'IBPS RRB PO (Officer Scale-I) CRP RRBs-XV Prelims Result',
+        'organization': 'ibps',
+        'category': 'bank',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 11),
+        'total_posts': 4256,
+        'result_pdf_link': 'https://www.ibps.in/index.php/rural-bank-xv/',
+        'meta_description': (
+            'IBPS RRB PO prelims result 2026 is out (11 Dec). How to check it, the Officer Scale-I mains pattern, '
+            'interview and 4,256 vacancies by state.'
+        ),
+        'description': (
+            'IBPS published the result status of the Online Preliminary Examination for Officer Scale-I '
+            '(Assistant Manager, often called RRB PO) under the Common Recruitment Process for Regional Rural '
+            'Banks (CRP RRBs-XV) on 11 December 2026. If you were searching for the result date, it has already '
+            'been declared.\n\n'
+            'How to check: open the CRP RRBs-XV page on ibps.in and click "Result Status of Online Preliminary '
+            'Examination for CRP-RRBs-XV-Officer Scale-I". Log in with the details the page asks for (registration or roll '
+            'number with password or date of birth). The result shows whether you qualified for the Main exam. The prelims had '
+            'two tests, Reasoning and Quantitative Aptitude, of 40 questions and 40 marks each in 45 minutes, and '
+            'you had to clear the cut-off in both, so a strong total alone was not enough.\n\n'
+            'What comes next: the notification\'s tentative schedule puts the Main exam call letters and the Main '
+            'exam in December 2026 or January 2027, the Main result and interview call letters in January 2027, '
+            'interviews in January or February 2027, and provisional allotment in February or March 2027. IBPS '
+            'announces exact dates on its website.\n\n'
+            'Main exam pattern for Officer Scale-I: 200 questions for 200 marks in 120 minutes. Reasoning 40 '
+            'questions (50 marks, 30 minutes), Computer Knowledge 40 (20 marks, 15 minutes), General Awareness 40 '
+            '(40 marks, 15 minutes), English or Hindi Language 40 (40 marks, 30 minutes; you choose one), and '
+            'Quantitative Aptitude 40 (50 marks, 30 minutes). A quarter of the marks for a question is deducted '
+            'for each wrong answer; a blank costs nothing.\n\n'
+            'Interview and final merit: those shortlisted after the Main exam face a 100-mark interview '
+            'coordinated by the nodal Regional Rural Bank with NABARD and IBPS. The minimum is 40% (35% for SC, ST, '
+            'OBC and PwBD candidates). The final score weights the Main exam and interview 80:20.\n\n'
+            'Vacancies: the notification lists 4,256 indicative Officer Scale-I vacancies across 26 Regional Rural '
+            'Banks, for example Gujarat Gramin Bank 600, Uttar Pradesh Gramin Bank 425, Andhra Pradesh Grameena Bank '
+            '400, Bihar Gramin Bank 394, Odisha Grameen Bank 375, Karnataka Grameena Bank 300, Madhya Pradesh Gramin '
+            'Bank 252 and Rajasthan Gramin Bank 250. Tripura had not reported its numbers, and the actual numbers '
+            'depend on what the banks finally report.\n\n'
+            'Eligibility reminder: a bachelor\'s degree in any discipline, proficiency in the local language of the '
+            'state you applied for, and age above 18 and below 30 on 1 September 2026 (born between 2 September '
+            '1996 and 1 September 2008). Keep your prelims call letter, stamped at the centre, because you must '
+            'bring it with the Main exam call letter.'
+        ),
+        'summary_hi': (
+            'परिणाम: IBPS RRB अधिकारी स्केल-I (असिस्टेंट मैनेजर) प्रारंभिक परीक्षा का परिणाम 11 दिसंबर 2026 को जारी\n'
+            'कैसे देखें: ibps.in पर CRP RRBs-XV पेज खोलें, पंजीकरण/रोल नंबर और पासवर्ड/जन्मतिथि से लॉगिन करें\n'
+            'मुख्य परीक्षा: 200 प्रश्न, 200 अंक, 120 मिनट; तर्कशक्ति 50, कंप्यूटर 20, सामान्य जागरूकता 40, अंग्रेज़ी या हिंदी 40, संख्यात्मक अभियोग्यता 50 अंक\n'
+            'नकारात्मक अंकन: हर गलत उत्तर पर उस प्रश्न के 1/4 अंक कटेंगे\n'
+            'साक्षात्कार: 100 अंक; अंतिम मेरिट में मुख्य परीक्षा और साक्षात्कार का अनुपात 80:20\n'
+            'संभावित तिथियाँ: मुख्य परीक्षा दिसंबर 2026/जनवरी 2027, साक्षात्कार जनवरी/फरवरी 2027\n'
+            'रिक्तियाँ: 4,256 (संकेतात्मक); उत्तर प्रदेश ग्रामीण बैंक 425, बिहार ग्रामीण बैंक 394, मध्य प्रदेश ग्रामीण बैंक 252, राजस्थान ग्रामीण बैंक 250'
+        ),
+    },
+    {
         # Source: ibps.in > CRP PO/MTs-XVI page ("Result Status of Online Main Examination", 20 Nov 2026)
         # and Detailed Notification CRP-PO/MTs-XVI (30.06.2026), Annexure I updated 27.08.2026
         'slug': 'ibps-po-mt-xvi-mains-result-2026',
