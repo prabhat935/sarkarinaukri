@@ -227,7 +227,7 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
             <ul class="board-list">
                 {% for card in board_admit_cards %}
                 <li><a href="{% url 'admit_card_detail' card.pk %}">{% if card.is_new %}<span class="tag-new">NEW</span> {% endif %}{{ card.exam_name }}</a>
-                    {% if card.exam_date %}<span class="board-date">Exam {{ card.exam_date|date:"d M" }}</span>{% endif %}</li>
+                    {% if card.exam_date %}<span class="board-date">{% if card.exam_held %}Exam held {% else %}Exam {% endif %}{{ card.exam_date|date:"d M" }}</span>{% endif %}</li>
                 {% empty %}
                 <li><span>Admit cards appear here when recruiters release them.</span></li>
                 {% endfor %}

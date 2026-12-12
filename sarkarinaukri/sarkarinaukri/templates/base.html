@@ -88,7 +88,7 @@
         .sub-nav-list { flex:1; min-width:0; }
         .sub-nav-more > a { display:block; color:#fff; font-weight:600; font-size:.92rem; padding:11px 16px; text-decoration:none; white-space:nowrap; background:#222; border-left:1px solid #333; }
         .sub-nav-more > a:hover, .sub-nav-more > a.show { background:#f97316; color:#fff; }
-        @media (max-width: 600px) { .sub-nav-list > li > a { font-size:.85rem; padding:10px 12px; } }
+        @media (max-width: 600px) { .sub-nav-list > li > a, .sub-nav-more > a { font-size:.85rem; padding:10px 9px; } .sub-nav-long { display:none; } }
         </style>
         <style>
         .util-strip { background:#f1f5f9; border-bottom:1px solid #e2e8f0; font-size:12.5px; color:#334155; }
@@ -178,7 +178,7 @@
                 <div class="container sub-nav-inner">
                     <ul class="sub-nav-list">
                         <li><a href="/">Home</a></li>
-                        <li><a href="{% url 'job_list' %}">Latest Jobs</a></li>
+                        <li><a href="{% url 'job_list' %}"><span class="sub-nav-long">Latest </span>Jobs</a></li>
                         {% if admit_cards_in_menu %}<li><a href="{% url 'admit_card_list' %}">Admit Card</a></li>{% endif %}
                         {% if results_in_menu %}<li><a href="{% url 'result_list' %}">Results</a></li>{% endif %}
                         {% if has_answer_keys %}<li><a href="{% url 'answer_key_list' %}">Answer Key</a></li>{% endif %}
