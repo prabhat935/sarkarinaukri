@@ -448,6 +448,145 @@ RESULTS = [
 
 ADMIT_CARDS = [
     {
+        # Source: NTA public notices dated 08.12.2026 (release of admit card) and 19.11.2026 (subject-wise
+        # schedule, Annexure-I), both on ugcnet.nta.nic.in
+        'slug': 'ugc-net-december-2026-admit-card',
+        'exam_name': 'UGC NET December 2026 (NTA, Exams 14 to 18 and 21 December)',
+        'organization': 'nta',
+        'category': 'teaching',
+        'exam_date': datetime.date(2026, 12, 14),
+        'admit_card_date': datetime.date(2026, 12, 8),
+        'download_link': 'https://ugcnet.nta.nic.in/',
+        'exam_duration': '3 hours',
+        'description': (
+            'The National Testing Agency (NTA) released the admit cards for UGC-NET December 2026 on 8 December '
+            '2026. The examination is a computer based test (CBT) held at centres across the country on 14, 15, 16, '
+            '17 and 18 December and on 21 December 2026, and the admit cards for all six exam days were released '
+            'together. Candidates already received their exam city and date through the advance city intimation '
+            'slip, issued with NTA\'s public notice of 25 November 2026.\n\n'
+            'How to download: log in at ugcnet.nta.nic.in with your own login credentials (application number and '
+            'password) and download the admit card together with the undertaking that comes with it. NTA asks '
+            'candidates to read the instructions printed on the admit card carefully. If the admit card does not '
+            'download, or a detail on it is wrong, contact the NTA help desk on 011-40759000 or 011-69227700 (8 am to '
+            '10 pm), the toll-free number 1800 180 4747 (24x7), or email ugcnet@nta.ac.in.\n\n'
+            'Shift timings: Shift 1 runs from 9 am to 12 noon and Shift 2 from 3 pm to 6 pm. Your own date and shift '
+            'are printed on your admit card; the subject-wise schedule published by NTA on 19 November 2026 is '
+            'summarised below.\n\n'
+            '14 December: Shift 1 History, Pali, Prakrit, Comparative Literature. Shift 2 Computer Science and '
+            'Applications, Persian, Russian, Bengali, Home Science, Music, Population Studies.\n\n'
+            '15 December: Shift 1 Public Administration, Education, Social Work, Malayalam, Urdu, Criminology, '
+            'Performing Art (Dance/Drama/Theatre), Tribal and Regional Language/Literature, Folk Literature. Shift 2 '
+            'Psychology, Maithili, Arabic, Management (code 17), Physical Education, Sanskrit traditional subjects '
+            '(code 73), Ayurveda Biology, Disaster Management.\n\n'
+            '16 December: Shift 1 Political Science, Comparative Study of Religions, Japanese, Dogri. Shift 2 '
+            'Commerce, Defence and Strategic Studies, Indian Culture, Buddhist, Jaina, Gandhian and Peace Studies, '
+            'Rajasthani, Linguistics.\n\n'
+            '17 December: Shift 1 English, Chinese, Konkani, Spanish, Kashmiri. Shift 2 Visual Art, Museology and '
+            'Conservation, Punjabi, Tamil, Geography, Marathi, Labour Welfare/Personnel Management/Industrial '
+            'Relations/HRM (code 55), Santali.\n\n'
+            '18 December: Shift 1 Hindi, Arab Culture and Islamic Studies, Indian Knowledge System, Manipuri, '
+            'Kannada, German, Sindhi, French. Shift 2 Mass Communication and Journalism, Electronic Science, Women '
+            'Studies, Law, Telugu, Forensic Science, Nepali, Library and Information Science, Philosophy.\n\n'
+            '21 December: Shift 1 Economics and related subjects (code 01), Environmental Sciences, Hindu Studies, '
+            'Anthropology, Bodo, Gujarati, Sanskrit, Politics including International Relations (code 90), Human '
+            'Rights and Duties. Shift 2 Assamese, Sociology, Yoga, Tourism Administration and Management, Adult '
+            'Education, Archaeology, Oriya, Social Medicine and Community Health, Statistics, Forestry.\n\n'
+            'Joint CSIR-UGC NET candidates (Life Sciences, Chemical, Earth, Mathematical and Physical Sciences) take '
+            'a separate exam on 19, 22 and 27 December 2026 with its own admit card on csirnet.nta.nic.in.'
+        ),
+        'instructions': (
+            'Download the admit card and the undertaking only from ugcnet.nta.nic.in. NTA does not send admit cards '
+            'by post.\n\n'
+            'Check your name, photo, subject, date, shift and centre address as soon as you download it, and contact '
+            'the NTA help desk at once if anything is wrong.\n\n'
+            'Follow the instructions printed on the admit card about reporting time, documents and items allowed in '
+            'the centre, and keep checking ugcnet.nta.nic.in for any change in schedule.'
+        ),
+    },
+    {
+        # Source: NTA public notices dated 11.12.2026 (release of admit card) and 20.11.2026 (subject-wise
+        # schedule), both on csirnet.nta.nic.in
+        'slug': 'csir-ugc-net-december-2026-admit-card',
+        'exam_name': 'CSIR UGC NET December 2026 (NTA, Exams 19, 22 and 27 December)',
+        'organization': 'nta',
+        'category': 'teaching',
+        'exam_date': datetime.date(2026, 12, 19),
+        'admit_card_date': datetime.date(2026, 12, 11),
+        'download_link': 'https://csirnet.nta.nic.in/',
+        'exam_duration': '3 hours',
+        'description': (
+            'The National Testing Agency (NTA) released the admit cards for the Joint CSIR-UGC NET December 2026 '
+            'examination on 11 December 2026. The exam is a computer based test (CBT) held at centres across the '
+            'country on 19, 22 and 27 December 2026. Candidates were already told their exam city and date through '
+            'the advance city intimation slip issued with NTA\'s public notice of 27 November 2026.\n\n'
+            'Exam schedule (from NTA\'s notices of 20 November and 11 December 2026):\n'
+            '19 December 2026: Life Sciences and Biotechnology (subject code 703), Shift 2, 3 pm to 6 pm.\n'
+            '22 December 2026: Chemical Sciences (701) and Earth, Atmospheric, Ocean and Planetary Sciences (702), '
+            'Shift 1, 9 am to 12 noon.\n'
+            '27 December 2026: Mathematical Sciences (704) and Physical Sciences (705), Shift 2, 3 pm to 6 pm.\n\n'
+            'How to download: open csirnet.nta.nic.in and log in with your application number and password. If you '
+            'cannot download the admit card or a detail on it is wrong, contact the NTA help desk on 011-40759000 or '
+            '011-69227700 (8 am to 10 pm), the toll-free number 1800 180 4747 (24x7), or email csirnet@nta.ac.in.\n\n'
+            'What NTA says about the admit card: it is issued provisionally, subject to the candidate meeting the '
+            'eligibility conditions, and issuing it does not mean eligibility has been accepted; that will be '
+            'checked at later stages. The admit card will not be sent by post. Do not mutilate it or change any '
+            'entry on it, and keep a copy in good condition for future reference.\n\n'
+            'UGC-NET candidates in the humanities and other subjects have a separate exam from 14 to 18 and on 21 '
+            'December 2026, with admit cards on ugcnet.nta.nic.in.'
+        ),
+        'instructions': (
+            'Download the admit card only from csirnet.nta.nic.in using your application number and password.\n\n'
+            'Check your subject, date, shift and centre on the admit card. Life Sciences candidates sit in the '
+            'afternoon shift on 19 December; Chemical and Earth Sciences in the morning shift on 22 December; '
+            'Mathematical and Physical Sciences in the afternoon shift on 27 December.\n\n'
+            'Keep the admit card safe after the exam: NTA asks candidates to preserve a copy for future reference.'
+        ),
+    },
+    {
+        # Source: CBSE CTET Unit public notice dated 14.09.2026 (exam dates, admit card two days before) and press
+        # release dated 06.12.2026 (do's and don'ts), both on ctet.nic.in; admit card links on ctet.nic.in
+        'slug': 'ctet-december-2026-admit-card',
+        'exam_name': 'CTET December 2026 (22nd CTET, Exam 12 and 13 December)',
+        'organization': 'cbse',
+        'category': 'teaching',
+        'exam_date': datetime.date(2026, 12, 12),
+        'admit_card_date': datetime.date(2026, 12, 10),
+        'download_link': 'https://ctet.nic.in/',
+        'exam_duration': '',
+        'description': (
+            'The Central Board of Secondary Education (CBSE) is holding the 22nd edition of the Central Teacher '
+            'Eligibility Test (CTET) on 12 and 13 December 2026, in offline pen-and-paper mode on OMR sheets. CBSE\'s '
+            'public notice of 14 September 2026 said the exam city and date would be shown on the CTET portal 15 '
+            'days before the exam, and the admit card with the exam centre would be available two days before it. '
+            'The admit card links (CTET Dec-2026, link 1 and link 2) are on ctet.nic.in.\n\n'
+            'Reporting times (CBSE press release of 6 December 2026): for Paper II reach the centre between 7:30 am '
+            'and 9:30 am; for Paper I between 12:30 pm and 2:30 pm. Gates close at 9:30 am and 2:30 pm sharp, and no '
+            'one is allowed in after that.\n\n'
+            'What to carry: the printed admit card in a transparent plastic pouch, one original valid photo ID (PAN, '
+            'Aadhaar, passport, driving licence or voter ID), a blue or black ball point pen, and a transparent water '
+            'bottle (500 ml). Diabetic candidates may also carry sugar tablets and fruit such as a banana, apple or '
+            'orange. Check the centre address on the admit card itself rather than relying only on a map app.\n\n'
+            'Dress and frisking: light clothes, slippers and low-heeled footwear are preferred; high heels lead to '
+            'extra checks. If you wear full sleeves, woollens or religious or customary attire such as a turban, '
+            'hijab or kalawa, report well in advance for thorough frisking. Frisking and biometric verification are '
+            'compulsory before entry.\n\n'
+            'Not allowed: mobile phones, smartwatches and any watch, Bluetooth devices, earphones, calculators and '
+            'other electronic devices; large belt buckles, heavy jewellery and metallic items; wallets, handbags, '
+            'goggles, food packets, books, notes, bits of paper, geometry or pencil boxes, pencils, erasers, '
+            'whitener, scales, log tables and writing pads; and non-transparent bottles or pouches. The centre will '
+            'not keep barred items safe.\n\n'
+            'Help: CTET helpline numbers 011-43354935, 011-43354936, 011-43354937, 011-43354938 and 011-43354939. '
+            'CBSE asks candidates not to believe rumours and to rely only on ctet.nic.in for updates.'
+        ),
+        'instructions': (
+            'Download the admit card from the CTET Dec-2026 admit card link on ctet.nic.in and print it.\n\n'
+            'Paper II candidates: be at the centre between 7:30 and 9:30 am. Paper I candidates: between 12:30 and '
+            '2:30 pm. Gates close at 9:30 am and 2:30 pm sharp.\n\n'
+            'Carry the admit card in a transparent pouch, one original photo ID, a blue or black ball point pen and a '
+            'transparent water bottle. Leave phones, watches and other barred items at home.'
+        ),
+    },
+    {
         # Source: TSLPRB Press Note Rc No. 189/Rect./Rect-2/2026 dated 10.12.2026 and Notification Rc No.
         # 189/Rect./Rect-2/2026 dated 29.07.2026 (SCT PC Civil and/or equivalent posts), both on www.tgprb.in
         'slug': 'tslprb-police-constable-pwt-hall-ticket-2026',
@@ -726,7 +865,8 @@ ADMIT_CARDS = [
 ]
 
 
-ORG_NAMES = {'ssc': 'Staff Selection Commission'}
+ORG_NAMES = {'ssc': 'Staff Selection Commission', 'nta': 'NTA',
+             'cbse': 'Central Board of Secondary Education (CBSE)'}
 
 
 def org_for(slug):
@@ -753,7 +893,9 @@ class Command(BaseCommand):
         # Conducting bodies these posts need, in case the database does not have them yet
         # (names are unique too, so look for either before creating; a clash would stop the deploy)
         for slug, name, website in [('ssc', 'Staff Selection Commission', 'https://ssc.gov.in'),
-                                    ('nabard', 'NABARD', 'https://www.nabard.org')]:
+                                    ('nabard', 'NABARD', 'https://www.nabard.org'),
+                                    ('nta', 'NTA', 'https://nta.ac.in'),
+                                    ('cbse', 'Central Board of Secondary Education (CBSE)', 'https://www.cbse.gov.in')]:
             if not Organization.objects.filter(slug=slug).exists() and \
                     not Organization.objects.filter(name__iexact=name).exists():
                 Organization.objects.create(slug=slug, name=name, website=website)
