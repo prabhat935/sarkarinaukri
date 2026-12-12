@@ -19,6 +19,10 @@ MATHS = [
     'simple-compound-interest-government-exams',
     'time-and-work-government-exams-practice',
     'time-speed-distance-government-exams-practice',
+    'mixture-alligation-government-exams-practice',
+    'mensuration-2d-3d-government-exams-practice',
+    'algebra-identities-government-exams-practice',
+    'geometry-trigonometry-government-exams-practice',
 ]
 
 # Reasoning tutorials, in study order

@@ -2346,6 +2346,436 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
 <p>Learn the 5/18 conversions of common speeds (36, 54, 72 and 90 km/h are 10, 15, 20 and 25 m/s) so that train questions take seconds. Do ten questions a day, mixing trains, boats and chase questions so that you learn to recognise each type. Our <a href="/content/guides/time-and-work-government-exams-practice/">time and work tutorial</a> uses the same rate idea, and our <a href="/content/preparation/railway/study-plan/">railway study plan</a> shows where this topic fits week by week.</p>
 """,
     },
+    {
+        'title': 'Mixture and Alligation for SSC and Bank Exams: The Alligation Rule, Replacement and 15 Practice Questions',
+        'slug': 'mixture-alligation-government-exams-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 24),
+        'excerpt': 'Mixture and alligation questions on rice, milk and water, solutions, alloys and replacement appear in SSC and bank exams. Learn the alligation rule that solves them in one line, then try 15 practice questions with worked answers.',
+        'meta_description': 'Mixture and alligation for SSC and bank exams: the alligation rule, milk and water, replacement formula, alloys and 15 practice questions with worked answers.',
+        'content': """<p>Mixture and alligation is named in the SSC CGL and CHSL maths syllabus and is a regular part of bank exam arithmetic. The questions look different (rice of two prices, milk and water, alcohol solutions, alloys, even money lent at two rates), but they all use one tool, the <strong>alligation rule</strong>. Once you see it, most questions take a single line. This tutorial explains the rule, the replacement formula and the common question types, and ends with fifteen exam-style questions with worked answers. It builds on our <a href="/content/guides/average-government-exams-practice/">average</a> and <a href="/content/guides/ratio-proportion-government-exams-practice/">ratio</a> tutorials.</p>
+
+<h2>1. A Mixture Is a Weighted Average</h2>
+<p>If 2 kg of rice at &#8377;40 is mixed with 1 kg at &#8377;55, the mixture costs (2 &times; 40 + 1 &times; 55) / 3 = &#8377;45 a kg. The mixture price always lies <strong>between</strong> the two prices, and it is closer to the price of the larger quantity. Alligation simply runs this calculation backwards: given the mean, it finds the ratio.</p>
+
+<h2>2. The Alligation Rule</h2>
+<p>When two things with values c (cheaper) and d (dearer) are mixed to get a mean value m:</p>
+<p><strong>quantity of cheaper : quantity of dearer = (d &minus; m) : (m &minus; c)</strong></p>
+<p>Write it as a cross: put c and d on top, m in the middle, and subtract diagonally. For rice at &#8377;40 and &#8377;55 with a mean of &#8377;45: (55 &minus; 45) : (45 &minus; 40) = 10 : 5 = 2 : 1.</p>
+<p>The "value" can be anything that averages: price per kg, percentage of milk, percentage of alcohol, rate of interest, profit percent or even average marks of two groups.</p>
+
+<h2>3. Water Has a Price of Zero</h2>
+<p>When water is mixed with milk, treat water as costing &#8377;0. To make milk at &#8377;60 a litre into a mixture worth &#8377;50: water : milk = (60 &minus; 50) : (50 &minus; 0) = 10 : 50 = 1 : 5.</p>
+<p>The same idea solves the dishonest milkman: if he adds water and sells the mixture at the cost price of milk, his profit percent equals water as a percentage of milk. A 20% gain means 20 litres of water for every 100 litres of milk, a ratio of 1 : 5.</p>
+
+<h2>4. Changing a Ratio by Adding One Part</h2>
+<p>When only one item is added (only water, only zinc), the other item stays fixed. Work out its quantity and build the new ratio around it.</p>
+<p><strong>Example:</strong> 20 litres of milk and water are in the ratio 3 : 1, so there are 15 litres of milk and 5 of water. For a ratio of 3 : 2, 15 litres of milk needs 10 litres of water, so add 5 litres.</p>
+
+<h2>5. Mixing Two Mixtures</h2>
+<p>Convert each mixture into the <strong>fraction of one ingredient</strong>, then use alligation on those fractions. Milk : water of 3 : 2 is 3/5 milk; 7 : 3 is 7/10 milk.</p>
+
+<h2>6. Repeated Replacement</h2>
+<p>A container holds V litres of pure liquid. Each time, x litres are taken out and replaced with water. After n such operations:</p>
+<p><strong>pure liquid left = V &times; (1 &minus; x/V)<sup>n</sup></strong></p>
+<p><strong>Example:</strong> 40 litres of milk; 4 litres are replaced with water twice. Milk left = 40 &times; (36/40)<sup>2</sup> = 40 &times; 0.81 = 32.4 litres.</p>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer.</p>
+
+<p><strong>1.</strong> In what ratio must rice at &#8377;40 a kg be mixed with rice at &#8377;55 a kg to get a mixture worth &#8377;45 a kg?</p>
+<details><summary>Show answer</summary><p><strong>2 : 1.</strong> (55 &minus; 45) : (45 &minus; 40) = 10 : 5.</p></details>
+
+<p><strong>2.</strong> In what ratio should water be mixed with milk costing &#8377;60 a litre so that the mixture is worth &#8377;50 a litre?</p>
+<details><summary>Show answer</summary><p><strong>1 : 5 (water : milk).</strong> Water costs 0: (60 &minus; 50) : (50 &minus; 0).</p></details>
+
+<p><strong>3.</strong> 20 litres of a mixture has milk and water in the ratio 3 : 1. How much water must be added to make the ratio 3 : 2?</p>
+<details><summary>Show answer</summary><p><strong>5 litres.</strong> Milk 15, water 5; the new ratio needs 10 litres of water.</p></details>
+
+<p><strong>4.</strong> Two vessels contain milk and water in the ratios 3 : 2 and 7 : 3. Equal quantities are mixed. What is the ratio of milk to water in the new mixture?</p>
+<details><summary>Show answer</summary><p><strong>13 : 7.</strong> Milk fractions are 0.6 and 0.7; equal quantities average to 0.65, which is 13/20 milk.</p></details>
+
+<p><strong>5.</strong> In what ratio should the same two mixtures (3 : 2 and 7 : 3) be mixed to get milk and water in the ratio 2 : 1?</p>
+<details><summary>Show answer</summary><p><strong>1 : 2.</strong> Milk fractions 3/5, 7/10 and target 2/3. (7/10 &minus; 2/3) : (2/3 &minus; 3/5) = 1/30 : 1/15 = 1 : 2.</p></details>
+
+<p><strong>6.</strong> A container has 40 litres of milk. 4 litres are taken out and replaced with water, and this is done once more. How much milk is left?</p>
+<details><summary>Show answer</summary><p><strong>32.4 litres.</strong> 40 &times; (0.9)<sup>2</sup>.</p></details>
+
+<p><strong>7.</strong> From 80 litres of milk, 8 litres are replaced with water three times. How much milk remains?</p>
+<details><summary>Show answer</summary><p><strong>58.32 litres.</strong> 80 &times; (0.9)<sup>3</sup> = 80 &times; 0.729.</p></details>
+
+<p><strong>8.</strong> Tea at &#8377;120 a kg and &#8377;180 a kg is mixed in the ratio 2 : 3. What is the price of the mixture?</p>
+<details><summary>Show answer</summary><p><strong>&#8377;156 a kg.</strong> (2 &times; 120 + 3 &times; 180) / 5 = 780 / 5.</p></details>
+
+<p><strong>9.</strong> A milkman adds water to milk and sells the mixture at the cost price of milk, gaining 20%. Find the ratio of water to milk.</p>
+<details><summary>Show answer</summary><p><strong>1 : 5.</strong> The gain comes only from the water: 20 litres for every 100 litres of milk.</p></details>
+
+<p><strong>10.</strong> 60 kg of an alloy has copper and zinc in the ratio 2 : 1. How much zinc must be added to make the ratio 1 : 1?</p>
+<details><summary>Show answer</summary><p><strong>20 kg.</strong> Copper 40 kg, zinc 20 kg; zinc must also be 40 kg.</p></details>
+
+<p><strong>11.</strong> A trader sells 50 kg of sugar, part at 8% profit and the rest at 18% profit, making 14% overall. How much did he sell at 18%?</p>
+<details><summary>Show answer</summary><p><strong>30 kg.</strong> (18 &minus; 14) : (14 &minus; 8) = 4 : 6 = 2 : 3 for the 8% and 18% parts, so 3/5 of 50 kg.</p></details>
+
+<p><strong>12.</strong> The average weight of a class is 50 kg. The boys average 54 kg and the girls 44 kg. Find the ratio of boys to girls.</p>
+<details><summary>Show answer</summary><p><strong>3 : 2.</strong> Boys : girls = (50 &minus; 44) : (54 &minus; 50) = 6 : 4.</p></details>
+
+<p><strong>13.</strong> 30 litres of a solution contains 20% alcohol. How much pure alcohol must be added to make it 40% alcohol?</p>
+<details><summary>Show answer</summary><p><strong>10 litres.</strong> Alcohol is 6 litres. (6 + x) / (30 + x) = 0.4 gives 0.6x = 6.</p></details>
+
+<p><strong>14.</strong> &#8377;3,000 is lent partly at 5% and partly at 8% simple interest. The total interest for one year is &#8377;195. How much is lent at each rate?</p>
+<details><summary>Show answer</summary><p><strong>&#8377;1,500 at each rate.</strong> The overall rate is 195/3000 = 6.5%. (8 &minus; 6.5) : (6.5 &minus; 5) = 1 : 1.</p></details>
+
+<p><strong>15.</strong> A jar of liquid with 40% alcohol has part of it replaced by a liquid with 19% alcohol, and the strength becomes 26%. What fraction of the jar was replaced?</p>
+<details><summary>Show answer</summary><p><strong>2/3.</strong> 40% part : 19% part = (26 &minus; 19) : (40 &minus; 26) = 7 : 14 = 1 : 2, so the 19% liquid makes up 2/3 of the jar.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Putting the differences on the wrong side.</strong> The cheaper item's share is (dearer &minus; mean), the difference on the opposite side of the cross.</li>
+<li><strong>Using ratios directly instead of fractions</strong> when mixing two mixtures. Convert 3 : 2 into 3/5 first.</li>
+<li><strong>Changing both items</strong> when only one is added. The other quantity stays fixed.</li>
+<li><strong>Using the replacement formula when the liquid is not pure</strong> at the start. Apply it to the pure part only.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Draw the alligation cross on every question for a week, even simple ones, so that it becomes automatic. Then practise recognising alligation in disguise: interest at two rates, profit at two rates, and average marks of two groups. Mixture questions often sit alongside <a href="/content/guides/profit-loss-discount-government-exams-practice/">profit and loss</a> in the same section of the paper.</p>
+""",
+    },
+    {
+        'title': 'Mensuration for SSC, Railway and Police Exams: 2D and 3D Formulas with 15 Practice Questions',
+        'slug': 'mensuration-2d-3d-government-exams-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 26),
+        'excerpt': 'Mensuration is in the maths syllabus of SSC CGL, CHSL and GD, the railway exams and the CDS exam. Learn the area, surface area and volume formulas for 2D and 3D figures, then try 15 practice questions with worked answers.',
+        'meta_description': 'Mensuration for SSC, railway, police and CDS exams: area, perimeter, surface area and volume formulas for 2D and 3D figures and 15 solved practice questions.',
+        'content': """<p>Mensuration is the measurement of figures: lengths, areas and volumes. The SSC CGL and CHSL notices list triangles, quadrilaterals, regular polygons, circles, prisms, cones, cylinders, spheres, hemispheres, cuboids and pyramids; the SSC GD and railway notices list mensuration; and the CDS notice lists areas, the field book and the surface area and volume of cuboids, cones, cylinders and spheres. The questions are mostly direct use of a formula, so learning the formulas well is the whole game. This tutorial lists them with examples and ends with fifteen exam-style questions with worked answers. Unless stated otherwise, take &pi; = 22/7.</p>
+
+<h2>1. Plane Figures (2D)</h2>
+<ul>
+<li><strong>Rectangle</strong> (length l, breadth b): area = lb; perimeter = 2(l + b); diagonal = &radic;(l<sup>2</sup> + b<sup>2</sup>).</li>
+<li><strong>Square</strong> (side a): area = a<sup>2</sup>; perimeter = 4a; diagonal = a&radic;2; area = (diagonal)<sup>2</sup> / 2.</li>
+<li><strong>Triangle:</strong> area = &frac12; &times; base &times; height. With sides a, b, c and s = (a + b + c)/2, <strong>Heron's formula</strong> gives area = &radic;[s(s &minus; a)(s &minus; b)(s &minus; c)].</li>
+<li><strong>Equilateral triangle</strong> (side a): area = (&radic;3/4)a<sup>2</sup>; height = (&radic;3/2)a.</li>
+<li><strong>Parallelogram:</strong> area = base &times; height.</li>
+<li><strong>Rhombus</strong> (diagonals d<sub>1</sub>, d<sub>2</sub>): area = &frac12;d<sub>1</sub>d<sub>2</sub>. The diagonals bisect each other at right angles, so side = &radic;[(d<sub>1</sub>/2)<sup>2</sup> + (d<sub>2</sub>/2)<sup>2</sup>].</li>
+<li><strong>Trapezium</strong> (parallel sides a, b, height h): area = &frac12;(a + b)h.</li>
+<li><strong>Circle</strong> (radius r): area = &pi;r<sup>2</sup>; circumference = 2&pi;r. A <strong>sector</strong> of angle &theta; has area (&theta;/360) &times; &pi;r<sup>2</sup> and arc length (&theta;/360) &times; 2&pi;r.</li>
+</ul>
+
+<h2>2. Paths and Borders</h2>
+<p>For a path of width w running <strong>outside</strong> a rectangle l &times; b, the outer rectangle is (l + 2w) &times; (b + 2w), and the path's area is outer area &minus; inner area. For a path inside, subtract 2w instead.</p>
+
+<h2>3. Solid Figures (3D)</h2>
+<ul>
+<li><strong>Cuboid</strong> (l, b, h): volume = lbh; total surface area = 2(lb + bh + hl); diagonal = &radic;(l<sup>2</sup> + b<sup>2</sup> + h<sup>2</sup>).</li>
+<li><strong>Cube</strong> (side a): volume = a<sup>3</sup>; total surface area = 6a<sup>2</sup>; diagonal = a&radic;3.</li>
+<li><strong>Right circular cylinder</strong> (r, h): volume = &pi;r<sup>2</sup>h; curved surface = 2&pi;rh; total surface = 2&pi;r(r + h).</li>
+<li><strong>Right circular cone</strong> (r, h, slant height l = &radic;(r<sup>2</sup> + h<sup>2</sup>)): volume = &#8531;&pi;r<sup>2</sup>h; curved surface = &pi;rl; total surface = &pi;r(l + r).</li>
+<li><strong>Sphere</strong> (r): volume = &#8532;&pi;r<sup>3</sup>; surface area = 4&pi;r<sup>2</sup>.</li>
+<li><strong>Hemisphere</strong> (r): volume = &#8532;&pi;r<sup>3</sup>; curved surface = 2&pi;r<sup>2</sup>; total surface = 3&pi;r<sup>2</sup>.</li>
+<li><strong>Right prism:</strong> volume = area of base &times; height. <strong>Pyramid:</strong> volume = &#8531; &times; area of base &times; height.</li>
+</ul>
+<p>A cone has one third of the volume of a cylinder with the same base and height.</p>
+
+<h2>4. Melting and Recasting</h2>
+<p>When a solid is melted and made into another shape, the <strong>volume stays the same</strong>. Set the two volume formulas equal; &pi; usually cancels.</p>
+
+<h2>5. Percentage Changes</h2>
+<p>Area depends on two lengths and volume on three. If every length of a figure is multiplied by k, its area is multiplied by k<sup>2</sup> and its volume by k<sup>3</sup>: doubling the radius of a sphere makes its volume 8 times as large. If the length of a rectangle goes up 20% and the breadth down 10%, the area becomes 1.2 &times; 0.9 = 1.08 times, an increase of 8%. Our <a href="/content/guides/percentages-government-exams-practice/">percentages tutorial</a> explains successive changes like this.</p>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer. Take &pi; = 22/7.</p>
+
+<p><strong>1.</strong> A rectangle is 24 cm long and 10 cm wide. Find its diagonal.</p>
+<details><summary>Show answer</summary><p><strong>26 cm.</strong> &radic;(576 + 100) = &radic;676.</p></details>
+
+<p><strong>2.</strong> Find the area of a triangle with sides 13 cm, 14 cm and 15 cm.</p>
+<details><summary>Show answer</summary><p><strong>84 cm<sup>2</sup>.</strong> s = 21; &radic;(21 &times; 8 &times; 7 &times; 6) = &radic;7,056 = 84.</p></details>
+
+<p><strong>3.</strong> Find the area of an equilateral triangle of side 12 cm.</p>
+<details><summary>Show answer</summary><p><strong>36&radic;3 cm<sup>2</sup>.</strong> (&radic;3/4) &times; 144.</p></details>
+
+<p><strong>4.</strong> The diagonals of a rhombus are 16 cm and 12 cm. Find its area and side.</p>
+<details><summary>Show answer</summary><p><strong>Area 96 cm<sup>2</sup>, side 10 cm.</strong> &frac12; &times; 16 &times; 12 = 96; side = &radic;(8<sup>2</sup> + 6<sup>2</sup>).</p></details>
+
+<p><strong>5.</strong> The circumference of a circle is 44 cm. Find its area.</p>
+<details><summary>Show answer</summary><p><strong>154 cm<sup>2</sup>.</strong> 2&pi;r = 44 gives r = 7; &pi;r<sup>2</sup> = 22/7 &times; 49.</p></details>
+
+<p><strong>6.</strong> Find the area of a sector of a circle of radius 14 cm with an angle of 90&deg;.</p>
+<details><summary>Show answer</summary><p><strong>154 cm<sup>2</sup>.</strong> The whole circle is 22/7 &times; 196 = 616; a quarter is 154.</p></details>
+
+<p><strong>7.</strong> A park is 60 m by 40 m. A path 2.5 m wide runs around it on the outside. Find the area of the path.</p>
+<details><summary>Show answer</summary><p><strong>525 m<sup>2</sup>.</strong> Outer rectangle 65 &times; 45 = 2,925; minus 2,400.</p></details>
+
+<p><strong>8.</strong> The length of a rectangle is increased by 20% and its breadth decreased by 10%. What is the change in its area?</p>
+<details><summary>Show answer</summary><p><strong>8% increase.</strong> 1.2 &times; 0.9 = 1.08.</p></details>
+
+<p><strong>9.</strong> Find the volume and total surface area of a cuboid 12 cm &times; 8 cm &times; 6 cm.</p>
+<details><summary>Show answer</summary><p><strong>Volume 576 cm<sup>3</sup>, surface area 432 cm<sup>2</sup>.</strong> 2(96 + 48 + 72) = 432.</p></details>
+
+<p><strong>10.</strong> The volume of a cube is 343 cm<sup>3</sup>. Find its total surface area.</p>
+<details><summary>Show answer</summary><p><strong>294 cm<sup>2</sup>.</strong> Side 7 cm; 6 &times; 49.</p></details>
+
+<p><strong>11.</strong> A cylinder has radius 7 cm and height 10 cm. Find its volume and curved surface area.</p>
+<details><summary>Show answer</summary><p><strong>Volume 1,540 cm<sup>3</sup>, curved surface 440 cm<sup>2</sup>.</strong> 22/7 &times; 49 &times; 10 and 2 &times; 22/7 &times; 7 &times; 10.</p></details>
+
+<p><strong>12.</strong> A cone has radius 6 cm and height 8 cm. Find its slant height, curved surface area and volume in terms of &pi;.</p>
+<details><summary>Show answer</summary><p><strong>Slant 10 cm, curved surface 60&pi; cm<sup>2</sup>, volume 96&pi; cm<sup>3</sup>.</strong> l = &radic;(36 + 64); &pi; &times; 6 &times; 10; &#8531; &times; &pi; &times; 36 &times; 8.</p></details>
+
+<p><strong>13.</strong> Find the volume and surface area of a sphere of radius 21 cm.</p>
+<details><summary>Show answer</summary><p><strong>Volume 38,808 cm<sup>3</sup>, surface area 5,544 cm<sup>2</sup>.</strong> &#8532; &times; 22/7 &times; 9,261 and 4 &times; 22/7 &times; 441.</p></details>
+
+<p><strong>14.</strong> Find the total surface area of a solid hemisphere of radius 7 cm.</p>
+<details><summary>Show answer</summary><p><strong>462 cm<sup>2</sup>.</strong> 3&pi;r<sup>2</sup> = 3 &times; 154.</p></details>
+
+<p><strong>15.</strong> A metal sphere of radius 6 cm is melted and recast into a cylinder of radius 4 cm. Find the height of the cylinder.</p>
+<details><summary>Show answer</summary><p><strong>18 cm.</strong> &#8532;&pi; &times; 216 = &pi; &times; 16 &times; h, so 288 = 16h.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Using height instead of slant height</strong> for the curved surface of a cone.</li>
+<li><strong>Forgetting the flat face</strong> of a solid hemisphere (total surface is 3&pi;r<sup>2</sup>, not 2&pi;r<sup>2</sup>).</li>
+<li><strong>Mixing units.</strong> Convert metres and centimetres to one unit before you start; 1 m<sup>3</sup> = 1,000 litres.</li>
+<li><strong>Using diameter for radius.</strong> Read whether the question gives the radius or the diameter.</li>
+<li><strong>Treating a percentage change in length as the same change in area.</strong> Area changes by the square of the factor.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Write all the formulas in this tutorial on one page and read it every day for two weeks. Practise with &pi; = 22/7 and radii that are multiples of 7, because exam questions usually use them. Recasting questions combine two formulas, so do a few every day once the single-formula questions are easy.</p>
+""",
+    },
+    {
+        'title': 'Algebra for SSC and CDS Exams: Identities, Equations, Surds and 15 Practice Questions',
+        'slug': 'algebra-identities-government-exams-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 28),
+        'excerpt': 'Algebra questions in SSC, railway and CDS exams use a small set of identities, the x + 1/x shortcuts, linear and quadratic equations and surds. Learn them with examples, then try 15 practice questions with worked answers.',
+        'meta_description': 'Algebra for SSC, railway and CDS exams: identities, x + 1/x shortcuts, a+b+c = 0 rule, linear and quadratic equations, surds and 15 solved questions.',
+        'content': """<p>The SSC CGL and CHSL notices list "basic algebraic identities of school algebra, elementary surds and graphs of linear equations"; the railway notices list elementary algebra; and the CDS notice lists polynomials, factors, quadratic equations, simultaneous linear equations and laws of indices. The good news is that SSC algebra questions repeat a small set of patterns. Learn the identities and the shortcuts below and most questions take under a minute. This tutorial ends with fifteen exam-style questions with worked answers.</p>
+
+<h2>1. The Identities to Learn by Heart</h2>
+<ul>
+<li>(a + b)<sup>2</sup> = a<sup>2</sup> + 2ab + b<sup>2</sup></li>
+<li>(a &minus; b)<sup>2</sup> = a<sup>2</sup> &minus; 2ab + b<sup>2</sup></li>
+<li>a<sup>2</sup> &minus; b<sup>2</sup> = (a + b)(a &minus; b)</li>
+<li>(a + b)<sup>2</sup> &minus; (a &minus; b)<sup>2</sup> = 4ab</li>
+<li>(a + b)<sup>3</sup> = a<sup>3</sup> + b<sup>3</sup> + 3ab(a + b)</li>
+<li>(a &minus; b)<sup>3</sup> = a<sup>3</sup> &minus; b<sup>3</sup> &minus; 3ab(a &minus; b)</li>
+<li>a<sup>3</sup> + b<sup>3</sup> = (a + b)(a<sup>2</sup> &minus; ab + b<sup>2</sup>)</li>
+<li>a<sup>3</sup> &minus; b<sup>3</sup> = (a &minus; b)(a<sup>2</sup> + ab + b<sup>2</sup>)</li>
+<li>a<sup>3</sup> + b<sup>3</sup> + c<sup>3</sup> &minus; 3abc = (a + b + c)(a<sup>2</sup> + b<sup>2</sup> + c<sup>2</sup> &minus; ab &minus; bc &minus; ca)</li>
+</ul>
+<p>The last one gives a favourite exam rule: <strong>if a + b + c = 0, then a<sup>3</sup> + b<sup>3</sup> + c<sup>3</sup> = 3abc.</strong></p>
+<p>Identities also make mental arithmetic fast: 98<sup>2</sup> = (100 &minus; 2)<sup>2</sup> = 10,000 &minus; 400 + 4 = 9,604, and 105 &times; 95 = 100<sup>2</sup> &minus; 5<sup>2</sup> = 9,975.</p>
+
+<h2>2. The x + 1/x Shortcuts</h2>
+<p>If x + 1/x = k, then:</p>
+<ul>
+<li>x<sup>2</sup> + 1/x<sup>2</sup> = k<sup>2</sup> &minus; 2</li>
+<li>x<sup>3</sup> + 1/x<sup>3</sup> = k<sup>3</sup> &minus; 3k</li>
+</ul>
+<p>If x &minus; 1/x = k, then x<sup>2</sup> + 1/x<sup>2</sup> = k<sup>2</sup> + 2 and x<sup>3</sup> &minus; 1/x<sup>3</sup> = k<sup>3</sup> + 3k.</p>
+
+<h2>3. The Value-Putting Trick</h2>
+<p>When a question says "if a + b + c = 0, find ..." or gives a condition with many possible values, pick simple numbers that satisfy the condition (a = 1, b = 1, c = &minus;2) and test the options. This is often faster than algebra in an objective exam, but check that your numbers do not make any denominator zero.</p>
+
+<h2>4. Linear Equations</h2>
+<p>For one variable, collect the x terms on one side and the numbers on the other. For two equations in two variables, use substitution or elimination.</p>
+<p>The <strong>graph</strong> of ax + by = c is a straight line. It cuts the x-axis at x = c/a (put y = 0) and the y-axis at y = c/b (put x = 0). The triangle it forms with the two axes has area &frac12; &times; (x-intercept) &times; (y-intercept).</p>
+
+<h2>5. Quadratic Equations</h2>
+<p>For ax<sup>2</sup> + bx + c = 0, the sum of the roots is <strong>&minus;b/a</strong> and the product is <strong>c/a</strong>. To solve, split the middle term: x<sup>2</sup> &minus; 7x + 12 = (x &minus; 3)(x &minus; 4), so x = 3 or 4. The roots are real when b<sup>2</sup> &minus; 4ac &ge; 0.</p>
+
+<h2>6. Indices and Surds</h2>
+<ul>
+<li>a<sup>m</sup> &times; a<sup>n</sup> = a<sup>m+n</sup>; a<sup>m</sup> / a<sup>n</sup> = a<sup>m&minus;n</sup>; (a<sup>m</sup>)<sup>n</sup> = a<sup>mn</sup>; a<sup>0</sup> = 1; a<sup>&minus;n</sup> = 1/a<sup>n</sup>.</li>
+<li>To solve 2<sup>x+3</sup> = 32, write both sides with the same base: 2<sup>x+3</sup> = 2<sup>5</sup>, so x = 2.</li>
+<li>To <strong>rationalise</strong> 1/(&radic;a &minus; &radic;b), multiply top and bottom by (&radic;a + &radic;b): the bottom becomes a &minus; b.</li>
+</ul>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer.</p>
+
+<p><strong>1.</strong> If a + b = 10 and ab = 21, find a<sup>2</sup> + b<sup>2</sup>.</p>
+<details><summary>Show answer</summary><p><strong>58.</strong> (a + b)<sup>2</sup> &minus; 2ab = 100 &minus; 42.</p></details>
+
+<p><strong>2.</strong> If a &minus; b = 4 and ab = 12, find a + b (a and b positive).</p>
+<details><summary>Show answer</summary><p><strong>8.</strong> (a + b)<sup>2</sup> = (a &minus; b)<sup>2</sup> + 4ab = 16 + 48 = 64.</p></details>
+
+<p><strong>3.</strong> If a + b = 5 and ab = 6, find a<sup>3</sup> + b<sup>3</sup>.</p>
+<details><summary>Show answer</summary><p><strong>35.</strong> (a + b)<sup>3</sup> &minus; 3ab(a + b) = 125 &minus; 90. (Check: a = 2, b = 3 gives 8 + 27.)</p></details>
+
+<p><strong>4.</strong> If x + 1/x = 4, find x<sup>2</sup> + 1/x<sup>2</sup>.</p>
+<details><summary>Show answer</summary><p><strong>14.</strong> 4<sup>2</sup> &minus; 2.</p></details>
+
+<p><strong>5.</strong> If x + 1/x = 3, find x<sup>3</sup> + 1/x<sup>3</sup>.</p>
+<details><summary>Show answer</summary><p><strong>18.</strong> 27 &minus; 9.</p></details>
+
+<p><strong>6.</strong> If x &minus; 1/x = 5, find x<sup>2</sup> + 1/x<sup>2</sup>.</p>
+<details><summary>Show answer</summary><p><strong>27.</strong> 25 + 2.</p></details>
+
+<p><strong>7.</strong> If a + b + c = 0, find (a<sup>3</sup> + b<sup>3</sup> + c<sup>3</sup>) / abc.</p>
+<details><summary>Show answer</summary><p><strong>3.</strong> a<sup>3</sup> + b<sup>3</sup> + c<sup>3</sup> = 3abc. (Check with 1, 1, &minus;2: 1 + 1 &minus; 8 = &minus;6, and abc = &minus;2.)</p></details>
+
+<p><strong>8.</strong> Simplify (0.75<sup>3</sup> &minus; 0.25<sup>3</sup>) / (0.75<sup>2</sup> + 0.75 &times; 0.25 + 0.25<sup>2</sup>).</p>
+<details><summary>Show answer</summary><p><strong>0.5.</strong> This is (a<sup>3</sup> &minus; b<sup>3</sup>) / (a<sup>2</sup> + ab + b<sup>2</sup>) = a &minus; b.</p></details>
+
+<p><strong>9.</strong> Find 98<sup>2</sup> using an identity.</p>
+<details><summary>Show answer</summary><p><strong>9,604.</strong> (100 &minus; 2)<sup>2</sup> = 10,000 &minus; 400 + 4.</p></details>
+
+<p><strong>10.</strong> Solve 3x &minus; 7 = 2x + 5.</p>
+<details><summary>Show answer</summary><p><strong>x = 12.</strong></p></details>
+
+<p><strong>11.</strong> Solve 2x + 3y = 12 and x &minus; y = 1.</p>
+<details><summary>Show answer</summary><p><strong>x = 3, y = 2.</strong> x = 1 + y, so 2 + 5y = 12.</p></details>
+
+<p><strong>12.</strong> Find the area of the triangle formed by the line 3x + 4y = 12 and the two axes.</p>
+<details><summary>Show answer</summary><p><strong>6 square units.</strong> Intercepts x = 4 and y = 3; &frac12; &times; 4 &times; 3.</p></details>
+
+<p><strong>13.</strong> Find the roots of x<sup>2</sup> &minus; 7x + 12 = 0, and their sum and product.</p>
+<details><summary>Show answer</summary><p><strong>Roots 3 and 4; sum 7, product 12.</strong> Sum = &minus;(&minus;7)/1, product = 12/1.</p></details>
+
+<p><strong>14.</strong> Rationalise 1/(&radic;5 &minus; &radic;3).</p>
+<details><summary>Show answer</summary><p><strong>(&radic;5 + &radic;3)/2.</strong> Multiplying by (&radic;5 + &radic;3) makes the bottom 5 &minus; 3 = 2.</p></details>
+
+<p><strong>15.</strong> If 2<sup>x+3</sup> = 32, find x.</p>
+<details><summary>Show answer</summary><p><strong>x = 2.</strong> 32 = 2<sup>5</sup>, so x + 3 = 5.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Writing (a + b)<sup>2</sup> = a<sup>2</sup> + b<sup>2</sup>.</strong> The 2ab term is the most common thing students lose.</li>
+<li><strong>Mixing up the signs</strong> in x + 1/x and x &minus; 1/x shortcuts (&minus;2 for plus, +2 for minus).</li>
+<li><strong>Forgetting the minus sign</strong> in the sum of roots, &minus;b/a.</li>
+<li><strong>Choosing value-putting numbers that make a denominator zero.</strong></li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Write the identities and the x + 1/x results on a card and revise them daily. Practise ten questions a day, first by algebra and then by value-putting, so that you can choose the faster method in the exam. Algebra in SSC papers often sits next to geometry and mensuration questions, and our <a href="/content/guides/mensuration-2d-3d-government-exams-practice/">mensuration tutorial</a> covers the formulas for those.</p>
+""",
+    },
+    {
+        'title': 'Geometry and Trigonometry for SSC and CDS Exams: Key Theorems, Ratios and 15 Practice Questions',
+        'slug': 'geometry-trigonometry-government-exams-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2026, 12, 30),
+        'excerpt': 'Geometry and trigonometry are in the maths syllabus of SSC CGL, CHSL, the railway exams and CDS. Learn the triangle centres, circle theorems, trigonometric ratios, identities and heights and distances, then try 15 practice questions.',
+        'meta_description': 'Geometry and trigonometry for SSC, railway and CDS exams: triangle centres, circles and tangents, trig values, identities, heights and distances, 15 questions.',
+        'content': """<p>The SSC CGL and CHSL notices list triangles and their centres, congruence and similarity, circles with chords and tangents, and trigonometric ratios, identities, complementary angles and heights and distances. The railway notices list geometry and trigonometry, and the CDS notice lists theorems on triangles, parallelograms and circles, loci, and trigonometry for angles from 0&deg; to 90&deg;. Most questions use a short list of facts. This tutorial collects those facts with examples and ends with fifteen exam-style questions with worked answers.</p>
+
+<h2>1. Lines and Angles</h2>
+<ul>
+<li>Complementary angles add up to 90&deg;; supplementary angles add up to 180&deg;.</li>
+<li>When a line crosses two parallel lines, <strong>alternate angles are equal</strong>, <strong>corresponding angles are equal</strong>, and co-interior angles add up to 180&deg;.</li>
+<li>Vertically opposite angles are equal.</li>
+</ul>
+
+<h2>2. Triangles</h2>
+<ul>
+<li>The angles of a triangle add up to 180&deg;. An <strong>exterior angle</strong> equals the sum of the two opposite interior angles.</li>
+<li>The sum of any two sides is greater than the third side.</li>
+<li><strong>Pythagoras:</strong> in a right triangle, hypotenuse<sup>2</sup> = sum of the squares of the other two sides. Common triples: 3-4-5, 5-12-13, 8-15-17, 7-24-25.</li>
+<li><strong>Congruence</strong> tests: SSS, SAS, ASA (or AAS) and RHS.</li>
+<li><strong>Similar triangles</strong> have equal angles and proportional sides. The ratio of their areas is the <strong>square</strong> of the ratio of their sides.</li>
+</ul>
+
+<h2>3. The Four Centres of a Triangle</h2>
+<ul>
+<li><strong>Centroid (G):</strong> where the medians meet. It divides each median in the ratio <strong>2 : 1</strong> from the vertex.</li>
+<li><strong>Incentre (I):</strong> where the angle bisectors meet; the centre of the inscribed circle. &ang;BIC = 90&deg; + A/2.</li>
+<li><strong>Circumcentre (O):</strong> where the perpendicular bisectors of the sides meet; the centre of the circle through the three vertices. For an acute angle A, &ang;BOC = 2A.</li>
+<li><strong>Orthocentre (H):</strong> where the altitudes meet. &ang;BHC = 180&deg; &minus; A.</li>
+</ul>
+<p>In an equilateral triangle all four centres are the same point.</p>
+
+<h2>4. Polygons</h2>
+<p>The interior angles of an n-sided polygon add up to <strong>(n &minus; 2) &times; 180&deg;</strong>. The exterior angles of any polygon add up to 360&deg;, so each exterior angle of a regular polygon is 360&deg;/n.</p>
+
+<h2>5. Circles</h2>
+<ul>
+<li>The angle a chord makes at the centre is <strong>twice</strong> the angle it makes at any point on the remaining part of the circle.</li>
+<li>The angle in a semicircle is 90&deg;. Angles in the same segment are equal.</li>
+<li>The perpendicular from the centre to a chord bisects the chord.</li>
+<li>In a <strong>cyclic quadrilateral</strong>, opposite angles add up to 180&deg;.</li>
+<li>A <strong>tangent</strong> is perpendicular to the radius at the point of contact. The two tangents from an outside point are equal, and each has length &radic;(d<sup>2</sup> &minus; r<sup>2</sup>), where d is the distance of the point from the centre.</li>
+<li>For two circles with radii r<sub>1</sub> and r<sub>2</sub> and centres d apart, the <strong>direct common tangent</strong> has length &radic;[d<sup>2</sup> &minus; (r<sub>1</sub> &minus; r<sub>2</sub>)<sup>2</sup>] and the <strong>transverse common tangent</strong> &radic;[d<sup>2</sup> &minus; (r<sub>1</sub> + r<sub>2</sub>)<sup>2</sup>].</li>
+</ul>
+
+<h2>6. Trigonometric Ratios</h2>
+<p>In a right triangle, for an angle &theta;: sin &theta; = opposite/hypotenuse, cos &theta; = adjacent/hypotenuse, tan &theta; = opposite/adjacent. Their reciprocals are cosec, sec and cot.</p>
+<table>
+<thead><tr><th>&theta;</th><th>0&deg;</th><th>30&deg;</th><th>45&deg;</th><th>60&deg;</th><th>90&deg;</th></tr></thead>
+<tbody>
+<tr><td>sin</td><td>0</td><td>1/2</td><td>1/&radic;2</td><td>&radic;3/2</td><td>1</td></tr>
+<tr><td>cos</td><td>1</td><td>&radic;3/2</td><td>1/&radic;2</td><td>1/2</td><td>0</td></tr>
+<tr><td>tan</td><td>0</td><td>1/&radic;3</td><td>1</td><td>&radic;3</td><td>not defined</td></tr>
+</tbody>
+</table>
+<p><strong>Identities:</strong> sin<sup>2</sup>&theta; + cos<sup>2</sup>&theta; = 1; 1 + tan<sup>2</sup>&theta; = sec<sup>2</sup>&theta;; 1 + cot<sup>2</sup>&theta; = cosec<sup>2</sup>&theta;.</p>
+<p><strong>Complementary angles:</strong> sin(90&deg; &minus; &theta;) = cos &theta;, tan(90&deg; &minus; &theta;) = cot &theta;, sec(90&deg; &minus; &theta;) = cosec &theta;. So sin 20&deg; / cos 70&deg; = 1.</p>
+<p><strong>Degrees and radians:</strong> &pi; radians = 180&deg;, so 3&pi;/4 radians = 135&deg;.</p>
+
+<h2>7. Heights and Distances</h2>
+<p>The <strong>angle of elevation</strong> is measured upwards from the horizontal to an object above you; the <strong>angle of depression</strong> is measured downwards to an object below. Draw a right triangle and use tan = height / distance. Remember tan 30&deg; = 1/&radic;3, tan 45&deg; = 1 and tan 60&deg; = &radic;3.</p>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer.</p>
+
+<p><strong>1.</strong> An angle is twice its complement. Find the angle.</p>
+<details><summary>Show answer</summary><p><strong>60&deg;.</strong> x = 2(90 &minus; x), so 3x = 180.</p></details>
+
+<p><strong>2.</strong> The angles of a triangle are in the ratio 2 : 3 : 4. Find the largest angle.</p>
+<details><summary>Show answer</summary><p><strong>80&deg;.</strong> 9 parts = 180&deg;, so the angles are 40&deg;, 60&deg; and 80&deg;.</p></details>
+
+<p><strong>3.</strong> An exterior angle of a triangle is 110&deg; and one of the opposite interior angles is 45&deg;. Find the other.</p>
+<details><summary>Show answer</summary><p><strong>65&deg;.</strong> 110 &minus; 45.</p></details>
+
+<p><strong>4.</strong> AD is a median of triangle ABC and G is the centroid. If AD = 12 cm, find AG.</p>
+<details><summary>Show answer</summary><p><strong>8 cm.</strong> AG : GD = 2 : 1.</p></details>
+
+<p><strong>5.</strong> I is the incentre of triangle ABC and &ang;A = 70&deg;. Find &ang;BIC.</p>
+<details><summary>Show answer</summary><p><strong>125&deg;.</strong> 90 + 70/2.</p></details>
+
+<p><strong>6.</strong> O is the circumcentre of triangle ABC and &ang;A = 50&deg;. Find &ang;BOC.</p>
+<details><summary>Show answer</summary><p><strong>100&deg;.</strong> The angle at the centre is twice the angle at the circle.</p></details>
+
+<p><strong>7.</strong> Two similar triangles have corresponding sides in the ratio 3 : 5. Find the ratio of their areas.</p>
+<details><summary>Show answer</summary><p><strong>9 : 25.</strong> Areas go as the square of the sides.</p></details>
+
+<p><strong>8.</strong> Each exterior angle of a regular polygon is 24&deg;. How many sides does it have?</p>
+<details><summary>Show answer</summary><p><strong>15.</strong> 360 / 24.</p></details>
+
+<p><strong>9.</strong> A point is 13 cm from the centre of a circle of radius 5 cm. Find the length of the tangent from the point.</p>
+<details><summary>Show answer</summary><p><strong>12 cm.</strong> &radic;(169 &minus; 25).</p></details>
+
+<p><strong>10.</strong> In a cyclic quadrilateral ABCD, &ang;A = 75&deg;. Find &ang;C.</p>
+<details><summary>Show answer</summary><p><strong>105&deg;.</strong> Opposite angles add up to 180&deg;.</p></details>
+
+<p><strong>11.</strong> Two circles of radii 8 cm and 3 cm have their centres 13 cm apart. Find the length of a direct common tangent.</p>
+<details><summary>Show answer</summary><p><strong>12 cm.</strong> &radic;[169 &minus; (8 &minus; 3)<sup>2</sup>] = &radic;144.</p></details>
+
+<p><strong>12.</strong> Find the value of sin<sup>2</sup>30&deg; + cos<sup>2</sup>60&deg; + tan<sup>2</sup>45&deg;.</p>
+<details><summary>Show answer</summary><p><strong>3/2.</strong> 1/4 + 1/4 + 1.</p></details>
+
+<p><strong>13.</strong> If sin &theta; = 3/5 and &theta; is acute, find tan &theta;.</p>
+<details><summary>Show answer</summary><p><strong>3/4.</strong> Opposite 3, hypotenuse 5, so adjacent 4.</p></details>
+
+<p><strong>14.</strong> Simplify (1 &minus; sin<sup>2</sup>&theta;) sec<sup>2</sup>&theta;.</p>
+<details><summary>Show answer</summary><p><strong>1.</strong> 1 &minus; sin<sup>2</sup>&theta; = cos<sup>2</sup>&theta;, and cos<sup>2</sup>&theta; &times; sec<sup>2</sup>&theta; = 1.</p></details>
+
+<p><strong>15.</strong> From a point 30 m from the foot of a tower, the angle of elevation of its top is 60&deg;. Find the height of the tower.</p>
+<details><summary>Show answer</summary><p><strong>30&radic;3 m (about 52 m).</strong> tan 60&deg; = h / 30.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Mixing up the triangle centres.</strong> Medians give the centroid, angle bisectors the incentre, perpendicular bisectors the circumcentre, altitudes the orthocentre.</li>
+<li><strong>Using the ratio of sides for areas</strong> of similar triangles. Square it.</li>
+<li><strong>Swapping the values of sin and cos</strong> at 30&deg; and 60&deg;. Remember sin rises from 0 to 1 as the angle grows, and cos falls.</li>
+<li><strong>Drawing the angle of depression at the wrong place.</strong> It is measured from the horizontal line at the observer's eye.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Draw a rough figure for every geometry question; most mistakes come from solving without one. Learn the trigonometry table until you can write it from memory in thirty seconds. Then do ten mixed questions a day. Geometry questions often use <a href="/content/guides/algebra-identities-government-exams-practice/">algebra</a>, and many lead into the area and volume formulas in our <a href="/content/guides/mensuration-2d-3d-government-exams-practice/">mensuration tutorial</a>.</p>
+""",
+    },
 ]
 
 
