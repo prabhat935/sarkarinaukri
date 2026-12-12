@@ -1,7 +1,7 @@
-{% load static wagtailcore_tags wagtailuserbar %}
+{% load static wagtailcore_tags wagtailuserbar lang %}
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{% if hindi %}hi{% else %}en{% endif %}">
     <head>
         <meta charset="utf-8" />
         <title>
@@ -97,6 +97,10 @@
         .util-size { display:inline-flex; gap:4px; flex:none; }
         .util-size button { border:1px solid #cbd5e1; background:#fff; color:#0b2e6b; font-weight:700; font-size:12px; line-height:1; padding:4px 7px; border-radius:4px; cursor:pointer; }
         .util-size button.on { background:#0b2e6b; color:#fff; border-color:#0b2e6b; }
+        .util-right { display:inline-flex; align-items:center; gap:8px; flex:none; }
+        .util-lang { border:1px solid #f97316; background:#fff7ed; color:#c2410c; font-weight:800; font-size:12px; line-height:1; padding:4px 9px; border-radius:4px; text-decoration:none; }
+        .util-lang:hover { background:#f97316; color:#fff; }
+        .hi-mode-note { background:#fff7ed; border-bottom:1px solid #fed7aa; color:#7c2d12; font-size:12.5px; padding:4px 0; }
         @media (max-width: 480px) { .util-note { font-size:11px; } .util-long { display:none; } }
         </style>
         {% block extra_css %}{% endblock %}
@@ -128,11 +132,14 @@
         {% block header %}
         <div class="util-strip">
             <div class="container util-inner">
-                <span class="util-note"><i class="fas fa-circle-info"></i> Independent <span class="util-long">job information </span>website &ndash; not a government site</span>
-                <span class="util-size" role="group" aria-label="Text size">
+                <span class="util-note"><i class="fas fa-circle-info"></i> {% if hindi %}{% t "Independent website – not a government site" %}{% else %}Independent <span class="util-long">job information </span>website &ndash; not a government site{% endif %}</span>
+                <span class="util-right">
+                {% if hindi %}<a class="util-lang" href="{% url 'set_language' %}?to=en&amp;next={{ request.get_full_path|urlencode }}" rel="nofollow" lang="en">English</a>{% else %}<a class="util-lang" href="{% url 'set_language' %}?to=hi&amp;next={{ request.get_full_path|urlencode }}" rel="nofollow" lang="hi">हिंदी</a>{% endif %}
+                <span class="util-size" role="group" aria-label="{% t "Text size" %}">
                     <button type="button" data-size="0.9" aria-label="Smaller text">A-</button>
                     <button type="button" data-size="1" aria-label="Normal text">A</button>
                     <button type="button" data-size="1.12" aria-label="Larger text">A+</button>
+                </span>
                 </span>
             </div>
         </div>
@@ -143,7 +150,7 @@
                         <div class="brand-icon">SN</div>
                         <div class="brand-text">
                             <span class="brand-name">Sarkari <strong>Naukri</strong></span>
-                            <small class="brand-sub">Independent Job Updates</small>
+                            <small class="brand-sub">{% t "Independent Job Updates" %}</small>
                         </div>
                     </a>
                     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#baseNavMenu" aria-controls="baseNavMenu" aria-expanded="false" aria-label="Toggle navigation">
@@ -151,23 +158,23 @@
                     </button>
                     <form action="/search/" method="get" class="header-search" role="search">
                         <i class="fas fa-search"></i>
-                        <input type="text" name="query" placeholder="Search jobs, exams, guides..." aria-label="Search" value="{{ request.GET.query|default:'' }}">
-                        <button type="submit">Search</button>
+                        <input type="text" name="query" placeholder="{% t "Search jobs, exams, guides..." %}" aria-label="{% t "Search" %}" value="{{ request.GET.query|default:'' }}">
+                        <button type="submit">{% t "Search" %}</button>
                     </form>
                     <div class="collapse navbar-collapse" id="baseNavMenu">
                         <ul class="navbar-nav ms-auto d-lg-none">
-                            <li class="nav-item"><a class="nav-link {% block nav_jobs %}{% endblock %}" href="{% url 'job_list' %}"><i class="fas fa-briefcase"></i> Jobs</a></li>
-                            {% if results_in_menu %}<li class="nav-item"><a class="nav-link {% block nav_results %}{% endblock %}" href="{% url 'result_list' %}"><i class="fas fa-chart-bar"></i> Results</a></li>{% endif %}
-                            {% if admit_cards_in_menu %}<li class="nav-item"><a class="nav-link {% block nav_admit %}{% endblock %}" href="{% url 'admit_card_list' %}"><i class="fas fa-id-card"></i> Admit Cards</a></li>{% endif %}
-                            {% if has_answer_keys %}<li class="nav-item"><a class="nav-link {% block nav_answer %}{% endblock %}" href="{% url 'answer_key_list' %}"><i class="fas fa-key"></i> Answer Keys</a></li>{% endif %}
-                            {% if has_syllabus %}<li class="nav-item"><a class="nav-link {% block nav_syllabus %}{% endblock %}" href="{% url 'syllabus_list' %}"><i class="fas fa-book"></i> Syllabus</a></li>{% endif %}
-                            {% if has_board_results %}<li class="nav-item"><a class="nav-link {% block nav_board %}{% endblock %}" href="{% url 'board_results' %}"><i class="fas fa-graduation-cap"></i> Board</a></li>{% endif %}
-                            {% if has_scholarships %}<li class="nav-item"><a class="nav-link {% block nav_scholar %}{% endblock %}" href="{% url 'scholarships' %}"><i class="fas fa-coins"></i> Scholarships</a></li>{% endif %}
-                            {% if has_notifications %}<li class="nav-item"><a class="nav-link {% block nav_alerts %}{% endblock %}" href="{% url 'important_notifications' %}"><i class="fas fa-bell"></i> Alerts</a></li>{% endif %}
-                            <li class="nav-item"><a class="nav-link" href="{% url 'eligibility_finder' %}"><i class="fas fa-user-check"></i> Eligible Jobs</a></li>
-                            <li class="nav-item"><a class="nav-link" href="{% url 'preparation_index' %}"><i class="fas fa-graduation-cap"></i> Preparation</a></li>
-                            <li class="nav-item"><a class="nav-link {% block nav_guides %}{% endblock %}" href="{% url 'article_list' %}"><i class="fas fa-book-open"></i> Guides</a></li>
-                            {% if has_faqs %}<li class="nav-item"><a class="nav-link {% block nav_faq %}{% endblock %}" href="{% url 'faq' %}"><i class="fas fa-question-circle"></i> FAQ</a></li>{% endif %}
+                            <li class="nav-item"><a class="nav-link {% block nav_jobs %}{% endblock %}" href="{% url 'job_list' %}"><i class="fas fa-briefcase"></i> {% t "Jobs" %}</a></li>
+                            {% if results_in_menu %}<li class="nav-item"><a class="nav-link {% block nav_results %}{% endblock %}" href="{% url 'result_list' %}"><i class="fas fa-chart-bar"></i> {% t "Results" %}</a></li>{% endif %}
+                            {% if admit_cards_in_menu %}<li class="nav-item"><a class="nav-link {% block nav_admit %}{% endblock %}" href="{% url 'admit_card_list' %}"><i class="fas fa-id-card"></i> {% t "Admit Cards" %}</a></li>{% endif %}
+                            {% if has_answer_keys %}<li class="nav-item"><a class="nav-link {% block nav_answer %}{% endblock %}" href="{% url 'answer_key_list' %}"><i class="fas fa-key"></i> {% t "Answer Keys" %}</a></li>{% endif %}
+                            {% if has_syllabus %}<li class="nav-item"><a class="nav-link {% block nav_syllabus %}{% endblock %}" href="{% url 'syllabus_list' %}"><i class="fas fa-book"></i> {% t "Syllabus" %}</a></li>{% endif %}
+                            {% if has_board_results %}<li class="nav-item"><a class="nav-link {% block nav_board %}{% endblock %}" href="{% url 'board_results' %}"><i class="fas fa-graduation-cap"></i> {% t "Board" %}</a></li>{% endif %}
+                            {% if has_scholarships %}<li class="nav-item"><a class="nav-link {% block nav_scholar %}{% endblock %}" href="{% url 'scholarships' %}"><i class="fas fa-coins"></i> {% t "Scholarships" %}</a></li>{% endif %}
+                            {% if has_notifications %}<li class="nav-item"><a class="nav-link {% block nav_alerts %}{% endblock %}" href="{% url 'important_notifications' %}"><i class="fas fa-bell"></i> {% t "Alerts" %}</a></li>{% endif %}
+                            <li class="nav-item"><a class="nav-link" href="{% url 'eligibility_finder' %}"><i class="fas fa-user-check"></i> {% t "Eligible Jobs" %}</a></li>
+                            <li class="nav-item"><a class="nav-link" href="{% url 'preparation_index' %}"><i class="fas fa-graduation-cap"></i> {% t "Preparation" %}</a></li>
+                            <li class="nav-item"><a class="nav-link {% block nav_guides %}{% endblock %}" href="{% url 'article_list' %}"><i class="fas fa-book-open"></i> {% t "Guides" %}</a></li>
+                            {% if has_faqs %}<li class="nav-item"><a class="nav-link {% block nav_faq %}{% endblock %}" href="{% url 'faq' %}"><i class="fas fa-question-circle"></i> {% t "FAQ" %}</a></li>{% endif %}
                         </ul>
                     </div>
                 </div>
@@ -177,36 +184,37 @@
             <nav class="sub-nav" aria-label="Sections">
                 <div class="container sub-nav-inner">
                     <ul class="sub-nav-list">
-                        <li><a href="/">Home</a></li>
-                        <li><a href="{% url 'job_list' %}"><span class="sub-nav-long">Latest </span>Jobs</a></li>
-                        {% if admit_cards_in_menu %}<li><a href="{% url 'admit_card_list' %}">Admit Card</a></li>{% endif %}
-                        {% if results_in_menu %}<li><a href="{% url 'result_list' %}">Results</a></li>{% endif %}
-                        {% if has_answer_keys %}<li><a href="{% url 'answer_key_list' %}">Answer Key</a></li>{% endif %}
-                        <li><a href="{% url 'eligibility_finder' %}">Eligible Jobs</a></li>
-                        <li><a href="{% url 'preparation_index' %}">Preparation</a></li>
-                        {% if has_syllabus %}<li><a href="{% url 'syllabus_list' %}">Syllabus</a></li>{% endif %}
-                        <li><a href="{% url 'article_list' %}">Exam Guides</a></li>
+                        <li><a href="/">{% t "Home" %}</a></li>
+                        <li><a href="{% url 'job_list' %}">{% if hindi %}{% t "Jobs" %}{% else %}<span class="sub-nav-long">Latest </span>Jobs{% endif %}</a></li>
+                        {% if admit_cards_in_menu %}<li><a href="{% url 'admit_card_list' %}">{% t "Admit Card" %}</a></li>{% endif %}
+                        {% if results_in_menu %}<li><a href="{% url 'result_list' %}">{% t "Results" %}</a></li>{% endif %}
+                        {% if has_answer_keys %}<li><a href="{% url 'answer_key_list' %}">{% t "Answer Key" %}</a></li>{% endif %}
+                        <li><a href="{% url 'eligibility_finder' %}">{% t "Eligible Jobs" %}</a></li>
+                        <li><a href="{% url 'preparation_index' %}">{% t "Preparation" %}</a></li>
+                        {% if has_syllabus %}<li><a href="{% url 'syllabus_list' %}">{% t "Syllabus" %}</a></li>{% endif %}
+                        <li><a href="{% url 'article_list' %}">{% t "Exam Guides" %}</a></li>
                     </ul>
                     <div class="dropdown sub-nav-more">
-                        <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">More</a>
+                        <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">{% t "More" %}</a>
                         <ul class="dropdown-menu dropdown-menu-end">
-                            <li><h6 class="dropdown-header">Jobs by qualification</h6></li>
-                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=10th">10th / ITI Jobs</a></li>
-                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=12th">12th Jobs</a></li>
-                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=graduate">Graduate Jobs</a></li>
-                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=engineering">Engineering Jobs</a></li>
-                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=pg">PG / CA / MBA Jobs</a></li>
+                            <li><h6 class="dropdown-header">{% t "Jobs by qualification" %}</h6></li>
+                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=10th">{% t "10th / ITI Jobs" %}</a></li>
+                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=12th">{% t "12th Jobs" %}</a></li>
+                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=graduate">{% t "Graduate Jobs" %}</a></li>
+                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=engineering">{% t "Engineering Jobs" %}</a></li>
+                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=pg">{% t "PG / CA / MBA Jobs" %}</a></li>
                             <li><hr class="dropdown-divider"></li>
-                            {% if has_scholarships %}<li><a class="dropdown-item" href="{% url 'scholarships' %}">Scholarships</a></li>{% endif %}
-                            {% if has_faqs %}<li><a class="dropdown-item" href="{% url 'faq' %}">FAQ</a></li>{% endif %}                            {% if has_closed_jobs %}<li><a class="dropdown-item" href="{% url 'job_list' %}?status=Closed">Closed Jobs</a></li>{% endif %}
-                            <li><a class="dropdown-item" href="{% url 'about_us' %}">About Us</a></li>
-                            <li><a class="dropdown-item" href="{% url 'about_authors' %}">Editorial Team</a></li>
-                            <li><a class="dropdown-item" href="{% url 'contact' %}">Contact Us</a></li>
+                            {% if has_scholarships %}<li><a class="dropdown-item" href="{% url 'scholarships' %}">{% t "Scholarships" %}</a></li>{% endif %}
+                            {% if has_faqs %}<li><a class="dropdown-item" href="{% url 'faq' %}">{% t "FAQ" %}</a></li>{% endif %}                            {% if has_closed_jobs %}<li><a class="dropdown-item" href="{% url 'job_list' %}?status=Closed">{% t "Closed Jobs" %}</a></li>{% endif %}
+                            <li><a class="dropdown-item" href="{% url 'about_us' %}">{% t "About Us" %}</a></li>
+                            <li><a class="dropdown-item" href="{% url 'about_authors' %}">{% t "Editorial Team" %}</a></li>
+                            <li><a class="dropdown-item" href="{% url 'contact' %}">{% t "Contact Us" %}</a></li>
                         </ul>
                 </div>
                 </div>
             </nav>
         </header>
+        {% if hindi %}<div class="hi-mode-note" lang="hi"><div class="container">{% t "hi_mode_note" %}</div></div>{% endif %}
         {% endblock header %}
 
         {% block content %}{% endblock %}
@@ -242,51 +250,51 @@
                 <div class="footer-content">
                     <div class="footer-brand">
                         <h3>Sarkari Naukri</h3>
-                        <p>Government job notifications, results and preparation guides for aspirants across India</p>
+                        <p>{% t "Government job notifications, results and preparation guides for aspirants across India" %}</p>
                         <a href="https://t.me/sarkari_naukri_results" target="_blank" rel="noopener" class="footer-telegram"
                            style="display:inline-flex;align-items:center;gap:8px;margin-top:10px;padding:8px 14px;border-radius:999px;background:#229ED9;color:#fff;font-weight:700;font-size:14px;text-decoration:none;">
-                            <i class="fab fa-telegram-plane"></i> Join our Telegram channel
+                            <i class="fab fa-telegram-plane"></i> {% t "Join our Telegram channel" %}
                         </a>
                     </div>
                     <div class="footer-links">
                         <div class="footer-column">
-                            <h4>Quick Links</h4>
+                            <h4>{% t "Quick Links" %}</h4>
                             <ul>
-                                <li><a href="{% url 'job_list' %}">Latest Jobs</a></li>
-                                <li><a href="{% url 'preparation_index' %}">Exam Preparation</a></li>
-                                {% if results_in_menu %}<li><a href="{% url 'result_list' %}">Exam Results</a></li>{% endif %}
-                                {% if admit_cards_in_menu %}<li><a href="{% url 'admit_card_list' %}">Admit Cards</a></li>{% endif %}
-                                {% if has_syllabus %}<li><a href="{% url 'syllabus_list' %}">Syllabus</a></li>{% endif %}
-                                {% if has_answer_keys %}<li><a href="{% url 'answer_key_list' %}">Answer Keys</a></li>{% endif %}
+                                <li><a href="{% url 'job_list' %}">{% t "Latest Jobs" %}</a></li>
+                                <li><a href="{% url 'preparation_index' %}">{% t "Exam Preparation" %}</a></li>
+                                {% if results_in_menu %}<li><a href="{% url 'result_list' %}">{% t "Exam Results" %}</a></li>{% endif %}
+                                {% if admit_cards_in_menu %}<li><a href="{% url 'admit_card_list' %}">{% t "Admit Cards" %}</a></li>{% endif %}
+                                {% if has_syllabus %}<li><a href="{% url 'syllabus_list' %}">{% t "Syllabus" %}</a></li>{% endif %}
+                                {% if has_answer_keys %}<li><a href="{% url 'answer_key_list' %}">{% t "Answer Keys" %}</a></li>{% endif %}
                             </ul>
                         </div>
                         <div class="footer-column">
-                            <h4>More</h4>
+                            <h4>{% t "More" %}</h4>
                             <ul>
-                                <li><a href="{% url 'article_list' %}">Exam Guides</a></li>                                {% if has_faqs %}<li><a href="{% url 'faq' %}">FAQ</a></li>{% endif %}
-                                {% if has_board_results %}<li><a href="{% url 'board_results' %}">Board Results</a></li>{% endif %}
-                                {% if has_scholarships %}<li><a href="{% url 'scholarships' %}">Scholarships</a></li>{% endif %}
-                                {% if has_notifications %}<li><a href="{% url 'important_notifications' %}">Notifications</a></li>{% endif %}
-                                {% if has_online_forms %}<li><a href="{% url 'online_forms' %}">Online Forms</a></li>{% endif %}
+                                <li><a href="{% url 'article_list' %}">{% t "Exam Guides" %}</a></li>                                {% if has_faqs %}<li><a href="{% url 'faq' %}">{% t "FAQ" %}</a></li>{% endif %}
+                                {% if has_board_results %}<li><a href="{% url 'board_results' %}">{% t "Board Results" %}</a></li>{% endif %}
+                                {% if has_scholarships %}<li><a href="{% url 'scholarships' %}">{% t "Scholarships" %}</a></li>{% endif %}
+                                {% if has_notifications %}<li><a href="{% url 'important_notifications' %}">{% t "Notifications" %}</a></li>{% endif %}
+                                {% if has_online_forms %}<li><a href="{% url 'online_forms' %}">{% t "Online Forms" %}</a></li>{% endif %}
                             </ul>
                         </div>
                         <div class="footer-column">
-                            <h4>Support</h4>
+                            <h4>{% t "Support" %}</h4>
                             <ul>
-                                <li><a href="{% url 'about_us' %}">About Us</a></li>
-                                <li><a href="{% url 'about_authors' %}">Editorial Team</a></li>
-                                <li><a href="{% url 'contact' %}">Contact Us</a></li>
-                                <li><a href="{% url 'privacy_policy' %}">Privacy Policy</a></li>
-                                <li><a href="{% url 'terms_of_service' %}">Terms of Service</a></li>
-                                <li><a href="{% url 'disclaimer' %}">Disclaimer</a></li>
+                                <li><a href="{% url 'about_us' %}">{% t "About Us" %}</a></li>
+                                <li><a href="{% url 'about_authors' %}">{% t "Editorial Team" %}</a></li>
+                                <li><a href="{% url 'contact' %}">{% t "Contact Us" %}</a></li>
+                                <li><a href="{% url 'privacy_policy' %}">{% t "Privacy Policy" %}</a></li>
+                                <li><a href="{% url 'terms_of_service' %}">{% t "Terms of Service" %}</a></li>
+                                <li><a href="{% url 'disclaimer' %}">{% t "Disclaimer" %}</a></li>
                             </ul>
                         </div>
                     </div>
                 </div>
                 <div class="footer-bottom">
                     <div class="copyright">
-                        <p class="independence-note" style="font-size:0.85em; opacity:0.85; margin-bottom:6px;">Sarkari Naukri is an independent website. It is not a government website and is not affiliated with any government body or recruiting agency. Always check the official notification and apply only on the official website linked in each post. <a href="{% url 'disclaimer' %}" style="color:inherit; text-decoration:underline;">Disclaimer</a></p>
-                        <p>&copy; 2026 Sarkari Naukri. All rights reserved.</p>
+                        <p class="independence-note" style="font-size:0.85em; opacity:0.85; margin-bottom:6px;">{% if hindi %}<span lang="hi">{% t "independence_note" %}</span>{% else %}Sarkari Naukri is an independent website. It is not a government website and is not affiliated with any government body or recruiting agency. Always check the official notification and apply only on the official website linked in each post.{% endif %} <a href="{% url 'disclaimer' %}" style="color:inherit; text-decoration:underline;">{% t "Disclaimer" %}</a></p>
+                        <p>&copy; 2026 Sarkari Naukri. {% t "All rights reserved." %}</p>
                     </div>
                 </div>
             </div>

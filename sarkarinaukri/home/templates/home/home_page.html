@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load static %}
+{% load static lang %}
 
 {% block body_class %}template-homepage{% endblock %}
 {% block title %}Sarkari Naukri 2026: Latest Govt Jobs, Admit Cards and Results{% endblock %}
@@ -174,10 +174,10 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
 {% if latest_updates %}
 <div class="upd-bar" aria-label="Latest updates">
     <div class="container upd-inner">
-        <span class="upd-label"><i class="fas fa-bullhorn"></i> Latest</span>
+        <span class="upd-label"><i class="fas fa-bullhorn"></i> {% t "Latest" %}</span>
         <div class="upd-window">
             <div class="upd-track">
-                {% for u in latest_updates %}<a href="{{ u.url }}" class="upd-item"><span class="upd-kind">{{ u.label }}</span> {{ u.title }}</a>{% endfor %}
+                {% for u in latest_updates %}<a href="{{ u.url }}" class="upd-item"><span class="upd-kind">{% t u.label %}</span> {{ u.title }}</a>{% endfor %}
             </div>
         </div>
     </div>
@@ -198,12 +198,12 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
 <section class="hp-head">
     <div class="container hp-head-inner">
         <div>
-            <h1 class="hp-title">Sarkari Naukri 2026: Latest Govt Jobs, Admit Cards and Results</h1>
-            <p class="hp-sub"><i class="fas fa-circle-check"></i> Independent website &middot; every post written from the official notification &middot; not a government site</p>
+            <h1 class="hp-title">{% if hindi %}{% t "hp_title" %}{% else %}Sarkari Naukri 2026: Latest Govt Jobs, Admit Cards and Results{% endif %}</h1>
+            <p class="hp-sub"><i class="fas fa-circle-check"></i> {% if hindi %}{% t "hp_sub" %}{% else %}Independent website &middot; every post written from the official notification &middot; not a government site{% endif %}</p>
         </div>
         <div class="hp-cta">
-            <a class="hp-btn hp-btn-main" href="{% url 'eligibility_finder' %}"><i class="fas fa-user-check"></i> Find jobs I can apply for</a>
-            <a class="hp-btn hp-btn-tg" href="https://t.me/sarkari_naukri_results" target="_blank" rel="noopener"><i class="fab fa-telegram-plane"></i> Telegram alerts</a>
+            <a class="hp-btn hp-btn-main" href="{% url 'eligibility_finder' %}"><i class="fas fa-user-check"></i> {% t "Find jobs I can apply for" %}</a>
+            <a class="hp-btn hp-btn-tg" href="https://t.me/sarkari_naukri_results" target="_blank" rel="noopener"><i class="fab fa-telegram-plane"></i> {% t "Telegram alerts" %}</a>
         </div>
     </div>
 </section>
@@ -212,40 +212,40 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
 <section class="board">
     <div class="container board-grid">
         <div class="board-col">
-            <h2 class="board-head bh-jobs"><i class="fas fa-briefcase"></i> Latest Jobs</h2>
+            <h2 class="board-head bh-jobs"><i class="fas fa-briefcase"></i> {% t "Latest Jobs" %}</h2>
             <ul class="board-list">
                 {% for job in board_jobs %}
                 <li><a href="{% url 'job_detail' job.pk %}">{% if job.is_new %}<span class="tag-new">NEW</span> {% endif %}{{ job.board_name }}</a>
-                    {% if job.application_end_date %}<span class="board-date">Last date {{ job.application_end_date|date:"d M" }}</span>{% endif %}{% if job.summary_hi %}<span class="tag-hi" lang="hi" title="Hindi summary on this page">हिंदी सार</span>{% endif %}</li>
+                    {% if job.application_end_date %}<span class="board-date">{% t "Last date" %} {{ job.application_end_date|date:"d M" }}</span>{% endif %}{% if job.summary_hi %}<span class="tag-hi" lang="hi" title="Hindi summary on this page">हिंदी सार</span>{% endif %}</li>
                 {% empty %}
-                <li><span>New job posts appear here as soon as they are published.</span></li>
+                <li><span>{% t "New job posts appear here as soon as they are published." %}</span></li>
                 {% endfor %}
             </ul>
-            <a class="board-more" href="{% url 'job_list' %}">View all jobs &raquo;</a>
+            <a class="board-more" href="{% url 'job_list' %}">{% t "View all jobs" %} &raquo;</a>
         </div>
         <div class="board-col">
-            <h2 class="board-head bh-admit"><i class="fas fa-id-card"></i> Admit Card</h2>
+            <h2 class="board-head bh-admit"><i class="fas fa-id-card"></i> {% t "Admit Card" %}</h2>
             <ul class="board-list">
                 {% for card in board_admit_cards %}
                 <li><a href="{% url 'admit_card_detail' card.pk %}">{% if card.is_new %}<span class="tag-new">NEW</span> {% endif %}{{ card.exam_name }}</a>
-                    {% if card.exam_date %}<span class="board-date">{% if card.exam_held %}Exam held {% else %}Exam {% endif %}{{ card.exam_date|date:"d M" }}</span>{% endif %}</li>
+                    {% if card.exam_date %}<span class="board-date">{% if card.exam_held %}{% t "Exam held" %} {% else %}{% t "Exam" %} {% endif %}{{ card.exam_date|date:"d M" }}</span>{% endif %}</li>
                 {% empty %}
-                <li><span>Admit cards appear here when recruiters release them.</span></li>
+                <li><span>{% t "Admit cards appear here when recruiters release them." %}</span></li>
                 {% endfor %}
             </ul>
-            <a class="board-more" href="{% url 'admit_card_list' %}">View all admit cards &raquo;</a>
+            <a class="board-more" href="{% url 'admit_card_list' %}">{% t "View all admit cards" %} &raquo;</a>
         </div>
         <div class="board-col">
-            <h2 class="board-head bh-result"><i class="fas fa-square-poll-vertical"></i> Result &amp; Answer Key</h2>
+            <h2 class="board-head bh-result"><i class="fas fa-square-poll-vertical"></i> {% t "Result & Answer Key" %}</h2>
             <ul class="board-list">
                 {% for r in board_results %}
                 <li><a href="{{ r.url }}">{% if r.is_new %}<span class="tag-new">NEW</span> {% endif %}{{ r.title }}</a>
-                    <span class="board-date">{{ r.kind }}{% if r.date %} &middot; {{ r.date|date:"d M" }}{% endif %}</span>{% if r.has_hi %}<span class="tag-hi" lang="hi" title="Hindi summary on this page">हिंदी सार</span>{% endif %}</li>
+                    <span class="board-date">{% t r.kind %}{% if r.date %} &middot; {{ r.date|date:"d M" }}{% endif %}</span>{% if r.has_hi %}<span class="tag-hi" lang="hi" title="Hindi summary on this page">हिंदी सार</span>{% endif %}</li>
                 {% empty %}
-                <li><span>Results and answer keys appear here when they are declared.</span></li>
+                <li><span>{% t "Results and answer keys appear here when they are declared." %}</span></li>
                 {% endfor %}
             </ul>
-            {% if results_in_menu %}<a class="board-more" href="{% url 'result_list' %}">View all results &raquo;</a>{% endif %}
+            {% if results_in_menu %}<a class="board-more" href="{% url 'result_list' %}">{% t "View all results" %} &raquo;</a>{% endif %}
         </div>
     </div>
 </section>
@@ -253,19 +253,19 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
 <!-- Important links -->
 <section class="quick">
     <div class="container">
-        <h2 class="quick-title"><i class="fas fa-link"></i> Important Links</h2>
+        <h2 class="quick-title"><i class="fas fa-link"></i> {% t "Important Links" %}</h2>
         <div class="quick-grid">
-            <a class="quick-item" href="{% url 'eligibility_finder' %}"><i class="fas fa-user-check"></i><span>Eligibility Finder</span></a>
-            <a class="quick-item" href="#closing-soon"><i class="fas fa-hourglass-half"></i><span>Closing Soon</span></a>
-            <a class="quick-item" href="#exam-dates"><i class="fas fa-calendar-check"></i><span>Exam Dates</span></a>
-            <a class="quick-item" href="{% url 'preparation_index' %}"><i class="fas fa-graduation-cap"></i><span>Exam Preparation</span></a>
-            <a class="quick-item" href="#tools"><i class="fas fa-toolbox"></i><span>Free Tools</span></a>
-            <a class="quick-item" href="{% url 'article_list' %}"><i class="fas fa-book-open"></i><span>Exam Guides</span></a>
+            <a class="quick-item" href="{% url 'eligibility_finder' %}"><i class="fas fa-user-check"></i><span>{% t "Eligibility Finder" %}</span></a>
+            <a class="quick-item" href="#closing-soon"><i class="fas fa-hourglass-half"></i><span>{% t "Closing Soon" %}</span></a>
+            <a class="quick-item" href="#exam-dates"><i class="fas fa-calendar-check"></i><span>{% t "Exam Dates" %}</span></a>
+            <a class="quick-item" href="{% url 'preparation_index' %}"><i class="fas fa-graduation-cap"></i><span>{% t "Exam Preparation" %}</span></a>
+            <a class="quick-item" href="#tools"><i class="fas fa-toolbox"></i><span>{% t "Free Tools" %}</span></a>
+            <a class="quick-item" href="{% url 'article_list' %}"><i class="fas fa-book-open"></i><span>{% t "Exam Guides" %}</span></a>
         </div>
-        <h2 class="quick-title"><i class="fas fa-user-graduate"></i> Jobs by Qualification</h2>
+        <h2 class="quick-title"><i class="fas fa-user-graduate"></i> {% t "Jobs by Qualification" %}</h2>
         <div class="quick-grid quick-qual">
             {% for q in qualification_counts %}
-            <a class="quick-item" href="{% url 'job_list' %}?qualification={{ q.key }}"><i class="fas {{ q.icon }}"></i><span>{{ q.label }}</span><small>{{ q.count }} open</small></a>
+            <a class="quick-item" href="{% url 'job_list' %}?qualification={{ q.key }}"><i class="fas {{ q.icon }}"></i><span>{% t q.label %}</span><small>{{ q.count }} {% t "open" %}</small></a>
             {% endfor %}
         </div>
     </div>
@@ -278,17 +278,17 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
             <!-- CLOSING SOON -->
             <div class="section-box sb-closing">
                 <div class="section-box-header">
-                    <h2><i class="fas fa-hourglass-half"></i> Closing Soon</h2>
-                    <a href="{% url 'job_list' %}" class="section-box-more">All Jobs &raquo;</a>
+                    <h2><i class="fas fa-hourglass-half"></i> {% t "Closing Soon" %}</h2>
+                    <a href="{% url 'job_list' %}" class="section-box-more">{% t "All Jobs" %} &raquo;</a>
                 </div>
                 {% for job in closing_soon %}
                 <div class="section-box-row">
-                    {% with d=job.days_remaining %}<span class="tag-days{% if d <= 3 %} tag-days-red{% endif %}">{% if d == 0 %}Today{% elif d == 1 %}1 day{% else %}{{ d }} days{% endif %}</span>{% endwith %}
+                    {% with d=job.days_remaining %}<span class="tag-days{% if d <= 3 %} tag-days-red{% endif %}">{% if d == 0 %}{% t "Today" %}{% elif d == 1 %}{% t "1 day" %}{% else %}{{ d }} {% t "days" %}{% endif %}</span>{% endwith %}
                     <a href="{% url 'job_detail' job.pk %}" class="sbr-link">{{ job.title }}</a>
                     <span class="sbr-date">{{ job.application_end_date|date:"d M" }}</span>
                 </div>
                 {% empty %}
-                <div class="section-box-row"><span class="sbr-link">No deadlines in the next 10 days. See all open jobs for later dates.</span></div>
+                <div class="section-box-row"><span class="sbr-link">{% t "No deadlines in the next 10 days. See all open jobs for later dates." %}</span></div>
                 {% endfor %}
             </div>
             </div>
@@ -296,18 +296,18 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
             <!-- UPCOMING EXAM DATES -->
             <div class="section-box sb-exams">
                 <div class="section-box-header">
-                    <h2><i class="fas fa-calendar-check"></i> Upcoming Exam Dates</h2>
+                    <h2><i class="fas fa-calendar-check"></i> {% t "Upcoming Exam Dates" %}</h2>
                 </div>
                 {% for job in upcoming_exams %}
                 <div class="section-box-row">
                     <span class="tag-exam">{{ job.exam_date|date:"d M Y" }}</span>
                     <a href="{% url 'job_detail' job.pk %}" class="sbr-link">{{ job.title }}</a>
-                    <span class="sbr-date">{% if job.days_to_exam <= 60 %}in {{ job.days_to_exam }} days{% endif %}</span>
+                    <span class="sbr-date">{% if job.days_to_exam <= 60 %}{% if hindi %}{{ job.days_to_exam }} दिन में{% else %}in {{ job.days_to_exam }} days{% endif %}{% endif %}</span>
                 </div>
                 {% empty %}
-                <div class="section-box-row"><span class="sbr-link">Exam dates appear here once a recruiter announces them.</span></div>
+                <div class="section-box-row"><span class="sbr-link">{% t "Exam dates appear here once a recruiter announces them." %}</span></div>
                 {% endfor %}
-                <div class="section-box-row sbr-note">Dates are as announced in the official notices and can change. Always confirm on the recruiter's website.</div>
+                <div class="section-box-row sbr-note">{% t "Dates are as announced in the official notices and can change. Always confirm on the recruiter's website." %}</div>
             </div>
             </div>
         </div>
@@ -316,8 +316,8 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
                         <!-- NOTIFICATIONS -->
             <div class="section-box sb-notify">
                 <div class="section-box-header">
-                    <h2><i class="fas fa-bell"></i> Important Notices</h2>
-                    <a href="{% url 'important_notifications' %}" class="section-box-more">All Notices &raquo;</a>
+                    <h2><i class="fas fa-bell"></i> {% t "Important Notices" %}</h2>
+                    <a href="{% url 'important_notifications' %}" class="section-box-more">{% t "All Notices" %} &raquo;</a>
                 </div>
                 {% for notif in important_notifications %}
                 <div class="section-box-row">
@@ -333,8 +333,8 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
         {% if guides_by_topic %}
         <div class="section-box sb-guides">
             <div class="section-box-header">
-                <h2><i class="fas fa-book-open"></i> Exam Guides by Topic</h2>
-                <a href="{% url 'article_list' %}" class="section-box-more">All Guides &raquo;</a>
+                <h2><i class="fas fa-book-open"></i> {% t "Exam Guides by Topic" %}</h2>
+                <a href="{% url 'article_list' %}" class="section-box-more">{% t "All Guides" %} &raquo;</a>
             </div>
             <div class="guides-grid">
                 {% for group in guides_by_topic %}
@@ -355,8 +355,8 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
         {% if recently_closed %}
         <div class="section-box sb-closed">
             <div class="section-box-header">
-                <h2><i class="fas fa-route"></i> Recently Closed: What's Next</h2>
-                <a href="{% url 'job_list' %}?status=Closed" class="section-box-more">Closed Jobs &raquo;</a>
+                <h2><i class="fas fa-route"></i> {% t "Recently Closed: What's Next" %}</h2>
+                <a href="{% url 'job_list' %}?status=Closed" class="section-box-more">{% t "Closed Jobs" %} &raquo;</a>
             </div>
             {% for job in recently_closed %}
             <div class="section-box-row">
@@ -368,13 +368,13 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
         {% endif %}
 
         <div class="hp-about">
-            <h2>About Sarkari Naukri</h2>
-            <p>Sarkari Naukri covers central and state government jobs, results and admit cards for students across India.
+            <h2>{% t "About Sarkari Naukri" %}</h2>
+            {% if hindi %}<p lang="hi">{% t "hp_about" %} <a href="/about-authors/">हम पोस्ट कैसे जाँचते हैं</a>, यह पढ़ें, या कोई गलती बताने के लिए <a href="/contact/">हमसे संपर्क करें</a>।</p>{% else %}<p>Sarkari Naukri covers central and state government jobs, results and admit cards for students across India.
             Every post is written by our editorial team from the recruiter's official notification: we check the vacancies,
             eligibility, age limits, fees, selection process and dates, explain what they mean in plain language, and link to
             the official website to apply. We do not copy other job portals, and we are not connected with any government
             body. Read <a href="/about-authors/">how we check our posts</a>, or <a href="/contact/">contact us</a> to report
-            a mistake.</p>
+            a mistake.</p>{% endif %}
         </div>
     </div>
 </section>
@@ -382,52 +382,52 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
 <!-- Free tools: each tool has its own tile and badge -->
 <section class="hp-tools" id="tools" aria-labelledby="hp-tools-title">
     <div class="container">
-        <h2 class="hp-tools-title" id="hp-tools-title"><i class="fas fa-toolbox"></i> Free Tools for Exam Candidates</h2>
+        <h2 class="hp-tools-title" id="hp-tools-title"><i class="fas fa-toolbox"></i> {% t "Free Tools for Exam Candidates" %}</h2>
         <div class="tool-tiles">
             <a class="tool-tile" href="{% url 'eligibility_finder' %}">
                 <span class="tool-badge tb-find"><i class="fas fa-magnifying-glass"></i><span class="mini"><i class="fas fa-briefcase"></i></span></span>
-                <span class="tool-name">Job Eligibility Finder</span>
-                <span class="tool-desc">Which open jobs fit your age and qualification</span>
+                <span class="tool-name">{% t "Job Eligibility Finder" %}</span>
+                <span class="tool-desc">{% t "Which open jobs fit your age and qualification" %}</span>
             </a>
             <a class="tool-tile" href="{% url 'age_calculator' %}">
                 <span class="tool-badge tb-age"><i class="fas fa-user-clock"></i><span class="mini"><i class="fas fa-check"></i></span></span>
-                <span class="tool-name">Age Eligibility Calculator</span>
-                <span class="tool-desc">Your age on the cut-off date, with OBC, SC/ST and PwBD relaxation</span>
+                <span class="tool-name">{% t "Age Eligibility Calculator" %}</span>
+                <span class="tool-desc">{% t "Your age on the cut-off date, with OBC, SC/ST and PwBD relaxation" %}</span>
             </a>
             <a class="tool-tile" href="{% url 'photo_resizer' %}">
                 <span class="tool-badge tb-photo"><i class="fas fa-camera-retro"></i><span class="mini"><i class="fas fa-signature"></i></span></span>
-                <span class="tool-name">Photo &amp; Signature Resizer</span>
-                <span class="tool-desc">Exact pixels and KB for online application forms</span>
+                <span class="tool-name">{% t "Photo & Signature Resizer" %}</span>
+                <span class="tool-desc">{% t "Exact pixels and KB for online application forms" %}</span>
             </a>
             <a class="tool-tile" href="{% url 'typing_test' %}">
                 <span class="tool-badge tb-typing"><i class="fas fa-keyboard"></i><span class="mini"><i class="fas fa-stopwatch"></i></span></span>
-                <span class="tool-name">SSC Typing Test</span>
-                <span class="tool-desc">Timed practice with net WPM and KDPH against 35 WPM</span>
+                <span class="tool-name">{% t "SSC Typing Test" %}</span>
+                <span class="tool-desc">{% t "Timed practice with net WPM and KDPH against 35 WPM" %}</span>
             </a>
             <a class="tool-tile" href="{% url 'hindi_typing_test' %}">
                 <span class="tool-badge tb-hindi"><span class="glyph" lang="hi">अ</span><span class="mini"><i class="fas fa-keyboard"></i></span></span>
-                <span class="tool-name">Hindi Typing Test</span>
-                <span class="tool-desc">Unicode InScript or Remington practice against 30 WPM</span>
+                <span class="tool-name">{% t "Hindi Typing Test" %}</span>
+                <span class="tool-desc">{% t "Unicode InScript or Remington practice against 30 WPM" %}</span>
             </a>
             <a class="tool-tile" href="{% url 'salary_calculator' %}">
                 <span class="tool-badge tb-salary"><i class="fas fa-indian-rupee-sign"></i><span class="mini"><i class="fas fa-calculator"></i></span></span>
-                <span class="tool-name">In-Hand Salary Calculator</span>
-                <span class="tool-desc">7th Pay Commission pay after DA, HRA, NPS and tax</span>
+                <span class="tool-name">{% t "In-Hand Salary Calculator" %}</span>
+                <span class="tool-desc">{% t "7th Pay Commission pay after DA, HRA, NPS and tax" %}</span>
             </a>
             <a class="tool-tile" href="{% url 'score_calculator' %}">
                 <span class="tool-badge tb-score"><i class="fas fa-clipboard-check"></i><span class="mini"><i class="fas fa-plus-minus"></i></span></span>
-                <span class="tool-name">Exam Score Calculator</span>
-                <span class="tool-desc">Your marks from the answer key, with negative marking</span>
+                <span class="tool-name">{% t "Exam Score Calculator" %}</span>
+                <span class="tool-desc">{% t "Your marks from the answer key, with negative marking" %}</span>
             </a>
             <a class="tool-tile" href="{% url 'cgpa_converter' %}">
                 <span class="tool-badge tb-cgpa"><i class="fas fa-graduation-cap"></i><span class="mini"><i class="fas fa-percent"></i></span></span>
-                <span class="tool-name">CGPA to Percentage</span>
-                <span class="tool-desc">CBSE, AICTE and university formulas, checked against 60%</span>
+                <span class="tool-name">{% t "CGPA to Percentage" %}</span>
+                <span class="tool-desc">{% t "CBSE, AICTE and university formulas, checked against 60%" %}</span>
             </a>
             <a class="tool-tile" href="{% url 'exam_countdown' %}">
                 <span class="tool-badge tb-count"><i class="fas fa-hourglass-half"></i><span class="mini"><i class="fas fa-calendar-days"></i></span></span>
-                <span class="tool-name">Exam Countdown</span>
-                <span class="tool-desc">Days left to exams and to the last dates to apply</span>
+                <span class="tool-name">{% t "Exam Countdown" %}</span>
+                <span class="tool-desc">{% t "Days left to exams and to the last dates to apply" %}</span>
             </a>
         </div>
     </div>
@@ -439,9 +439,9 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
         <div class="section-header">
             <h2 class="section-title">
                 <i class="fas fa-th-large section-icon"></i>
-                Open Jobs by Category
+                {% t "Open Jobs by Category" %}
             </h2>
-            <p class="section-subtitle">Current vacancies grouped by type of recruiter</p>
+            <p class="section-subtitle">{% t "Current vacancies grouped by type of recruiter" %}</p>
         </div>
 
         <div class="categories-grid">
@@ -450,7 +450,7 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
                 <div class="category-icon"><i class="fas {{ cat.icon }}"></i></div>
                 <div class="category-content">
                     <h3>{{ cat.name }}</h3>
-                    <p>{{ cat.count }} open job{{ cat.count|pluralize }}</p>
+                    <p>{{ cat.count }} {% if cat.count == 1 %}{% t "open job" %}{% else %}{% t "open jobs" %}{% endif %}</p>
                 </div>
                 <div class="category-arrow"><i class="fas fa-chevron-right"></i></div>
             </a>

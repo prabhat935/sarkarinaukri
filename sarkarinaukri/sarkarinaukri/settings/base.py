@@ -93,6 +93,7 @@ TEMPLATES = [
                 "django.contrib.auth.context_processors.auth",
                 "django.contrib.messages.context_processors.messages",
                 "sarkarinaukri.context_processors.monetization_context",
+                "sarkarinaukri.lang.language_context",
             ],
         },
     },

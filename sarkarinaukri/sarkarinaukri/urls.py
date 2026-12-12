@@ -1,4 +1,5 @@
 from django.conf import settings
+from sarkarinaukri.lang import set_language
 from django.urls import include, path
 from django.contrib import admin
 from django.contrib.sitemaps.views import sitemap
@@ -25,6 +26,7 @@ def robots_txt(request):
         "Disallow: /admin/",
         "Disallow: /notifications/",
         "Disallow: /internal/",
+        "Disallow: /lang/",
         "Disallow: /search/?*",
         "Allow: /search/",
         "",
@@ -79,6 +81,7 @@ urlpatterns = [
     path("tools/hindi-typing-test/", home_views.hindi_typing_test, name="hindi_typing_test"),
     path("about-authors/", home_views.about_authors, name="about_authors"),
     path("contact/", home_views.contact, name="contact"),
+    path("lang/", set_language, name="set_language"),
 ]
 
 
