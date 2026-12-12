@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% load static lang %}
 
-{% block title %}{{ result.seo_title }}{% if result.seo_title|length <= 55 %} - Sarkari Naukri{% endif %}{% endblock %}
+{% block title %}{{ result.seo_title }}{% if result.seo_title|length <= 53 %} - Sarkari Naukri{% endif %}{% endblock %}
 {% block meta_description %}{% if result.meta_description %}{{ result.meta_description|truncatechars:160 }}{% else %}{{ result.display_name }} result: how to check it, merit list and next steps, with the official result link.{% endif %}{% endblock %}
 {% block robots %}{% if result.is_indexable %}index, follow{% else %}noindex, follow{% endif %}{% endblock %}
 {% block nav_results %}active{% endblock %}

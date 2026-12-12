@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% load static %}
 
-{% block title %}{{ admit_card.seo_title }}{% if admit_card.seo_title|length <= 55 %} - Sarkari Naukri{% endif %}{% endblock %}
+{% block title %}{{ admit_card.seo_title }}{% if admit_card.seo_title|length <= 53 %} - Sarkari Naukri{% endif %}{% endblock %}
 {% block meta_description %}{% filter truncatechars:160 %}{{ admit_card.seo_title }}{% if admit_card.exam_date %}, exam on {{ admit_card.exam_date|date:'d M Y' }}{% endif %}: how to download it and what to carry, with the official link.{% endfilter %}{% endblock %}
 {% block robots %}{% if admit_card.is_indexable %}index, follow{% else %}noindex, follow{% endif %}{% endblock %}
 {% block nav_admit %}active{% endblock %}
