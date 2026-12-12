@@ -448,6 +448,57 @@ RESULTS = [
 
 ADMIT_CARDS = [
     {
+        # Source: five UPPSC notices on uppsc.up.nic.in - No. 09/17/E-2/2026-27 (Inspector of Drugs), 08/11/E-2/
+        # 2026-27 dated 08.12.2026 (Assistant Architect), 08/12/E-2/2026-27 dated 08.12.2026 (Chikitsadhikari Unani),
+        # 08/14/E-2/2026-27 dated 10.12.2026 (MO Community Health) and 03/13/E-2/2026-27 dated 11.12.2026
+        # (Chikitsadhikari Ayurved)
+        'slug': 'uppsc-screening-exams-16-20-dec-2026-admit-card',
+        'exam_name': 'UPPSC Screening Exams 16 to 20 December 2026 (Drugs Inspector, Assistant Architect, Medical Officer)',
+        'organization': 'uppsc',
+        'category': 'state-psc',
+        'exam_date': datetime.date(2026, 12, 16),
+        'admit_card_date': datetime.date(2026, 12, 13),
+        'download_link': 'https://uppsc.up.nic.in/',
+        'exam_duration': '2 hours',
+        'description': (
+            'The Uttar Pradesh Public Service Commission (UPPSC, Prayagraj) is holding five screening exams between '
+            '16 and 20 December 2026. For each of them the Commission has published a notice saying that the '
+            'district of your exam centre is now available as a DISTRICT INFORMATION SLIP on uppsc.up.nic.in, and '
+            'that the admit card will be on the same website three days before the exam. The district slip is only '
+            'advance information about the district where your centre is; it is not the admit card.\n\n'
+            'Inspector of Drugs (Aushadhi Nirikshak) Screening Exam 2025, Advt D-6/E-1/2025 dated 22 December 2025: '
+            'Wednesday 16 December 2026, one session from 9:30 to 11:30 am, in three districts (Ghaziabad, Jaunpur '
+            'and Raebareli). Admit card from 13 December 2026.\n\n'
+            'Assistant Architect (Public Works Department) Screening Exam 2024, Advt D-2/E-1/2024 dated 17 October '
+            '2024: Thursday 17 December 2026, 9:30 to 11:30 am. Admit card from 14 December 2026.\n\n'
+            'Chikitsadhikari (Unani Directorate) Screening Exam 2025, Advt D-6/E-1/2025: Friday 18 December 2026, '
+            '9:30 to 11:30 am. Admit card from 15 December 2026.\n\n'
+            'Chikitsadhikari, Community Health (Ayurved and Unani) Screening Exam 2025, Advt D-6/E-1/2025: Saturday '
+            '19 December 2026, 9:30 to 11:30 am, in two districts (Prayagraj and Lucknow). Admit card from 16 '
+            'December 2026.\n\n'
+            'Chikitsadhikari (Ayurved) Screening Exam 2025, Advt D-6/E-1/2025: Sunday 20 December 2026, one session '
+            'in the afternoon from 2:30 to 4:30 pm, in seven districts (Barabanki, Hardoi, Jaunpur, Mirzapur, '
+            'Pratapgarh, Raebareli and Sant Ravidas Nagar). Admit card from 17 December 2026.\n\n'
+            'How to download: log in on uppsc.up.nic.in with your OTR (One Time Registration) number to download '
+            'first the district information slip and, from the date given above, the admit card and the '
+            'instructions.\n\n'
+            'Warning in every notice: the Uttar Pradesh Public Examinations (Prevention of Unfair Means) Act, 2024 '
+            '(UP Act No. 8 of 2024, published on 6 August 2024) makes using unfair means, copying or helping someone '
+            'copy, impersonation, and leaking a question paper or conspiring to leak it punishable offences. The '
+            'penalty can be a fine of up to one crore rupees and imprisonment up to life, or both.'
+        ),
+        'instructions': (
+            'Download the admit card and instructions with your OTR number from uppsc.up.nic.in, three days before '
+            'your exam.\n\n'
+            'Reach the centre in the district printed on the admit card on the date and time given. Carry two '
+            'photographs and an original photo ID with a photocopy; the photocopy of the ID must be handed to the '
+            'invigilator in the exam room.\n\n'
+            'Entry starts 1 hour 30 minutes before the exam and closes 45 minutes before it begins. For the morning '
+            'exams (9:30 am) the gate therefore closes at 8:45 am; for the Ayurved exam on 20 December (2:30 pm) it '
+            'closes at 1:45 pm.'
+        ),
+    },
+    {
         # Source: NTA public notices dated 08.12.2026 (release of admit card) and 19.11.2026 (subject-wise
         # schedule, Annexure-I), both on ugcnet.nta.nic.in
         'slug': 'ugc-net-december-2026-admit-card',
