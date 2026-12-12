@@ -30,6 +30,10 @@ RUN_EVERY_SECONDS = 6 * 3600
 
 # kind 'rss': items of an RSS feed; kind 'links': links on an HTML page that
 # point to a PDF or whose text looks like a recruitment notice
+# Links on an IBPS exam page that are notices: login pages on ibpsreg (results, call letters,
+# score cards), PDFs, and the information handouts / cut-off pages on ibps.in
+IBPS_EXAM_LINKS = r'ibpsreg\.ibps\.in|\.pdf|information-handout|cut-?off|score'
+
 SOURCES = [
     {'name': 'IBPS', 'kind': 'links', 'url': 'https://www.ibps.in/index.php/recruitment/',
      'only': r'ibpsreg\.ibps\.in|\.pdf'},
@@ -55,6 +59,26 @@ SOURCES = [
     {'name': 'NABARD', 'kind': 'links', 'url': 'https://www.nabard.org/careers-notices1.aspx?cid=693&id=26'},
     {'name': 'LIC', 'kind': 'links', 'url': 'https://licindia.in/careers'},
     {'name': 'Indian Navy', 'kind': 'links', 'url': 'https://www.joinindiannavy.gov.in/'},
+    # Added 2026-12-12: IBPS posts results, call letters and score cards on each exam's own page,
+    # not on /recruitment/ (the RRB PO prelims result of 11 Dec was missed). The current pages:
+    {'name': 'IBPS RRB', 'kind': 'links', 'url': 'https://www.ibps.in/index.php/rural-bank-xv/',
+     'only': IBPS_EXAM_LINKS},
+    {'name': 'IBPS PO/MT', 'kind': 'links', 'url': 'https://www.ibps.in/index.php/management-trainees-xvi/',
+     'only': IBPS_EXAM_LINKS},
+    {'name': 'IBPS Clerk (CSA)', 'kind': 'links', 'url': 'https://www.ibps.in/index.php/clerical-cadre-xvi/',
+     'only': IBPS_EXAM_LINKS},
+    {'name': 'IBPS SO', 'kind': 'links', 'url': 'https://www.ibps.in/index.php/specialist-officers-xvi/',
+     'only': IBPS_EXAM_LINKS},
+    # ... and the index pages, so the next cycle's page (e.g. PO/MT XVII) shows up as new.
+    # 'all': keep every matching link, since these labels ("CRP ... XVII") have no notice words.
+    {'name': 'IBPS new cycle', 'kind': 'links', 'url': 'https://www.ibps.in/index.php/regional-rural-bank',
+     'only': r'/rural-bank-x[a-z]*/?$', 'all': True},
+    {'name': 'IBPS new cycle', 'kind': 'links', 'url': 'https://www.ibps.in/index.php/management-trainees',
+     'only': r'/management-trainees-x[a-z]*/?$', 'all': True},
+    {'name': 'IBPS new cycle', 'kind': 'links', 'url': 'https://www.ibps.in/index.php/clerical-cadre',
+     'only': r'/clerical-cadre-x[a-z]*/?$', 'all': True},
+    {'name': 'IBPS new cycle', 'kind': 'links', 'url': 'https://www.ibps.in/index.php/specialist-officers',
+     'only': r'/specialist-officers-x[a-z]*/?$', 'all': True},
 ]
 
 # Text that marks a link as a recruitment-related notice (English and Hindi)
@@ -130,7 +154,7 @@ def _items_links(text, source):
         hay = f'{label} {url}'
         if only and not only.search(url):
             continue
-        if not (is_pdf or WANTED.search(label)) or UNWANTED.search(hay):
+        if not (is_pdf or source.get('all') or WANTED.search(label)) or UNWANTED.search(hay):
             continue
         title = label if len(label) >= 8 else _title_from_url(url)
         items.append((url, title))
@@ -139,7 +163,15 @@ def _items_links(text, source):
 
 def check_source(source):
     """Returns the (url, title) pairs currently listed by one source."""
-    text = _fetch(source['url'])
+    try:
+        text = _fetch(source['url'])
+    except Exception as e:
+        # IBPS now and then breaks off the secure handshake; retry that once after a pause
+        # (not timeouts or unreachable sites, which would only make every run slower)
+        if 'SSL' not in str(e):
+            raise
+        time.sleep(5)
+        text = _fetch(source['url'])
     parse = _items_rss if source['kind'] == 'rss' else _items_links
     seen, out = set(), []
     for url, title in parse(text, source):
