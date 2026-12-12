@@ -29,6 +29,7 @@ ORGANIZATIONS = [
     {'name': 'Union Public Service Commission', 'slug': 'upsc', 'website': 'https://www.upsc.gov.in'},
     {'name': 'Punjab & Sind Bank', 'slug': 'punjab-sind-bank', 'website': 'https://punjabandsind.bank.in'},
     {'name': 'Gujarat Police Recruitment Board', 'slug': 'gujarat-police-recruitment-board', 'website': 'https://gprb.gujarat.gov.in'},
+    {'name': 'Telangana State Level Police Recruitment Board (TSLPRB)', 'slug': 'tslprb', 'website': 'https://www.tgprb.in'},
     {'name': 'Bharat Heavy Electricals Limited (BHEL)', 'slug': 'bhel', 'website': 'https://careers.bhel.in'},
     {'name': 'NHPC Limited', 'slug': 'nhpc', 'website': 'https://www.nhpcindia.com'},
     {'name': 'Reserve Bank of India (RBI)', 'slug': 'rbi', 'website': 'https://www.rbi.org.in'},

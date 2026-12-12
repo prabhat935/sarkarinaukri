@@ -320,6 +320,68 @@ RESULTS = [
 
 ADMIT_CARDS = [
     {
+        # Source: TSLPRB Press Note Rc No. 189/Rect./Rect-2/2026 dated 10.12.2026 and Notification Rc No.
+        # 189/Rect./Rect-2/2026 dated 29.07.2026 (SCT PC Civil and/or equivalent posts), both on www.tgprb.in
+        'slug': 'tslprb-police-constable-pwt-hall-ticket-2026',
+        'exam_name': 'TSLPRB Police Constable PWT 2026 Hall Ticket (TS Police SCT PC Civil and Equivalent, 7,112 Posts)',
+        'organization': 'tslprb',
+        'category': 'police',
+        'exam_date': datetime.date(2026, 12, 20),
+        'admit_card_date': datetime.date(2026, 12, 12),
+        'download_link': 'https://www.tgprb.in',
+        'exam_duration': '3 hours',
+        'description': (
+            'The Telangana State Level Police Recruitment Board (TSLPRB, website www.tgprb.in) has released hall '
+            'tickets for the Preliminary Written Test (PWT) of its 2026 police constable recruitment. The test covers '
+            'the 7,112 vacancies of Stipendiary Cadet Trainee (SCT) Police Constable (Civil) and equivalent posts '
+            'notified on 29 July 2026, and will be held on Sunday, 20 December 2026, from 10 am to 1 pm. According to '
+            'the Board\'s press note of 10 December 2026, 3,89,246 candidates will take it in nearly 920 test centres '
+            'across Telangana.\n\n'
+            'The posts (pay scale Rs 24,280 to 72,850 for all of them): SCT Police Constable (Civil) 3,697; SCT '
+            'Police Constable (AR) 1,052; SCT Police Constable (SAR CPL, men) 24; SCT Constable in the Telangana State '
+            'Special Protection Force 1,380; Fire Fighter 751; Warder (Male) 196 and Warder (Female) 12 in the Prisons '
+            'department.\n\n'
+            'How to download: every candidate who uploaded an application can download the hall ticket from 8 am on '
+            '12 December until midnight on 19 December 2026 by logging into their own account on www.tgprb.in. If the '
+            'hall ticket does not download, the Board asks candidates to email support@tslprb.in or call '
+            '040-41895151 (10:30 am to 5:30 pm, except Sundays and public holidays).\n\n'
+            'Print the hall ticket on A4 paper, preferably on both sides so the important instructions are on the '
+            'back of the same sheet; colour is not required. Then paste (with gum, not staples or pins) the same '
+            'passport photograph you uploaded with the application in the space at the bottom left of the first page. '
+            'The Board says a hall ticket without the photo pasted will not be accepted and the candidate will not be '
+            'allowed to take the test.\n\n'
+            'About the test: one paper of 200 objective questions for 200 marks in three hours, answered on an OMR '
+            'sheet with a blue or black ball point pen. Questions are set in English-Telugu and English-Urdu, and the '
+            'English version is final if a translation is unclear. A wrong answer, or more than one bubble darkened, '
+            'costs 20% of the marks for that question; a question left blank gets zero. To qualify you need 30% '
+            '(OC including EWS), 25% (BC) or 20% (SC, ST, ex-servicemen and home guards).\n\n'
+            'What comes next: candidates who qualify download an intimation letter for the physical tests. Men run '
+            '1,600 metres in 7 minutes 15 seconds (ex-servicemen 9 minutes 30 seconds) and women 800 metres in 5 '
+            'minutes 20 seconds, then height is measured (men 167.6 cm, women 152.5 cm, with lower limits for '
+            'Scheduled Tribe candidates of the agency areas named in the notification), followed by long jump and '
+            'shot put. Those who pass take a three-hour Final Written Examination, which decides the merit list; it '
+            'needs 40% (OC including EWS), 35% (BC) or 30% (SC, ST, ex-servicemen) to qualify.\n\n'
+            'Sub Inspector candidates: the SI preliminary test (275 posts) was held on 29 November 2026, and the '
+            'preliminary key was published on www.tgprb.in on 9 December. Objections were accepted in the candidate '
+            'login until 5 pm on 12 December 2026, at Rs 500 per question (refunded if the objection is upheld).'
+        ),
+        'instructions': (
+            'Visit your exam centre a day before the test to be sure of the location. No travel expenses are paid.\n\n'
+            'You can enter the exam hall one hour before the test starts. The Board says candidates will not be let '
+            'in if they are late by even a minute after the start.\n\n'
+            'Bring only the printed hall ticket with your photo pasted on it and a black or blue ball point pen. '
+            'Mobile phones, smart watches and any other watch, calculators, tablets, pen drives, Bluetooth devices, '
+            'smart or AI glasses, wallets, purses, notes and loose papers are not allowed, and candidates are '
+            'frisked. There is no cloak room, so do not bring valuables; women candidates are advised not to wear '
+            'jewellery or carry handbags.\n\n'
+            'Your photo, fingerprints and signature will be captured and Aadhaar facial authentication done during '
+            'the test, so avoid mehendi, temporary tattoos or anything else on your fingers.\n\n'
+            'Do not write anything other than the required details on the OMR sheet: irrelevant writing, symbols or '
+            'religious marks mean it will not be valued. Hand the OMR sheet to the invigilator before you leave.\n\n'
+            'Keep the hall ticket safe until the whole recruitment is over, as it is needed at later stages.'
+        ),
+    },
+    {
         # Source: UKSSSC notice No. 357/Gopan/2026-25 dated 11.12.2026 (sssc.uk.gov.in, in Hindi)
         'slug': 'uksssc-high-court-ja-steno-admit-card-2026',
         'exam_name': 'UKSSSC High Court Junior Assistant, Stenographer Grade 1 (Advt 78/2026)',
