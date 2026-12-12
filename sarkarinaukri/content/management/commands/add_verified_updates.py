@@ -139,6 +139,64 @@ RESULTS = [
             'open the result notice PDF and search for your roll number.'
         ),
     },
+    {
+        # Source: rpsc.rajasthan.gov.in home page "Main Merit List for School Lecturer (School Edu.) - 2025 (<subject>)"
+        # dated 08/12/2026 (24 subjects), and the subject "Result Preamble and Cutoff Marks" PDFs:
+        # Maths 25.11.2026, English 26.11.2026, Hindi 02.12.2026 (signed by the RPSC Secretary)
+        'slug': 'rpsc-school-lecturer-2025-merit-list',
+        'exam_name': 'RPSC School Lecturer (1st Grade) 2025 Result: Merit List and Cut-off',
+        'organization': 'rpsc',
+        'category': 'state-psc',
+        'exam_year': 2025,
+        'result_date': datetime.date(2026, 12, 8),
+        'total_posts': None,
+        'result_pdf_link': 'https://rpsc.rajasthan.gov.in/',
+        'meta_description': (
+            'RPSC School Lecturer 2025 result: main merit lists for 24 subjects out on 8 Dec 2026. Hindi 814, '
+            'English 344 selected. Cut-off marks by category.'
+        ),
+        'description': (
+            'The Rajasthan Public Service Commission (RPSC), Ajmer, has published the main merit lists for the '
+            'School Lecturer (School Education) Competitive Exam 2025 on 8 December 2026. This is the Pradhyapak '
+            'exam that many candidates call the 1st Grade Teacher exam, held for the Secondary Education '
+            'Department of Rajasthan. Each subject has its own list showing merit number, roll number, '
+            'category, name and total marks.\n\n'
+            'Subjects with a main merit list on 8 December: Agriculture, Biology, Chemistry, Commerce, Drawing, '
+            'Economics, English, Geography, Hindi, History, Home Science, Maths, Music, Physical Education, '
+            'Physics, Political Science, Public Administration, Rajasthani, Sanskrit, Sociology, Urdu, and Coach '
+            '(Basketball), Coach (Handball) and Coach (Kabaddi). RPSC also put up subject-wise marks the same day, '
+            'including for Punjabi and Coach (Athletics, Table Tennis and Volleyball).\n\n'
+            'How the result was made: candidates provisionally placed in each subject\'s list for eligibility '
+            'checking (for example Hindi on 7 August 2026, English on 10 August and Maths on 3 September) had '
+            'their eligibility and documents checked by the department. After that, RPSC issued a result '
+            'preamble with cut-off marks for each subject between 25 November and 2 December 2026, and then the '
+            'named merit lists on 8 December. Some subjects, such as Hindi, English, Maths, History, Chemistry '
+            'and Geography, also have a separate reserve list.\n\n'
+            'Hindi: 814 candidates in the main list. Cut-off marks (general and women general share one cut-off): '
+            'UR 257.07, OBC 241.03, SC 198.11, MBC 188.97, EWS 189.00, ST 164.78. Widow UR 254.04, divorcee UR '
+            '212.94, ex-serviceman UR 146.56. The top score in the Hindi list is 305.92.\n\n'
+            'English: 344 candidates in the main list. Cut-off: UR 244.21, OBC 220.69, EWS 206.26, MBC 183.76, ST '
+            '163.49, SC 159.48. Widow UR 263.89, divorcee UR 210.10, ex-serviceman UR 193.18 and OBC 172.21.\n\n'
+            'Maths: 14 candidates in the main list. Cut-off: UR 237.88, SC 237.00, EWS 233.14, OBC 221.12, MBC '
+            '220.45, ST 166.09.\n\n'
+            'Where a category shows N.A., no candidate reached the minimum qualifying marks under the service '
+            'rules. A few results are kept in a sealed cover because of High Court cases. To check your name: open '
+            'rpsc.rajasthan.gov.in, find "Main Merit List for School Lecturer (School Edu.) - 2025" with your '
+            'subject in the latest news, and search the PDF for your roll number. Appointment and posting are '
+            'done by the Secondary Education Department, not by RPSC.'
+        ),
+        'summary_hi': (
+            'परीक्षा: प्राध्यापक (स्कूल शिक्षा) प्रतियोगी परीक्षा 2025, राजस्थान लोक सेवा आयोग, अजमेर\n'
+            'मुख्य मेरिट सूची: 8 दिसंबर 2026 को 24 विषयों की सूची जारी, जिसमें मेरिट क्रमांक, रोल नंबर, वर्ग, नाम और कुल अंक हैं\n'
+            'परिणाम व कट-ऑफ: विषयवार परिणाम और कट-ऑफ 25 नवंबर से 2 दिसंबर 2026 के बीच जारी\n'
+            'हिंदी: मुख्य सूची में 814 अभ्यर्थी; कट-ऑफ सामान्य 257.07, OBC 241.03, SC 198.11, MBC 188.97, EWS 189.00, ST 164.78\n'
+            'अंग्रेज़ी: मुख्य सूची में 344 अभ्यर्थी; कट-ऑफ सामान्य 244.21, OBC 220.69, EWS 206.26, MBC 183.76, ST 163.49, SC 159.48\n'
+            'गणित: मुख्य सूची में 14 अभ्यर्थी; कट-ऑफ सामान्य 237.88, SC 237.00, EWS 233.14, OBC 221.12, MBC 220.45, ST 166.09\n'
+            'N.A. का अर्थ: उस वर्ग में कोई अभ्यर्थी सेवा नियमों के न्यूनतम योग्यता अंक तक नहीं पहुँचा\n'
+            'कैसे देखें: rpsc.rajasthan.gov.in पर अपने विषय की "Main Merit List" PDF खोलें और रोल नंबर खोजें\n'
+            'नियुक्ति: नियुक्ति और पदस्थापन माध्यमिक शिक्षा विभाग करेगा, आयोग नहीं'
+        ),
+    },
 ]
 
 
@@ -410,6 +468,8 @@ class Command(BaseCommand):
                     'result_pdf_link': data['result_pdf_link'],
                     'description': data['description'],
                     'meta_description': data['meta_description'],
+                    'selected_candidates': data.get('selected_candidates'),
+                    'summary_hi': data.get('summary_hi', ''),
                     'is_official': True,
                 },
             )

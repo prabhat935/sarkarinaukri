@@ -112,6 +112,18 @@ def written_up_jobs(queryset):
     return [j for j in qs if j.is_written_up]
 
 
+def hindi_lines(text):
+    """A Hindi summary as (label, text) pairs; label is '' for a line without one."""
+    rows = []
+    for line in (text or '').splitlines():
+        line = line.strip()
+        if not line:
+            continue
+        label, sep, rest = line.partition(':')
+        rows.append((label.strip(), rest.strip()) if sep and len(label) <= 40 else ('', line))
+    return rows
+
+
 class JobPosting(models.Model):
     """Government job notifications"""
     
@@ -234,15 +246,7 @@ class JobPosting(models.Model):
 
     @property
     def summary_hi_lines(self):
-        """The Hindi summary as (label, text) pairs; label is '' for a line without one."""
-        rows = []
-        for line in (self.summary_hi or '').splitlines():
-            line = line.strip()
-            if not line:
-                continue
-            label, sep, text = line.partition(':')
-            rows.append((label.strip(), text.strip()) if sep and len(label) <= 40 else ('', line))
-        return rows
+        return hindi_lines(self.summary_hi)
 
     @property
     def page_title(self):
@@ -322,6 +326,7 @@ class ExamResult(models.Model):
     
     # Status
     is_official = models.BooleanField(default=False)
+    summary_hi = models.TextField(blank=True, help_text="Hindi summary, one point per line as 'लेबल: जानकारी'")
     
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
@@ -340,6 +345,10 @@ class ExamResult(models.Model):
         """Exam name with the year, without repeating it if the name already has it"""
         year = str(self.exam_year)
         return self.exam_name if year in self.exam_name else f"{self.exam_name} {year}"
+
+    @property
+    def summary_hi_lines(self):
+        return hindi_lines(self.summary_hi)
 
     @property
     def is_indexable(self):
