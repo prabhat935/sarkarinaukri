@@ -30,6 +30,7 @@ ORGANIZATIONS = [
     {'name': 'Punjab & Sind Bank', 'slug': 'punjab-sind-bank', 'website': 'https://punjabandsind.bank.in'},
     {'name': 'Gujarat Police Recruitment Board', 'slug': 'gujarat-police-recruitment-board', 'website': 'https://gprb.gujarat.gov.in'},
     {'name': 'Telangana State Level Police Recruitment Board (TSLPRB)', 'slug': 'tslprb', 'website': 'https://www.tgprb.in'},
+    {'name': 'Gujarat Subordinate Service Selection Board (GSSSB)', 'slug': 'gsssb', 'website': 'https://gsssb.gujarat.gov.in'},
     {'name': 'Bharat Heavy Electricals Limited (BHEL)', 'slug': 'bhel', 'website': 'https://careers.bhel.in'},
     {'name': 'NHPC Limited', 'slug': 'nhpc', 'website': 'https://www.nhpcindia.com'},
     {'name': 'Reserve Bank of India (RBI)', 'slug': 'rbi', 'website': 'https://www.rbi.org.in'},
@@ -39,6 +40,98 @@ ORGANIZATIONS = [
 
 
 VERIFIED_JOBS = [
+    {
+        'source': (
+            'GSSSB Advt No. 465/202627 and 466/202627 (Food Safety Officer, Class-3), detailed instructions of '
+            '27 Oct 2026 and amendment notice of 10 Dec 2026, from ojas.gujarat.gov.in (in Gujarati)'
+        ),
+        'slug': 'gsssb-food-safety-officer-465-466-202627',
+        'summary_hi': (
+            'पद: फूड सेफ्टी ऑफिसर, वर्ग-3, कुल 90 – सामान्य भर्ती 84 (विज्ञापन 465/202627) और दिव्यांग विशेष भर्ती 6 (विज्ञापन 466/202627); स्वास्थ्य एवं परिवार कल्याण विभाग, गुजरात\n'
+            'योग्यता: डेयरी टेक्नोलॉजी, बायोटेक्नोलॉजी, ऑयल टेक्नोलॉजी, पशु चिकित्सा विज्ञान, बायो-केमिस्ट्री, माइक्रोबायोलॉजी, रसायन विज्ञान या मेडिसिन में स्नातक/स्नातकोत्तर/डॉक्टरेट; या MBBS, BDS, BHMS, BUMS, BSMS, BAMS; या फूड टेक्नोलॉजी अथवा कृषि विज्ञान से जुड़े विषयों में डिग्री; साथ में कंप्यूटर का बुनियादी ज्ञान और गुजराती या हिंदी का ज्ञान\n'
+            'आयु (10 नवंबर 2026 को): 18–37 वर्ष; सामान्य वर्ग की महिलाओं और आरक्षित वर्ग के पुरुषों को 5 वर्ष (अधिकतम 42), आरक्षित वर्ग की महिलाओं को 10 वर्ष (अधिकतम 45) की छूट\n'
+            'वेतन: पहले 5 वर्ष ₹40,800 प्रति माह निश्चित वेतन, फिर लेवल-5 (₹29,200–92,300)\n'
+            'चयन: एक चरण की MCQ परीक्षा (CBRT/OMR) – 210 प्रश्न, 3 घंटे; भाग-A 90 अंक, भाग-B 120 अंक; गलत उत्तर पर 1/4 अंक कटेगा; दोनों भागों में अलग-अलग 40% ज़रूरी\n'
+            'शुल्क: सामान्य वर्ग ₹500; सभी महिलाएँ, SEBC, SC, ST, EWS, दिव्यांग व पूर्व सैनिक ₹400; परीक्षा देने पर शुल्क वापस\n'
+            'अंतिम तिथि: 28 दिसंबर 2026, रात 11:59 बजे; शुल्क 31 दिसंबर 2026 तक (ojas.gujarat.gov.in)'
+        ),
+        'location': ('Block No. 2, First Floor, Karmayogi Bhavan, Sector 10-A', 'Gandhinagar', 'Gujarat', ''),
+        'qualification': 'graduate',
+        'state': 'Gujarat',
+        'title': 'GSSSB Food Safety Officer Recruitment 2026: 90 Posts, Advt 465 and 466/202627',
+        'organization': 'gsssb',
+        'category': 'state-psc',
+        'vacancies': 90,
+        'application_start_date': datetime.date(2026, 10, 27),
+        'application_end_date': datetime.date(2026, 12, 28),
+        'exam_date': None,
+        'max_age': 37,
+        'min_age': 18,
+        'salary_min': Decimal('40800'),
+        'salary_max': None,
+        'application_fee': Decimal('500'),
+        'application_link': 'https://ojas.gujarat.gov.in',
+        'update_date': datetime.date(2026, 12, 10),
+        'update_note': (
+            'GSSSB has extended the last date to 28 December 2026 (fee by 31 December) and widened the qualification '
+            'under the amended recruitment rules of 8 December 2026. Candidates who already applied need not apply again.'
+        ),
+        'meta_description': (
+            'GSSSB Food Safety Officer 2026: 90 Class-3 posts (Advt 465 and 466) in Gujarat, Rs 40,800 fixed pay, '
+            'age 18-37. Apply on OJAS by 28 Dec 2026.'
+        ),
+        'eligibility': (
+            'Education (as amended by the Health and Family Welfare Department notification of 8 December 2026): a '
+            'bachelor\'s, master\'s or doctorate degree in Dairy Technology, Biotechnology, Oil Technology, Veterinary '
+            'Sciences, Bio-Chemistry, Microbiology, Chemistry or Medicine; or an MBBS, BDS, BHMS, BUMS, BSMS, BAMS or '
+            'Bachelor of Sowa Rigpa Medicine and Surgery; or a bachelor\'s, master\'s or doctorate degree in a '
+            'discipline allied to Food Technology (such as Food Engineering, Food Processing Technology, Food '
+            'Biotechnology, or Food Safety and Quality Management) or to Agricultural Science (Agriculture, '
+            'Agricultural Engineering, Biotechnology, Dairy Technology, Fisheries, Food Technology, Food Nutrition and '
+            'Dietetics, Horticulture), from a recognised university. You also need basic computer knowledge as laid '
+            'down in the Gujarat Civil Services Classification and Recruitment (General) Rules, 1967, and adequate '
+            'knowledge of Gujarati or Hindi or both. Anyone with a financial interest in the manufacture, import or '
+            'sale of food cannot be appointed.\n\n'
+            'Age on 10 November 2026: 18 to 37 years. This age cut-off date did not change with the extension; the '
+            'cut-off date for qualifications and for the SEBC non-creamy layer and EWS certificates is now 28 '
+            'December 2026. Upper age relaxation: 5 years for General category women and for reserved category men '
+            '(maximum 42); 10 years for reserved category women (maximum 45); 10 to 20 years for candidates with '
+            'disabilities depending on category and gender (maximum 45); ex-servicemen get their length of service '
+            'plus 3 years. Reservation is only for reserved category candidates originally from Gujarat, and SEBC '
+            'and EWS candidates need certificates in the formats and date ranges given in the notice to get the age '
+            'relaxation.'
+        ),
+        'description': (
+            'The Gujarat Subordinate Service Selection Board (GSSSB) is recruiting Food Safety Officers, Class-3, '
+            'for the office of the Commissioner, Food and Drugs Control Administration, under the Health and Family '
+            'Welfare Department of the Government of Gujarat. There are two advertisements:\n'
+            'Advt No. 465/202627 (general recruitment): 84 posts - General 40, EWS 8, SEBC 19, SC 7, ST 10. Of '
+            'these, 26 are reserved for women (General 13, EWS 2, SEBC 6, SC 2, ST 3) and 8 for ex-servicemen.\n'
+            'Advt No. 466/202627 (special recruitment drive for persons with disabilities): 6 posts - 2 for blind '
+            'or low vision, 2 for deaf or hard of hearing, 1 for locomotor disability (including cerebral palsy, '
+            'leprosy cured, dwarfism, acid attack victims and muscular dystrophy) and 1 for groups D and E (autism, '
+            'intellectual disability, specific learning disability, mental illness and multiple disabilities).\n'
+            'The numbers may change.\n\n'
+            'Extension: the advertisements first opened on 27 October 2026. On 10 December 2026 GSSSB extended the '
+            'last date to 28 December 2026 (11:59 pm), with fees payable online until 31 December 2026, because the '
+            'recruitment rules were amended on 8 December 2026 to accept the wider qualifications set by the '
+            'Government of India. Candidates who applied earlier do not need to apply again.\n\n'
+            'Selection: a single-stage objective (MCQ) exam, computer based or OMR, of 210 questions in 3 hours. '
+            'Part A (90 marks): reasoning and data interpretation 30, quantitative aptitude 30, and the Constitution '
+            'of India, current affairs and Gujarati and English comprehension 30. Part B (120 marks): questions on '
+            'the subject related to the post. A quarter of the marks for a question is deducted for each wrong '
+            'answer. You need at least 40% in Part A and 40% in Part B separately, for every category. About twice '
+            'as many candidates as posts in each category are then called for certificate verification, and the '
+            'selection list is drawn up on total marks.\n\n'
+            'Pay: a fixed salary of Rs 40,800 a month for the first five years, after which, on satisfactory service, '
+            'the officer is appointed to the regular 7th Pay Commission scale of Rs 29,200 to 92,300 (Level 5).\n\n'
+            'Fee: Rs 500 for General category candidates and Rs 400 for all women, SEBC, SC, ST, EWS, disabled and '
+            'ex-servicemen candidates, paid online. The fee is refunded to candidates who appear in the exam.\n\n'
+            'Important dates: apply on ojas.gujarat.gov.in until 11:59 pm on 28 December 2026 and pay the fee by '
+            '11:59 pm on 31 December 2026. The exam date and admit card notice will be published on '
+            'gsssb.gujarat.gov.in. For help, GSSSB gives the phone number 079-23258916.'
+        ),
+    },
     {
         'source': 'NLCIL Advt. No. 10/2026 (official PDF on nlcindia.in)',
         'slug': 'nlc-graduate-executive-trainee-gate-2025',
