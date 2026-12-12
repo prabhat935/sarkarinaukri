@@ -15,6 +15,110 @@ from content.search_ping import SITE_URL, notify
 
 RESULTS = [
     {
+        # Source: upessc.up.gov.in/Home/news - "antim chayan parinam" (Principal Exam 2026, Advt No. 02/2026 selection
+        # list, 4 pages, 110 names, panel under Rule 30(10) of the UPESSC Rules 2023; PDF created 20.11.2026) and
+        # "cutoff" (Male 243.00, Female 243.00); detailed advertisement 02/2026 (dates p.2, 111 posts para 2.1)
+        'slug': 'upessc-principal-advt-02-2026-final-result',
+        'exam_name': 'UPESSC Principal (Degree College) Exam 2026 Final Result, Advt 02/2026',
+        'organization': 'upessc',
+        'category': 'teaching',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 11, 20),
+        'total_posts': 111,
+        'result_pdf_link': 'https://upessc.up.gov.in/Home/news',
+        'meta_description': (
+            'UPESSC Principal exam 2026 (Advt 02/2026) final selection list: 110 candidates selected for aided degree '
+            'colleges, cut-off 243 marks.'
+        ),
+        'description': (
+            'The Uttar Pradesh Education Service Selection Commission (UPESSC, Prayagraj) has published the final '
+            'selection list for its Principal (Pracharya) Selection Exam 2026 under Advertisement No. 02/2026. The '
+            'recruitment was for 111 posts of principal in non-government aided co-education and women\'s degree '
+            'colleges (mahavidyalayas) of Uttar Pradesh, covering both postgraduate and undergraduate colleges.\n\n'
+            'The result: the selection list (chayan suchi) names 110 candidates, with registration number, roll '
+            'number and name for each. The Commission says the panel is drawn up under Rule 30(10) of the Uttar '
+            'Pradesh Education Service Selection Commission Rules, 2023. One candidate, serial number 102, is marked '
+            '"Provisional". The list is on the UPESSC news page under "antim chayan parinam" (final selection '
+            'result). The PDF was created on 20 November 2026.\n\n'
+            'Cut-off: the Commission\'s cut-off sheet gives 243.00 marks for men and 243.00 for women.\n\n'
+            'Recruitment timeline (from the advertisement): published 21 July 2026; online registration (OTR) and '
+            'applications from 21 July; last date for paying the fee 20 August 2026 and for correcting the form 23 '
+            'August; written exam 24 September 2026. The advertisement also set out an Academic Performance '
+            'Indicator (API) format and an interview, at which candidates give their order of preference for '
+            'colleges.\n\n'
+            'Selected candidates should watch the UPESSC website for further notices about their college '
+            'allotment.\n\n'
+            'Other UPESSC principal recruitments: this result is only for degree college principals. The separate '
+            'Principal recruitment for aided intermediate colleges (Advt 08/2026, 1,475 posts) and the Headmaster '
+            'recruitment for aided high schools (Advt 09/2026, 1,172 posts) closed for applications on 22 November '
+            '2026, with the exam fixed for 7 January 2027.'
+        ),
+        'summary_hi': (
+            'भर्ती: उ0प्र0 शिक्षा सेवा चयन आयोग, प्राचार्य (Principal) चयन परीक्षा 2026, विज्ञापन 02/2026\n'
+            'पद: अशासकीय अनुदानित सह-शिक्षा और महिला महाविद्यालयों में प्राचार्य के 111 पद\n'
+            'परिणाम: अंतिम चयन सूची में 110 उम्मीदवार (एक का चयन अनंतिम)\n'
+            'कट-ऑफ: पुरुष 243.00, महिला 243.00\n'
+            'परीक्षा: लिखित परीक्षा 24 सितंबर 2026; इसके बाद API और साक्षात्कार\n'
+            'सूची कहाँ: UPESSC वेबसाइट के न्यूज़ पेज पर "अंतिम चयन परिणाम"\n'
+            'अन्य: इंटर कॉलेज प्रधानाचार्य (08/2026) और हाई स्कूल प्रधानाध्यापक (09/2026) की परीक्षा 7 जनवरी 2027'
+        ),
+    },
+    {
+        # Source: rpsc.rajasthan.gov.in home page - "Result Preamble and Cutoff Marks (Main List)" and "(Reserve
+        # List) for Assistant Agriculture Engineer - 2025" dated 02.12.2026 (TOTAL CANDIDATES 281 and 132, cut-off
+        # tables, signed by the RPSC Secretary); "Main Merit List for Assistant Agriculture Engineer - 2025" dated
+        # 10.12.2026 (merit no., roll no., category, name, written marks); final answer key and marks, 10.12.2026
+        'slug': 'rpsc-assistant-agriculture-engineer-2025-result',
+        'exam_name': 'RPSC Assistant Agriculture Engineer 2025 Result: Merit List with Marks and Cut-off',
+        'organization': 'rpsc',
+        'category': 'state-psc',
+        'exam_year': 2025,
+        'result_date': datetime.date(2026, 12, 10),
+        'total_posts': None,
+        'result_pdf_link': 'https://rpsc.rajasthan.gov.in/',
+        'meta_description': (
+            'RPSC Assistant Agriculture Engineer 2025: 281 in the main list, 132 in the reserve list, category '
+            'cut-offs and the merit list with marks.'
+        ),
+        'description': (
+            'The Rajasthan Public Service Commission (RPSC, Ajmer) has declared the final result of the Assistant '
+            'Agriculture Engineer (Agriculture Department) Competitive Exam 2025. The result preamble and cut-off '
+            'marks were published on 2 December 2026, and on 10 December 2026 the Commission added the main merit '
+            'list with each candidate\'s written marks, the final answer key and a link to check marks. All of them '
+            'are on the RPSC home page, rpsc.rajasthan.gov.in.\n\n'
+            'How the result was made: candidates in the provisional list for eligibility checking issued on 7 July '
+            '2026 had their eligibility and documents verified by the Agriculture Department. After that, the '
+            'Commission declared 281 candidates successful in the main list against the advertised posts, each '
+            'with a merit number. Roll numbers marked (P) are provisional. A separate reserve list has 132 '
+            'candidates, with R merit numbers; the Commission may recommend them for appointment if the department '
+            'asks for them within its set time.\n\n'
+            'Top of the merit list (written marks): merit 1 roll number 1792340 with 132.77, merit 2 roll 1790785 '
+            'and merit 3 roll 1789946 with 132.43 each, merit 4 roll 1791346 with 131.08.\n\n'
+            'Main list cut-off marks: General (UR) 113.51, UR women 100.34; OBC 99.32, OBC women 68.92; EWS 90.54, '
+            'EWS women 34.12; SC 66.55, SC women 30.41; ST 34.46; MBC 2.03. For persons with disabilities: blind '
+            'and low vision 62.84, locomotor disability and cerebral palsy 18.58. No ex-servicemen or widow (WD) '
+            'cut-off was set (N.A.).\n\n'
+            'Reserve list cut-off marks: General (UR) 105.74, UR women 91.89; OBC 91.89, OBC women 49.66; EWS 61.49, '
+            'EWS women 25.68; SC 48.65, SC women 4.05; ST 10.81, ST women 0.34; locomotor disability and cerebral '
+            'palsy 8.78.\n\n'
+            'Each cut-off in the RPSC table also shows the date of birth of the last candidate selected at that '
+            'mark.\n\n'
+            'Your own marks: use the "Marks for Assistant Agriculture Engineer - 2025" link on the RPSC home page, '
+            'which opens the Commission\'s marks search. Selected candidates will hear about appointment from the '
+            'Agriculture Department of Rajasthan.'
+        ),
+        'summary_hi': (
+            'परीक्षा: RPSC सहायक कृषि अभियंता (कृषि विभाग) प्रतियोगी परीक्षा 2025\n'
+            'परिणाम: 2 दिसंबर 2026 को अंतिम परिणाम और कट-ऑफ; 10 दिसंबर को अंकों सहित मेरिट सूची\n'
+            'मुख्य सूची: 281 उम्मीदवार; आरक्षित सूची: 132 उम्मीदवार\n'
+            'टॉप अंक: मेरिट 1 को 132.77, मेरिट 2 और 3 को 132.43\n'
+            'मुख्य सूची कट-ऑफ: सामान्य 113.51, सामान्य महिला 100.34, OBC 99.32, EWS 90.54, SC 66.55, ST 34.46\n'
+            'आरक्षित सूची कट-ऑफ: सामान्य 105.74, OBC 91.89, EWS 61.49, SC 48.65\n'
+            'प्रक्रिया: 7 जुलाई 2026 की सूची के उम्मीदवारों का दस्तावेज सत्यापन कृषि विभाग ने किया\n'
+            'अपने अंक: RPSC होम पेज पर "Marks for Assistant Agriculture Engineer - 2025" लिंक'
+        ),
+    },
+    {
         # Source: indianbank.bank.in/en/career, "Recruitment of Specialist Officers 2026" - List of Provisionally
         # Selected Candidates (2 pages, Chennai, 29.10.2026, Deputy General Manager HRM; 129 registration numbers
         # counted across 31 post codes); score notice for the online exam of 31.05.2026; detailed advertisement
