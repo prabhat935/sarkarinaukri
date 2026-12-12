@@ -78,7 +78,7 @@ def notice_board(admit_cards, results, answer_keys, today=None):
     upcoming = sorted((c for c in admit_cards if c.exam_date and c.exam_date >= today), key=lambda c: c.exam_date)
     held = sorted((c for c in admit_cards if not (c.exam_date and c.exam_date >= today)),
                   key=lambda c: c.exam_date or c.created_at.date(), reverse=True)
-    cards = (upcoming + held)[:12]
+    cards = (upcoming + held)[:16]
     for c in cards:
         c.is_new = (today - c.created_at.date()).days <= 7
         c.exam_held = bool(c.exam_date and c.exam_date < today)
@@ -100,7 +100,7 @@ def notice_board(admit_cards, results, answer_keys, today=None):
     updates += [{'title': x['title'], 'label': x['kind'], 'url': x['url'], 'created': x['created']} for x in res[:4]]
     updates.sort(key=lambda u: u['created'], reverse=True)
 
-    return {'board_jobs': board_jobs, 'board_admit_cards': cards, 'board_results': res[:10],
+    return {'board_jobs': board_jobs, 'board_admit_cards': cards, 'board_results': res[:16],
             'latest_updates': updates[:12]}
 
 

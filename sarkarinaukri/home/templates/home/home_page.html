@@ -134,6 +134,7 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
 .board-head { margin:0; padding:10px 12px; font-size:1.05rem; font-weight:800; color:#fff; text-align:center; letter-spacing:.2px; }
 .bh-jobs { background:#0b2e6b; } .bh-admit { background:#9a3412; } .bh-result { background:#166534; }
 .board-list { list-style:none; margin:0; padding:0; flex:1; }
+@media (min-width: 901px) { .board-list { display:flex; flex-direction:column; justify-content:space-between; } .board-list li.board-cut { display:none; } }
 .board-list li { padding:9px 12px; border-bottom:1px dashed #e2e8f0; line-height:1.4; }
 .board-list li a { color:#0b2e6b; font-weight:600; text-decoration:none; font-size:.92rem; }
 .board-list li a:hover { color:#c2410c; text-decoration:underline; }
@@ -249,6 +250,41 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
         </div>
     </div>
 </section>
+<script>
+/* Side-by-side board: show only the rows that fit the shortest full column,
+   so all three columns end on the same line (stacked on phones: show all). */
+(function () {
+    var lists = document.querySelectorAll('.board-list');
+    function fit() {
+        var i, j, rows;
+        for (i = 0; i < lists.length; i++) {
+            rows = lists[i].children;
+            for (j = 0; j < rows.length; j++) rows[j].classList.remove('board-cut');
+        }
+        if (window.innerWidth < 901 || lists.length < 2) return;
+        var target = Infinity, sums = [];
+        for (i = 0; i < lists.length; i++) {
+            var s = 0;
+            rows = lists[i].children;
+            for (j = 0; j < rows.length; j++) s += rows[j].offsetHeight;
+            sums.push(s);
+            if (s < target) target = s;
+        }
+        for (i = 0; i < lists.length; i++) {
+            var used = 0;
+            rows = lists[i].children;
+            for (j = 0; j < rows.length; j++) {
+                used += rows[j].offsetHeight;
+                if (used > target + 1) rows[j].classList.add('board-cut');
+            }
+        }
+    }
+    fit();
+    window.addEventListener('load', fit);
+    var t;
+    window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(fit, 150); });
+})();
+</script>
 
 <section class="hp-sections">
     <div class="container">
