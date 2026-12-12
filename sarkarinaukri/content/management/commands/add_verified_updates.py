@@ -15,6 +15,134 @@ from content.search_ping import SITE_URL, notify
 
 RESULTS = [
     {
+        # Source: rpsc.rajasthan.gov.in home page, subject main lists for "Assistant Professor (College
+        # Education Department) Competitive Exam 2025" dated 30.11.2026 (Economics, plus court-order preamble
+        # 10.12.2026), 08.12.2026 (Physics, Business Admin, Botany), 09.12.2026 (Political Science, Public
+        # Administration), 10.12.2026 (Law, Sociology, Maths) and 11.12.2026 (EAFM, Psychology, Drawing),
+        # each with roll numbers, TOTAL CANDIDATES and a CUT OFF MARKS table, signed by the RPSC Secretary
+        'slug': 'rpsc-assistant-professor-2025-result',
+        'exam_name': 'RPSC Assistant Professor (College Education) 2025 Result: Main List and Cut-off',
+        'organization': 'rpsc',
+        'category': 'state-psc',
+        'exam_year': 2025,
+        'result_date': datetime.date(2026, 12, 11),
+        'total_posts': None,
+        'result_pdf_link': 'https://rpsc.rajasthan.gov.in/',
+        'meta_description': (
+            'RPSC Assistant Professor 2025 final result: main lists for 12 subjects out between 30 Nov and 11 '
+            'Dec 2026, with category-wise cut-off marks.'
+        ),
+        'description': (
+            'The Rajasthan Public Service Commission (RPSC), Ajmer, has declared the final result of the '
+            'Assistant Professor (College Education Department) Competitive Exam 2025 for 12 more subjects. For '
+            'each subject, candidates who had passed the objective written exam were interviewed, and the main '
+            'list now shows the roll numbers of those selected, in merit order (M-1, M-2 and so on), with the '
+            'cut-off marks of the last selected candidate in each category.\n\n'
+            'Subjects and number of candidates in the main list: Botany 58, Maths 38, Political Science 37, '
+            'Sociology 26, Economics 21, Physics 21, EAFM 13, Drawing 13, Public Administration 9, Psychology 8, '
+            'Business Administration 6 and Law 5. That is 255 candidates in all. Economics came first on 30 '
+            'November 2026; the others followed between 8 and 11 December.\n\n'
+            'Cut-off marks (general category; GW is women general where it differs):\n'
+            'Maths: UR 134.41 (GW 133.19), SC 132.04, OBC 125.19 (GW 124.76), EWS 108.88, ST 108.43, MBC 105.14.\n'
+            'Botany: UR 115.48, OBC 101.92, EWS 96.81, SC 93.68, ST 89.99, MBC N.A.\n'
+            'Political Science: UR 102.38 (GW 90.93), EWS 96.75, MBC 89.21, OBC 87.52, SC 83.12, ST 81.35; '
+            'ex-serviceman UR 99.19.\n'
+            'Sociology: UR 119.46, EWS 115.80, OBC 108.53, SC 103.31, ST 84.00, MBC N.A.\n'
+            'Economics: UR 94.86, EWS 88.83, ST 87.35, OBC 86.79, SC 82.11, MBC N.A.\n'
+            'Physics: UR 110.13 (GW 109.95), OBC 100.45, MBC 91.83, EWS 86.17.\n'
+            'EAFM: OBC 113.97, EWS 111.05, UR 110.54, SC 94.64, ST and MBC N.A.\n'
+            'Drawing: UR 138.07, ST 129.37, OBC 102.64, SC 100.89, EWS 97.03, MBC N.A.\n'
+            'Public Administration: UR 123.00, ST (women) 115.67, OBC 108.85, EWS 104.17, SC 103.37, MBC N.A.\n'
+            'Psychology: UR 123.26, EWS 119.94, OBC 105.91, ST 105.63.\n'
+            'Business Administration: OBC 132.23, SC 92.58, ST, MBC and EWS N.A.\n'
+            'Law: UR 93.60; all other categories N.A.\n\n'
+            'N.A. means no candidate in that category reached the minimum qualifying marks under the service '
+            'rules. In Law, so few candidates qualified that no reserve list could be made. In EAFM, candidates '
+            'who took an age or other relaxation (other than in fee) were counted in their own category, as the '
+            'state circular of 26 July 2017 requires. Some '
+            'results, including EAFM and Psychology, are subject to the final order in a High Court writ petition, '
+            'and one EAFM result is kept in a sealed cover. A "(P)" next to a roll number means a provisional '
+            'selection.\n\n'
+            'To check: open rpsc.rajasthan.gov.in, find "Assistant Professor (College Education Department) - 2025" '
+            'with your subject in the latest news, and search the PDF for your roll number. Appointment and '
+            'posting will be done by the College Education Department, Rajasthan, not by RPSC.'
+        ),
+        'summary_hi': (
+            'परीक्षा: सहायक आचार्य (कॉलेज शिक्षा विभाग) प्रतियोगी परीक्षा 2025, राजस्थान लोक सेवा आयोग, अजमेर\n'
+            'परिणाम: लिखित परीक्षा और साक्षात्कार के बाद 12 विषयों की मुख्य सूची 30 नवंबर से 11 दिसंबर 2026 के बीच जारी\n'
+            'चयनित: वनस्पति विज्ञान 58, गणित 38, राजनीति विज्ञान 37, समाजशास्त्र 26, अर्थशास्त्र 21, भौतिकी 21, EAFM 13, चित्रकला 13, लोक प्रशासन 9, मनोविज्ञान 8, व्यवसाय प्रशासन 6, विधि 5 (कुल 255)\n'
+            'गणित कट-ऑफ: सामान्य 134.41, SC 132.04, OBC 125.19, EWS 108.88, ST 108.43, MBC 105.14\n'
+            'वनस्पति विज्ञान कट-ऑफ: सामान्य 115.48, OBC 101.92, EWS 96.81, SC 93.68, ST 89.99\n'
+            'राजनीति विज्ञान कट-ऑफ: सामान्य 102.38, EWS 96.75, MBC 89.21, OBC 87.52, SC 83.12, ST 81.35\n'
+            'N.A. का अर्थ: उस वर्ग में कोई अभ्यर्थी सेवा नियमों के न्यूनतम योग्यता अंक तक नहीं पहुँचा\n'
+            'कैसे देखें: rpsc.rajasthan.gov.in पर अपने विषय की मुख्य सूची PDF खोलें और रोल नंबर खोजें\n'
+            'नियुक्ति: नियुक्ति और पदस्थापन कॉलेज शिक्षा विभाग, राजस्थान करेगा, आयोग नहीं'
+        ),
+    },
+    {
+        # Source: nabard.org Career Notices: "Development Assistant - Provisional Select List" and "Provisional
+        # Wait List" (and the same for DA (Hindi)), files dated 29.06.2026; "Development Assistant - 2026 -
+        # Preliminary / Mains Examination Cut-off" and the DA (Hindi) cut-off tables, files dated 22-23.10.2026;
+        # Information Handout - Development Assistant 2026 (main exam pattern); "Preliminary & Mains
+        # Examination Marks" scorecard link on ibpsreg.ibps.in
+        'slug': 'nabard-development-assistant-2026-result',
+        'exam_name': 'NABARD Development Assistant 2026 Result: Select List and Cut-off',
+        'organization': 'nabard',
+        'category': 'bank',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 6, 29),
+        'total_posts': None,
+        'result_pdf_link': 'https://www.nabard.org/',
+        'meta_description': (
+            'NABARD Development Assistant and DA (Hindi) 2026: provisional select and wait lists, state-wise '
+            'prelims and mains cut-off, and marks.'
+        ),
+        'description': (
+            'NABARD (National Bank for Agriculture and Rural Development) has published the final result of its '
+            'Development Assistant and Development Assistant (Hindi) recruitment 2026 (Group B). The provisional '
+            'select list and wait list give the roll numbers of selected candidates for each regional office. '
+            'NABARD has since added state-wise cut-off tables for both phases, and candidates can now see their '
+            'own preliminary and main exam marks through the scorecard link on the NABARD careers page.\n\n'
+            'Exam dates: the preliminary exam was held on 21 February 2026 and the main exam on 12 April 2026. The '
+            'main exam had four objective tests (Reasoning 30, Quantitative Aptitude 30, General Awareness 50, '
+            'Computer Knowledge 40) and a descriptive English paper of 50 marks, 200 marks in all, in 135 '
+            'minutes. A quarter of the marks of a question was cut for each wrong answer.\n\n'
+            'Main exam cut-off (marks out of 200, select list) for some regional offices: Uttar Pradesh EWS '
+            '144.75, SC 126.00; Rajasthan ST 140.75, EWS 136.00; Madhya Pradesh UR 152.00, SC 131.50, ST 118.75; '
+            'Maharashtra (with Head Office Mumbai) UR 144.25, OBC 143.50, EWS 135.50, SC 131.50, ST 113.00; '
+            'Gujarat UR 141.25, OBC 137.50, ST 133.25, EWS 132.50; Tamil Nadu OBC 158.75, UR 136.00; West '
+            'Bengal UR 145.75, OBC 139.75, EWS 138.25, SC 128.50; Goa UR 154.00; Chhattisgarh UR 146.75, EWS '
+            '126.00, ST 113.75; Bihar OBC 137.25. PwBD cut-offs (all offices together): category A 159.00, B '
+            '81.75, C 134.00, D&E 115.75; ex-servicemen 129.75. In some offices UR or OBC posts were filled '
+            'from the PwBD and ex-servicemen lists, so the table shows no general cut-off there.\n\n'
+            'Main exam sectional cut-offs: Reasoning 16.25, Quantitative Aptitude 16.75, General Awareness 11.75 '
+            'and Computer Knowledge 21.75 for UR and EWS; 13.75, 14.50, 8.50 and 19.75 for SC, ST, OBC, PwBD and '
+            'ex-servicemen.\n\n'
+            'Preliminary exam cut-off (marks out of 100): UR 89.75 in Uttar Pradesh, 89.25 in New Delhi, 88.75 in '
+            'West Bengal, 88.00 in Rajasthan and 87.00 in Madhya Pradesh, Haryana and Kerala. Sectional cut-offs: '
+            'English 15.75, Numerical Ability 17.50, Reasoning 16.00 for UR and EWS; 11.50, 13.00 and 11.25 for '
+            'the reserved categories.\n\n'
+            'Development Assistant (Hindi): vacancies were only in Andhra Pradesh, Maharashtra and Tamil Nadu, and '
+            'one candidate was selected in each. Main exam select cut-off: Andhra Pradesh UR 119.00, Maharashtra '
+            'OBC 114.75, Tamil Nadu UR 102.25.\n\n'
+            'Where a wait-list cut-off has a star, every candidate who qualified was placed on the wait list, so '
+            'it cannot be extended. NABARD says the lists are provisional and it may correct errors. Selected '
+            'candidates are contacted by NABARD for the next steps before joining; check the careers page at '
+            'nabard.org and your registered email.'
+        ),
+        'summary_hi': (
+            'भर्ती: नाबार्ड डेवलपमेंट असिस्टेंट और डेवलपमेंट असिस्टेंट (हिंदी) 2026, ग्रुप B\n'
+            'परीक्षा: प्रारंभिक 21 फरवरी 2026, मुख्य 12 अप्रैल 2026\n'
+            'परिणाम: क्षेत्रीय कार्यालय-वार अस्थायी चयन सूची और प्रतीक्षा सूची (रोल नंबर) जारी\n'
+            'कट-ऑफ: दोनों चरणों की राज्य-वार कट-ऑफ जारी; मुख्य परीक्षा 200 अंक की थी\n'
+            'उदाहरण (मुख्य, चयन): मध्य प्रदेश सामान्य 152.00, महाराष्ट्र सामान्य 144.25, उत्तर प्रदेश EWS 144.75, राजस्थान ST 140.75\n'
+            'प्रारंभिक कट-ऑफ (100 में से, सामान्य): उत्तर प्रदेश 89.75, नई दिल्ली 89.25, राजस्थान 88.00\n'
+            'DA (हिंदी): केवल आंध्र प्रदेश, महाराष्ट्र और तमिलनाडु में पद; प्रत्येक में एक चयन\n'
+            'अंक: प्रारंभिक और मुख्य परीक्षा के अपने अंक नाबार्ड करियर पेज के स्कोरकार्ड लिंक से देखें\n'
+            'आगे: सूची अस्थायी है; आगे की सूचना नाबार्ड ईमेल और nabard.org पर देगा'
+        ),
+    },
+    {
         # Source: ibps.in/index.php/specialist-officers-xvi/ ("Result Status of Online Main Examination for
         # CRP-SPL-XVI", 08 Dec 2026); Detailed Notification CRP SPL-XVI (30.06.2026): schedule p.1, age clause,
         # main exam structure pp.16-17, penalty clause E, cut-off clause F, interview clause I;
@@ -624,7 +752,8 @@ class Command(BaseCommand):
         new_urls = []
         # Conducting bodies these posts need, in case the database does not have them yet
         # (names are unique too, so look for either before creating; a clash would stop the deploy)
-        for slug, name, website in [('ssc', 'Staff Selection Commission', 'https://ssc.gov.in')]:
+        for slug, name, website in [('ssc', 'Staff Selection Commission', 'https://ssc.gov.in'),
+                                    ('nabard', 'NABARD', 'https://www.nabard.org')]:
             if not Organization.objects.filter(slug=slug).exists() and \
                     not Organization.objects.filter(name__iexact=name).exists():
                 Organization.objects.create(slug=slug, name=name, website=website)
