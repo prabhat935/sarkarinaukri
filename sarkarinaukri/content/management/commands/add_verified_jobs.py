@@ -42,10 +42,95 @@ ORGANIZATIONS = [
     {'name': 'National Seeds Corporation Limited (NSCL)', 'slug': 'nscl', 'website': 'https://www.indiaseeds.com'},
     {'name': 'Coconut Development Board', 'slug': 'coconut-development-board', 'website': 'https://coconutboard.gov.in'},
     {'name': 'Electronics Corporation of India Limited (ECIL)', 'slug': 'ecil', 'website': 'https://www.ecil.co.in'},
+    {'name': 'Indian Oil Corporation Limited (IOCL)', 'slug': 'iocl', 'website': 'https://iocl.com'},
 ]
 
 
 VERIFIED_JOBS = [
+    {
+        'source': (
+            'IOCL Panipat Refinery & Petrochemical Complex Advertisement No. PR/P/Apprentice/61(2026-27) dated '
+            '04.12.2026 (Engagement of Apprentices, Cycle II), from iocl.com/apprenticeships'
+        ),
+        'slug': 'iocl-panipat-apprentice-61-2026-27',
+        'summary_hi': (
+            'भर्ती: इंडियन ऑयल पानीपत रिफाइनरी एवं पेट्रोकेमिकल कॉम्प्लेक्स में अप्रेंटिसशिप (साइकिल-II), विज्ञापन PR/P/Apprentice/61(2026-27), कुल 324 सीटें\n'
+            'ट्रेड: अटेंडेंट ऑपरेटर (केमिकल प्लांट) 60, फिटर 50, टेक्नीशियन अप्रेंटिस – केमिकल 45, मैकेनिकल 40, इलेक्ट्रिकल 60, इंस्ट्रूमेंटेशन 26, सेक्रेटेरियल असिस्टेंट 26, अकाउंटेंट 1, डाटा एंट्री ऑपरेटर 16\n'
+            'योग्यता: ट्रेड के अनुसार 12वीं, ITI (फिटर), 3 वर्षीय डिप्लोमा या B.A./B.Sc./B.Com – नियमित कोर्स में कम से कम 50% (SC/दिव्यांग 45%); B.E./MBA/CA जैसी उच्च योग्यता वाले पात्र नहीं\n'
+            'आयु: 30 नवंबर 2026 को 18–24 वर्ष; SC 5, OBC 3, दिव्यांग 10 वर्ष छूट\n'
+            'चयन: कोई लिखित परीक्षा नहीं – योग्यता के अंकों की मेरिट और दस्तावेज़ सत्यापन (11–14 जनवरी 2027, अस्थायी)\n'
+            'स्टाइपेंड: अप्रेंटिस अधिनियम के अनुसार; HRA या आवास नहीं\n'
+            'आवेदन: NAPS (apprenticeshipindia.gov.in) या NATS (nats.education.gov.in) पर पंजीकरण और आवेदन, साथ में Microsoft Form; केवल एक ट्रेड चुनें\n'
+            'अंतिम तिथि: 20 दिसंबर 2026, शाम 5 बजे'
+        ),
+        'location': ('Panipat Refinery & Petrochemical Complex', 'Panipat', 'Haryana', ''),
+        'qualification': '12th',
+        'state': 'Haryana',
+        'title': 'IOCL Panipat Refinery Apprentice 2026-27: 324 Seats, Advt PR/P/Apprentice/61',
+        'organization': 'iocl',
+        'category': 'engineering',
+        'vacancies': 324,
+        'application_start_date': datetime.date(2026, 12, 4),
+        'application_end_date': datetime.date(2026, 12, 20),
+        'exam_date': None,
+        'max_age': 24,
+        'min_age': 18,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': None,
+        'application_link': 'https://iocl.com/apprenticeships',
+        'meta_description': (
+            'IOCL Panipat Refinery Apprentice 2026-27: 324 trade and technician apprentice seats for 12th, ITI, '
+            'diploma and graduates, no exam. Apply by 20 Dec 2026.'
+        ),
+        'eligibility': (
+            'Education, by trade (regular full-time course, at least 50% aggregate, 45% for SC and PwBD candidates '
+            'against seats reserved for them; ITI needs a pass):\n'
+            'Code 101, Attendant Operator (Chemical Plant): 3-year B.Sc. with Physics, Mathematics and Chemistry or '
+            'Industrial Chemistry.\n'
+            'Code 102, Fitter: Matric with a 2-year ITI in the Fitter trade.\n'
+            'Codes 104-107, Technician Apprentice: a 3-year diploma in Chemical / Petrochemical / Chemical '
+            'Technology / Refinery and Petrochemical Engineering (104), Mechanical (105), Electrical or Electrical '
+            'and Electronics (106), or Instrumentation and related branches (107).\n'
+            'Code 108, Secretarial Assistant: a 3-year B.A., B.Sc. or B.Com.\n'
+            'Code 109, Accountant: a 3-year B.Com.\n'
+            'Code 110, Data Entry Operator (fresher apprentice): Class 12 pass.\n'
+            'Not eligible: anyone with B.E./B.Tech, MBA, CA, LLB, MCA or similar higher qualifications; anyone with '
+            'a year or more of job experience after the qualification; anyone who qualified more than five years '
+            'ago; and correspondence or distance-mode qualifications. Those who already did an apprenticeship in '
+            'another trade can apply after a one-year gap, but first-time applicants get preference. Apply for one '
+            'trade only.\n\n'
+            'Age on 30 November 2026: 18 to 24 years. SC candidates get 5 years and OBC (NCL) candidates 3 years '
+            'more against reserved seats, and PwBD candidates 10 years.'
+        ),
+        'description': (
+            'Indian Oil Corporation Limited (IOCL) is engaging 324 apprentices at its Panipat Refinery & '
+            'Petrochemical Complex in Haryana under the Apprentices Act (Advertisement No. PR/P/Apprentice/61 '
+            '(2026-27), Cycle II, dated 4 December 2026). Reservation follows Haryana state rules, so there are no '
+            'ST seats.\n\n'
+            'Seats (UR, EWS, SC, OBC, PwBD):\n'
+            '101 Attendant Operator (Chemical Plant): 60 - 26, 6, 11, 17, nil.\n'
+            '102 Fitter: 50 - 22, 5, 10, 13, 2.\n'
+            '104 Technician Apprentice, Chemical: 45 - 19, 5, 8, 13, nil.\n'
+            '105 Technician Apprentice, Mechanical: 40 - 18, 4, 8, 10, 2.\n'
+            '106 Technician Apprentice, Electrical: 60 - 26, 6, 12, 16, 3.\n'
+            '107 Technician Apprentice, Instrumentation: 26 - 12, 2, 5, 7, 1.\n'
+            '108 Secretarial Assistant: 19 at Panipat and 7 at New Delhi (15 months of training).\n'
+            '109 Accountant: 1. 110 Data Entry Operator (fresher): 16.\n'
+            'Training lasts 12 months (15 months for Secretarial Assistant). The seat numbers are tentative.\n\n'
+            'Selection: there is no written test. Candidates are ranked on the aggregate percentage of marks in the '
+            'qualification for their trade; ties go to the older candidate, then to higher Matric marks. Those '
+            'shortlisted are called for document verification, tentatively from 11 to 14 January 2027, with the '
+            'list due around 1 January 2027, followed by a pre-engagement medical check.\n\n'
+            'Stipend: as prescribed under the Apprentices Act and Rules and IOCL guidelines. No HRA or accommodation '
+            'is provided. Safety shoes and a helmet are issued for plant trades.\n\n'
+            'How to apply: register and apply on the NAPS portal (apprenticeshipindia.gov.in) for codes 101, 102, '
+            '108, 109 and 110, or on the NATS portal (nats.education.gov.in) for codes 104 to 107, using the '
+            'Panipat establishment ID (NAPS E10150600035, NATS NHRPPC000003), and also fill the Microsoft Form '
+            'linked on iocl.com/apprenticeships. Both steps must be done by 5 pm on 20 December 2026. Queries: '
+            'prpcrecruitment@indianoil.in, phone 0180-2522087.'
+        ),
+    },
     {
         'source': (
             'ECIL Advt. No. 12/2026 dated 24.11.2026 (Engagement of Graduate Engineer Apprentices and Technician '
