@@ -98,10 +98,87 @@ RESULTS = [
             'the result notice PDF and search for your roll number.'
         ),
     },
+    {
+        # Source: DSSSB Revised Provisional Result Notice No. 1077 dated 11.12.2026
+        # (dsssb.delhi.gov.in circulars-orders/revised_801_23_compressed.pdf)
+        'slug': 'dsssb-welfare-probation-officer-801-23-result',
+        'exam_name': 'DSSSB Welfare Officer / Probation Officer (Post Code 801/23) Revised Result',
+        'organization': 'dsssb',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 11),
+        'total_posts': 80,
+        'result_pdf_link': 'https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/revised_801_23_compressed.pdf',
+        'meta_description': (
+            'DSSSB Welfare Officer, Probation Officer, Prison Welfare Officer revised result (801/23, notice '
+            '1077, 11 Dec 2026): 63 nominated, cut-off marks inside.'
+        ),
+        'description': (
+            'The Delhi Subordinate Services Selection Board (DSSSB) issued Revised Provisional Result Notice No. '
+            '1077 on 11 December 2026 for post code 801/23: Welfare Officer / Probation Officer / Prison Welfare '
+            'Officer in the Department of Women & Child Development and in the Department of Social Welfare, '
+            'Delhi. It replaces the earlier result notice No. 1074 of 9 November 2026, so candidates should check '
+            'the revised list even if they looked at the first one.\n\n'
+            'The posts were advertised in Advertisement 04/23 of 20 November 2023 with 80 vacancies: 43 in Women '
+            '& Child Development and 37 in Social Welfare. Because of Central Administrative Tribunal cases, 15 '
+            'vacancies in Women & Child Development and 1 in Social Welfare are being held back on the '
+            'departments\' request until those cases are decided.\n\n'
+            'How the result was made: the online Tier I exam was held on 11 and 12 July 2025 and 3,348 candidates '
+            'took it. 172 were shortlisted on merit to upload e-dossiers between 2 and 16 September 2026, and posts '
+            'were allotted on merit-cum-preference. Allotments cannot be changed.\n\n'
+            'Who was selected: 63 candidates are provisionally nominated by roll number. Women & Child '
+            'Development: 27 (UR 9 including one PwBD (a) and one PwBD (b), EWS 3, OBC 10, SC 2, ST 3; no suitable '
+            'PwBD (d&e) candidate). Social Welfare: 36 (UR 16, EWS 10, OBC 8, SC 2). The process is provisionally '
+            'closed, the result depends on any pending court cases, and there is no waiting list.\n\n'
+            'Cut-off marks of the last nominated candidate: Women & Child Development - UR 225.06, EWS 218.64, '
+            'OBC 192.31, SC 204.49, ST 165.38, PwBD (a) 201.12, PwBD (b) 166.25. Social Welfare - UR 218.05, EWS '
+            '197.90, OBC 183.74, SC 211.53.\n\n'
+            'What happens next: DSSSB has not checked the uploaded documents. The departments will verify '
+            'eligibility as on the cut-off date of 15 September 2023, along with caste, OBC (Delhi), EWS and '
+            'disability certificates, experience and identity, before issuing offers of appointment. To check: '
+            'open the result notice PDF and search for your roll number.'
+        ),
+    },
 ]
 
 
 ADMIT_CARDS = [
+    {
+        # Source: UKSSSC notice No. 357/Gopan/2026-25 dated 11.12.2026 (sssc.uk.gov.in, in Hindi)
+        'slug': 'uksssc-high-court-junior-assistant-steno-admit-card',
+        'exam_name': 'UKSSSC High Court Junior Assistant, Stenographer Grade 1 (Advt 78/2026)',
+        'organization': 'uksssc',
+        'category': 'state-psc',
+        'exam_date': datetime.date(2026, 12, 20),
+        'admit_card_date': datetime.date(2026, 12, 14),
+        'download_link': 'https://sssc.uk.gov.in',
+        'exam_duration': '2 hours 30 minutes',
+        'description': (
+            'The Uttarakhand Subordinate Service Selection Commission (UKSSSC) has announced the written exam for '
+            'Advertisement No. 78/UKSSSC/2026 of 15 June 2026, which covers Junior Assistant and Stenographer '
+            'Grade 1 / Personal Assistant posts in the subordinate courts (civil courts and family courts) under '
+            'the High Court of Uttarakhand. In its notice of 11 December 2026 the Commission says the written '
+            'competitive exam will be held on 20 December 2026 from 11:00 am to 1:30 pm.\n\n'
+            'Admit cards are published on the Commission\'s website, sssc.uk.gov.in, from 14 December 2026. '
+            'Candidates download them through the link given on the website. UKSSSC will not send admit cards by '
+            'post, email or any other way, so every candidate has to download their own.\n\n'
+            'How to download: open sssc.uk.gov.in from 14 December, find the admit card link for the High Court '
+            'Junior Assistant / Stenographer exam (Advt 78) in the latest notices, and log in with the details the '
+            'link asks for, which are those you used in your online application. Download the admit card and '
+            'print it clearly. Check that the barcode is printed on it, because the Commission says the '
+            'downloaded admit card must carry a barcode. Also check your name, photo, exam centre, date and '
+            'reporting time; if something is wrong, contact the Commission before the exam day.'
+        ),
+        'instructions': (
+            'Reach the exam centre printed on your admit card on the date and at the time given on it.\n\n'
+            'Carry the printed admit card (with the barcode) and an original photo identity card; UKSSSC says '
+            'both are necessary to sit the written exam.\n\n'
+            'Read every instruction printed on the admit card itself, as those apply on exam day, including what '
+            'you may and may not bring into the exam room.\n\n'
+            'Keep a copy of your admit card and your application print-out until the recruitment is over, as they '
+            'may be needed later. Check sssc.uk.gov.in after the exam for the answer key and result.'
+        ),
+    },
     {
         # Source: SBI CRPD/CR/2026-27/17 advertisement and "Acquaint Yourself Booklet" for the Main
         # Examination (sbi.bank.in/webfiles/uploads/files_2627/11/SBI_Junior_Associates_Mains_IH_Eng_2026_27_17.pdf)
