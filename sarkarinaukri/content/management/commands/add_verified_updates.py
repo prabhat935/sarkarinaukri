@@ -15,6 +15,65 @@ from content.search_ping import SITE_URL, notify
 
 RESULTS = [
     {
+        # Source: ibps.in/index.php/specialist-officers-xvi/ ("Result Status of Online Main Examination for
+        # CRP-SPL-XVI", 08 Dec 2026); Detailed Notification CRP SPL-XVI (30.06.2026): schedule p.1, age clause,
+        # main exam structure pp.16-17, penalty clause E, cut-off clause F, interview clause I;
+        # Annexure I updated vacancies as on 20.07.2026
+        'slug': 'ibps-so-spl-xvi-mains-result-2026',
+        'exam_name': 'IBPS SO Mains Result (CRP SPL-XVI): IT Officer, AFO, Law, HR, Rajbhasha',
+        'organization': 'ibps',
+        'category': 'bank',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 8),
+        'total_posts': 1035,
+        'result_pdf_link': 'https://www.ibps.in/index.php/specialist-officers-xvi/',
+        'meta_description': (
+            'IBPS SO mains result 2026 out (8 Dec): IT Officer, Agriculture Field Officer, Law, HR, Marketing, '
+            'Rajbhasha. How to check, interview, 1,035 posts.'
+        ),
+        'description': (
+            'IBPS published the result status of the Online Main Examination for the Common Recruitment Process '
+            'for Specialist Officers (CRP SPL-XVI) on 8 December 2026. These are Scale-I officer posts in public '
+            'sector banks for 2027-28: IT Officer, Agricultural Field Officer, Law Officer, HR/Personnel Officer, '
+            'Marketing Officer and Rajbhasha Adhikari.\n\n'
+            'How to check: open the CRP SPL-XVI page on ibps.in and click "Result Status of Online Main '
+            'Examination for CRP-SPL-XVI", then log in with the details the page asks for. The result tells you '
+            'whether you are shortlisted for the interview. IBPS does not share the Main exam scores of '
+            'shortlisted candidates until the interview process is over.\n\n'
+            'How the shortlist was made: you had to reach the minimum score in every test of the Main exam and '
+            'also score high enough in Professional Knowledge, with cut-offs set according to the vacancies. For '
+            'IT Officer, Agricultural Field Officer, HR/Personnel Officer and Marketing Officer the Main exam had '
+            'English Language (30 marks), Reasoning (40), Quantitative Aptitude (30) and Professional Knowledge '
+            '(100 marks, 50 questions). For Law Officer and Rajbhasha Adhikari, General Awareness with special '
+            'reference to banking (30 marks) replaced Quantitative Aptitude. Each post also had a 25-mark '
+            'descriptive paper, making 225 marks in 155 minutes. A quarter of the marks for a question was '
+            'deducted for each wrong answer.\n\n'
+            'Interview: shortlisted candidates face a 100-mark interview held by the participating banks and '
+            'coordinated by nodal banks with IBPS. The minimum is 40% (35% for SC, ST, OBC and PwBD candidates). '
+            'The final score weights the Main exam and the interview 80:20, and provisional allotment to banks '
+            'follows. The notification\'s tentative schedule had interviews in November or December 2026 and '
+            'allotment in January 2027; the result came later than that plan, so watch the CRP SPL-XVI page for '
+            'the interview call letters.\n\n'
+            'Vacancies (indicative, updated 20 July 2026), 1,035 in total: IT Officer 376, Agricultural Field '
+            'Officer 370, Law Officer 125, Rajbhasha Adhikari 94, HR/Personnel Officer 60 and Marketing Officer '
+            '10. For example, Indian Bank has 180 Agricultural Field Officer posts and Bank of India 110 IT Officer '
+            'posts. UCO Bank and Union Bank of India had not reported their numbers, so the final count can '
+            'change.\n\n'
+            'Before the interview, keep ready the documents the notification lists for your post and category. '
+            'Age was counted on 1 July 2026 (20 to 30 years, with '
+            'the usual relaxations), and certificates must match the details you filled in. Our document '
+            'verification checklist explains what is usually checked.'
+        ),
+        'summary_hi': (
+            'परिणाम: IBPS विशेषज्ञ अधिकारी (CRP SPL-XVI) मुख्य परीक्षा का परिणाम 8 दिसंबर 2026 को जारी\n'
+            'पद: IT अधिकारी, कृषि क्षेत्र अधिकारी, विधि अधिकारी, HR/कार्मिक अधिकारी, विपणन अधिकारी, राजभाषा अधिकारी (स्केल-I)\n'
+            'कैसे देखें: ibps.in पर CRP SPL-XVI पेज खोलें और "Result Status of Online Main Examination" पर लॉगिन करें\n'
+            'साक्षात्कार: 100 अंक; न्यूनतम 40% (SC, ST, OBC व दिव्यांग 35%); अंतिम मेरिट में मुख्य परीक्षा और साक्षात्कार 80:20\n'
+            'रिक्तियाँ: कुल 1,035 – IT अधिकारी 376, कृषि क्षेत्र अधिकारी 370, विधि अधिकारी 125, राजभाषा अधिकारी 94, HR 60, विपणन 10\n'
+            'आगे क्या: साक्षात्कार कॉल लेटर इसी पेज पर आएँगे; दस्तावेज़ पहले से तैयार रखें'
+        ),
+    },
+    {
         # Source: ibps.in/index.php/rural-bank-xv/ ("Result Status of Online Preliminary Examination for
         # CRP-RRBs-XV-Officer Scale-I", 11 Dec 2026) and Notification for CRP RRBs XV (revised, 01.09.2026):
         # schedule p.1, age clause B.II, exam structure pp.20-22, penalty clause E, interview clause J,
