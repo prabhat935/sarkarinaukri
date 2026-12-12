@@ -38,10 +38,183 @@ ORGANIZATIONS = [
     {'name': 'Deendayal Port Authority (DPA)', 'slug': 'deendayal-port-authority', 'website': 'https://www.deendayalport.gov.in'},
     {'name': 'Bihar Public Service Commission (BPSC)', 'slug': 'bpsc', 'website': 'https://bpsc.bihar.gov.in'},
     {'name': 'UP Police (UPPRB)', 'slug': 'upprb', 'website': 'https://uppbpb.gov.in'},
+    {'name': 'Punjab State Power Corporation Limited (PSPCL)', 'slug': 'pspcl', 'website': 'https://pspcl.in'},
+    {'name': 'National Seeds Corporation Limited (NSCL)', 'slug': 'nscl', 'website': 'https://www.indiaseeds.com'},
 ]
 
 
 VERIFIED_JOBS = [
+    {
+        'source': (
+            'National Seeds Corporation Ltd detailed advertisement No. RECTT/2/NSC/2026 (published 9 December 2026), '
+            'from indiaseeds.com, Current Vacancy page'
+        ),
+        'slug': 'nscl-recruitment-rectt-2-nsc-2026',
+        'summary_hi': (
+            'भर्ती: नेशनल सीड्स कॉर्पोरेशन लिमिटेड (NSCL), भारत सरकार का उपक्रम, विज्ञापन RECTT/2/NSC/2026, कुल 177 पद\n'
+            'पद: ट्रेनी (कृषि) 87, ट्रेनी (मार्केटिंग) 39, डिप्लोमा ट्रेनी (कृषि अभियांत्रिकी) 12, ट्रेनी (अकाउंट्स) 11, मैनेजमेंट ट्रेनी (मार्केटिंग) 10, जूनियर ऑफिसर-I (राजभाषा) 10, मैनेजमेंट ट्रेनी (HR) 4, ट्रेनी (क्वालिटी कंट्रोल) 4\n'
+            'योग्यता: पद के अनुसार – B.Sc. (कृषि) 60%, B.Com 60%, कृषि/मैकेनिकल डिप्लोमा 55%, MBA/PG डिप्लोमा या M.Sc. (कृषि) 60%, राजभाषा के लिए स्नातकोत्तर\n'
+            'आयु (8 जनवरी 2027 को): अधिकतम 27 वर्ष (जूनियर ऑफिसर-I के लिए 30); SC/ST 5, OBC 3, दिव्यांग 10 वर्ष छूट\n'
+            'वेतन/स्टाइपेंड: ट्रेनी ₹27,047, डिप्लोमा ट्रेनी ₹35,002, मैनेजमेंट ट्रेनी ₹63,640 प्रति माह; जूनियर ऑफिसर-I लगभग ₹41,602 (HRA अलग)\n'
+            'चयन: कंप्यूटर आधारित परीक्षा – 100 प्रश्न, 90 मिनट, गलत उत्तर पर 0.25 अंक कटेगा, न्यूनतम 35 अंक; मैनेजमेंट ट्रेनी के लिए इंटरव्यू भी\n'
+            'शुल्क: सामान्य/EWS/OBC ₹1,350; SC/ST/दिव्यांग/पूर्व सैनिक/महिला ₹500\n'
+            'तिथियाँ: ऑनलाइन आवेदन 9 दिसंबर 2026 से 8 जनवरी 2027 तक (indiaseeds.com); केवल एक पद के लिए आवेदन करें'
+        ),
+        'location': ('Beej Bhawan, Pusa Complex', 'New Delhi', 'Delhi', '110012'),
+        'qualification': 'graduate',
+        'state': '',
+        'title': 'NSCL Recruitment 2026: 177 Trainee, Management Trainee and Junior Officer Posts',
+        'organization': 'nscl',
+        'category': 'engineering',
+        'vacancies': 177,
+        'application_start_date': datetime.date(2026, 12, 9),
+        'application_end_date': datetime.date(2027, 1, 8),
+        'exam_date': None,
+        'max_age': 27,
+        'min_age': 18,
+        'salary_min': Decimal('27047'),
+        'salary_max': None,
+        'application_fee': Decimal('1350'),
+        'application_link': 'https://www.indiaseeds.com',
+        'meta_description': (
+            'National Seeds Corporation (NSCL) 2026: 177 Trainee, Management Trainee and Junior Officer posts, '
+            'B.Sc. Agri, B.Com or diploma. Apply by 8 Jan 2027.'
+        ),
+        'eligibility': (
+            'Education, by post (60% marks needed unless stated; rounding is not allowed, so 59.99% is not 60%):\n'
+            'Management Trainee (Marketing): B.Sc. (Agriculture) plus a full-time MBA (Marketing / Agri-Business '
+            'Management) or a two-year full-time PG degree or diploma in Marketing / Agri-Business Management, or '
+            'M.Sc. (Agriculture), with 60%.\n'
+            'Management Trainee (HR): a two-year full-time PG degree or diploma in Personnel Management, Industrial '
+            'Relations, Labour Welfare or HR Management, or a two-year full-time MBA (HRM), with 60%.\n'
+            'Junior Officer I (Official Language): a master\'s degree in Hindi or English with the other language at '
+            'degree level (or the other accepted combinations in the notice), and two years of Hindi-English '
+            'translation experience in government or a PSU. The experience is not needed if you hold a diploma or '
+            'certificate in Hindi-English translation.\n'
+            'Diploma Trainee (Agri. Engg.): a three-year diploma in Agricultural or Mechanical Engineering with 55%.\n'
+            'Trainee (Agriculture), Trainee (Quality Control) and Trainee (Marketing): B.Sc. (Agriculture) with 60%.\n'
+            'Trainee (Accounts): B.Com with 60%.\n'
+            'Knowledge of computers (MS Office) is required for all posts. All qualifications must be full-time and '
+            'completed by 8 January 2027; final-year students cannot apply. Equivalent qualifications are not '
+            'accepted.\n\n'
+            'Age on 8 January 2027: at least 18; at most 27 years for Management Trainee, Diploma Trainee and '
+            'Trainee posts and 30 years for Junior Officer I. Relaxation: SC/ST 5 years, OBC (non-creamy layer) 3 '
+            'years, PwD 10 years, ex-commissioned officers with 5 years\' service 5 years, and ex-servicemen (other '
+            'ranks) 3 years after deducting military service for some posts. Nobody can be over 56 including '
+            'relaxation. OBC and EWS certificates must be issued on or after 1 April 2026. Government and PSU '
+            'employees need a no-objection certificate.'
+        ),
+        'description': (
+            'National Seeds Corporation Limited (NSCL), a Mini Ratna company of the Government of India under the '
+            'Ministry of Agriculture, has advertised 177 posts under Advertisement No. RECTT/2/NSC/2026, published '
+            'on 9 December 2026. All posts carry all-India service liability, so selected candidates can be posted '
+            'to any of its offices or farms.\n\n'
+            'Posts (UR, EWS, OBC, SC, ST):\n'
+            'Trainee (Agriculture): 87 - 28, 10, 21 (+1 backlog), 16, 10 (+1 backlog).\n'
+            'Trainee (Marketing): 39 - 14, 5, 9, 8, 3.\n'
+            'Diploma Trainee (Agri. Engg.): 12 - 6, 1, 4, 1, 0.\n'
+            'Trainee (Accounts): 11 - 4, 2, 3, 1, 1.\n'
+            'Management Trainee (Marketing): 10 - 4, 1, 3, 1, 1.\n'
+            'Junior Officer I (Official Language): 10 - 3, 1, 3, 2, 1.\n'
+            'Management Trainee (HR): 4 - 1, 1, 2, 0, 0.\n'
+            'Trainee (Quality Control): 4 - 1, 0, 1, 1, 1.\n'
+            'Nine posts are reserved for persons with disabilities and nine for ex-servicemen across these posts.\n\n'
+            'Pay: during the one-year training (extendable by six months), Trainees get a consolidated stipend of Rs '
+            '27,047 a month, Diploma Trainees Rs 35,002 and Management Trainees Rs 63,640. Junior Officer I is in '
+            'the scale Rs 22,000-77,000 (about Rs 41,602 a month with DA and perks, on probation). HRA or single '
+            'accommodation is extra, depending on the place of posting.\n\n'
+            'Selection: a computer-based test of 100 questions in 90 minutes - 70 on professional knowledge (60 '
+            'minutes) and 30 on aptitude (reasoning, current affairs, general knowledge, MS Office, English and '
+            'quantitative or numerical aptitude, 5 each, 30 minutes). One mark per question, 0.25 deducted for each '
+            'wrong answer, and at least 35 out of 100 needed to be shortlisted. For Management Trainee posts, the '
+            'CBT (70%) is followed by an interview (30%); for the other posts, selection is on CBT merit and '
+            'document verification.\n\n'
+            'Fee: Rs 1,350 (Rs 850 application fee plus Rs 500 intimation charges) for UR, EWS and OBC candidates, '
+            'and Rs 500 intimation charges only for SC, ST, PwBD, ex-servicemen and women candidates, paid online '
+            'and not refundable.\n\n'
+            'How to apply: online only, through the Current Vacancy page of indiaseeds.com, from 9 December 2026 to '
+            '8 January 2027. Apply for only one post; if you apply for more, only the last post applied for is '
+            'considered. Helpdesk: nscrecruitment2026@gmail.com.'
+        ),
+    },
+    {
+        'source': (
+            'PSPCL Notification No. 01/Apprenticelineman/2026-27 dated 30.11.2026 (Apprenticeship in Lineman Trade, '
+            'session 2026-27) and public notices of 02.12.2026 and 03.12.2026, from pspcl.in'
+        ),
+        'slug': 'pspcl-lineman-apprentice-2026-27',
+        'summary_hi': (
+            'पद: लाइनमैन ट्रेड में अप्रेंटिसशिप (प्रशिक्षण), सत्र 2026-27 – PSPCL 2400 और PSTCL 100, कुल 2500 सीटें\n'
+            'वर्गवार (PSPCL): सामान्य 1416, SC 600, BC 288, दिव्यांग 96\n'
+            'योग्यता: NCVT/SCVT से वायरमैन या इलेक्ट्रीशियन ट्रेड में ITI, और कम से कम मैट्रिक स्तर तक पंजाबी पास; केवल पंजाब के निवासी\n'
+            'आयु: 1 जनवरी 2026 को न्यूनतम 18 वर्ष\n'
+            'स्टाइपेंड: ₹10,560 प्रति माह; अवधि 1 वर्ष (यह नौकरी नहीं, केवल प्रशिक्षण है)\n'
+            'चयन: ऑनलाइन परीक्षा – 100 प्रश्न, 2 घंटे (ट्रेड 70, पंजाबी व्याकरण 10, सामान्य ज्ञान 10, रीज़निंग व गणित 10); न्यूनतम 20%, नेगेटिव मार्किंग नहीं\n'
+            'शुल्क: सामान्य/BC ₹1,416, SC/दिव्यांग ₹708 (GST सहित)\n'
+            'अंतिम तिथि: आवेदन 29 दिसंबर 2026, शुल्क 31 दिसंबर 2026 (pspcl.in/Recruitment)'
+        ),
+        'location': ('PSEB Head Office, The Mall', 'Patiala', 'Punjab', '147001'),
+        'qualification': '10th',
+        'state': 'Punjab',
+        'title': 'PSPCL Lineman Apprentice 2026-27: 2500 Apprenticeship Seats for ITI Holders',
+        'organization': 'pspcl',
+        'category': 'engineering',
+        'vacancies': 2500,
+        'application_start_date': datetime.date(2026, 12, 1),
+        'application_end_date': datetime.date(2026, 12, 29),
+        'exam_date': None,
+        'max_age': None,
+        'min_age': 18,
+        'salary_min': Decimal('10560'),
+        'salary_max': None,
+        'application_fee': Decimal('1416'),
+        'application_link': 'https://pspcl.in/Recruitment',
+        'update_date': datetime.date(2026, 12, 3),
+        'update_note': (
+            'Online registration was briefly held up by a technical problem on 2 December 2026 and reopened on 3 '
+            'December. All dates and conditions in the original notification are unchanged.'
+        ),
+        'meta_description': (
+            'PSPCL Lineman Apprentice 2026-27: 2500 seats (PSPCL 2400, PSTCL 100) for ITI Wireman/Electrician holders '
+            'from Punjab, Rs 10,560 stipend. Apply by 29 Dec 2026.'
+        ),
+        'eligibility': (
+            'Education: ITI in the Wireman or Electrician trade, with the certificate issued by NCVT or SCVT, by the '
+            'last date of application. Candidates waiting for their result can apply only if they qualify by the '
+            'last date. You must also have passed Punjabi at least at Matriculation level.\n\n'
+            'Domicile: only candidates with a Punjab domicile can apply, and the domicile certificate must be issued '
+            'on or after 1 January 2026.\n\n'
+            'Age: at least 18 years on 1 January 2026, as per the Apprentices Act, 1961. The notification gives no '
+            'upper age limit.\n\n'
+            'Other rules: someone who has already done an ITI apprenticeship can do it again only if they hold ITI '
+            'in two different trades. Those who did an apprenticeship in the Electrician or Wireman trade can still '
+            'apply for the Lineman trade. There is no separate quota for women; men, women and transgender '
+            'candidates can apply for all seats.'
+        ),
+        'description': (
+            'Punjab State Power Corporation Limited (PSPCL) has invited applications for one-year apprenticeship '
+            'training in the Lineman trade for the 2026-27 session, for itself and on behalf of the Punjab State '
+            'Transmission Corporation (PSTCL). This is training under the Apprentices Act, not a job: completing it '
+            'does not lead to permanent appointment, and regular recruitment in PSPCL and PSTCL is separate.\n\n'
+            'Seats: 2,500 in all. PSPCL 2,400 - General 1,416, SC 600, BC 288 and persons with disabilities 96. '
+            'PSTCL 100 - General 59, SC 25, BC 12 and persons with disabilities 4. The PwD seats are for deaf and hard '
+            'of hearing candidates, mild autism spectrum disorder, specific learning disability and mental illness '
+            '(at least 40% disability, Punjab domicile). Seats are filled in this order: the first 50% for PSPCL, '
+            'then all PSTCL seats, then the remaining 50% for PSPCL.\n\n'
+            'Stipend: Rs 10,560 a month (consolidated), as per the Apprenticeship Rules.\n\n'
+            'Selection: an online computer-based test of 100 objective questions in 2 hours: 70 on the Wireman and '
+            'Electrician trade syllabus, 10 on Punjabi grammar, 10 on general knowledge and 10 on reasoning and '
+            'arithmetic. One mark per question, no negative marking, and a minimum of 20% for all categories. The '
+            'paper is in English and Punjabi, except the Punjabi grammar part. Marks are normalised across shifts, '
+            'and ties are broken in favour of the older candidate. Candidates in the merit list are called for '
+            'document checking, and selected candidates must register on apprenticeshipindia.gov.in before joining.\n\n'
+            'Fee (non-refundable, including 18% GST): Rs 1,416 for General and BC candidates and Rs 708 for SC and '
+            'PwD candidates, paid online. An application without the fee is rejected.\n\n'
+            'How to apply: through the HRD Activities / Recruitment section of pspcl.in, from 1 December 2026 to 29 '
+            'December 2026; the fee can be paid until 31 December 2026. The test will be held at centres in Punjab '
+            'and Chandigarh, and updates are posted on docs.pspcl.in. Queries: applm_recruitment@pspcl.in.'
+        ),
+    },
     {
         'source': (
             'UPPRPB notice PRPB-B (Constable cadre)-18/2026 dated 10.12.2026, "Direct Recruitment-2026 for Constable '
