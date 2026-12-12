@@ -93,6 +93,7 @@ HI = {
     'Closing Soon': 'जल्द बंद होने वाली',
     'Exam Dates': 'परीक्षा तिथियाँ',
     'Free Tools': 'मुफ़्त टूल',
+    'About': 'जानकारी',
     'Jobs by Qualification': 'योग्यता के अनुसार नौकरियाँ',
     'open': 'खुली',
     '10th / ITI': '10वीं / ITI',

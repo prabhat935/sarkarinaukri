@@ -84,6 +84,9 @@
         .sub-nav-list > li:first-child > a { border-left:1px solid #333; }
         .sub-nav-list > li > a:hover { background:#f97316; color:#fff; }
         .sub-nav .dropdown-menu { font-size:.9rem; max-height:75vh; overflow-y:auto; }
+        .more-menu .dropdown-header { font-weight:700; color:#0b2e6b; }
+        @media (min-width: 992px) { .more-menu.show { display:grid; grid-template-columns:repeat(3, minmax(190px, auto)); max-height:none; padding:8px 4px; } .more-col + .more-col { border-left:1px solid #e5e7eb; } }
+        @media (max-width: 991.98px) { .more-col + .more-col { border-top:1px solid #e5e7eb; margin-top:6px; padding-top:6px; } }
         .sub-nav-inner { display:flex; align-items:stretch; }
         .sub-nav-list { flex:1; min-width:0; }
         .sub-nav-more > a { display:block; color:#fff; font-weight:600; font-size:.92rem; padding:11px 16px; text-decoration:none; white-space:nowrap; background:#222; border-left:1px solid #333; }
@@ -196,28 +199,45 @@
                     </ul>
                     <div class="dropdown sub-nav-more">
                         <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">{% t "More" %}</a>
-                        <ul class="dropdown-menu dropdown-menu-end">
-                            <li><h6 class="dropdown-header">{% t "Important Links" %}</h6></li>
-                            <li><a class="dropdown-item" href="{% url 'eligibility_finder' %}">{% t "Eligibility Finder" %}</a></li>
-                            <li><a class="dropdown-item" href="/#closing-soon">{% t "Closing Soon" %}</a></li>
-                            <li><a class="dropdown-item" href="/#exam-dates">{% t "Exam Dates" %}</a></li>
-                            <li><a class="dropdown-item" href="{% url 'preparation_index' %}">{% t "Exam Preparation" %}</a></li>
-                            <li><a class="dropdown-item" href="/#tools">{% t "Free Tools" %}</a></li>
-                            <li><a class="dropdown-item" href="{% url 'article_list' %}">{% t "Exam Guides" %}</a></li>
-                            <li><hr class="dropdown-divider"></li>
-                            <li><h6 class="dropdown-header">{% t "Jobs by qualification" %}</h6></li>
-                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=10th">{% t "10th / ITI Jobs" %}</a></li>
-                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=12th">{% t "12th Jobs" %}</a></li>
-                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=graduate">{% t "Graduate Jobs" %}</a></li>
-                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=engineering">{% t "Engineering Jobs" %}</a></li>
-                            <li><a class="dropdown-item" href="{% url 'job_list' %}?qualification=pg">{% t "PG / CA / MBA Jobs" %}</a></li>
-                            <li><hr class="dropdown-divider"></li>
-                            {% if has_scholarships %}<li><a class="dropdown-item" href="{% url 'scholarships' %}">{% t "Scholarships" %}</a></li>{% endif %}
-                            {% if has_faqs %}<li><a class="dropdown-item" href="{% url 'faq' %}">{% t "FAQ" %}</a></li>{% endif %}                            {% if has_closed_jobs %}<li><a class="dropdown-item" href="{% url 'job_list' %}?status=Closed">{% t "Closed Jobs" %}</a></li>{% endif %}
-                            <li><a class="dropdown-item" href="{% url 'about_us' %}">{% t "About Us" %}</a></li>
-                            <li><a class="dropdown-item" href="{% url 'about_authors' %}">{% t "Editorial Team" %}</a></li>
-                            <li><a class="dropdown-item" href="{% url 'contact' %}">{% t "Contact Us" %}</a></li>
-                        </ul>
+                        <div class="dropdown-menu dropdown-menu-end more-menu">
+                            <div class="more-col">
+                                <h6 class="dropdown-header">{% t "Free Tools" %}</h6>
+                                <a class="dropdown-item" href="{% url 'eligibility_finder' %}">{% t "Job Eligibility Finder" %}</a>
+                                <a class="dropdown-item" href="{% url 'age_calculator' %}">{% t "Age Eligibility Calculator" %}</a>
+                                <a class="dropdown-item" href="{% url 'photo_resizer' %}">{% t "Photo & Signature Resizer" %}</a>
+                                <a class="dropdown-item" href="{% url 'typing_test' %}">{% t "SSC Typing Test" %}</a>
+                                <a class="dropdown-item" href="{% url 'hindi_typing_test' %}">{% t "Hindi Typing Test" %}</a>
+                                <a class="dropdown-item" href="{% url 'salary_calculator' %}">{% t "In-Hand Salary Calculator" %}</a>
+                                <a class="dropdown-item" href="{% url 'score_calculator' %}">{% t "Exam Score Calculator" %}</a>
+                                <a class="dropdown-item" href="{% url 'cgpa_converter' %}">{% t "CGPA to Percentage" %}</a>
+                                <a class="dropdown-item" href="{% url 'exam_countdown' %}">{% t "Exam Countdown" %}</a>
+                            </div>
+                            <div class="more-col">
+                                <h6 class="dropdown-header">{% t "Important Links" %}</h6>
+                                <a class="dropdown-item" href="/#closing-soon">{% t "Closing Soon" %}</a>
+                                <a class="dropdown-item" href="/#exam-dates">{% t "Exam Dates" %}</a>
+                                <a class="dropdown-item" href="{% url 'preparation_index' %}">{% t "Exam Preparation" %}</a>
+                                <a class="dropdown-item" href="{% url 'article_list' %}">{% t "Exam Guides" %}</a>
+                                <h6 class="dropdown-header">{% t "Jobs by qualification" %}</h6>
+                                <a class="dropdown-item" href="{% url 'job_list' %}?qualification=10th">{% t "10th / ITI Jobs" %}</a>
+                                <a class="dropdown-item" href="{% url 'job_list' %}?qualification=12th">{% t "12th Jobs" %}</a>
+                                <a class="dropdown-item" href="{% url 'job_list' %}?qualification=graduate">{% t "Graduate Jobs" %}</a>
+                                <a class="dropdown-item" href="{% url 'job_list' %}?qualification=engineering">{% t "Engineering Jobs" %}</a>
+                                <a class="dropdown-item" href="{% url 'job_list' %}?qualification=pg">{% t "PG / CA / MBA Jobs" %}</a>
+                            </div>
+                            <div class="more-col">
+                                <h6 class="dropdown-header">{% t "About" %}</h6>
+                                {% if has_scholarships %}
+                                <a class="dropdown-item" href="{% url 'scholarships' %}">{% t "Scholarships" %}</a>{% endif %}
+                                {% if has_faqs %}
+                                <a class="dropdown-item" href="{% url 'faq' %}">{% t "FAQ" %}</a>{% endif %}
+                                {% if has_closed_jobs %}
+                                <a class="dropdown-item" href="{% url 'job_list' %}?status=Closed">{% t "Closed Jobs" %}</a>{% endif %}
+                                <a class="dropdown-item" href="{% url 'about_us' %}">{% t "About Us" %}</a>
+                                <a class="dropdown-item" href="{% url 'about_authors' %}">{% t "Editorial Team" %}</a>
+                                <a class="dropdown-item" href="{% url 'contact' %}">{% t "Contact Us" %}</a>
+                            </div>
+                        </div>
                 </div>
                 </div>
             </nav>
