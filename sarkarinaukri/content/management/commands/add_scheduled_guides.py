@@ -2776,6 +2776,411 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
 <p>Draw a rough figure for every geometry question; most mistakes come from solving without one. Learn the trigonometry table until you can write it from memory in thirty seconds. Then do ten mixed questions a day. Geometry questions often use <a href="/content/guides/algebra-identities-government-exams-practice/">algebra</a>, and many lead into the area and volume formulas in our <a href="/content/guides/mensuration-2d-3d-government-exams-practice/">mensuration tutorial</a>.</p>
 """,
     },
+    {
+        'title': 'Analogy and Classification Reasoning for SSC, Railway and Police Exams: Word, Number and Letter Types with 15 Practice Questions',
+        'slug': 'analogy-classification-reasoning-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2027, 1, 1),
+        'excerpt': 'Analogy and odd-one-out questions open the reasoning section of SSC, railway and police exams. Learn the common word relationships and the number and letter patterns, then try 15 practice questions with worked answers.',
+        'meta_description': 'Analogy and classification for SSC, railway and police exams: word relationships, number and letter analogies, odd one out and 15 practice questions.',
+        'content': """<p>Analogy and classification are the first topics named in the reasoning syllabus of the SSC exams ("semantic analogy, symbolic/number analogy, figural analogy" and the matching classification types), and the railway notices list "analogies", "classification" and "similarities and differences". They are usually the quickest marks in the paper. An <strong>analogy</strong> gives a pair of words, numbers or letters with a relationship and asks you to find a second pair with the same relationship. <strong>Classification</strong> (odd one out) gives a group in which all but one share a property. This tutorial explains the common relationships and patterns and ends with fifteen exam-style questions with worked answers.</p>
+
+<h2>1. How to Solve Any Analogy</h2>
+<ol>
+<li>Say the relationship of the first pair as a short sentence: "A doctor works in a hospital."</li>
+<li>Put the third word into the same sentence: "A teacher works in a ___."</li>
+<li>If two options fit, make your sentence more exact. "A doctor treats patients in a hospital" is stricter than "a doctor is found in a hospital".</li>
+</ol>
+
+<h2>2. Common Word Relationships</h2>
+<ul>
+<li><strong>Worker and workplace:</strong> doctor : hospital, farmer : field, teacher : school.</li>
+<li><strong>Worker and tool:</strong> carpenter : saw, tailor : needle, writer : pen.</li>
+<li><strong>Instrument and what it measures:</strong> thermometer : temperature, barometer : atmospheric pressure, odometer : distance, seismograph : earthquakes.</li>
+<li><strong>Animal and young one:</strong> cow : calf, dog : puppy, cat : kitten, horse : foal.</li>
+<li><strong>Animal and sound:</strong> lion : roar, horse : neigh, elephant : trumpet, snake : hiss.</li>
+<li><strong>Country and currency or capital:</strong> India : rupee, Japan : yen; India : New Delhi, Nepal : Kathmandu.</li>
+<li><strong>Part and whole:</strong> page : book, petal : flower, wheel : car.</li>
+<li><strong>Individual and group:</strong> sheep : flock, fish : school, cow : herd.</li>
+<li><strong>Synonyms, antonyms and degree:</strong> big : huge, hot : cold, warm : hot.</li>
+<li><strong>Cause and effect:</strong> fire : smoke, virus : disease.</li>
+</ul>
+
+<h2>3. Number Analogies</h2>
+<p>Check these patterns in order: square or cube (3 : 9, 4 : 64), square or cube plus or minus 1 (4 : 17 is 4<sup>2</sup> + 1), multiplication (5 : 35 is &times;7), and digit sums. Make sure the same rule works on both numbers of the given pair.</p>
+
+<h2>4. Letter Analogies</h2>
+<p>Learn the position of each letter (A = 1 ... Z = 26) and its <strong>opposite letter</strong>, the letter at the same place from the other end (A&harr;Z, B&harr;Y, C&harr;X; a letter and its opposite always add to 27). Most letter analogies use a fixed shift (+1, +2, &minus;1) or the opposite letter. The memory aid "EJOTY" gives positions 5, 10, 15, 20 and 25.</p>
+
+<h2>5. Classification (Odd One Out)</h2>
+<p>Find the property that four of the five options share. Common properties:</p>
+<ul>
+<li><strong>Words:</strong> category (fruits and one vegetable), living and non-living, planets and one satellite, instruments that measure and one that does not.</li>
+<li><strong>Numbers:</strong> prime numbers, perfect squares or cubes, even and odd numbers, multiples of a number, digit sums.</li>
+<li><strong>Letters:</strong> the gaps between the letters (+2, +2 in all but one group), vowels, or opposite-letter pairs.</li>
+</ul>
+<p>If two options seem odd, look for a stricter property that leaves exactly one.</p>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer.</p>
+
+<p><strong>1.</strong> Doctor : Hospital :: Teacher : ?</p>
+<details><summary>Show answer</summary><p><strong>School.</strong> Worker and workplace.</p></details>
+
+<p><strong>2.</strong> Thermometer : Temperature :: Barometer : ?</p>
+<details><summary>Show answer</summary><p><strong>Atmospheric pressure.</strong> Instrument and what it measures.</p></details>
+
+<p><strong>3.</strong> Cow : Calf :: Dog : ?</p>
+<details><summary>Show answer</summary><p><strong>Puppy.</strong> Animal and its young one.</p></details>
+
+<p><strong>4.</strong> India : Rupee :: Japan : ?</p>
+<details><summary>Show answer</summary><p><strong>Yen.</strong> Country and currency.</p></details>
+
+<p><strong>5.</strong> Lion : Roar :: Horse : ?</p>
+<details><summary>Show answer</summary><p><strong>Neigh.</strong> Animal and its sound.</p></details>
+
+<p><strong>6.</strong> 3 : 9 :: 7 : ?</p>
+<details><summary>Show answer</summary><p><strong>49.</strong> The square of the first number.</p></details>
+
+<p><strong>7.</strong> 4 : 65 :: 3 : ?</p>
+<details><summary>Show answer</summary><p><strong>28.</strong> Cube plus 1: 4<sup>3</sup> + 1 = 65 and 3<sup>3</sup> + 1 = 28.</p></details>
+
+<p><strong>8.</strong> 12 : 145 :: 9 : ?</p>
+<details><summary>Show answer</summary><p><strong>82.</strong> Square plus 1: 144 + 1 and 81 + 1.</p></details>
+
+<p><strong>9.</strong> ACE : BDF :: GIK : ?</p>
+<details><summary>Show answer</summary><p><strong>HJL.</strong> Each letter moves forward by one.</p></details>
+
+<p><strong>10.</strong> DOG : WLT :: CAT : ?</p>
+<details><summary>Show answer</summary><p><strong>XZG.</strong> Each letter is replaced by its opposite letter: D&harr;W, O&harr;L, G&harr;T, so C&harr;X, A&harr;Z, T&harr;G.</p></details>
+
+<p><strong>11.</strong> Find the odd one out: Apple, Mango, Potato, Banana.</p>
+<details><summary>Show answer</summary><p><strong>Potato.</strong> The others are fruits; potato is a vegetable.</p></details>
+
+<p><strong>12.</strong> Find the odd one out: 17, 23, 29, 33, 37.</p>
+<details><summary>Show answer</summary><p><strong>33.</strong> The others are prime; 33 = 3 &times; 11.</p></details>
+
+<p><strong>13.</strong> Find the odd one out: 16, 25, 36, 48, 64.</p>
+<details><summary>Show answer</summary><p><strong>48.</strong> The others are perfect squares.</p></details>
+
+<p><strong>14.</strong> Find the odd one out: BDF, HJL, MOQ, RTW.</p>
+<details><summary>Show answer</summary><p><strong>RTW.</strong> The others go up by 2 and 2; R, T, W goes up by 2 and 3.</p></details>
+
+<p><strong>15.</strong> Find the odd one out: Mercury, Venus, Moon, Mars.</p>
+<details><summary>Show answer</summary><p><strong>Moon.</strong> It is a satellite of the Earth; the others are planets.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Choosing an option that is related, but differently.</strong> Teacher : student is a relationship, but not the worker-workplace one in question 1.</li>
+<li><strong>Testing a number rule on only one number.</strong> The rule must turn the first number of the pair into the second.</li>
+<li><strong>Counting letter positions slowly.</strong> Learn EJOTY and the opposite-letter pairs until they are instant.</li>
+<li><strong>Stopping at the first odd property</strong> when another option is also odd. Look for the property that leaves exactly one.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Do twenty analogy and classification questions a day for a week; aim for under 20 seconds each. Keep a list of instrument, animal, currency and capital pairs, because the same ones return again and again. Letter positions are also the base of <a href="/content/guides/coding-decoding-reasoning-practice/">coding-decoding</a>, and number patterns lead straight into <a href="/content/guides/number-series-reasoning-practice/">number series</a>.</p>
+""",
+    },
+    {
+        'title': 'Syllogism Reasoning for SSC and Bank Exams: Venn Diagram Method, Possibility and 15 Practice Questions',
+        'slug': 'syllogism-reasoning-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2027, 1, 3),
+        'excerpt': 'Syllogism questions give two or three statements and ask which conclusions must follow. Learn the Venn diagram method, the quick rules, either-or pairs and possibility questions, then try 15 practice questions with worked answers.',
+        'meta_description': 'Syllogism for SSC, railway and bank exams: Venn diagram method, definite rules, either-or cases, possibility and only-a-few questions, 15 solved examples.',
+        'content': """<p>Syllogism is named in the SSC and railway reasoning syllabi ("syllogistic reasoning", "syllogism"), and bank exams ask it in almost every prelims paper, often with "possibility" conclusions. You get two or three statements, which you must accept as true even if they sound strange, and you decide which conclusions <strong>must</strong> follow. This tutorial teaches the Venn diagram method, the quick rules, either-or pairs, possibility and "only a few" questions, and ends with fifteen exam-style questions with worked answers.</p>
+
+<h2>1. The Four Kinds of Statement</h2>
+<ul>
+<li><strong>All A are B:</strong> circle A sits completely inside circle B.</li>
+<li><strong>Some A are B:</strong> circles A and B overlap (at least one A is a B).</li>
+<li><strong>No A is B:</strong> circles A and B do not touch.</li>
+<li><strong>Some A are not B:</strong> part of circle A lies outside circle B.</li>
+</ul>
+<p>Treat the statements as true, whatever the real world says. "All pens are books" is to be accepted.</p>
+
+<h2>2. The Venn Diagram Method</h2>
+<ol>
+<li>Draw the <strong>simplest</strong> diagram that satisfies every statement.</li>
+<li>A conclusion <strong>follows</strong> only if it is true in <strong>every</strong> diagram you can draw that fits the statements.</li>
+<li>So, after checking a conclusion on your first diagram, try to break it with another valid diagram. If you can, it does not follow.</li>
+</ol>
+
+<h2>3. Quick Rules</h2>
+<p>One statement on its own:</p>
+<ul>
+<li>All A are B gives Some A are B and Some B are A, but <strong>not</strong> All B are A.</li>
+<li>Some A are B gives Some B are A.</li>
+<li>No A is B gives No B is A.</li>
+</ul>
+<p>Two statements joined by a common term B:</p>
+<ul>
+<li>All A are B + All B are C &rarr; All A are C.</li>
+<li>All A are B + No B is C &rarr; No A is C.</li>
+<li>Some A are B + All B are C &rarr; Some A are C.</li>
+<li>Some A are B + No B is C &rarr; Some A are not C.</li>
+<li>All A are B + Some B are C &rarr; no definite conclusion between A and C.</li>
+<li>Some A are B + Some B are C &rarr; no definite conclusion between A and C.</li>
+</ul>
+
+<h2>4. Either-Or Pairs</h2>
+<p>If neither conclusion follows on its own, but the two talk about the <strong>same two groups</strong> and one of them must be true (for example "Some A are C" and "No A is C"), the answer is <strong>"either I or II follows"</strong>. Between them they cover every possibility.</p>
+
+<h2>5. Possibility Questions</h2>
+<p>Bank exams ask whether something "is a possibility". A possibility follows if you can draw <strong>at least one</strong> valid diagram where it is true, and it does not contradict any statement or any definite conclusion.</p>
+
+<h2>6. "Only a Few"</h2>
+<p>"Only a few A are B" means some A are B <strong>and</strong> some A are not B. So "All A are B" is definitely false.</p>
+
+<h2>Practice Questions</h2>
+<p>For each, decide which conclusions follow. Try each one before opening the answer.</p>
+
+<p><strong>1.</strong> Statements: All pens are books. All books are tables.<br>Conclusions: I. All pens are tables. II. Some tables are pens.</p>
+<details><summary>Show answer</summary><p><strong>Both follow.</strong> Pens sit inside books, which sit inside tables.</p></details>
+
+<p><strong>2.</strong> Statements: Some cats are dogs. All dogs are rats.<br>Conclusions: I. Some cats are rats. II. All rats are cats.</p>
+<details><summary>Show answer</summary><p><strong>Only I follows.</strong> The cats that are dogs are also rats; nothing says every rat is a cat.</p></details>
+
+<p><strong>3.</strong> Statements: All roses are flowers. No flower is a leaf.<br>Conclusions: I. No rose is a leaf. II. Some leaves are roses.</p>
+<details><summary>Show answer</summary><p><strong>Only I follows.</strong> Roses are inside flowers, and flowers do not touch leaves.</p></details>
+
+<p><strong>4.</strong> Statements: Some boys are girls. Some girls are students.<br>Conclusions: I. Some boys are students. II. No boy is a student.</p>
+<details><summary>Show answer</summary><p><strong>Either I or II follows.</strong> Neither is certain, but they cover both cases for boys and students.</p></details>
+
+<p><strong>5.</strong> Statements: No chair is a table. All tables are desks.<br>Conclusions: I. Some desks are not chairs. II. No desk is a chair.</p>
+<details><summary>Show answer</summary><p><strong>Only I follows.</strong> The desks that are tables are not chairs. Other desks could be chairs, so II is not certain.</p></details>
+
+<p><strong>6.</strong> Statements: All cars are buses. Some buses are trains.<br>Conclusions: I. Some cars are trains. II. Some trains are buses.</p>
+<details><summary>Show answer</summary><p><strong>Only II follows.</strong> II is the reverse of the second statement. The trains may overlap buses outside the cars.</p></details>
+
+<p><strong>7.</strong> Statements: Some books are pens. No pen is a pencil.<br>Conclusions: I. Some books are not pencils. II. Some pencils are books.</p>
+<details><summary>Show answer</summary><p><strong>Only I follows.</strong> The books that are pens are not pencils. II is only a possibility.</p></details>
+
+<p><strong>8.</strong> Statement: All A are B.<br>Conclusions: I. All B are A. II. Some B are A.</p>
+<details><summary>Show answer</summary><p><strong>Only II follows.</strong> Circle B may be bigger than A.</p></details>
+
+<p><strong>9.</strong> Statement: No man is a bird.<br>Conclusions: I. No bird is a man. II. Some men are birds.</p>
+<details><summary>Show answer</summary><p><strong>Only I follows.</strong> "No" statements reverse; II contradicts the statement.</p></details>
+
+<p><strong>10.</strong> Statements: All apples are fruits. Some fruits are red.<br>Conclusion: All apples being red is a possibility.</p>
+<details><summary>Show answer</summary><p><strong>Follows.</strong> You can draw the red circle so that it covers all the apples, and no statement forbids it.</p></details>
+
+<p><strong>11.</strong> Statements: No dog is a cat. All cats are pets.<br>Conclusion: All pets being dogs is a possibility.</p>
+<details><summary>Show answer</summary><p><strong>Does not follow.</strong> Cats are pets and no cat is a dog, so some pets are definitely not dogs.</p></details>
+
+<p><strong>12.</strong> Statements: Only a few teachers are writers. All writers are poets.<br>Conclusions: I. Some teachers are poets. II. All teachers are writers.</p>
+<details><summary>Show answer</summary><p><strong>Only I follows.</strong> The teachers who are writers are poets. "Only a few" means some teachers are not writers, so II is false.</p></details>
+
+<p><strong>13.</strong> Statements: All stones are hard. Some hard things are cold.<br>Conclusions: I. Some stones are cold. II. No stone is cold.</p>
+<details><summary>Show answer</summary><p><strong>Either I or II follows.</strong> Neither is certain, and they cover both cases.</p></details>
+
+<p><strong>14.</strong> Statements: Some pens are blue. All blue things are bright. No bright thing is old.<br>Conclusions: I. Some pens are bright. II. Some pens are not old.</p>
+<details><summary>Show answer</summary><p><strong>Both follow.</strong> The blue pens are bright, and bright things are not old.</p></details>
+
+<p><strong>15.</strong> Statements: All doctors are graduates. All graduates are voters. No voter is a minor.<br>Conclusions: I. No doctor is a minor. II. Some graduates are doctors.</p>
+<details><summary>Show answer</summary><p><strong>Both follow.</strong> Doctors sit inside graduates, inside voters, which do not touch minors; and All doctors are graduates gives Some graduates are doctors.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Using real-world knowledge.</strong> Judge only from the statements.</li>
+<li><strong>Reversing "All".</strong> All A are B does not give All B are A.</li>
+<li><strong>Stopping at the first diagram.</strong> A conclusion follows only if no valid diagram can break it.</li>
+<li><strong>Missing either-or pairs.</strong> Check them whenever neither conclusion follows on its own.</li>
+<li><strong>Treating a possibility as definite,</strong> or the other way round. Read whether the conclusion says "is a possibility".</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Draw diagrams for every question for the first week, then use the quick rules and draw only when unsure. Do fifteen questions a day, including some possibility questions if you are preparing for bank exams. Our <a href="/content/guides/analogy-classification-reasoning-practice/">analogy and classification tutorial</a> covers the other quick-scoring reasoning topics.</p>
+""",
+    },
+    {
+        'title': 'Seating Arrangement, Puzzles and Ranking for SSC, Railway and Bank Exams: Method and 15 Practice Questions',
+        'slug': 'seating-arrangement-puzzles-reasoning-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2027, 1, 5),
+        'excerpt': 'Seating arrangement, floor and box puzzles and order and ranking questions carry many marks in bank, SSC and railway exams. Learn the left-right rules, the case method and the ranking formulas, then try 15 practice questions.',
+        'meta_description': 'Seating arrangement, puzzles and ranking for bank, SSC and railway exams: left-right rules, circles, floor and box puzzles, rank formulas, 15 questions.',
+        'content': """<p>Seating arrangement and puzzles come under "problem solving" and "analytical reasoning" in the SSC and railway syllabi, and they are the largest part of the reasoning section in bank exams, where one puzzle can carry five questions. Order and ranking questions use the same skill of placing people in order. This tutorial explains the left and right rules, a method that works for any arrangement, floor and box puzzles, and the ranking formulas, and ends with fifteen exam-style questions with worked answers.</p>
+
+<h2>1. Left and Right</h2>
+<ul>
+<li><strong>A row facing north</strong> (facing away from you as you draw it): their left and right are the same as yours.</li>
+<li><strong>A row facing south</strong> (facing you): their left is your right. Always draw arrows to show which way people face.</li>
+<li><strong>A circle with everyone facing the centre:</strong> a person's left is the <strong>clockwise</strong> direction and their right is <strong>anticlockwise</strong>.</li>
+<li><strong>A circle with everyone facing outward:</strong> it is the other way round.</li>
+</ul>
+<p>In a circle of an even number of people, each person has someone directly opposite. With 6 people in places 1 to 6, place 1 is opposite place 4.</p>
+
+<h2>2. A Method That Works Every Time</h2>
+<ol>
+<li><strong>Draw the frame first:</strong> the row, circle, floors or stack, with places numbered.</li>
+<li><strong>Place definite clues first:</strong> "C sits in the middle", "E lives on the top floor".</li>
+<li><strong>Then clues that link to someone already placed:</strong> "B sits immediately right of C".</li>
+<li><strong>When a clue allows two places, draw both cases</strong> side by side and continue each one. One case will usually break a later clue.</li>
+<li><strong>Use negative clues last</strong> ("E is not next to A") to remove cases.</li>
+</ol>
+
+<h2>3. Floor and Box Puzzles</h2>
+<p>Number floors or boxes from the bottom (floor 1 is the ground floor unless the question says otherwise). "Immediately above" means the very next floor; "above" means anywhere higher. Even and odd floor clues remove many cases quickly.</p>
+
+<h2>4. Order and Ranking</h2>
+<ul>
+<li><strong>Total in a row</strong> = position from the left + position from the right &minus; 1.</li>
+<li><strong>Position from one end</strong> = total &minus; position from the other end + 1.</li>
+<li>When two people <strong>swap places</strong>, each takes the other's old position, so you can count one position from both ends.</li>
+</ul>
+
+<h2>Practice Questions</h2>
+<p>Draw each arrangement before you answer.</p>
+
+<p><strong>Set 1.</strong> A, B, C, D and E sit in a row facing north. C sits in the middle. A sits at the extreme left. B sits immediately to the right of C. E is not next to A.</p>
+<p><strong>1.</strong> Who sits at the extreme right?</p>
+<details><summary>Show answer</summary><p><strong>E.</strong> A is 1st, C 3rd and B 4th. D and E take places 2 and 5; E cannot be next to A, so E is 5th and D 2nd. The order is A, D, C, B, E.</p></details>
+<p><strong>2.</strong> Who sits between A and C?</p>
+<details><summary>Show answer</summary><p><strong>D.</strong></p></details>
+<p><strong>3.</strong> How many people sit between D and E?</p>
+<details><summary>Show answer</summary><p><strong>Two</strong> (C and B).</p></details>
+
+<p><strong>Set 2.</strong> P, Q, R, S, T and U sit around a circular table facing the centre. P sits opposite S. Q sits immediately to the left of P. R sits second to the right of Q. U does not sit next to R.</p>
+<p><strong>4.</strong> Who sits opposite Q?</p>
+<details><summary>Show answer</summary><p><strong>T.</strong> Number the seats 1 to 6 clockwise with P in seat 1, so S is in seat 4. Left is clockwise, so Q is in seat 2. Right is anticlockwise, so R, second to the right of Q, is in seat 6. T and U take seats 3 and 5; seat 5 is next to R, so U is in seat 3 and T in seat 5. Q (seat 2) is opposite seat 5.</p></details>
+<p><strong>5.</strong> Who sits immediately to the right of S?</p>
+<details><summary>Show answer</summary><p><strong>U.</strong> Right is anticlockwise: from seat 4 to seat 3.</p></details>
+<p><strong>6.</strong> Who sits between R and Q?</p>
+<details><summary>Show answer</summary><p><strong>P.</strong> R is in seat 6, P in seat 1 and Q in seat 2.</p></details>
+<p><strong>7.</strong> Who sits second to the left of P?</p>
+<details><summary>Show answer</summary><p><strong>U.</strong> Two seats clockwise from seat 1 is seat 3.</p></details>
+
+<p><strong>Set 3.</strong> A, B, C, D and E live on the five floors of a building, one on each floor; floor 1 is at the bottom. E lives on the top floor. B lives on an even-numbered floor above C. D lives immediately above A. C does not live on floor 1.</p>
+<p><strong>8.</strong> Who lives on floor 3?</p>
+<details><summary>Show answer</summary><p><strong>C.</strong> E is on floor 5. If B were on floor 2, C would have to be on floor 1, which is not allowed, so B is on floor 4. If C were on floor 2, A and D could not be on consecutive floors, so C is on floor 3, A on floor 1 and D on floor 2.</p></details>
+<p><strong>9.</strong> Who lives immediately below B?</p>
+<details><summary>Show answer</summary><p><strong>C.</strong></p></details>
+
+<p><strong>Set 4.</strong> Five boxes P, Q, R, S and T are stacked one above another. P is at the bottom. R is immediately above T. Q is above S but is not at the top.</p>
+<p><strong>10.</strong> Which box is at the top?</p>
+<details><summary>Show answer</summary><p><strong>R.</strong> If T and R were in places 2-3 or 3-4, Q (above S) would be forced to the top, which is not allowed. So T is 4th and R 5th, then S 2nd and Q 3rd. From the bottom: P, S, Q, T, R.</p></details>
+<p><strong>11.</strong> Which box is in the middle?</p>
+<details><summary>Show answer</summary><p><strong>Q.</strong></p></details>
+
+<p><strong>12.</strong> In a row of students, Ravi is 12th from the left and 17th from the right. How many students are in the row?</p>
+<details><summary>Show answer</summary><p><strong>28.</strong> 12 + 17 &minus; 1.</p></details>
+
+<p><strong>13.</strong> In a class of 40, Meena is 15th from the top. What is her rank from the bottom?</p>
+<details><summary>Show answer</summary><p><strong>26th.</strong> 40 &minus; 15 + 1.</p></details>
+
+<p><strong>14.</strong> In a row, A is 10th from the left and B is 15th from the right. When they swap places, A becomes 18th from the left. How many people are in the row?</p>
+<details><summary>Show answer</summary><p><strong>32.</strong> A's new place is B's old place: 18th from the left and 15th from the right, so 18 + 15 &minus; 1.</p></details>
+
+<p><strong>15.</strong> In a queue, Anil is 9th from the front. Sunil is 6 places behind Anil and 5th from the back. How many people are in the queue?</p>
+<details><summary>Show answer</summary><p><strong>19.</strong> Sunil is 15th from the front and 5th from the back: 15 + 5 &minus; 1.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Using your own left for people facing you.</strong> Draw the direction they face.</li>
+<li><strong>Getting the circle direction wrong.</strong> Facing the centre, left is clockwise.</li>
+<li><strong>Reading "above" as "immediately above".</strong> Only "immediately" means the very next place.</li>
+<li><strong>Abandoning a case too early,</strong> or keeping two cases when a later clue has already removed one.</li>
+<li><strong>Forgetting to subtract 1</strong> in ranking totals; the person is counted from both ends.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Solve one full puzzle a day with a timer, and always draw. Start with rows of five, then circles of six and eight, then floor puzzles with two kinds of information (person and city, for example), which bank mains papers use. For more reasoning practice, see our <a href="/content/guides/blood-relations-reasoning-practice/">blood relations</a> and <a href="/content/guides/direction-sense-reasoning-practice/">direction sense</a> tutorials, which use the same habit of drawing first.</p>
+""",
+    },
+    {
+        'title': 'Inequalities Reasoning for Bank Exams: Direct and Coded Inequalities, Either-Or Cases and 15 Practice Questions',
+        'slug': 'inequalities-reasoning-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2027, 1, 7),
+        'excerpt': 'Inequality questions appear in nearly every IBPS and SBI prelims reasoning section. Learn how to combine signs, when no relation follows, either-or cases and coded inequalities, then try 15 practice questions with worked answers.',
+        'meta_description': 'Inequalities for IBPS and SBI bank exams: combining signs, no-relation cases, either-or conclusions and coded inequalities, with 15 solved practice questions.',
+        'content': """<p>Inequality questions are a fixed part of the reasoning section in IBPS and SBI prelims, and they are among the fastest marks in the paper once the rules are clear. Each question gives a chain of relations such as A &gt; B &ge; C = D and asks which conclusions are definitely true. This tutorial explains how to combine signs, when no relation can be drawn, the either-or case and coded inequalities, and ends with fifteen exam-style questions with worked answers.</p>
+
+<h2>1. Reading a Chain</h2>
+<p>To compare two letters, walk along the chain from one to the other and look at every sign on the way.</p>
+<ul>
+<li>If all the signs point the <strong>same way</strong>, a relation follows.</li>
+<li>If the signs point in <strong>opposite directions</strong> (one &gt; and one &lt;), <strong>no relation</strong> follows.</li>
+<li>An = sign never changes the direction; it can be ignored when combining.</li>
+</ul>
+
+<h2>2. Which Sign Results</h2>
+<ul>
+<li>If at least one sign on the way is strict (&gt; or &lt;), the result is strict: A &gt; B &ge; C gives A &gt; C.</li>
+<li>If all the signs are &ge; (or a mix of &ge; and =), the result is &ge;: A &ge; B = C gives A &ge; C.</li>
+<li>If all the signs are =, the result is =.</li>
+</ul>
+
+<h2>3. The Either-Or Case</h2>
+<p>When the true relation is A &ge; C and the two conclusions are "A &gt; C" and "A = C", neither follows on its own, but one of them must be true. The answer is <strong>"either I or II follows"</strong>. The same applies to &le; with "&lt;" and "=".</p>
+
+<h2>4. Statements Given Separately</h2>
+<p>Sometimes the relations are given as separate statements (J &gt; K, K &ge; L, L &lt; M). Join them into one chain through the common letters before you compare, and remember that a letter can link in both directions.</p>
+
+<h2>5. Coded Inequalities</h2>
+<p>Some questions replace the signs with symbols. Write the meaning of each symbol once at the top of your rough sheet and convert the statement into ordinary signs before you start. In the questions below: <strong>@ means &gt;, # means &lt;, $ means =, % means &ge;, &amp; means &le;</strong>.</p>
+
+<h2>Practice Questions</h2>
+<p>For each, decide which conclusions definitely follow.</p>
+
+<p><strong>1.</strong> Statement: P &gt; Q &ge; R = S.<br>Conclusions: I. P &gt; S. II. Q &ge; S.</p>
+<details><summary>Show answer</summary><p><strong>Both follow.</strong> P to S has a strict sign, so P &gt; S; Q to S has &ge; and =, so Q &ge; S.</p></details>
+
+<p><strong>2.</strong> Statement: A &ge; B &gt; C &lt; D.<br>Conclusions: I. A &gt; C. II. B &gt; D.</p>
+<details><summary>Show answer</summary><p><strong>Only I follows.</strong> Between B and D the signs point opposite ways.</p></details>
+
+<p><strong>3.</strong> Statement: M &ge; N = O &ge; P.<br>Conclusions: I. M &gt; P. II. M = P.</p>
+<details><summary>Show answer</summary><p><strong>Either I or II follows.</strong> M &ge; P.</p></details>
+
+<p><strong>4.</strong> Statement: X &lt; Y &le; Z &gt; W.<br>Conclusions: I. X &lt; Z. II. Y &gt; W.</p>
+<details><summary>Show answer</summary><p><strong>Only I follows.</strong> Y to W crosses &le; and &gt;, which point opposite ways.</p></details>
+
+<p><strong>5.</strong> Statements: J &gt; K, K &ge; L, L &lt; M.<br>Conclusions: I. J &gt; L. II. M &gt; K.</p>
+<details><summary>Show answer</summary><p><strong>Only I follows.</strong> The chain is J &gt; K &ge; L &lt; M; K and M are on opposite sides of L.</p></details>
+
+<p><strong>6.</strong> Statement: R &le; S &lt; T &le; U.<br>Conclusions: I. U &gt; R. II. T &gt; R.</p>
+<details><summary>Show answer</summary><p><strong>Both follow.</strong> Each path contains the strict sign between S and T.</p></details>
+
+<p><strong>7.</strong> Statement: E = F &ge; G &gt; H.<br>Conclusions: I. E &gt; H. II. F &lt; H.</p>
+<details><summary>Show answer</summary><p><strong>Only I follows.</strong> F &gt; H, so II is false.</p></details>
+
+<p><strong>8.</strong> Statements: A &gt; B, B = C, C &ge; D, D &gt; E.<br>Conclusions: I. A &gt; E. II. C &gt; E.</p>
+<details><summary>Show answer</summary><p><strong>Both follow.</strong> The chain is A &gt; B = C &ge; D &gt; E.</p></details>
+
+<p><strong>9.</strong> Statements: P &le; Q, Q &lt; R, R &gt; S.<br>Conclusions: I. P &lt; R. II. Q &gt; S.</p>
+<details><summary>Show answer</summary><p><strong>Only I follows.</strong> Q and S are on opposite sides of R.</p></details>
+
+<p><strong>10.</strong> If L &ge; M &gt; N = O, which of these is definitely true: L &gt; O, N &gt; M, M = O, L &lt; N?</p>
+<details><summary>Show answer</summary><p><strong>L &gt; O.</strong> The path has a strict sign.</p></details>
+
+<p><strong>11.</strong> Statement: A @ B % C $ D.<br>Conclusions: I. A @ D. II. B % D.</p>
+<details><summary>Show answer</summary><p><strong>Both follow.</strong> A &gt; B &ge; C = D, so A &gt; D and B &ge; D.</p></details>
+
+<p><strong>12.</strong> Statement: P # Q &amp; R @ S.<br>Conclusions: I. P # R. II. Q @ S.</p>
+<details><summary>Show answer</summary><p><strong>Only I follows.</strong> P &lt; Q &le; R &gt; S, so P &lt; R; Q and S are on opposite sides of R.</p></details>
+
+<p><strong>13.</strong> Statement: K % L $ M % N.<br>Conclusions: I. K @ N. II. K $ N.</p>
+<details><summary>Show answer</summary><p><strong>Either I or II follows.</strong> K &ge; N.</p></details>
+
+<p><strong>14.</strong> Statement: U &amp; V # W $ X.<br>Conclusions: I. U # X. II. V # X.</p>
+<details><summary>Show answer</summary><p><strong>Both follow.</strong> U &le; V &lt; W = X, so U &lt; X and V &lt; X.</p></details>
+
+<p><strong>15.</strong> Statements: B &gt; C &ge; D and A &lt; C.<br>Conclusions: I. A &lt; B. II. A &gt; D.</p>
+<details><summary>Show answer</summary><p><strong>Only I follows.</strong> A &lt; C &lt; B. Between A and D the signs point opposite ways (A &lt; C and C &ge; D).</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Combining signs that point in opposite directions.</strong> &gt; followed by &lt; gives no relation.</li>
+<li><strong>Writing &ge; when a strict sign is on the path.</strong> One strict sign makes the result strict.</li>
+<li><strong>Missing either-or.</strong> Check it whenever the true relation is &ge; or &le;.</li>
+<li><strong>Decoding symbols in your head.</strong> Rewrite the statement in normal signs first.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Do ten direct and ten coded questions a day until each takes under 30 seconds. Inequalities usually come next to <a href="/content/guides/syllogism-reasoning-practice/">syllogism</a> and <a href="/content/guides/seating-arrangement-puzzles-reasoning-practice/">puzzles</a> in bank prelims, so practise them together in timed 20-minute sets.</p>
+""",
+    },
 ]
 
 

@@ -27,10 +27,14 @@ MATHS = [
 
 # Reasoning tutorials, in study order
 REASONING = [
+    'analogy-classification-reasoning-practice',
     'coding-decoding-reasoning-practice',
     'blood-relations-reasoning-practice',
     'number-series-reasoning-practice',
     'direction-sense-reasoning-practice',
+    'syllogism-reasoning-practice',
+    'seating-arrangement-puzzles-reasoning-practice',
+    'inequalities-reasoning-practice',
 ]
 
 # General knowledge tutorials
