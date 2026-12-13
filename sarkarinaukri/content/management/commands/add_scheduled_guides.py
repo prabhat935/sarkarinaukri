@@ -3181,6 +3181,475 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
 <p>Do ten direct and ten coded questions a day until each takes under 30 seconds. Inequalities usually come next to <a href="/content/guides/syllogism-reasoning-practice/">syllogism</a> and <a href="/content/guides/seating-arrangement-puzzles-reasoning-practice/">puzzles</a> in bank prelims, so practise them together in timed 20-minute sets.</p>
 """,
     },
+    {
+        'title': 'Error Spotting in English for SSC, Bank and CDS Exams: Key Grammar Rules and 15 Practice Questions',
+        'slug': 'error-spotting-grammar-rules-english-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2027, 1, 9),
+        'excerpt': 'Spot the error questions appear in the English section of SSC, bank, CDS and police exams. Learn the grammar rules that examiners test most, then try 15 practice sentences with worked answers.',
+        'meta_description': 'Error spotting for SSC, bank and CDS exams: subject-verb agreement, tenses, articles, prepositions, pronouns and comparisons, with 15 solved practice sentences.',
+        'content': """<p>"Spot the error" is the first item in the English syllabus of the SSC CGL and CHSL notices, bank exams ask it as error detection, and the CDS English paper tests it every year. A sentence is split into parts and you pick the part with a grammatical mistake, or "no error". The same dozen rules produce most of the errors. This tutorial explains those rules with examples and ends with fifteen practice sentences with worked answers.</p>
+
+<h2>1. Subject and Verb Must Agree</h2>
+<ul>
+<li><strong>Each, every, either, neither, everyone, somebody</strong> take a singular verb: "Each of the boys <em>has</em> a book."</li>
+<li><strong>"One of the + plural noun"</strong> takes a singular verb, because the subject is "one": "One of my friends <em>is</em> a doctor."</li>
+<li><strong>"The number of"</strong> is singular; <strong>"a number of"</strong> means "many" and is plural: "The number of students <em>has</em> risen." "A number of students <em>were</em> absent."</li>
+<li><strong>Along with, as well as, together with, with</strong> do not change the subject: "The teacher, along with her students, <em>is</em> going."</li>
+<li>With <strong>either ... or</strong> and <strong>neither ... nor</strong>, the verb agrees with the <strong>nearer</strong> subject: "Neither the manager nor his assistants <em>were</em> present."</li>
+</ul>
+
+<h2>2. Tenses</h2>
+<ul>
+<li>In clauses starting with <strong>if, when, unless, as soon as, before, after</strong>, use the present tense for a future event: "If it <em>rains</em> tomorrow, ..." not "if it will rain".</li>
+<li>An action that started in the past and is still going on takes the <strong>present perfect (continuous)</strong> with since or for: "I <em>have been living</em> here since 2020."</li>
+<li>Of two past actions, the earlier one takes the <strong>past perfect</strong>: "The train <em>had left</em> before we reached."</li>
+<li><strong>No sooner</strong> is followed by <strong>than</strong>; <strong>hardly</strong> and <strong>scarcely</strong> are followed by <strong>when</strong>: "No sooner had he arrived than the train left."</li>
+</ul>
+
+<h2>3. Articles</h2>
+<ul>
+<li>Choose <strong>a</strong> or <strong>an</strong> by the first <em>sound</em>, not the letter: an hour, an honest man, an MBA; a university, a European, a one-rupee coin.</li>
+<li>Use <strong>the</strong> with superlatives (the best), rivers, oceans and mountain ranges (the Ganga, the Himalayas), and things that are unique (the sun).</li>
+</ul>
+
+<h2>4. Prepositions and Fixed Verbs</h2>
+<ul>
+<li>Some verbs take <strong>no</strong> preposition: discuss the plan (not discuss about), comprise seven members (not comprise of), enter the room (not enter into the room), reach the station (not reach at).</li>
+<li>Latin comparatives take <strong>to</strong>, not than: superior to, inferior to, senior to, junior to, prefer to.</li>
+</ul>
+
+<h2>5. Pronouns</h2>
+<ul>
+<li>After a preposition, use the object form: "between you and <em>me</em>", "for him and <em>her</em>".</li>
+<li>"One" is followed by "one's": "One should do one's duty."</li>
+</ul>
+
+<h2>6. Comparisons</h2>
+<ul>
+<li>Never use a <strong>double comparative or superlative</strong>: "smarter", not "more smarter"; "the best", not "the most best".</li>
+<li>Compare like with like: "The climate of Shimla is better than <em>that of</em> Delhi."</li>
+</ul>
+
+<h2>Practice Questions</h2>
+<p>Find the error and correct it. Some sentences may have no error.</p>
+
+<p><strong>1.</strong> Each of the students have submitted the form.</p>
+<details><summary>Show answer</summary><p><strong>"have" should be "has".</strong> "Each" is singular.</p></details>
+
+<p><strong>2.</strong> One of my friends are a doctor.</p>
+<details><summary>Show answer</summary><p><strong>"are" should be "is".</strong> The subject is "one".</p></details>
+
+<p><strong>3.</strong> The number of applicants have increased this year.</p>
+<details><summary>Show answer</summary><p><strong>"have" should be "has".</strong> "The number of" is singular.</p></details>
+
+<p><strong>4.</strong> Neither the manager nor his assistants was present.</p>
+<details><summary>Show answer</summary><p><strong>"was" should be "were".</strong> The verb agrees with the nearer subject, "assistants".</p></details>
+
+<p><strong>5.</strong> The teacher, along with her students, are going on a trip.</p>
+<details><summary>Show answer</summary><p><strong>"are" should be "is".</strong> "Along with her students" does not change the subject.</p></details>
+
+<p><strong>6.</strong> If it will rain tomorrow, the match will be cancelled.</p>
+<details><summary>Show answer</summary><p><strong>"will rain" should be "rains".</strong> Use the present tense after "if" for a future event.</p></details>
+
+<p><strong>7.</strong> I am living in Delhi since 2020.</p>
+<details><summary>Show answer</summary><p><strong>"am living" should be "have been living".</strong> The action began in the past and continues.</p></details>
+
+<p><strong>8.</strong> He is an university student.</p>
+<details><summary>Show answer</summary><p><strong>"an" should be "a".</strong> "University" begins with a "yoo" sound.</p></details>
+
+<p><strong>9.</strong> She is more smarter than her sister.</p>
+<details><summary>Show answer</summary><p><strong>Remove "more".</strong> "Smarter" is already comparative.</p></details>
+
+<p><strong>10.</strong> This book is superior than that one.</p>
+<details><summary>Show answer</summary><p><strong>"than" should be "to".</strong> "Superior" takes "to".</p></details>
+
+<p><strong>11.</strong> Let us discuss about the plan.</p>
+<details><summary>Show answer</summary><p><strong>Remove "about".</strong> "Discuss" takes a direct object.</p></details>
+
+<p><strong>12.</strong> The committee comprises of seven members.</p>
+<details><summary>Show answer</summary><p><strong>Remove "of".</strong> "Comprises seven members" (or "is composed of seven members").</p></details>
+
+<p><strong>13.</strong> Between you and I, the plan will fail.</p>
+<details><summary>Show answer</summary><p><strong>"I" should be "me".</strong> "Between" is a preposition and needs the object form.</p></details>
+
+<p><strong>14.</strong> No sooner had he arrived when the train left.</p>
+<details><summary>Show answer</summary><p><strong>"when" should be "than".</strong> "No sooner" pairs with "than".</p></details>
+
+<p><strong>15.</strong> The train had left before we reached the station.</p>
+<details><summary>Show answer</summary><p><strong>No error.</strong> The earlier of the two past actions correctly takes the past perfect.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Agreeing the verb with the nearest noun</strong> instead of the real subject ("One of my friends are").</li>
+<li><strong>Choosing "a" or "an" by spelling</strong> instead of sound.</li>
+<li><strong>Marking "no error" too quickly.</strong> Check the verb, the article and any preposition in each part before you decide.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Keep a notebook of every rule you get wrong, with one example sentence, and read it every Sunday. Do twenty error-spotting sentences a day from previous year papers. Reading one newspaper editorial a day also trains your ear for correct sentences, which helps with <a href="/content/guides/current-affairs-government-exams-best-sources/">current affairs</a> at the same time.</p>
+""",
+    },
+    {
+        'title': 'Active and Passive Voice for SSC and Bank Exams: Rules for Every Tense and 15 Practice Questions',
+        'slug': 'active-passive-voice-english-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2027, 1, 11),
+        'excerpt': 'Active and passive voice is named in the SSC CGL and CHSL English syllabus. Learn the change for every tense, questions, commands and two-object sentences, then try 15 practice questions with worked answers.',
+        'meta_description': 'Active and passive voice for SSC and bank exams: rules for every tense, modals, questions, commands, two objects and "it is said", with 15 solved questions.',
+        'content': """<p>"Active/passive voice of verbs" is listed in the English syllabus of the SSC CGL and CHSL notices, and the same rules help with sentence improvement and error spotting in bank exams. In the <strong>active voice</strong> the subject does the action ("The police caught the thief"); in the <strong>passive voice</strong> the subject receives it ("The thief was caught by the police"). This tutorial gives the change for every tense and for questions, commands and other special cases, and ends with fifteen practice questions with worked answers.</p>
+
+<h2>1. The Basic Steps</h2>
+<ol>
+<li>The object of the active sentence becomes the subject of the passive.</li>
+<li>Use the right form of <strong>be</strong> for the tense, followed by the <strong>past participle</strong> (third form) of the main verb.</li>
+<li>The old subject goes after <strong>by</strong>, changed to its object form (I &rarr; me, we &rarr; us, he &rarr; him, she &rarr; her, they &rarr; them). It can be left out if it is unknown or obvious.</li>
+</ol>
+<p>Only verbs that have an object can be changed into the passive. "She sleeps" has no passive.</p>
+
+<h2>2. The Change in Each Tense</h2>
+<table>
+<thead><tr><th>Tense</th><th>Active</th><th>Passive</th></tr></thead>
+<tbody>
+<tr><td>Simple present</td><td>She writes a letter.</td><td>A letter is written by her.</td></tr>
+<tr><td>Present continuous</td><td>She is writing a letter.</td><td>A letter is being written by her.</td></tr>
+<tr><td>Present perfect</td><td>She has written a letter.</td><td>A letter has been written by her.</td></tr>
+<tr><td>Simple past</td><td>She wrote a letter.</td><td>A letter was written by her.</td></tr>
+<tr><td>Past continuous</td><td>She was writing a letter.</td><td>A letter was being written by her.</td></tr>
+<tr><td>Past perfect</td><td>She had written a letter.</td><td>A letter had been written by her.</td></tr>
+<tr><td>Simple future</td><td>She will write a letter.</td><td>A letter will be written by her.</td></tr>
+<tr><td>Future perfect</td><td>She will have written a letter.</td><td>A letter will have been written by her.</td></tr>
+<tr><td>Modals</td><td>She can write a letter.</td><td>A letter can be written by her.</td></tr>
+</tbody>
+</table>
+<p>The perfect continuous tenses and the future continuous are not normally changed into the passive in exams.</p>
+
+<h2>3. Questions</h2>
+<ul>
+<li>Yes/no questions keep the question form: "Did he write the letter?" &rarr; "Was the letter written by him?"</li>
+<li>"Who" becomes <strong>"By whom"</strong>: "Who wrote this?" &rarr; "By whom was this written?"</li>
+<li>Other question words stay at the front: "Why did you beat him?" &rarr; "Why was he beaten by you?"</li>
+</ul>
+
+<h2>4. Commands and Requests</h2>
+<ul>
+<li>Commands use <strong>let ... be</strong>: "Shut the door." &rarr; "Let the door be shut."</li>
+<li>Requests use <strong>"You are requested to"</strong>: "Please help me." &rarr; "You are requested to help me."</li>
+</ul>
+
+<h2>5. Special Cases</h2>
+<ul>
+<li><strong>Two objects:</strong> "He gave me a book" can become "I was given a book by him" or "A book was given to me by him".</li>
+<li><strong>Verbs with a preposition</strong> keep it: "Everyone laughed at him." &rarr; "He was laughed at by everyone."</li>
+<li><strong>Not always "by":</strong> known <em>to</em>, surprised <em>at</em>, pleased <em>with</em>, interested <em>in</em>, filled <em>with</em>.</li>
+<li><strong>"People say that ..."</strong> becomes "It is said that ..." or "He is said to ...".</li>
+</ul>
+
+<h2>Practice Questions</h2>
+<p>Change each sentence into the passive voice.</p>
+
+<p><strong>1.</strong> She writes a letter.</p>
+<details><summary>Show answer</summary><p><strong>A letter is written by her.</strong></p></details>
+
+<p><strong>2.</strong> They are building a bridge.</p>
+<details><summary>Show answer</summary><p><strong>A bridge is being built by them.</strong></p></details>
+
+<p><strong>3.</strong> Ram has completed the work.</p>
+<details><summary>Show answer</summary><p><strong>The work has been completed by Ram.</strong></p></details>
+
+<p><strong>4.</strong> The police caught the thief.</p>
+<details><summary>Show answer</summary><p><strong>The thief was caught by the police.</strong></p></details>
+
+<p><strong>5.</strong> He was reading a novel.</p>
+<details><summary>Show answer</summary><p><strong>A novel was being read by him.</strong></p></details>
+
+<p><strong>6.</strong> They had finished the project.</p>
+<details><summary>Show answer</summary><p><strong>The project had been finished by them.</strong></p></details>
+
+<p><strong>7.</strong> I will deliver the parcel.</p>
+<details><summary>Show answer</summary><p><strong>The parcel will be delivered by me.</strong></p></details>
+
+<p><strong>8.</strong> You can solve this problem.</p>
+<details><summary>Show answer</summary><p><strong>This problem can be solved by you.</strong></p></details>
+
+<p><strong>9.</strong> Open the window.</p>
+<details><summary>Show answer</summary><p><strong>Let the window be opened.</strong></p></details>
+
+<p><strong>10.</strong> Please lend me your book.</p>
+<details><summary>Show answer</summary><p><strong>You are requested to lend me your book.</strong></p></details>
+
+<p><strong>11.</strong> Did he break the glass?</p>
+<details><summary>Show answer</summary><p><strong>Was the glass broken by him?</strong></p></details>
+
+<p><strong>12.</strong> Who taught you English?</p>
+<details><summary>Show answer</summary><p><strong>By whom were you taught English?</strong></p></details>
+
+<p><strong>13.</strong> Why did they cancel the meeting?</p>
+<details><summary>Show answer</summary><p><strong>Why was the meeting cancelled by them?</strong></p></details>
+
+<p><strong>14.</strong> Everyone laughed at the joker.</p>
+<details><summary>Show answer</summary><p><strong>The joker was laughed at by everyone.</strong></p></details>
+
+<p><strong>15.</strong> People say that he is honest.</p>
+<details><summary>Show answer</summary><p><strong>It is said that he is honest</strong> (or <strong>He is said to be honest</strong>).</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Changing the tense.</strong> The passive keeps the tense of the active sentence; only the form of "be" shows it.</li>
+<li><strong>Using the second form of the verb</strong> instead of the past participle ("was wrote" instead of "was written").</li>
+<li><strong>Dropping the preposition</strong> of verbs like laugh at, look after, ask for.</li>
+<li><strong>Forgetting the object form</strong> after "by" (by he instead of by him).</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Copy the tense table into your notebook and fill it in from memory with a new verb each day. Then do ten mixed questions daily, including questions and commands. Our <a href="/content/guides/error-spotting-grammar-rules-english-practice/">error spotting tutorial</a> covers the tense rules that these questions depend on.</p>
+""",
+    },
+    {
+        'title': 'Direct and Indirect Speech for SSC and Bank Exams: Narration Rules and 15 Practice Questions',
+        'slug': 'direct-indirect-speech-english-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2027, 1, 13),
+        'excerpt': 'Conversion into direct and indirect narration is in the SSC CGL and CHSL English syllabus. Learn the tense, pronoun and time-word changes and the rules for questions, commands and exclamations, then try 15 practice questions.',
+        'meta_description': 'Direct and indirect speech for SSC and bank exams: tense backshift, pronouns, time and place words, questions, commands and exclamations, 15 solved questions.',
+        'content': """<p>"Conversion into direct/indirect narration" is listed in the English syllabus of the SSC CGL and CHSL notices. In <strong>direct speech</strong> we quote the speaker's exact words: He said, "I am tired." In <strong>indirect (reported) speech</strong> we report them: He said that he was tired. The change follows fixed rules for tenses, pronouns and time words, plus separate patterns for questions, commands and exclamations. This tutorial explains them and ends with fifteen practice questions with worked answers.</p>
+
+<h2>1. When the Tense Changes</h2>
+<p>If the reporting verb (said, told) is in the <strong>past</strong>, the tense inside the quotation moves one step back:</p>
+<table>
+<thead><tr><th>Direct</th><th>Indirect</th></tr></thead>
+<tbody>
+<tr><td>Simple present (am, is, write)</td><td>Simple past (was, wrote)</td></tr>
+<tr><td>Present continuous (is writing)</td><td>Past continuous (was writing)</td></tr>
+<tr><td>Present perfect (has written)</td><td>Past perfect (had written)</td></tr>
+<tr><td>Simple past (wrote)</td><td>Past perfect (had written)</td></tr>
+<tr><td>Past continuous (was writing)</td><td>Past perfect continuous (had been writing)</td></tr>
+<tr><td>will, can, may, shall</td><td>would, could, might, should (or would)</td></tr>
+</tbody>
+</table>
+<p>The tense does <strong>not</strong> change when the reporting verb is in the present or future (He says, "I am busy" &rarr; He says that he is busy), or when the words state a universal truth or habitual fact ("The earth goes round the sun").</p>
+
+<h2>2. Pronouns</h2>
+<p>Change the pronouns to fit who is now speaking. First-person pronouns (I, me, my) usually change to match the speaker; second-person pronouns (you, your) change to match the listener. "Raju said to me, 'I met your brother'" becomes "Raju told me that he had met my brother."</p>
+
+<h2>3. Time and Place Words</h2>
+<ul>
+<li>now &rarr; then; today &rarr; that day; tonight &rarr; that night</li>
+<li>yesterday &rarr; the previous day (or the day before); tomorrow &rarr; the next day (or the following day)</li>
+<li>last week &rarr; the previous week; next week &rarr; the following week; ago &rarr; before</li>
+<li>here &rarr; there; this &rarr; that; these &rarr; those</li>
+</ul>
+
+<h2>4. Questions</h2>
+<ul>
+<li>"Said to" becomes <strong>asked</strong>.</li>
+<li>Yes/no questions use <strong>if</strong> or <strong>whether</strong>: She said to me, "Are you coming?" &rarr; She asked me if I was coming.</li>
+<li>Wh-questions keep the question word: He said to her, "Where do you live?" &rarr; He asked her where she lived.</li>
+<li>In indirect questions the word order becomes that of a statement, and there is no question mark.</li>
+</ul>
+
+<h2>5. Commands, Requests and Advice</h2>
+<p>Use <strong>told, ordered, requested or advised</strong> + to + verb. For a negative, use <strong>not to</strong>.</p>
+<ul>
+<li>The officer said to the clerk, "Bring the file." &rarr; The officer ordered the clerk to bring the file.</li>
+<li>Mother said to me, "Don't go out in the rain." &rarr; Mother told me not to go out in the rain.</li>
+</ul>
+
+<h2>6. Exclamations</h2>
+<p>Use <strong>exclaimed</strong> (with joy, sorrow or surprise) and turn the exclamation into a statement: He said, "What a beautiful view!" &rarr; He exclaimed that it was a very beautiful view.</p>
+
+<h2>Practice Questions</h2>
+<p>Change each sentence into indirect speech.</p>
+
+<p><strong>1.</strong> He said, "I am tired."</p>
+<details><summary>Show answer</summary><p><strong>He said that he was tired.</strong></p></details>
+
+<p><strong>2.</strong> She said, "I have finished my work."</p>
+<details><summary>Show answer</summary><p><strong>She said that she had finished her work.</strong></p></details>
+
+<p><strong>3.</strong> Ravi said, "I will come tomorrow."</p>
+<details><summary>Show answer</summary><p><strong>Ravi said that he would come the next day.</strong></p></details>
+
+<p><strong>4.</strong> The teacher said, "The earth goes round the sun."</p>
+<details><summary>Show answer</summary><p><strong>The teacher said that the earth goes round the sun.</strong> A universal truth keeps its tense.</p></details>
+
+<p><strong>5.</strong> He says, "I am busy."</p>
+<details><summary>Show answer</summary><p><strong>He says that he is busy.</strong> The reporting verb is in the present, so the tense does not change.</p></details>
+
+<p><strong>6.</strong> She said to me, "Are you coming?"</p>
+<details><summary>Show answer</summary><p><strong>She asked me if (or whether) I was coming.</strong></p></details>
+
+<p><strong>7.</strong> He said to her, "Where do you live?"</p>
+<details><summary>Show answer</summary><p><strong>He asked her where she lived.</strong></p></details>
+
+<p><strong>8.</strong> The officer said to the clerk, "Bring the file."</p>
+<details><summary>Show answer</summary><p><strong>The officer ordered the clerk to bring the file.</strong></p></details>
+
+<p><strong>9.</strong> Mother said to me, "Don't go out in the rain."</p>
+<details><summary>Show answer</summary><p><strong>Mother told (or advised) me not to go out in the rain.</strong></p></details>
+
+<p><strong>10.</strong> He said to me, "Please help me."</p>
+<details><summary>Show answer</summary><p><strong>He requested me to help him.</strong></p></details>
+
+<p><strong>11.</strong> They said, "We saw the film yesterday."</p>
+<details><summary>Show answer</summary><p><strong>They said that they had seen the film the previous day.</strong></p></details>
+
+<p><strong>12.</strong> She said, "I can swim."</p>
+<details><summary>Show answer</summary><p><strong>She said that she could swim.</strong></p></details>
+
+<p><strong>13.</strong> He said, "What a beautiful view!"</p>
+<details><summary>Show answer</summary><p><strong>He exclaimed that it was a very beautiful view.</strong></p></details>
+
+<p><strong>14.</strong> Raju said to me, "I met your brother here last week."</p>
+<details><summary>Show answer</summary><p><strong>Raju told me that he had met my brother there the previous week.</strong></p></details>
+
+<p><strong>15.</strong> She said, "I was reading a book."</p>
+<details><summary>Show answer</summary><p><strong>She said that she had been reading a book.</strong></p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Keeping "said to"</strong> in indirect speech. Use told, asked, ordered or requested.</li>
+<li><strong>Keeping question word order</strong> ("He asked where did she live"). Use statement order.</li>
+<li><strong>Forgetting the time words</strong> (tomorrow, yesterday, here) when the tense changes.</li>
+<li><strong>Changing the tense of universal truths.</strong></li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Learn the tense table and the time-word list first; most options in the exam differ only in these. Then do ten mixed questions a day. Narration uses the same tense forms as <a href="/content/guides/active-passive-voice-english-practice/">active and passive voice</a>, so revise the two together.</p>
+""",
+    },
+    {
+        'title': 'Idioms, Phrases and One-Word Substitution for SSC and CDS Exams: Common Lists and 15 Practice Questions',
+        'slug': 'idioms-one-word-substitution-english-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2027, 1, 15),
+        'excerpt': 'Idioms and phrases and one-word substitution are named in the SSC English syllabus and asked in CDS, police and bank exams. Learn the most common ones with their meanings, then try 15 practice questions with answers.',
+        'meta_description': 'Idioms and phrases and one-word substitution for SSC, CDS and police exams: common idioms with meanings, one-word lists by theme and 15 practice questions.',
+        'content': """<p>"Idioms and phrases" and "one word substitution" are both listed in the English syllabus of the SSC CGL and CHSL notices, and they appear in the CDS English paper and in police and bank exams. Both are vocabulary topics: you either know the meaning or you guess. The good news is that a few hundred items cover most questions, and many repeat from year to year. This tutorial gives common idioms and one-word substitutes grouped so they are easier to remember, and ends with fifteen practice questions with answers.</p>
+
+<h2>1. Common Idioms and Their Meanings</h2>
+<ul>
+<li><strong>A piece of cake:</strong> something very easy.</li>
+<li><strong>Once in a blue moon:</strong> very rarely.</li>
+<li><strong>Break the ice:</strong> start a conversation in an awkward or new situation.</li>
+<li><strong>Spill the beans:</strong> reveal a secret.</li>
+<li><strong>Burn the midnight oil:</strong> work or study late into the night.</li>
+<li><strong>At the eleventh hour:</strong> at the last possible moment.</li>
+<li><strong>Beat about the bush:</strong> avoid coming to the main point.</li>
+<li><strong>Hit the nail on the head:</strong> say or do exactly the right thing.</li>
+<li><strong>Bury the hatchet:</strong> make peace after a quarrel.</li>
+<li><strong>A blessing in disguise:</strong> something that seemed bad but turned out good.</li>
+<li><strong>Cry over spilt milk:</strong> regret something that cannot be undone.</li>
+<li><strong>Turn a deaf ear:</strong> refuse to listen.</li>
+<li><strong>In hot water:</strong> in trouble.</li>
+<li><strong>Hand in glove:</strong> working very closely together, often in something wrong.</li>
+<li><strong>A red-letter day:</strong> a very happy or memorable day.</li>
+<li><strong>The lion's share:</strong> the largest part.</li>
+<li><strong>Under the weather:</strong> slightly unwell.</li>
+<li><strong>Call it a day:</strong> stop working for the day.</li>
+<li><strong>Bite the dust:</strong> be defeated or fail.</li>
+<li><strong>Cut corners:</strong> do something cheaply or carelessly to save time or money.</li>
+</ul>
+<p>Read idioms as a whole; the meaning is rarely the sum of the words. In the exam, the option that takes the words literally ("spill the beans: drop some beans") is almost always wrong.</p>
+
+<h2>2. One-Word Substitution by Theme</h2>
+<p><strong>People</strong></p>
+<ul>
+<li>One who walks on foot: <strong>pedestrian</strong></li>
+<li>One who speaks two languages: <strong>bilingual</strong>; many languages: <strong>polyglot</strong></li>
+<li>One who does not believe in God: <strong>atheist</strong></li>
+<li>One who loves and helps mankind: <strong>philanthropist</strong></li>
+<li>One who loves books: <strong>bibliophile</strong></li>
+<li>One who always hopes for the best: <strong>optimist</strong>; expects the worst: <strong>pessimist</strong></li>
+<li>One who does something for pleasure, not as a profession: <strong>amateur</strong></li>
+<li>One who cannot pay debts: <strong>insolvent</strong> (or bankrupt)</li>
+<li>A doctor for animals: <strong>veterinarian</strong></li>
+<li>Living at the same time: <strong>contemporary</strong></li>
+</ul>
+<p><strong>"Cannot be" words</strong> (in-, il-, ir-)</p>
+<ul>
+<li>That cannot be avoided: <strong>inevitable</strong></li>
+<li>That cannot make a mistake: <strong>infallible</strong></li>
+<li>That cannot be corrected: <strong>incorrigible</strong></li>
+<li>Handwriting that cannot be read: <strong>illegible</strong></li>
+<li>That cannot be heard: <strong>inaudible</strong></li>
+</ul>
+<p><strong>"All" words</strong> (omni-)</p>
+<ul>
+<li>All-powerful: <strong>omnipotent</strong>; all-knowing: <strong>omniscient</strong>; present everywhere: <strong>omnipresent</strong></li>
+<li>Eating both plants and animals: <strong>omnivorous</strong> (plants only: herbivorous; flesh only: carnivorous)</li>
+</ul>
+<p><strong>Others</strong></p>
+<ul>
+<li>Life story written by oneself: <strong>autobiography</strong>; by someone else: <strong>biography</strong></li>
+<li>A writer whose name is not known: <strong>anonymous</strong></li>
+<li>With everyone's agreement: <strong>unanimous</strong></li>
+<li>Causing death: <strong>fatal</strong></li>
+<li>A remedy for all diseases or problems: <strong>panacea</strong></li>
+<li>Happening or published after death: <strong>posthumous</strong></li>
+<li>A disease that spreads widely in one area: <strong>epidemic</strong>; across countries: <strong>pandemic</strong></li>
+</ul>
+<p>Learning the roots helps you guess new words: <em>omni</em> = all, <em>poly</em> = many, <em>bi</em> = two, <em>phil</em> = love, <em>anthropo</em> = mankind, <em>vore</em> = eat.</p>
+
+<h2>Practice Questions</h2>
+<p>Choose the meaning of the idiom, or the one word for the expression.</p>
+
+<p><strong>1.</strong> Once in a blue moon</p>
+<details><summary>Show answer</summary><p><strong>Very rarely.</strong></p></details>
+
+<p><strong>2.</strong> Spill the beans</p>
+<details><summary>Show answer</summary><p><strong>Reveal a secret.</strong></p></details>
+
+<p><strong>3.</strong> Burn the midnight oil</p>
+<details><summary>Show answer</summary><p><strong>Work or study late into the night.</strong></p></details>
+
+<p><strong>4.</strong> At the eleventh hour</p>
+<details><summary>Show answer</summary><p><strong>At the last possible moment.</strong></p></details>
+
+<p><strong>5.</strong> Beat about the bush</p>
+<details><summary>Show answer</summary><p><strong>Avoid coming to the main point.</strong></p></details>
+
+<p><strong>6.</strong> Bury the hatchet</p>
+<details><summary>Show answer</summary><p><strong>Make peace after a quarrel.</strong></p></details>
+
+<p><strong>7.</strong> A blessing in disguise</p>
+<details><summary>Show answer</summary><p><strong>Something that seemed bad but turned out good.</strong></p></details>
+
+<p><strong>8.</strong> The lion's share</p>
+<details><summary>Show answer</summary><p><strong>The largest part.</strong></p></details>
+
+<p><strong>9.</strong> One who can speak many languages</p>
+<details><summary>Show answer</summary><p><strong>Polyglot.</strong></p></details>
+
+<p><strong>10.</strong> A life story written by oneself</p>
+<details><summary>Show answer</summary><p><strong>Autobiography.</strong></p></details>
+
+<p><strong>11.</strong> That which cannot be avoided</p>
+<details><summary>Show answer</summary><p><strong>Inevitable.</strong></p></details>
+
+<p><strong>12.</strong> Handwriting that cannot be read</p>
+<details><summary>Show answer</summary><p><strong>Illegible.</strong></p></details>
+
+<p><strong>13.</strong> One who does not believe in God</p>
+<details><summary>Show answer</summary><p><strong>Atheist.</strong></p></details>
+
+<p><strong>14.</strong> A remedy for all diseases</p>
+<details><summary>Show answer</summary><p><strong>Panacea.</strong></p></details>
+
+<p><strong>15.</strong> Happening or published after a person's death</p>
+<details><summary>Show answer</summary><p><strong>Posthumous.</strong></p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Taking idioms literally.</strong> The literal option is the trap.</li>
+<li><strong>Confusing close pairs:</strong> omniscient and omnipotent, biography and autobiography, epidemic and pandemic.</li>
+<li><strong>Cramming long lists in the last week.</strong> Vocabulary sticks only with daily revision over months.</li>
+</ul>
+
+<h2>How to Practise</h2>
+<p>Learn ten idioms and ten one-word substitutes a day, write each in a sentence of your own, and revise the whole notebook every Sunday. Add every new word you meet in previous year papers. For the grammar side of the English section, see our <a href="/content/guides/error-spotting-grammar-rules-english-practice/">error spotting</a>, <a href="/content/guides/active-passive-voice-english-practice/">active and passive voice</a> and <a href="/content/guides/direct-indirect-speech-english-practice/">direct and indirect speech</a> tutorials.</p>
+""",
+    },
 ]
 
 

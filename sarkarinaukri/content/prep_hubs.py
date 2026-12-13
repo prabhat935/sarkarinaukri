@@ -37,6 +37,14 @@ REASONING = [
     'inequalities-reasoning-practice',
 ]
 
+# English tutorials, in study order
+ENGLISH = [
+    'error-spotting-grammar-rules-english-practice',
+    'active-passive-voice-english-practice',
+    'direct-indirect-speech-english-practice',
+    'idioms-one-word-substitution-english-practice',
+]
+
 # General knowledge tutorials
 GK = [
     'indian-polity-basics-gk-practice',
@@ -92,6 +100,7 @@ HUBS = [
             ]),
             ('Maths tutorials (in study order)', MATHS),
             ('Reasoning tutorials', REASONING),
+            ('English tutorials', ENGLISH),
             ('General knowledge', GK),
             ('Exam day and after', EXAM_SKILLS),
         ],
@@ -134,6 +143,7 @@ HUBS = [
             ]),
             ('Maths tutorials (in study order)', MATHS),
             ('Reasoning tutorials', REASONING),
+            ('English tutorials', ENGLISH),
             ('General knowledge', GK),
             ('Skill test and study plan', [
                 'ssc-typing-skill-test-preparation',
@@ -226,6 +236,7 @@ HUBS = [
             ]),
             ('Maths tutorials (in study order)', MATHS),
             ('Reasoning tutorials', REASONING),
+            ('English tutorials', ENGLISH),
             ('General knowledge', GK),
             ('Study plan', [
                 'exam-study-strategy-prelims-mains',
@@ -271,6 +282,7 @@ HUBS = [
                 'upsc-civil-services-2026-guide',
                 'cds-exam-guide-eligibility-pattern-syllabus-ssb',
             ]),
+            ('English tutorials', ENGLISH),
             ('Polity and general studies', GK),
             ('Strategy and current affairs', [
                 'exam-study-strategy-prelims-mains',
