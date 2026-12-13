@@ -368,7 +368,7 @@ class ExamResult(models.Model):
         name = short_title(self.exam_name)
         if str(self.exam_year) not in name:
             name = f"{name} {self.exam_year}"
-        if 'Result' not in name:
+        if 'Result' not in name and 'Answer Key' not in name:
             name = f"{name} Result"
         return name
 

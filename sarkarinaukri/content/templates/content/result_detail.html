@@ -30,11 +30,11 @@
                             <div class="detail-meta-top">
                                 <span class="detail-org">{{ result.organization }}</span>
                                 {% if result.is_official %}<span class="status-badge badge-official">{% t "Official" %}</span>{% endif %}
-                                {% if result.result_date %}<span class="status-badge badge-declared">{% t "Result Declared" %}</span>{% endif %}
+                                {% if result.result_date and "Answer Key" not in result.exam_name %}<span class="status-badge badge-declared">{% t "Result Declared" %}</span>{% endif %}
                             </div>
                         </div>
                         <div class="detail-card-body">
-                            <h1 class="detail-title">{{ result.display_name }}{% if "Result" not in result.exam_name %} Result{% endif %}</h1>
+                            <h1 class="detail-title">{{ result.display_name }}{% if "Result" not in result.exam_name and "Answer Key" not in result.exam_name %} Result{% endif %}</h1>
                             {% if result.summary_hi %}
                             <style>
                             .hi-box { border:1px solid #fed7aa; background:#fffbf5; border-radius:10px; padding:12px 16px; margin:0 0 16px; }
@@ -70,7 +70,7 @@
                                     <span class="info-label"><i class="fas fa-calendar"></i> {% t "Exam Year" %}</span>
                                     <span class="info-value">{{ result.exam_year }}</span>
                                 </div>
-                                {% if result.result_date %}
+                                {% if result.result_date and "Answer Key" not in result.exam_name %}
                                 <div class="info-item">
                                     <span class="info-label"><i class="fas fa-calendar-check"></i> {% t "Result Date" %}</span>
                                     <span class="info-value">{{ result.result_date|date:"d M Y" }}</span>
@@ -109,7 +109,7 @@
                             <div class="action-btn-group">
                                 {% if result.result_pdf_link %}
                                 <a href="{{ result.result_pdf_link }}" target="_blank" class="btn btn-primary btn-action">
-                                    <i class="fas fa-file-pdf"></i> Download Result PDF
+                                    {% if "Answer Key" in result.exam_name %}<i class="fas fa-external-link-alt"></i> Official Website{% else %}<i class="fas fa-file-pdf"></i> Download Result PDF{% endif %}
                                 </a>
                                 {% endif %}
                                 {% if result.merit_list_link %}

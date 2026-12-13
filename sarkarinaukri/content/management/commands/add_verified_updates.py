@@ -553,6 +553,8 @@ RESULTS = [
         # List) for Assistant Agriculture Engineer - 2025" dated 02.12.2026 (TOTAL CANDIDATES 281 and 132, cut-off
         # tables, signed by the RPSC Secretary); "Main Merit List for Assistant Agriculture Engineer - 2025" dated
         # 10.12.2026 (merit no., roll no., category, name, written marks); final answer key and marks, 10.12.2026
+        # (Final Answer Key PDF /Static/AnswerKeys/5E5D728E-...: Agriculture Engineering, exam 19-04-2026, Q 1-150,
+        # Q13 and Q66 marked * deleted)
         'slug': 'rpsc-assistant-agriculture-engineer-2025-result',
         'exam_name': 'RPSC Assistant Agriculture Engineer 2025 Result: Merit List with Marks and Cut-off',
         'organization': 'rpsc',
@@ -588,6 +590,10 @@ RESULTS = [
             'palsy 8.78.\n\n'
             'Each cut-off in the RPSC table also shows the date of birth of the last candidate selected at that '
             'mark.\n\n'
+            'Final answer key: published on 10 December 2026 for the Agriculture Engineering paper held on 19 April '
+            '2026. It gives the correct option for all 150 questions, numbered as in the question paper uploaded on '
+            'the RPSC website. Two questions, numbers 13 and 66, were deleted. Use the key to check your own answers '
+            'against the marks shown for you.\n\n'
             'Your own marks: use the "Marks for Assistant Agriculture Engineer - 2025" link on the RPSC home page, '
             'which opens the Commission\'s marks search. Selected candidates will hear about appointment from the '
             'Agriculture Department of Rajasthan.'
@@ -600,6 +606,7 @@ RESULTS = [
             'मुख्य सूची कट-ऑफ: सामान्य 113.51, सामान्य महिला 100.34, OBC 99.32, EWS 90.54, SC 66.55, ST 34.46\n'
             'आरक्षित सूची कट-ऑफ: सामान्य 105.74, OBC 91.89, EWS 61.49, SC 48.65\n'
             'प्रक्रिया: 7 जुलाई 2026 की सूची के उम्मीदवारों का दस्तावेज सत्यापन कृषि विभाग ने किया\n'
+            'अंतिम उत्तर कुंजी: 10 दिसंबर 2026 (परीक्षा 19 अप्रैल 2026, 150 प्रश्न, प्रश्न 13 और 66 हटाए गए)\n'
             'अपने अंक: RPSC होम पेज पर "Marks for Assistant Agriculture Engineer - 2025" लिंक'
         ),
     },
@@ -1207,6 +1214,63 @@ RESULTS = [
             'N.A. का अर्थ: उस वर्ग में कोई अभ्यर्थी सेवा नियमों के न्यूनतम योग्यता अंक तक नहीं पहुँचा\n'
             'कैसे देखें: rpsc.rajasthan.gov.in पर अपने विषय की "Main Merit List" PDF खोलें और रोल नंबर खोजें\n'
             'नियुक्ति: नियुक्ति और पदस्थापन माध्यमिक शिक्षा विभाग करेगा, आयोग नहीं'
+        ),
+    },
+    {
+        # Source: UPESSC Advertisement No. 05/2026 dated 15.09.2026 (detailed advertisement, 23 pages, Hindi:
+        # posts 11508 + 897 (473 boys / 424 girls schools), age, Level-6 pay, exam scheme 120 MCQ / 360 marks /
+        # 2 hours / +3 -1 / Hindi and English / normalisation, merit and tie rules, exam date 03 and 04 Dec 2026),
+        # UPESSC notice of the same advt (schedule), and the Question Challenge page linked from upessc.up.gov.in
+        # ("05/2026 सहायक अध्यापक Qs. Objection", www.upessc.net): window 04 Dec 2026 8 PM to 11 Dec 2026 11:59 PM, closed
+        'slug': 'upessc-assistant-teacher-urban-2026-answer-key',
+        'exam_name': 'UPESSC Assistant Teacher Answer Key 2026: Objection Window Closed (Urban, Advt 05/2026)',
+        'organization': 'upessc',
+        'category': 'teaching',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 4),
+        'total_posts': 12405,
+        'result_pdf_link': 'https://upessc.up.gov.in/',
+        'meta_description': (
+            'UPESSC Assistant Teacher (Urban) and aided primary exam of 3-4 Dec 2026: question objections closed '
+            'on 11 Dec. Exam pattern, marking and what comes next.'
+        ),
+        'description': (
+            'The Uttar Pradesh Education Service Selection Commission (UPESSC), Prayagraj, held the written exam '
+            'for Advertisement No. 05/2026 on 3 and 4 December 2026. The advertisement covers 11,508 posts of '
+            'Assistant Teacher (Urban) in primary schools of the Basic Education Department and 897 posts of '
+            'Assistant Teacher in primary sections attached to non-government aided schools of the Secondary '
+            'Education Department (473 in boys\' schools and 424 in girls\' schools), 12,405 posts in all.\n\n'
+            'Answer key and objections: after the exam UPESSC opened an online Question Challenge process for '
+            'this advertisement, linked from its home page as "05/2026 सहायक अध्यापक Qs. Objection". Candidates '
+            'could submit objections against questions from 8 pm on 4 December until 11:59 pm on 11 December 2026. '
+            'That window is now closed, as the Commission\'s challenge page states.\n\n'
+            'How the paper is marked (from the advertisement): one written exam of 120 multiple choice questions '
+            'for 360 marks in 2 hours, in Hindi and English. Each correct answer gets 3 marks and each wrong or '
+            'multiple answer loses 1 mark. The advertisement says that if the exam is held in more than one shift, '
+            'marks are normalised as set out in the Commission\'s notice of 26 February 2026, and only normalised '
+            'marks then count for selection.\n\n'
+            'Working out your likely score: for each question, add 3 if your answer matches the key, take away 1 if '
+            'it does not, and count 0 for questions left blank. Your final marks can still change through '
+            'normalisation and any changes made to the key after the objections.\n\n'
+            'How the merit list is made: selection is by merit in the written exam alone. If two candidates have '
+            'the same marks, the one with the higher graduation percentage ranks first, then the higher '
+            'percentage in the teacher training qualification, and then the older candidate. The cut-off and '
+            'candidates\' marks will be put on the website only after the selection process is complete.\n\n'
+            'About the posts: pay is Level-6, Rs 35,400 to 1,12,400. For Assistant Teacher (Urban) the age limit '
+            'was 21 to 40 years on 1 July 2026, with 5 years\' relaxation for SC, ST and OBC candidates of Uttar '
+            'Pradesh and 15 years for candidates with disabilities. Keep watching upessc.up.gov.in for the final '
+            'answer key and the result.'
+        ),
+        'summary_hi': (
+            'परीक्षा: UPESSC विज्ञापन 05/2026, सहायक अध्यापक प्राथमिक शहरी (URBAN) और सहायक अध्यापक संबद्ध प्राइमरी (अशासकीय सहायता प्राप्त विद्यालय)\n'
+            'पद: शहरी 11,508; संबद्ध प्राइमरी 897 (बालक 473, बालिका 424); कुल 12,405\n'
+            'परीक्षा तिथि: 3 और 4 दिसंबर 2026\n'
+            'आपत्ति: प्रश्नों पर आपत्ति 4 दिसंबर रात 8 बजे से 11 दिसंबर 2026 रात 11:59 तक, अब विंडो बंद\n'
+            'परीक्षा पैटर्न: 120 बहुविकल्पीय प्रश्न, 360 अंक, 2 घंटे; सही उत्तर +3, गलत उत्तर -1\n'
+            'चयन: केवल लिखित परीक्षा की मेरिट से; एक से अधिक पाली होने पर अंकों का नॉर्मलाइजेशन (विज्ञापन के अनुसार)\n'
+            'बराबर अंक पर: पहले स्नातक प्रतिशत, फिर प्रशिक्षण योग्यता प्रतिशत, फिर अधिक आयु\n'
+            'वेतन: लेवल-6, ₹35,400 से ₹1,12,400\n'
+            'आगे: अंतिम उत्तर कुंजी और परिणाम upessc.up.gov.in पर'
         ),
     },
 ]
