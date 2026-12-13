@@ -3650,6 +3650,472 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
 <p>Learn ten idioms and ten one-word substitutes a day, write each in a sentence of your own, and revise the whole notebook every Sunday. Add every new word you meet in previous year papers. For the grammar side of the English section, see our <a href="/content/guides/error-spotting-grammar-rules-english-practice/">error spotting</a>, <a href="/content/guides/active-passive-voice-english-practice/">active and passive voice</a> and <a href="/content/guides/direct-indirect-speech-english-practice/">direct and indirect speech</a> tutorials.</p>
 """,
     },
+    {
+        'title': 'Ancient Indian History for SSC, Railway and Police Exams: Indus Valley to Harsha with 15 Practice Questions',
+        'slug': 'ancient-indian-history-gk-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2027, 1, 17),
+        'excerpt': 'Ancient Indian history is a regular part of general awareness in SSC, railway, police and CDS exams. Revise the Indus Valley, Vedic age, Buddhism and Jainism, the Mauryas, Guptas and Harsha, then try 15 practice questions.',
+        'meta_description': 'Ancient Indian history for SSC, railway, police and CDS exams: Indus Valley, Vedic age, Buddhism, Jainism, Mauryas, Guptas and Harsha, with 15 questions.',
+        'content': """<p>History is named in the general awareness syllabus of the SSC CGL, CHSL and GD notices, and the CDS notice lists "History of India" in its general knowledge paper. Ancient history questions are mostly direct facts: which site had a dockyard, who wrote a book, where the Buddha gave his first sermon. This tutorial goes through the periods in order with the facts that are asked most, and ends with fifteen practice questions with answers.</p>
+
+<h2>1. The Indus Valley (Harappan) Civilisation</h2>
+<p>A Bronze Age urban civilisation whose mature phase is usually dated to about 2600 to 1900 BCE. Its towns had planned streets laid out in a grid, covered drains and baked-brick houses. Its script has not been deciphered.</p>
+<ul>
+<li><strong>Harappa</strong> (on the Ravi, now in Pakistan's Punjab): the first site excavated, in 1921, by Daya Ram Sahni.</li>
+<li><strong>Mohenjo-daro</strong> (on the Indus, Sindh): the Great Bath and the Great Granary; excavated by R. D. Banerji in 1922.</li>
+<li><strong>Lothal</strong> (Gujarat): a dockyard.</li>
+<li><strong>Kalibangan</strong> (Rajasthan): a ploughed field and fire altars.</li>
+<li><strong>Dholavira</strong> (Gujarat): an advanced water-management system; a UNESCO World Heritage Site since 2021.</li>
+<li><strong>Rakhigarhi</strong> (Haryana): one of the largest Harappan sites.</li>
+</ul>
+
+<h2>2. The Vedic Age</h2>
+<ul>
+<li>There are four Vedas: <strong>Rigveda</strong> (the oldest, hymns), <strong>Samaveda</strong> (melodies for chanting), <strong>Yajurveda</strong> (sacrificial rituals) and <strong>Atharvaveda</strong> (charms, spells and medicine).</li>
+<li>The <strong>Gayatri Mantra</strong> is in the Rigveda.</li>
+<li><strong>Sabha</strong> and <strong>Samiti</strong> were assemblies of the early Vedic period.</li>
+<li>India's national motto <strong>"Satyameva Jayate"</strong> comes from the <strong>Mundaka Upanishad</strong>.</li>
+</ul>
+
+<h2>3. Buddhism and Jainism</h2>
+<ul>
+<li><strong>Gautama Buddha:</strong> born at Lumbini (Nepal); enlightenment at Bodh Gaya; <strong>first sermon at Sarnath</strong>; death (mahaparinirvana) at Kushinagar.</li>
+<li>Buddhist councils: the first at Rajagriha (under Ajatashatru), the third at Pataliputra (under Ashoka), the fourth in Kashmir (under Kanishka).</li>
+<li><strong>Mahavira</strong> was the <strong>24th Tirthankara</strong> of Jainism; Rishabhanatha was the first. Jainism's three jewels are right faith, right knowledge and right conduct.</li>
+</ul>
+
+<h2>4. Magadha and the Mauryas</h2>
+<ul>
+<li>Of the sixteen <strong>Mahajanapadas</strong>, Magadha became the strongest, under rulers such as Bimbisara and Ajatashatru, and later the Nandas.</li>
+<li>Alexander invaded north-west India in 326 BCE and fought Porus at the Battle of the Hydaspes (Jhelum).</li>
+<li><strong>Chandragupta Maurya</strong> founded the Maurya Empire with the help of <strong>Kautilya (Chanakya)</strong>, author of the <strong>Arthashastra</strong>. <strong>Megasthenes</strong>, the Greek envoy of Seleucus, wrote <strong>Indica</strong>.</li>
+<li><strong>Ashoka</strong> turned to the policy of Dhamma after the <strong>Kalinga war</strong>. Most of his edicts are in Prakrit in the <strong>Brahmi</strong> script (Kharosthi in the north-west, Greek and Aramaic in Afghanistan). The <strong>Lion Capital at Sarnath</strong> is India's national emblem.</li>
+</ul>
+
+<h2>5. After the Mauryas</h2>
+<ul>
+<li>The Kushana king <strong>Kanishka</strong> is linked with the <strong>Saka era of 78 CE</strong>, on which India's national calendar is based. The Gandhara and Mathura schools of art flourished in this period.</li>
+<li>In the far south, the <strong>Cheras, Cholas and Pandyas</strong> appear in the Tamil <strong>Sangam</strong> literature.</li>
+</ul>
+
+<h2>6. The Guptas and Harsha</h2>
+<ul>
+<li><strong>Chandragupta I</strong> began the Gupta era (about 319&ndash;320 CE).</li>
+<li><strong>Samudragupta</strong>'s conquests are described in the <strong>Allahabad (Prayagraj) Pillar inscription</strong>, composed by his court poet <strong>Harisena</strong>.</li>
+<li>The Chinese pilgrim <strong>Fa-Hien (Faxian)</strong> visited India in the reign of <strong>Chandragupta II</strong>.</li>
+<li><strong>Aryabhata</strong> wrote the <strong>Aryabhatiya</strong> on mathematics and astronomy.</li>
+<li><strong>Harshavardhana</strong> ruled from Thanesar and Kannauj in the 7th century. <strong>Banabhatta</strong> wrote his biography, the <strong>Harshacharita</strong>, and the Chinese pilgrim <strong>Hiuen Tsang (Xuanzang)</strong> visited his court. The Chalukya king <strong>Pulakeshin II</strong> stopped his advance on the Narmada.</li>
+</ul>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer.</p>
+
+<p><strong>1.</strong> The Great Bath was found at which Harappan site?</p>
+<details><summary>Show answer</summary><p><strong>Mohenjo-daro.</strong></p></details>
+
+<p><strong>2.</strong> Which Harappan site had a dockyard?</p>
+<details><summary>Show answer</summary><p><strong>Lothal</strong> (Gujarat).</p></details>
+
+<p><strong>3.</strong> Which is the oldest of the four Vedas?</p>
+<details><summary>Show answer</summary><p><strong>The Rigveda.</strong></p></details>
+
+<p><strong>4.</strong> India's motto "Satyameva Jayate" is taken from which text?</p>
+<details><summary>Show answer</summary><p><strong>The Mundaka Upanishad.</strong></p></details>
+
+<p><strong>5.</strong> Where did the Buddha give his first sermon?</p>
+<details><summary>Show answer</summary><p><strong>Sarnath.</strong></p></details>
+
+<p><strong>6.</strong> Who was the 24th Tirthankara of Jainism?</p>
+<details><summary>Show answer</summary><p><strong>Mahavira.</strong></p></details>
+
+<p><strong>7.</strong> Who wrote the Arthashastra?</p>
+<details><summary>Show answer</summary><p><strong>Kautilya (Chanakya).</strong></p></details>
+
+<p><strong>8.</strong> Who wrote Indica?</p>
+<details><summary>Show answer</summary><p><strong>Megasthenes.</strong></p></details>
+
+<p><strong>9.</strong> Which war led Ashoka to adopt the policy of Dhamma?</p>
+<details><summary>Show answer</summary><p><strong>The Kalinga war.</strong></p></details>
+
+<p><strong>10.</strong> In which script are most of Ashoka's edicts written?</p>
+<details><summary>Show answer</summary><p><strong>Brahmi.</strong></p></details>
+
+<p><strong>11.</strong> The Saka era of 78 CE is associated with which ruler?</p>
+<details><summary>Show answer</summary><p><strong>Kanishka.</strong></p></details>
+
+<p><strong>12.</strong> The Allahabad Pillar inscription describes the conquests of which ruler?</p>
+<details><summary>Show answer</summary><p><strong>Samudragupta.</strong> It was composed by Harisena.</p></details>
+
+<p><strong>13.</strong> Which Chinese pilgrim visited India during the reign of Chandragupta II?</p>
+<details><summary>Show answer</summary><p><strong>Fa-Hien (Faxian).</strong></p></details>
+
+<p><strong>14.</strong> Who wrote the Aryabhatiya?</p>
+<details><summary>Show answer</summary><p><strong>Aryabhata.</strong></p></details>
+
+<p><strong>15.</strong> Who wrote the Harshacharita?</p>
+<details><summary>Show answer</summary><p><strong>Banabhatta.</strong></p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Mixing up the two Chinese pilgrims:</strong> Fa-Hien came in the Gupta period (Chandragupta II); Hiuen Tsang came in Harsha's time.</li>
+<li><strong>Mixing up Harappan sites:</strong> dockyard at Lothal, Great Bath at Mohenjo-daro, ploughed field at Kalibangan.</li>
+<li><strong>Confusing the Buddha's four places:</strong> birth Lumbini, enlightenment Bodh Gaya, first sermon Sarnath, death Kushinagar.</li>
+</ul>
+
+<h2>How to Study</h2>
+<p>Make a one-page timeline from the Indus Valley to Harsha with one line per ruler or period, and revise it every few days. Learn the "who wrote what" pairs as a separate list, because they are asked most often. Ancient history connects to <a href="/content/guides/indian-polity-basics-gk-practice/">polity</a> through the national emblem and motto, so revise those facts together.</p>
+""",
+    },
+    {
+        'title': 'Medieval Indian History for SSC, Railway and Police Exams: Cholas, Delhi Sultanate, Mughals and 15 Practice Questions',
+        'slug': 'medieval-indian-history-gk-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2027, 1, 19),
+        'excerpt': 'Medieval Indian history questions on the Cholas, the Delhi Sultanate, Vijayanagara, the Mughals, the Marathas and the Bhakti and Sufi saints appear in SSC, railway, police and CDS exams. Revise the key facts, then try 15 questions.',
+        'meta_description': 'Medieval Indian history for SSC, railway, police and CDS exams: Cholas, Delhi Sultanate, Vijayanagara, Mughals, Marathas, Bhakti and Sufi, 15 questions.',
+        'content': """<p>Medieval Indian history, roughly from the 8th to the 18th century, is a steady source of general awareness questions in SSC, railway, police and CDS exams. Most questions ask about battles and their dates, rulers and their reforms, buildings, and the authors of famous books. This tutorial covers the periods in order with the facts asked most often, and ends with fifteen practice questions with answers. Read our <a href="/content/guides/ancient-indian-history-gk-practice/">ancient history tutorial</a> first if you are starting history from the beginning.</p>
+
+<h2>1. Early Medieval Kingdoms</h2>
+<ul>
+<li>The <strong>Palas</strong> (Bengal), <strong>Pratiharas</strong> (western India) and <strong>Rashtrakutas</strong> (Deccan) fought the "tripartite struggle" for control of Kannauj.</li>
+<li><strong>Cholas:</strong> <strong>Rajaraja I</strong> built the <strong>Brihadeeswarar Temple at Thanjavur</strong>. His son <strong>Rajendra I</strong> sent a naval expedition to South-East Asia and built a new capital, Gangaikonda Cholapuram.</li>
+<li><strong>Mahmud of Ghazni</strong> raided India many times between about 1000 and 1027, including the Somnath temple in 1025. The scholar <strong>Al-Biruni</strong>, who came with him, wrote <strong>Kitab-ul-Hind</strong>.</li>
+<li><strong>Muhammad Ghori</strong> lost the First Battle of Tarain (1191) to <strong>Prithviraj Chauhan</strong> but won the Second Battle of Tarain (1192).</li>
+</ul>
+
+<h2>2. The Delhi Sultanate (1206&ndash;1526)</h2>
+<ul>
+<li><strong>Slave (Mamluk) dynasty:</strong> <strong>Qutbuddin Aibak</strong> began the Qutub Minar, which <strong>Iltutmish</strong> completed. Iltutmish introduced the silver <em>tanka</em> and copper <em>jital</em>. <strong>Razia Sultan</strong> was the first and only woman ruler of the Sultanate. <strong>Balban</strong> stressed the dignity of the king and introduced <em>sijda</em> and <em>paibos</em>.</li>
+<li><strong>Khalji dynasty:</strong> <strong>Alauddin Khalji</strong> introduced market reforms and price control.</li>
+<li><strong>Tughlaq dynasty:</strong> <strong>Muhammad bin Tughlaq</strong> shifted the capital from Delhi to Daulatabad and introduced token currency.</li>
+<li><strong>Lodi dynasty:</strong> <strong>Ibrahim Lodi</strong> was defeated by <strong>Babur</strong> in the <strong>First Battle of Panipat (1526)</strong>, ending the Sultanate.</li>
+</ul>
+
+<h2>3. Vijayanagara and Bahmani Kingdoms</h2>
+<ul>
+<li>The <strong>Vijayanagara</strong> empire was founded in <strong>1336</strong> by <strong>Harihara and Bukka</strong>. Its greatest ruler, <strong>Krishnadevaraya</strong>, wrote <em>Amuktamalyada</em> in Telugu. The empire was defeated at the <strong>Battle of Talikota (1565)</strong>.</li>
+<li>The <strong>Bahmani</strong> kingdom in the Deccan was founded in 1347.</li>
+</ul>
+
+<h2>4. The Mughals and Sher Shah</h2>
+<ul>
+<li><strong>Babur</strong> won the First Battle of Panipat (1526) and defeated Rana Sanga at <strong>Khanwa (1527)</strong>.</li>
+<li><strong>Humayun</strong> lost to <strong>Sher Shah Suri</strong> at Chausa (1539) and Kannauj (1540). Sher Shah issued the silver <strong>rupiya</strong> and rebuilt the road later known as the <strong>Grand Trunk Road</strong>.</li>
+<li><strong>Akbar:</strong> his forces under Bairam Khan defeated <strong>Hemu</strong> in the <strong>Second Battle of Panipat (1556)</strong>. Akbar abolished the jizya, organised officials through the <strong>mansabdari</strong> system, built Fatehpur Sikri and the Buland Darwaza, and started <strong>Din-i-Ilahi</strong>. His army fought <strong>Maharana Pratap</strong> at <strong>Haldighati (1576)</strong>. <strong>Abul Fazl</strong> wrote the <strong>Akbarnama</strong> and the <strong>Ain-i-Akbari</strong>.</li>
+<li><strong>Jahangir</strong> is remembered for his "chain of justice"; the English ambassador <strong>Sir Thomas Roe</strong> visited his court.</li>
+<li><strong>Shah Jahan</strong> built the <strong>Taj Mahal</strong> and the Red Fort in Delhi.</li>
+<li><strong>Aurangzeb</strong> reimposed the jizya in 1679.</li>
+</ul>
+
+<h2>5. Marathas and Sikhs</h2>
+<ul>
+<li><strong>Shivaji</strong> was crowned at <strong>Raigad in 1674</strong>; he governed with a council of eight ministers, the <strong>Ashtapradhan</strong>.</li>
+<li><strong>Guru Nanak</strong> (born 1469) founded Sikhism. <strong>Guru Arjan Dev</strong> compiled the Adi Granth, and <strong>Guru Gobind Singh</strong> founded the <strong>Khalsa in 1699</strong>.</li>
+</ul>
+
+<h2>6. Bhakti and Sufi Movements</h2>
+<ul>
+<li>Bhakti saints: <strong>Kabir</strong>, <strong>Mirabai</strong>, <strong>Tulsidas</strong> (Ramcharitmanas), <strong>Surdas</strong> and <strong>Chaitanya</strong>.</li>
+<li>Sufi saints of the Chishti order: <strong>Moinuddin Chishti</strong> (Ajmer) and <strong>Nizamuddin Auliya</strong> (Delhi). The poet <strong>Amir Khusrau</strong> was a disciple of Nizamuddin Auliya.</li>
+</ul>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer.</p>
+
+<p><strong>1.</strong> Who built the Brihadeeswarar Temple at Thanjavur?</p>
+<details><summary>Show answer</summary><p><strong>Rajaraja I</strong> (Chola).</p></details>
+
+<p><strong>2.</strong> The Second Battle of Tarain (1192) was fought between whom?</p>
+<details><summary>Show answer</summary><p><strong>Muhammad Ghori and Prithviraj Chauhan.</strong> Ghori won.</p></details>
+
+<p><strong>3.</strong> Who began the construction of the Qutub Minar?</p>
+<details><summary>Show answer</summary><p><strong>Qutbuddin Aibak.</strong> Iltutmish completed it.</p></details>
+
+<p><strong>4.</strong> Who was the first woman ruler of the Delhi Sultanate?</p>
+<details><summary>Show answer</summary><p><strong>Razia Sultan.</strong></p></details>
+
+<p><strong>5.</strong> Which Sultan is known for market reforms and price control?</p>
+<details><summary>Show answer</summary><p><strong>Alauddin Khalji.</strong></p></details>
+
+<p><strong>6.</strong> Which ruler shifted his capital to Daulatabad and introduced token currency?</p>
+<details><summary>Show answer</summary><p><strong>Muhammad bin Tughlaq.</strong></p></details>
+
+<p><strong>7.</strong> The First Battle of Panipat (1526) was fought between whom?</p>
+<details><summary>Show answer</summary><p><strong>Babur and Ibrahim Lodi.</strong></p></details>
+
+<p><strong>8.</strong> Who founded the Vijayanagara empire?</p>
+<details><summary>Show answer</summary><p><strong>Harihara and Bukka</strong>, in 1336.</p></details>
+
+<p><strong>9.</strong> Who wrote Amuktamalyada?</p>
+<details><summary>Show answer</summary><p><strong>Krishnadevaraya.</strong></p></details>
+
+<p><strong>10.</strong> Which ruler issued the silver rupiya?</p>
+<details><summary>Show answer</summary><p><strong>Sher Shah Suri.</strong></p></details>
+
+<p><strong>11.</strong> The Second Battle of Panipat (1556) was fought between Akbar's forces and whom?</p>
+<details><summary>Show answer</summary><p><strong>Hemu.</strong></p></details>
+
+<p><strong>12.</strong> Who wrote the Ain-i-Akbari?</p>
+<details><summary>Show answer</summary><p><strong>Abul Fazl.</strong></p></details>
+
+<p><strong>13.</strong> The Battle of Haldighati (1576) was fought between Akbar's army and whom?</p>
+<details><summary>Show answer</summary><p><strong>Maharana Pratap.</strong></p></details>
+
+<p><strong>14.</strong> Who founded the Khalsa in 1699?</p>
+<details><summary>Show answer</summary><p><strong>Guru Gobind Singh.</strong></p></details>
+
+<p><strong>15.</strong> Where was Shivaji crowned in 1674?</p>
+<details><summary>Show answer</summary><p><strong>Raigad.</strong></p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Mixing up the three battles of Panipat.</strong> 1526: Babur vs Ibrahim Lodi; 1556: Akbar's forces vs Hemu; 1761: the Marathas vs Ahmad Shah Abdali.</li>
+<li><strong>Confusing the two Battles of Tarain:</strong> Prithviraj won in 1191, Ghori in 1192.</li>
+<li><strong>Giving the Qutub Minar wholly to Aibak.</strong> He began it; Iltutmish completed it.</li>
+</ul>
+
+<h2>How to Study</h2>
+<p>Make a table of dynasties with one row per ruler: dates, a reform or building, and one battle. Learn battles with their years as a separate list, and the Bhakti and Sufi saints with their places. Revise the table every week; most questions come straight from it.</p>
+""",
+    },
+    {
+        'title': 'Modern Indian History and the Freedom Struggle for SSC, Railway and Police Exams: 1757 to 1947 with 15 Practice Questions',
+        'slug': 'modern-india-freedom-struggle-gk-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2027, 1, 21),
+        'excerpt': 'Modern Indian history and the freedom struggle give more general awareness questions than any other period. Revise British expansion, social reformers, 1857, the Congress and the Gandhian movements to 1947, then try 15 questions.',
+        'meta_description': 'Modern Indian history and the freedom struggle for SSC, railway and police exams: Plassey to 1947, reformers, 1857, Congress and Gandhi, with 15 questions.',
+        'content': """<p>Modern Indian history, from the Battle of Plassey in 1757 to Independence in 1947, gives more general awareness questions than any other period in SSC, railway, police and CDS exams. The questions ask for dates, the Governor-General linked with a policy, the founder of an organisation and the events of the national movement. This tutorial covers them in order and ends with fifteen practice questions with answers. It follows our <a href="/content/guides/medieval-indian-history-gk-practice/">medieval history tutorial</a>.</p>
+
+<h2>1. The Rise of British Power</h2>
+<ul>
+<li><strong>Vasco da Gama</strong> reached Calicut in <strong>1498</strong>. The English <strong>East India Company</strong> received its charter in <strong>1600</strong>.</li>
+<li><strong>Battle of Plassey (1757):</strong> Robert Clive defeated Siraj-ud-Daulah, the Nawab of Bengal.</li>
+<li><strong>Battle of Buxar (1764)</strong>, followed by the <strong>Treaty of Allahabad (1765)</strong>, which gave the Company the <em>Diwani</em> (right to collect revenue) of Bengal, Bihar and Orissa.</li>
+<li>The <strong>Regulating Act of 1773</strong> made <strong>Warren Hastings</strong> the first Governor-General of Bengal.</li>
+</ul>
+
+<h2>2. Governors-General and Their Policies</h2>
+<ul>
+<li><strong>Lord Cornwallis:</strong> Permanent Settlement of Bengal (1793).</li>
+<li><strong>Lord Wellesley:</strong> the Subsidiary Alliance.</li>
+<li><strong>Lord William Bentinck:</strong> abolition of sati (1829).</li>
+<li><strong>Lord Dalhousie:</strong> the Doctrine of Lapse; the first railway line, Bombay to Thane (1853).</li>
+<li><strong>Lord Curzon:</strong> the Partition of Bengal (1905).</li>
+</ul>
+
+<h2>3. Social and Religious Reformers</h2>
+<ul>
+<li><strong>Raja Ram Mohan Roy</strong> founded the <strong>Brahmo Samaj</strong> (1828) and campaigned against sati.</li>
+<li><strong>Ishwar Chandra Vidyasagar</strong> campaigned for the Hindu Widows' Remarriage Act (1856).</li>
+<li><strong>Jyotiba Phule</strong> founded the <strong>Satyashodhak Samaj</strong> (1873).</li>
+<li><strong>Swami Dayanand Saraswati</strong> founded the <strong>Arya Samaj</strong> (1875).</li>
+<li><strong>Swami Vivekananda</strong> spoke at the Parliament of Religions in Chicago (1893) and founded the <strong>Ramakrishna Mission</strong> (1897).</li>
+</ul>
+
+<h2>4. The Revolt of 1857</h2>
+<p>The revolt began at <strong>Meerut on 10 May 1857</strong>. Its leaders included <strong>Bahadur Shah Zafar</strong> (Delhi), <strong>Rani Lakshmibai</strong> (Jhansi), <strong>Nana Saheb</strong> and <strong>Tantia Tope</strong> (Kanpur), <strong>Begum Hazrat Mahal</strong> (Lucknow) and <strong>Kunwar Singh</strong> (Bihar). After it, the <strong>Government of India Act, 1858</strong> ended Company rule and placed India under the British Crown.</p>
+
+<h2>5. The Early National Movement</h2>
+<ul>
+<li>The <strong>Indian National Congress</strong> was founded in <strong>1885</strong>; its first session was held in Bombay under <strong>W. C. Bonnerjee</strong>. A. O. Hume helped found it.</li>
+<li>The <strong>Partition of Bengal (1905)</strong> led to the <strong>Swadeshi movement</strong>. The partition was annulled in 1911.</li>
+<li>The <strong>Muslim League</strong> was founded in Dhaka in 1906. The Congress split at <strong>Surat in 1907</strong>.</li>
+<li>The <strong>Lucknow Pact (1916)</strong> brought the Congress and the League together, and <strong>Tilak and Annie Besant</strong> started the Home Rule Leagues in 1916.</li>
+</ul>
+
+<h2>6. The Gandhian Era</h2>
+<ul>
+<li>Gandhi returned from South Africa in 1915. His first satyagrahas in India were <strong>Champaran (1917)</strong>, <strong>Kheda (1918)</strong> and the Ahmedabad mill strike (1918).</li>
+<li>Protests against the <strong>Rowlatt Act (1919)</strong> led to the <strong>Jallianwala Bagh massacre at Amritsar on 13 April 1919</strong>, ordered by General Dyer.</li>
+<li>The <strong>Non-Cooperation Movement</strong> (1920) was withdrawn after the violence at <strong>Chauri Chaura (1922)</strong>.</li>
+<li>The all-British <strong>Simon Commission</strong> was boycotted in 1928.</li>
+<li>At the <strong>Lahore session (1929)</strong>, presided over by Jawaharlal Nehru, the Congress adopted <strong>Purna Swaraj</strong> (complete independence) as its goal; 26 January 1930 was celebrated as Independence Day.</li>
+<li>The <strong>Dandi March</strong> (Salt Satyagraha) began from Sabarmati Ashram on <strong>12 March 1930</strong> and started the Civil Disobedience Movement. It was followed by the Gandhi-Irwin Pact (1931) and the <strong>Poona Pact (1932)</strong> between Gandhi and Ambedkar.</li>
+<li><strong>Bhagat Singh, Sukhdev and Rajguru</strong> were hanged on 23 March 1931.</li>
+<li>The <strong>Quit India Movement</strong> was launched in Bombay on <strong>8 August 1942</strong> with the call "Do or Die".</li>
+<li><strong>Subhas Chandra Bose</strong> led the Indian National Army with the call "Delhi Chalo".</li>
+<li>The <strong>Mountbatten Plan</strong> of 3 June 1947 led to Independence and Partition on <strong>15 August 1947</strong>.</li>
+</ul>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer.</p>
+
+<p><strong>1.</strong> In which year was the Battle of Plassey fought?</p>
+<details><summary>Show answer</summary><p><strong>1757.</strong></p></details>
+
+<p><strong>2.</strong> Which treaty gave the East India Company the Diwani of Bengal, Bihar and Orissa?</p>
+<details><summary>Show answer</summary><p><strong>The Treaty of Allahabad (1765).</strong></p></details>
+
+<p><strong>3.</strong> Who introduced the Permanent Settlement in Bengal?</p>
+<details><summary>Show answer</summary><p><strong>Lord Cornwallis</strong>, in 1793.</p></details>
+
+<p><strong>4.</strong> The Doctrine of Lapse is associated with which Governor-General?</p>
+<details><summary>Show answer</summary><p><strong>Lord Dalhousie.</strong></p></details>
+
+<p><strong>5.</strong> Sati was abolished in 1829 during the time of which Governor-General?</p>
+<details><summary>Show answer</summary><p><strong>Lord William Bentinck.</strong></p></details>
+
+<p><strong>6.</strong> Who founded the Arya Samaj?</p>
+<details><summary>Show answer</summary><p><strong>Swami Dayanand Saraswati</strong>, in 1875.</p></details>
+
+<p><strong>7.</strong> Where did the Revolt of 1857 begin on 10 May 1857?</p>
+<details><summary>Show answer</summary><p><strong>Meerut.</strong></p></details>
+
+<p><strong>8.</strong> Who presided over the first session of the Indian National Congress?</p>
+<details><summary>Show answer</summary><p><strong>W. C. Bonnerjee</strong> (Bombay, 1885).</p></details>
+
+<p><strong>9.</strong> Who partitioned Bengal in 1905?</p>
+<details><summary>Show answer</summary><p><strong>Lord Curzon.</strong></p></details>
+
+<p><strong>10.</strong> Which was Gandhi's first satyagraha in India?</p>
+<details><summary>Show answer</summary><p><strong>Champaran (1917).</strong></p></details>
+
+<p><strong>11.</strong> On what date did the Jallianwala Bagh massacre take place?</p>
+<details><summary>Show answer</summary><p><strong>13 April 1919.</strong></p></details>
+
+<p><strong>12.</strong> After which incident was the Non-Cooperation Movement withdrawn?</p>
+<details><summary>Show answer</summary><p><strong>Chauri Chaura (1922).</strong></p></details>
+
+<p><strong>13.</strong> At which Congress session was Purna Swaraj adopted as the goal?</p>
+<details><summary>Show answer</summary><p><strong>Lahore, 1929</strong>, presided over by Jawaharlal Nehru.</p></details>
+
+<p><strong>14.</strong> On what date did the Dandi March begin?</p>
+<details><summary>Show answer</summary><p><strong>12 March 1930</strong>, from Sabarmati Ashram.</p></details>
+
+<p><strong>15.</strong> When was the Quit India Movement launched?</p>
+<details><summary>Show answer</summary><p><strong>8 August 1942</strong>, in Bombay.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Mixing up Governors-General and their policies.</strong> Learn them as pairs: Cornwallis-Permanent Settlement, Wellesley-Subsidiary Alliance, Dalhousie-Doctrine of Lapse.</li>
+<li><strong>Confusing 1929 and 1930.</strong> Purna Swaraj was adopted at Lahore in December 1929; the first Independence Day was celebrated on 26 January 1930, and the Dandi March began in March 1930.</li>
+<li><strong>Getting the order of Gandhi's movements wrong:</strong> Non-Cooperation (1920), Civil Disobedience (1930), Quit India (1942).</li>
+</ul>
+
+<h2>How to Study</h2>
+<p>Make a single timeline from 1757 to 1947 with one line per event and year, and revise it every few days; most questions are date and name pairs. Link 26 January to both Purna Swaraj and Republic Day, which our <a href="/content/guides/indian-polity-basics-gk-practice/">polity tutorial</a> covers.</p>
+""",
+    },
+    {
+        'title': 'Geography of India for SSC, Railway and Police Exams: Physical Features, Rivers, Climate, Soils and 15 Practice Questions',
+        'slug': 'indian-geography-gk-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2027, 1, 23),
+        'excerpt': 'Geography of India is named in the general awareness syllabus of SSC, railway, police and CDS exams. Revise location, neighbours, physical divisions, rivers, monsoon, soils, crops and national parks, then try 15 practice questions.',
+        'meta_description': 'Geography of India for SSC, railway, police and CDS exams: location, neighbours, rivers, monsoon, soils, crops and national parks, with 15 practice questions.',
+        'content': """<p>Geography is named in the general awareness syllabus of the SSC CGL, CHSL and GD notices and in the CDS general knowledge paper, and railway exams ask the physical, social and economic geography of India. The questions are mostly about location, rivers, climate, soils, crops and protected areas. This tutorial covers those topics with the facts asked most often and ends with fifteen practice questions with answers.</p>
+
+<h2>1. Location and Neighbours</h2>
+<ul>
+<li>India lies entirely in the northern hemisphere. The <strong>Tropic of Cancer</strong> passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.</li>
+<li>India's <strong>standard meridian is 82&deg;30&prime;E</strong>, which passes near Mirzapur in Uttar Pradesh. Indian Standard Time is 5 hours 30 minutes ahead of Greenwich Mean Time.</li>
+<li>India is the seventh-largest country by area. Its longest land border is with <strong>Bangladesh</strong>.</li>
+<li>The <strong>Palk Strait</strong> separates India from Sri Lanka. The <strong>Radcliffe Line</strong> is the border with Pakistan, and the <strong>McMahon Line</strong> is the border with China in the east.</li>
+<li><strong>Rajasthan</strong> is the largest state by area and <strong>Goa</strong> the smallest; <strong>Uttar Pradesh</strong> has the largest population (Census 2011).</li>
+</ul>
+
+<h2>2. Physical Divisions</h2>
+<ul>
+<li><strong>The Himalayas:</strong> three parallel ranges, the Himadri (Greater Himalaya), the Himachal (Lesser Himalaya) and the Shiwaliks (outer hills).</li>
+<li><strong>The Northern Plains:</strong> formed by the Indus, Ganga and Brahmaputra and their tributaries; very fertile alluvial land.</li>
+<li><strong>The Peninsular Plateau:</strong> the oldest landmass, edged by the <strong>Western Ghats</strong> (continuous and higher; highest peak <strong>Anamudi</strong> in Kerala) and the broken, lower <strong>Eastern Ghats</strong>.</li>
+<li><strong>The Thar Desert</strong> in the north-west, the <strong>coastal plains</strong>, and the <strong>islands</strong>: Andaman and Nicobar in the Bay of Bengal and Lakshadweep in the Arabian Sea.</li>
+</ul>
+
+<h2>3. Rivers</h2>
+<ul>
+<li>The <strong>Ganga</strong> is formed at <strong>Devprayag</strong> where the <strong>Bhagirathi and Alaknanda</strong> meet. The Yamuna joins it at Prayagraj.</li>
+<li>The <strong>Brahmaputra</strong> is called the <strong>Tsangpo</strong> in Tibet and the Siang or Dihang in Arunachal Pradesh.</li>
+<li>The <strong>Indus</strong> has five main tributaries: Jhelum, Chenab, Ravi, Beas and Sutlej. India and Pakistan signed the Indus Waters Treaty on these rivers in 1960.</li>
+<li>Most peninsular rivers flow east into the Bay of Bengal: the Mahanadi, <strong>Godavari</strong> (the longest peninsular river, called the Dakshin Ganga), Krishna and Kaveri.</li>
+<li>The <strong>Narmada and Tapi</strong> flow <strong>west</strong> into the Arabian Sea through rift valleys.</li>
+</ul>
+
+<h2>4. Climate and the Monsoon</h2>
+<ul>
+<li>Most of India's rain comes from the <strong>south-west monsoon</strong>, June to September; it usually reaches Kerala around the beginning of June.</li>
+<li><strong>Mawsynram</strong> in Meghalaya receives the highest average rainfall.</li>
+<li><strong>Tamil Nadu</strong> gets much of its rain in October to December from the <strong>north-east (retreating) monsoon</strong>.</li>
+<li>Western disturbances bring winter rain to north-west India, which helps the wheat crop.</li>
+</ul>
+
+<h2>5. Soils and Crops</h2>
+<ul>
+<li><strong>Alluvial soil</strong> is the most widespread, covering the Northern Plains.</li>
+<li><strong>Black soil (regur)</strong> of the Deccan holds moisture and is best for <strong>cotton</strong>.</li>
+<li><strong>Red soil</strong> gets its colour from iron; <strong>laterite soil</strong> forms in areas of heavy rain and suits tea, coffee and cashew.</li>
+<li><strong>Kharif</strong> crops are sown with the monsoon (June&ndash;July): rice, maize, cotton, jowar. <strong>Rabi</strong> crops are sown in winter (October&ndash;December) and harvested in spring: <strong>wheat</strong>, mustard, gram. <strong>Zaid</strong> crops grow in the short summer season.</li>
+</ul>
+
+<h2>6. National Parks</h2>
+<ul>
+<li><strong>Jim Corbett</strong> (Uttarakhand): India's first national park, set up in 1936.</li>
+<li><strong>Kaziranga</strong> (Assam): the one-horned rhinoceros.</li>
+<li><strong>Gir</strong> (Gujarat): the Asiatic lion.</li>
+<li><strong>Sundarbans</strong> (West Bengal): mangrove forest and the Royal Bengal tiger.</li>
+</ul>
+
+<h2>Practice Questions</h2>
+<p>Try each one before opening the answer.</p>
+
+<p><strong>1.</strong> The Tropic of Cancer does NOT pass through which of these states: Gujarat, Mizoram, Odisha, Tripura?</p>
+<details><summary>Show answer</summary><p><strong>Odisha.</strong></p></details>
+
+<p><strong>2.</strong> What is India's standard meridian?</p>
+<details><summary>Show answer</summary><p><strong>82&deg;30&prime; East.</strong></p></details>
+
+<p><strong>3.</strong> With which country does India share its longest land border?</p>
+<details><summary>Show answer</summary><p><strong>Bangladesh.</strong></p></details>
+
+<p><strong>4.</strong> Which strait separates India from Sri Lanka?</p>
+<details><summary>Show answer</summary><p><strong>The Palk Strait.</strong></p></details>
+
+<p><strong>5.</strong> At Devprayag, which two rivers meet to form the Ganga?</p>
+<details><summary>Show answer</summary><p><strong>The Bhagirathi and the Alaknanda.</strong></p></details>
+
+<p><strong>6.</strong> What is the Brahmaputra called in Tibet?</p>
+<details><summary>Show answer</summary><p><strong>Tsangpo.</strong></p></details>
+
+<p><strong>7.</strong> Which two major peninsular rivers flow west into the Arabian Sea?</p>
+<details><summary>Show answer</summary><p><strong>The Narmada and the Tapi.</strong></p></details>
+
+<p><strong>8.</strong> Which is the longest river of peninsular India?</p>
+<details><summary>Show answer</summary><p><strong>The Godavari.</strong></p></details>
+
+<p><strong>9.</strong> Which is the highest peak of the Western Ghats?</p>
+<details><summary>Show answer</summary><p><strong>Anamudi</strong> (Kerala).</p></details>
+
+<p><strong>10.</strong> Which place in India receives the highest average rainfall?</p>
+<details><summary>Show answer</summary><p><strong>Mawsynram</strong> (Meghalaya).</p></details>
+
+<p><strong>11.</strong> Which soil is best suited for cotton?</p>
+<details><summary>Show answer</summary><p><strong>Black soil (regur).</strong></p></details>
+
+<p><strong>12.</strong> Wheat is a crop of which season?</p>
+<details><summary>Show answer</summary><p><strong>Rabi.</strong></p></details>
+
+<p><strong>13.</strong> Kaziranga National Park is famous for which animal?</p>
+<details><summary>Show answer</summary><p><strong>The one-horned rhinoceros.</strong></p></details>
+
+<p><strong>14.</strong> Which is the largest state of India by area?</p>
+<details><summary>Show answer</summary><p><strong>Rajasthan.</strong></p></details>
+
+<p><strong>15.</strong> Which monsoon gives Tamil Nadu much of its rainfall?</p>
+<details><summary>Show answer</summary><p><strong>The north-east (retreating) monsoon</strong>, from October to December.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Mixing up kharif and rabi.</strong> Kharif goes with the monsoon (rice); rabi with winter (wheat).</li>
+<li><strong>Forgetting the west-flowing rivers.</strong> Only the Narmada and Tapi among the large peninsular rivers flow west.</li>
+<li><strong>Confusing the Ghats.</strong> The Western Ghats are higher and continuous; the Eastern Ghats are lower and broken by rivers.</li>
+</ul>
+
+<h2>How to Study</h2>
+<p>Study geography with a blank map of India: mark the states the Tropic of Cancer crosses, the main rivers and the national parks, and redraw it from memory every week. Learn the lists in this tutorial, then follow the news for new protected areas and UNESCO sites using our guide to <a href="/content/guides/current-affairs-government-exams-best-sources/">current affairs sources</a>.</p>
+""",
+    },
 ]
 
 

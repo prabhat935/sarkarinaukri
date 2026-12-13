@@ -47,7 +47,11 @@ ENGLISH = [
 
 # General knowledge tutorials
 GK = [
+    'ancient-indian-history-gk-practice',
+    'medieval-indian-history-gk-practice',
+    'modern-india-freedom-struggle-gk-practice',
     'indian-polity-basics-gk-practice',
+    'indian-geography-gk-practice',
 ]
 
 EXAM_SKILLS = [
