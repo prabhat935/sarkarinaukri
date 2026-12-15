@@ -43,6 +43,7 @@ ORGANIZATIONS = [
     {'name': 'Coconut Development Board', 'slug': 'coconut-development-board', 'website': 'https://coconutboard.gov.in'},
     {'name': 'Electronics Corporation of India Limited (ECIL)', 'slug': 'ecil', 'website': 'https://www.ecil.co.in'},
     {'name': 'Indian Oil Corporation Limited (IOCL)', 'slug': 'iocl', 'website': 'https://iocl.com'},
+    {'name': 'Bank of Baroda', 'slug': 'bank-of-baroda', 'website': 'https://www.bankofbaroda.bank.in'},
 ]
 
 
@@ -3512,6 +3513,89 @@ VERIFIED_JOBS = [
             'form from 11 to 13 January 2027; written exam (tentative) 2 May 2027.'
         ),
     },
+    {
+        'source': (
+            'Bank of Baroda Advertisement No. BOB/HRM/REC/ADVT/2026/22 "Recruitment of Human Resource on Regular '
+            'Basis for Various Departments" (online 08.12.2026 to 28.12.2026), official PDF from bankofbaroda.bank.in '
+            '(Career > Current Opportunities)'
+        ),
+        'slug': 'bank-of-baroda-ai-engineer-company-secretary-2026',
+        'summary_hi': (
+            'पद: कुल 105 नियमित पद – मैनेजर AI इंजीनियर (MMG/S-II) 103, ऑफिसर कंपनी सचिवालय (JMG/S-I) 1, मैनेजर कंपनी सचिवालय (MMG/S-II) 1 (विज्ञापन BOB/HRM/REC/ADVT/2026/22)\n'
+            'योग्यता (AI इंजीनियर): कंप्यूटर साइंस/IT/AI/डेटा साइंस/डेटा इंजीनियरिंग में पूर्णकालिक B.E./B.Tech/M.E./M.Tech या MCA, और AI/ML/डेटा साइंस आदि में कम से कम 3 वर्ष का अनुभव\n'
+            'योग्यता (कंपनी सचिवालय): ICSI की एसोसिएट सदस्यता (ACS); ऑफिसर के लिए 2 वर्ष, मैनेजर के लिए 3 वर्ष का सूचीबद्ध बैंक/कंपनी में अनुभव\n'
+            'आयु (1 दिसंबर 2026 को): AI इंजीनियर 23–33, ऑफिसर 24–36, मैनेजर 25–37 वर्ष; SC/ST 5, OBC (NCL) 3, दिव्यांग 10 वर्ष की छूट\n'
+            'वेतन (मूल): JMG/S-I ₹48,480–85,920; MMG/S-II ₹64,820–93,960\n'
+            'चयन: आवेदन जाँच, ऑनलाइन टेस्ट/साइकोमेट्रिक टेस्ट (यदि हो), फिर GD/साक्षात्कार; साक्षात्कार में न्यूनतम 60% (आरक्षित वर्ग 55%)\n'
+            'शुल्क: सामान्य, EWS, OBC ₹850; SC, ST, दिव्यांग, पूर्व सैनिक और महिलाएँ ₹175 (GST सहित)\n'
+            'अंतिम तिथि: 28 दिसंबर 2026 (bankofbaroda.bank.in > Career > Current Opportunities)'
+        ),
+        'location': ('Baroda Corporate Centre, Bandra Kurla Complex', 'Mumbai', 'Maharashtra', '400051'),
+        'qualification': 'engineering',
+        'title': 'Bank of Baroda AI Engineer and Company Secretariat Recruitment 2026 (105 Posts, Advt 2026/22)',
+        'organization': 'bank-of-baroda',
+        'category': 'bank',
+        'vacancies': 105,
+        'application_start_date': datetime.date(2026, 12, 8),
+        'application_end_date': datetime.date(2026, 12, 28),
+        'exam_date': None,
+        'max_age': 37,
+        'min_age': 23,
+        'salary_min': Decimal('48480'),
+        'salary_max': Decimal('93960'),
+        'application_fee': Decimal('850'),
+        'application_link': 'https://www.bankofbaroda.bank.in/career/current-opportunities',
+        'meta_description': (
+            'Bank of Baroda 2026: 103 Manager AI Engineer posts (B.Tech/MCA, 3 years AI/ML experience) and 2 '
+            'Company Secretariat posts. Apply by 28 Dec 2026.'
+        ),
+        'eligibility': (
+            'All conditions are counted on 1 December 2026. Apply for only one post; if you apply more than once, '
+            'only your latest completed application is kept and the other fees are forfeited.\n\n'
+            'Manager - AI Engineer (MMG/S-II, 103 posts): a full-time B.E., B.Tech., M.E. or M.Tech. in Computer '
+            'Science, Information Technology, AI, Data Science or Data Engineering, or an MCA. An M.Tech. or MS in '
+            'AI, Machine Learning, Data Science, Computer Vision or NLP, or a PG Diploma in AI and ML from an IIT, '
+            'IISc, IIIT or NIT, is preferred. At least 3 years of work experience in AI, ML, Gen AI, data science, '
+            'data or predictive analytics, NLP, content analysis, Python or another relevant field in IT or the '
+            'banking and financial sector. Age 23 to 33.\n\n'
+            'Officer in Company Secretariat (JMG/S-I, 1 post): Associate Member of the Institute of Company '
+            'Secretaries of India (ACS); a graduate with LLB or ICWA is preferred. At least 2 years of experience in '
+            'a listed bank or company. Age 24 to 36.\n\n'
+            'Manager in Company Secretariat (MMG/S-II, 1 post): ACS, and at least 3 years of experience in a listed '
+            'bank or company. Age 25 to 37.\n\n'
+            'Experience rules: experience of less than six months in one organisation after qualifying is not '
+            'counted (unless it is your current job), and clerical, teaching and training experience does not '
+            'count. Upper age relaxation: SC/ST 5 years, OBC (non-creamy layer) 3 years, PwBD 10 years (OBC 13, '
+            'SC/ST 15), and 5 years (OBC 8, SC/ST 10) for ex-servicemen and commissioned officers with 5 years of '
+            'service, only where the post has a reserved roster point.'
+        ),
+        'description': (
+            'Bank of Baroda has advertised 105 regular officer posts under Advertisement No. BOB/HRM/REC/ADVT/2026/'
+            '22: 103 posts of Manager - AI Engineer in the Information Technology department, and one post each of '
+            'Officer and Manager in the Company Secretariat department. These are permanent posts, not contract '
+            'jobs, and selected candidates can be posted anywhere in India.\n\n'
+            'AI Engineer vacancies by category: 85 new vacancies (UR 35, OBC 23, SC 13, EWS 8, ST 6) and 18 unfilled '
+            'vacancies carried over from earlier recruitments (OBC 7, UR 5, SC 3, EWS 2, ST 1). Four posts are '
+            'identified for persons with benchmark disabilities, one each for locomotor, hearing, visual and '
+            'clause d&e disabilities. Both Company Secretariat posts are unreserved.\n\n'
+            'Pay: the Bank gives the scales as JMG/S-I Rs 48,480 rising to Rs 85,920 and MMG/S-II Rs 64,820 rising '
+            'to Rs 93,960 basic, plus allowances under the banking industry settlement and the Bank\'s own '
+            'policies. Probation is 12 months. There is a service bond: you must serve at least 3 years or pay '
+            'three months\' gross salary, capped at Rs 2 lakh for JMG/S-I and Rs 3 lakh for MMG/S-II.\n\n'
+            'Selection: the Bank may use application scrutiny, an online test, a psychometric test or another '
+            'test, followed by a group discussion and/or one or more interviews. If an online test is held, its '
+            'structure and date will be put on the Bank\'s career page, and you need a minimum score in each '
+            'section and in total to be called. The minimum in the interview is 60% for General and EWS and 55% '
+            'for reserved categories. Where candidates tie at the cut-off, the older one ranks higher. The Bank '
+            'says its shortlisting criteria are internal and that meeting the minimum eligibility does not '
+            'guarantee an interview.\n\n'
+            'Fee (non-refundable, including GST, plus payment gateway charges): Rs 850 for General, EWS and OBC; '
+            'Rs 175 for SC, ST, PwBD, ex-servicemen and women.\n\n'
+            'How to apply: online only, at bankofbaroda.bank.in under Career > Current Opportunities, from 8 '
+            'December to 28 December 2026. Keep the email ID you give active, as call letters and interview dates '
+            'are sent only by email.'
+        ),
+    },
 ]
 
 
@@ -3519,7 +3603,13 @@ class Command(BaseCommand):
     help = 'Add job posts written from verified official notifications'
 
     def handle(self, *args, **options):
+        names = {o['slug']: o['name'] for o in ORGANIZATIONS}
         for org in ORGANIZATIONS:
+            # Names are unique too: if the body already exists under another slug, reuse it
+            # instead of creating a clash that would stop the deploy
+            if not Organization.objects.filter(slug=org['slug']).exists() and \
+                    Organization.objects.filter(name__iexact=org['name']).exists():
+                continue
             Organization.objects.get_or_create(slug=org['slug'], defaults=org)
 
         LIMITS = {f.name: f.max_length for f in JobPosting._meta.fields if f.max_length}
@@ -3532,7 +3622,8 @@ class Command(BaseCommand):
             if too_long:
                 self.stderr.write(f"  Skipped {data['slug']}: too long for the database: {', '.join(too_long)}")
                 continue
-            org = Organization.objects.get(slug=data['organization'])
+            org = (Organization.objects.filter(slug=data['organization']).first()
+                   or Organization.objects.get(name__iexact=names[data['organization']]))
             category = ExamCategory.objects.filter(slug=data['category']).first()
             end = data['application_end_date']
             extra = {}
