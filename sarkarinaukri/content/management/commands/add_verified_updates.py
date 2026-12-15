@@ -1289,6 +1289,63 @@ RESULTS = [
             'आगे: अंतिम उत्तर कुंजी और परिणाम upessc.up.gov.in पर'
         ),
     },
+    {
+        # Source: UPPSC notice (विज्ञप्ति) No. 01/65/अति-5/2026-2027, Prayagraj, dated 12.12.2026, signed by the
+        # Controller of Examinations (scanned, Hindi; downloaded by the site owner from uppsc.up.nic.in "What's
+        # New"): exam 06.12.2026 in two sessions; scanned GS-I booklet barcode 3275233 and GS-II booklet barcode
+        # 4275313 with answers highlighted, on the website until 19.12.2026; objections GS-I Q1-150 and GS-II
+        # Q1-100 in the prescribed format with evidence, one sealed envelope to Pariksha Niyantrak, Atigopan-5
+        # Anubhag, UPPSC, Prayagraj-211018, by post or at the counter, by 19.12.2026 5:00 PM
+        'slug': 'uppsc-pcs-prelims-2026-answer-key',
+        'exam_name': 'UPPSC PCS Prelims Answer Key 2026: Objections till 19 December (Advt A-1/E-1/2026)',
+        'organization': 'uppsc',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 12),
+        'total_posts': None,
+        'result_pdf_link': 'https://uppsc.up.nic.in/',
+        'meta_description': (
+            'UPPSC PCS Pre 2026 answer key (exam 6 Dec) is on uppsc.up.nic.in till 19 Dec. How to match answers '
+            'and send objections by post by 19 Dec, 5 pm.'
+        ),
+        'description': (
+            'The Uttar Pradesh Public Service Commission (UPPSC) has published the answer key of the Combined '
+            'State / Upper Subordinate Services (Pre) Examination 2026, held on 6 December 2026 in two sessions. '
+            'The notice is dated 12 December 2026 and is signed by the Controller of Examinations. This is the PCS '
+            'prelims of Advertisement No. A-1/E-1/2026.\n\n'
+            'What has been published: UPPSC has not put up a simple table of answers. Instead it has scanned one '
+            'question booklet of each paper and marked the correct option under every question with a highlight '
+            'and a rectangular underline. For General Studies Paper I the scanned booklet has barcode number '
+            '3275233, and for General Studies Paper II it has barcode number 4275313. Both stay on '
+            'uppsc.up.nic.in until 19 December 2026.\n\n'
+            'How to match your answers: your own booklet may have a different barcode and a different order of '
+            'questions. So find each of your questions in the scanned booklet, read the highlighted option there, '
+            'and compare it with the answer you marked. Do this for both papers.\n\n'
+            'How to send an objection: if you think an answer is wrong, you can send a representation with '
+            'evidence by 5:00 pm on 19 December 2026. Use the format printed on the notice. It asks for your name, '
+            'roll number, the name of the exam and the paper, and then a table with the question number and '
+            'question as in the scanned booklet, the Commission\'s answer (option and text), your proposed answer '
+            '(option and text), and the evidence. Write the full question and the options a, b, c and d.\n'
+            'Paper I objections cover questions 1 to 150 and Paper II objections cover questions 1 to 100. Fill a '
+            'separate format for each paper, attach the evidence for each question with it, and put both in one '
+            'sealed envelope addressed to the Pariksha Niyantrak (Controller of Examinations), Atigopan-5 Anubhag, '
+            'Uttar Pradesh Public Service Commission, Prayagraj-211018. Send it by post or hand it in at the '
+            'Commission\'s counter on any working day, so that it reaches by 19 December, 5:00 pm.\n\n'
+            'Objections that will be rejected: those without evidence, with evidence that cannot be read or is not '
+            'relevant, and those that quote question numbers from a booklet with a barcode other than 3275233 '
+            '(Paper I) or 4275313 (Paper II). Anything received after 5 pm on 19 December will not be accepted. '
+            'Online or email objections are not mentioned in the notice, so use post or the counter only.'
+        ),
+        'summary_hi': (
+            'परीक्षा: सम्मिलित राज्य/प्रवर अधीनस्थ सेवा (प्रारंभिक) परीक्षा 2026 (PCS Pre), 6 दिसंबर 2026, दो सत्र\n'
+            'उत्तर कुंजी: सामान्य अध्ययन प्रथम (बार कोड 3275233) और द्वितीय (बार कोड 4275313) की स्कैन प्रश्न-पुस्तिका पर सही उत्तर हाइलाइट\n'
+            'कहाँ: uppsc.up.nic.in पर 19 दिसंबर 2026 तक\n'
+            'आपत्ति: निर्धारित प्रारूप में साक्ष्य सहित; प्रथम प्रश्नपत्र प्रश्न 1-150, द्वितीय प्रश्नपत्र प्रश्न 1-100, अलग-अलग प्रत्यावेदन\n'
+            'कैसे भेजें: एक बंद लिफाफे में परीक्षा नियंत्रक, अतिगोपन-5 अनुभाग, उ0प्र0 लोक सेवा आयोग, प्रयागराज-211018; डाक से या आयोग के काउंटर पर\n'
+            'अंतिम तिथि: 19 दिसंबर 2026, शाम 5:00 बजे तक\n'
+            'ध्यान दें: बिना साक्ष्य या दूसरी बार कोड संख्या के आधार पर भेजी आपत्ति पर विचार नहीं होगा'
+        ),
+    },
 ]
 
 
