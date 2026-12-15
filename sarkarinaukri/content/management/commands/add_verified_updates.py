@@ -791,31 +791,35 @@ RESULTS = [
         # Source: rpsc.rajasthan.gov.in home page, subject main lists for "Assistant Professor (College
         # Education Department) Competitive Exam 2025" dated 30.11.2026 (Economics, plus court-order preamble
         # 10.12.2026), 08.12.2026 (Physics, Business Admin, Botany), 09.12.2026 (Political Science, Public
-        # Administration), 10.12.2026 (Law, Sociology, Maths) and 11.12.2026 (EAFM, Psychology, Drawing),
+        # Administration), 10.12.2026 (Law, Sociology, Maths), 11.12.2026 (EAFM, Psychology, Drawing) and
+        # 14.12.2026 (Chemistry: 88, interviews 02-20.11.2026; English: 39, interviews 07-09.09.2026),
         # each with roll numbers, TOTAL CANDIDATES and a CUT OFF MARKS table, signed by the RPSC Secretary
         'slug': 'rpsc-assistant-professor-2025-result',
         'exam_name': 'RPSC Assistant Professor (College Education) 2025 Result: Main List and Cut-off',
         'organization': 'rpsc',
         'category': 'state-psc',
         'exam_year': 2025,
-        'result_date': datetime.date(2026, 12, 11),
+        'result_date': datetime.date(2026, 12, 14),
         'total_posts': None,
         'result_pdf_link': 'https://rpsc.rajasthan.gov.in/',
         'meta_description': (
-            'RPSC Assistant Professor 2025 final result: main lists for 12 subjects out between 30 Nov and 11 '
-            'Dec 2026, with category-wise cut-off marks.'
+            'RPSC Assistant Professor 2025 final result: main lists for 14 subjects, including Chemistry and '
+            'English (14 Dec 2026), with category-wise cut-off marks.'
         ),
         'description': (
             'The Rajasthan Public Service Commission (RPSC), Ajmer, has declared the final result of the '
-            'Assistant Professor (College Education Department) Competitive Exam 2025 for 12 more subjects. For '
+            'Assistant Professor (College Education Department) Competitive Exam 2025 for 14 more subjects. For '
             'each subject, candidates who had passed the objective written exam were interviewed, and the main '
             'list now shows the roll numbers of those selected, in merit order (M-1, M-2 and so on), with the '
             'cut-off marks of the last selected candidate in each category.\n\n'
-            'Subjects and number of candidates in the main list: Botany 58, Maths 38, Political Science 37, '
-            'Sociology 26, Economics 21, Physics 21, EAFM 13, Drawing 13, Public Administration 9, Psychology 8, '
-            'Business Administration 6 and Law 5. That is 255 candidates in all. Economics came first on 30 '
-            'November 2026; the others followed between 8 and 11 December.\n\n'
+            'Subjects and number of candidates in the main list: Chemistry 88, Botany 58, English 39, Maths 38, '
+            'Political Science 37, Sociology 26, Economics 21, Physics 21, EAFM 13, Drawing 13, Public '
+            'Administration 9, Psychology 8, Business Administration 6 and Law 5. That is 382 candidates in all. '
+            'Economics came first on 30 November 2026; the others followed between 8 and 14 December, with '
+            'Chemistry and English the latest on 14 December.\n\n'
             'Cut-off marks (general category; GW is women general where it differs):\n'
+            'Chemistry: UR 119.98, OBC 111.74, SC 104.66 (GW 103.70), MBC 95.02, ST 82.16.\n'
+            'English: UR 112.86, SC 98.23, OBC 94.97, MBC 89.18; ex-serviceman UR 75.05.\n'
             'Maths: UR 134.41 (GW 133.19), SC 132.04, OBC 125.19 (GW 124.76), EWS 108.88, ST 108.43, MBC 105.14.\n'
             'Botany: UR 115.48, OBC 101.92, EWS 96.81, SC 93.68, ST 89.99, MBC N.A.\n'
             'Political Science: UR 102.38 (GW 90.93), EWS 96.75, MBC 89.21, OBC 87.52, SC 83.12, ST 81.35; '
@@ -842,8 +846,9 @@ RESULTS = [
         ),
         'summary_hi': (
             'परीक्षा: सहायक आचार्य (कॉलेज शिक्षा विभाग) प्रतियोगी परीक्षा 2025, राजस्थान लोक सेवा आयोग, अजमेर\n'
-            'परिणाम: लिखित परीक्षा और साक्षात्कार के बाद 12 विषयों की मुख्य सूची 30 नवंबर से 11 दिसंबर 2026 के बीच जारी\n'
-            'चयनित: वनस्पति विज्ञान 58, गणित 38, राजनीति विज्ञान 37, समाजशास्त्र 26, अर्थशास्त्र 21, भौतिकी 21, EAFM 13, चित्रकला 13, लोक प्रशासन 9, मनोविज्ञान 8, व्यवसाय प्रशासन 6, विधि 5 (कुल 255)\n'
+            'परिणाम: लिखित परीक्षा और साक्षात्कार के बाद 14 विषयों की मुख्य सूची 30 नवंबर से 14 दिसंबर 2026 के बीच जारी\n'
+            'नया (14 दिसंबर): रसायन विज्ञान 88 (कट-ऑफ सामान्य 119.98, OBC 111.74, SC 104.66), अंग्रेज़ी 39 (सामान्य 112.86, SC 98.23, OBC 94.97)\n'
+            'चयनित: रसायन विज्ञान 88, वनस्पति विज्ञान 58, अंग्रेज़ी 39, गणित 38, राजनीति विज्ञान 37, समाजशास्त्र 26, अर्थशास्त्र 21, भौतिकी 21, EAFM 13, चित्रकला 13, लोक प्रशासन 9, मनोविज्ञान 8, व्यवसाय प्रशासन 6, विधि 5 (कुल 382)\n'
             'गणित कट-ऑफ: सामान्य 134.41, SC 132.04, OBC 125.19, EWS 108.88, ST 108.43, MBC 105.14\n'
             'वनस्पति विज्ञान कट-ऑफ: सामान्य 115.48, OBC 101.92, EWS 96.81, SC 93.68, ST 89.99\n'
             'राजनीति विज्ञान कट-ऑफ: सामान्य 102.38, EWS 96.75, MBC 89.21, OBC 87.52, SC 83.12, ST 81.35\n'
@@ -939,8 +944,12 @@ RESULTS = [
             'Marketing Officer and Rajbhasha Adhikari.\n\n'
             'How to check: open the CRP SPL-XVI page on ibps.in and click "Result Status of Online Main '
             'Examination for CRP-SPL-XVI", then log in with the details the page asks for. The result tells you '
-            'whether you are shortlisted for the interview. IBPS does not share the Main exam scores of '
-            'shortlisted candidates until the interview process is over.\n\n'
+            'whether you are shortlisted for the interview.\n\n'
+            'Update, 14 and 15 December 2026: IBPS has opened a link on the CRP SPL-XVI page for provisionally '
+            'shortlisted candidates to upload their documents for the interview (14 December), and has released '
+            'the Scores of the Online Main Examination (15 December), which you can see by logging in from the same '
+            'page. IBPS also posted a new notice titled "Notification under CRP-SPL-XVI" on 15 December; read it on '
+            'the same page.\n\n'
             'How the shortlist was made: you had to reach the minimum score in every test of the Main exam and '
             'also score high enough in Professional Knowledge, with cut-offs set according to the vacancies. For '
             'IT Officer, Agricultural Field Officer, HR/Personnel Officer and Marketing Officer the Main exam had '
@@ -971,6 +980,7 @@ RESULTS = [
             'कैसे देखें: ibps.in पर CRP SPL-XVI पेज खोलें और "Result Status of Online Main Examination" पर लॉगिन करें\n'
             'साक्षात्कार: 100 अंक; न्यूनतम 40% (SC, ST, OBC व दिव्यांग 35%); अंतिम मेरिट में मुख्य परीक्षा और साक्षात्कार 80:20\n'
             'रिक्तियाँ: कुल 1,035 – IT अधिकारी 376, कृषि क्षेत्र अधिकारी 370, विधि अधिकारी 125, राजभाषा अधिकारी 94, HR 60, विपणन 10\n'
+            'नया: 14 दिसंबर को साक्षात्कार के लिए दस्तावेज़ अपलोड लिंक, 15 दिसंबर को मुख्य परीक्षा के अंक (स्कोर) जारी\n'
             'आगे क्या: साक्षात्कार कॉल लेटर इसी पेज पर आएँगे; दस्तावेज़ पहले से तैयार रखें'
         ),
     },
@@ -988,14 +998,19 @@ RESULTS = [
         'total_posts': 4256,
         'result_pdf_link': 'https://www.ibps.in/index.php/rural-bank-xv/',
         'meta_description': (
-            'IBPS RRB PO prelims result 2026 is out (11 Dec). How to check it, the Officer Scale-I mains pattern, '
-            'interview and 4,256 vacancies by state.'
+            'IBPS RRB PO 2026: prelims result out 11 Dec, Mains call letter out 15 Dec. Mains pattern, interview '
+            'and 4,256 vacancies by state.'
         ),
         'description': (
             'IBPS published the result status of the Online Preliminary Examination for Officer Scale-I '
             '(Assistant Manager, often called RRB PO) under the Common Recruitment Process for Regional Rural '
             'Banks (CRP RRBs-XV) on 11 December 2026. If you were searching for the result date, it has already '
             'been declared.\n\n'
+            'Update, 15 December 2026: IBPS has released the Online Main Exam Call Letter for Officer Scale-I, '
+            'along with the Information Handout for the Main exam in English and Hindi and a mock test, on the CRP '
+            'RRBs-XV page of ibps.in. If you qualified in the prelims, download the call letter from that page; '
+            'your Main exam date, time and venue are printed on it. The same day IBPS also released the Online Exam '
+            'Call Letters for Officer Scale-II and Scale-III, which have a single exam with no prelims.\n\n'
             'How to check: open the CRP RRBs-XV page on ibps.in and click "Result Status of Online Preliminary '
             'Examination for CRP-RRBs-XV-Officer Scale-I". Log in with the details the page asks for (registration or roll '
             'number with password or date of birth). The result shows whether you qualified for the Main exam. The prelims had '
@@ -1025,6 +1040,7 @@ RESULTS = [
         ),
         'summary_hi': (
             'परिणाम: IBPS RRB अधिकारी स्केल-I (असिस्टेंट मैनेजर) प्रारंभिक परीक्षा का परिणाम 11 दिसंबर 2026 को जारी\n'
+            'नया (15 दिसंबर 2026): स्केल-I मुख्य परीक्षा का कॉल लेटर, सूचना पुस्तिका और मॉक टेस्ट ibps.in के CRP RRBs-XV पेज पर; स्केल-II और III के कॉल लेटर भी जारी\n'
             'कैसे देखें: ibps.in पर CRP RRBs-XV पेज खोलें, पंजीकरण/रोल नंबर और पासवर्ड/जन्मतिथि से लॉगिन करें\n'
             'मुख्य परीक्षा: 200 प्रश्न, 200 अंक, 120 मिनट; तर्कशक्ति 50, कंप्यूटर 20, सामान्य जागरूकता 40, अंग्रेज़ी या हिंदी 40, संख्यात्मक अभियोग्यता 50 अंक\n'
             'नकारात्मक अंकन: हर गलत उत्तर पर उस प्रश्न के 1/4 अंक कटेंगे\n'
