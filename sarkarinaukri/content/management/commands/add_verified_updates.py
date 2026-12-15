@@ -729,7 +729,9 @@ RESULTS = [
         # Source: nationalinsurance.nic.co.in/recruitment - "Notice - Publication of Result of Phase I Examination -
         # (Administrative Officers 2026-27)" and "LIST OF ROLL NUMBERS OF PROVISIONALLY SHORTLISTED CANDIDATES FOR
         # PHASE II (MAIN) EXAMINATION" (23 pages, 5,581 roll numbers), both dated 09.12.2026; detailed
-        # advertisement for 321 AOs (Scale I) 2026-27 dated 07.10.2026 (vacancy table, exam pattern, pay)
+        # advertisement for 321 AOs (Scale I) 2026-27 dated 07.10.2026 (vacancy table, exam pattern, pay);
+        # same page, 14.12.2026: "Click here to download Call Letter and Information Handout for Phase - II
+        # (Main Examination)" (link to the IBPS login)
         'slug': 'nicl-ao-2026-27-phase-1-result',
         'exam_name': 'NICL AO (Scale I) 2026-27 Phase I Result: Shortlist for Main Exam',
         'organization': 'nicl',
@@ -739,8 +741,8 @@ RESULTS = [
         'total_posts': 321,
         'result_pdf_link': 'https://nationalinsurance.nic.co.in/recruitment',
         'meta_description': (
-            'NICL AO 2026-27 Phase I result: 5,581 roll numbers shortlisted for the main exam on 22 December 2026. '
-            'Posts, main exam pattern and next steps.'
+            'NICL AO 2026-27: 5,581 shortlisted in Phase I; main exam call letter out 14 Dec for the 22 December '
+            'exam. Posts, main exam pattern, next steps.'
         ),
         'description': (
             'National Insurance Company Limited (NICL, head office Kolkata) published the result of the Phase I '
@@ -750,8 +752,11 @@ RESULTS = [
             '17 November 2026 at centres across the country. By our count the list, 23 pages long, has 5,581 roll '
             'numbers. Find yours in the PDF "List of Roll Numbers of Provisionally Shortlisted Candidates for Phase '
             'II (Main) Examination" in the Recruitment section of nationalinsurance.nic.co.in.\n\n'
-            'Main exam date: Tuesday 22 December 2026. NICL says call letters showing the date and venue will be '
-            'available to download shortly on the same Recruitment page. The cut-offs used for shortlisting will be '
+            'Main exam call letter (update of 14 December 2026): NICL has put up the link "Click here to download '
+            'Call Letter and Information Handout for Phase - II (Main Examination)" on its Recruitment page. Log in '
+            'with your registration details to download the call letter, which shows your exam date and venue, and '
+            'read the information handout before the exam.\n\n'
+            'Main exam date: Tuesday 22 December 2026. The cut-offs used for shortlisting will be '
             'published on the website in due course, and candidates will get their marks only after the final '
             'selection list is out.\n\n'
             'NICL asks shortlisted candidates to make sure, before the main exam, that they meet the age, '
@@ -780,7 +785,8 @@ RESULTS = [
             'परिणाम: चरण I (प्रारंभिक) परीक्षा का परिणाम 9 दिसंबर 2026 को जारी\n'
             'प्रारंभिक परीक्षा: 17 नवंबर 2026 (ऑनलाइन)\n'
             'शॉर्टलिस्ट: मुख्य परीक्षा के लिए 5,581 रोल नंबर (23 पेज की PDF, हमारी गिनती)\n'
-            'मुख्य परीक्षा: 22 दिसंबर 2026; कॉल लेटर जल्द nationalinsurance.nic.co.in पर\n'
+            'मुख्य परीक्षा: 22 दिसंबर 2026\n'
+            'कॉल लेटर: 14 दिसंबर 2026 को जारी; nationalinsurance.nic.co.in के Recruitment पेज से कॉल लेटर और इन्फॉर्मेशन हैंडआउट डाउनलोड करें\n'
             'पद: जनरलिस्ट 200, स्पेशलिस्ट 121 (फाइनेंस, लीगल, IT, ऑटोमोबाइल, रिस्क इंजीनियर, CS, कृषि)\n'
             'मुख्य परीक्षा: 250 अंक का वस्तुनिष्ठ टेस्ट (3 घंटे) + 30 अंक का अंग्रेजी वर्णनात्मक टेस्ट (केवल क्वालिफाइंग)\n'
             'कट-ऑफ और अंक: कट-ऑफ बाद में वेबसाइट पर; अंक अंतिम चयन सूची के बाद मिलेंगे\n'
@@ -1344,6 +1350,108 @@ RESULTS = [
             'कैसे भेजें: एक बंद लिफाफे में परीक्षा नियंत्रक, अतिगोपन-5 अनुभाग, उ0प्र0 लोक सेवा आयोग, प्रयागराज-211018; डाक से या आयोग के काउंटर पर\n'
             'अंतिम तिथि: 19 दिसंबर 2026, शाम 5:00 बजे तक\n'
             'ध्यान दें: बिना साक्ष्य या दूसरी बार कोड संख्या के आधार पर भेजी आपत्ति पर विचार नहीं होगा'
+        ),
+    },
+    {
+        # Source: Allahabad High Court public notices on www.allahabadhighcourt.in > Recruitment, all for Adv No.
+        # 02/REVIEW OFFICER/ASSISTANT REVIEW OFFICER/COMPUTER ASSISTANT/2026 dated 01.06.2026, signed by the
+        # Registrar General: 27.11.2026 (CBT by TCS instead of OMR, Z-score normalisation, city slip), 04.12.2026
+        # (exam 8-10 Dec in 14 UP cities, admit card) and 14.12.2026 (objection window 14 Dec 11:00 AM to 16 Dec
+        # 11:55 PM on the digialm link, no fee: Rs 500 per objection clause deleted; helpdesk 9986638901)
+        'slug': 'allahabad-hc-ro-aro-2026-answer-key',
+        'exam_name': 'Allahabad High Court RO, ARO, Computer Assistant Answer Key 2026: Objections till 16 December',
+        'organization': 'allahabad-high-court',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 14),
+        'total_posts': None,
+        'result_pdf_link': 'https://www.allahabadhighcourt.in/calendar/itemWiseList.jsp?group=7',
+        'meta_description': (
+            'Allahabad HC RO/ARO/Computer Assistant Stage-I (8-10 Dec 2026): objection window open till 16 Dec, '
+            '11:55 pm. No fee. How to object and what is next.'
+        ),
+        'description': (
+            'The High Court of Judicature at Allahabad has opened the objection window for the Stage-I exam of its '
+            'Review Officer / Assistant Review Officer / Computer Assistant Recruitment Examination 2026 '
+            '(Advertisement No. 02/2026 dated 1 June 2026). The public notice is dated 14 December 2026 and signed by '
+            'the Registrar General.\n\n'
+            'About the exam: Stage-I (Preliminary Examination - General Studies) was held on 8, 9 and 10 December '
+            '2026 in several shifts at centres in 14 cities of Uttar Pradesh: Agra, Aligarh, Bareilly, Ghaziabad, '
+            'Gorakhpur, Jhansi, Kanpur, Lucknow, Meerut, Moradabad, Muzaffarnagar, Noida, Prayagraj and Varanasi. '
+            'It was conducted by Tata Consultancy Services as a computer based test, not on OMR sheets '
+            'as the advertisement first said.\n\n'
+            'Objection dates: the window opened at 11:00 am on 14 December and closes at 11:55 pm on 16 December '
+            '2026. Use the objection form link given in the High Court\'s notice and log in with your details. '
+            'Objections sent any other way, or after the deadline, will not be considered.\n\n'
+            'No fee: the High Court has dropped the clause that required Rs 500 for each objection, so you can '
+            'object to any Stage-I question free of charge.\n\n'
+            'Marks and normalisation: because the exam ran in several shifts, the High Court will normalise scores '
+            'using the Z-score method it published on 27 November 2026, so your final Stage-I marks may differ from '
+            'the raw score you work out from the key.\n\n'
+            'Help: helpdesk 9986638901, email allahabadhighcourt.helpdesk@gmail.com. The High Court asks candidates '
+            'to rely only on www.allahabadhighcourt.in for updates on the result and the next stage.'
+        ),
+        'summary_hi': (
+            'परीक्षा: इलाहाबाद हाईकोर्ट समीक्षा अधिकारी / सहायक समीक्षा अधिकारी / कंप्यूटर सहायक भर्ती परीक्षा 2026 (विज्ञापन 02/2026), चरण-I\n'
+            'परीक्षा तिथि: 8, 9 और 10 दिसंबर 2026, कई पालियों में, कंप्यूटर आधारित (CBT), उत्तर प्रदेश के 14 शहरों में\n'
+            'आपत्ति: 14 दिसंबर सुबह 11 बजे से 16 दिसंबर 2026 रात 11:55 बजे तक, केवल हाईकोर्ट की सूचना में दिए लिंक से\n'
+            'शुल्क: कोई शुल्क नहीं; प्रति आपत्ति ₹500 वाला नियम हटा दिया गया है\n'
+            'अंक: कई पालियों के कारण Z-score नॉर्मलाइजेशन होगा\n'
+            'सहायता: 9986638901, allahabadhighcourt.helpdesk@gmail.com'
+        ),
+    },
+    {
+        # Source: gate2027.iitm.ac.in (organising institute IIT Madras) - "Important Dates" page (city allotment
+        # 4 Jan 2027, admit card TBA, exams 6-7, 13-14, 20-21 Feb 2027, results 19 Mar 2027, all liable to
+        # change), "GATE 2027 Paper Schedule" page (tentative, FN 9:30-12:30, AN 2:30-5:30) and home page
+        # notifications (registration closed, new paper Robotics and Automation (RA), DigiLocker), read 15.12.2026
+        'slug': 'gate-2027-exam-date-paper-schedule',
+        'exam_name': 'GATE 2027 Exam Date and Paper Schedule: 6 to 21 February 2027',
+        'organization': 'iit-madras',
+        'category': 'engineering',
+        'exam_year': 2027,
+        'result_date': datetime.date(2027, 3, 19),
+        'total_posts': None,
+        'result_pdf_link': 'https://gate2027.iitm.ac.in/examination_schedule',
+        'meta_description': (
+            'GATE 2027 by IIT Madras: exams on 6-7, 13-14 and 20-21 Feb 2027. Paper-wise schedule, shift timings, '
+            'exam city slip 4 Jan, result 19 March.'
+        ),
+        'description': (
+            'IIT Madras, the organising institute for GATE 2027 (Graduate Aptitude Test in Engineering), has '
+            'published the exam dates and a tentative paper-wise schedule on gate2027.iitm.ac.in. Registration, '
+            'including the late-fee and special windows, is closed, and the application correction window ran from '
+            '10 to 14 November 2026.\n\n'
+            'Exam dates: Saturday 6 and Sunday 7 February, Saturday 13 and Sunday 14 February, and Saturday 20 and '
+            'Sunday 21 February 2027. There are two sessions a day: forenoon 9:30 am to 12:30 pm and afternoon 2:30 '
+            'pm to 5:30 pm.\n\n'
+            'Paper schedule (tentative):\n'
+            '6 February: forenoon CS1, MT; afternoon CS2, ES.\n'
+            '7 February: forenoon CS3, GG, RA; afternoon AG, BM, EE, GE, MN, XH.\n'
+            '13 February: forenoon EC1, ST, XE, XL; afternoon EC2, ME.\n'
+            '14 February: forenoon AE, AR, DA1, EY, IN, PE; afternoon CH, DA2, PI.\n'
+            '20 February: forenoon CE1; afternoon CE2.\n'
+            '21 February: forenoon BT, MA; afternoon CY, NM, PH.\n'
+            'Computer Science (CS), Electronics (EC), Civil (CE) and Data Science (DA) are split across two or three '
+            'sessions; your session is shown on your admit card.\n\n'
+            'What is new for 2027: a new paper, Robotics and Automation (RA), has been added; the syllabi of the '
+            'papers have been revised; and the sectional paper codes of XE, XH and XL have changed. Check the '
+            'updated syllabus for your paper on the official site.\n\n'
+            'Next dates: the exam city allotment will be announced on 4 January 2027. The admit card date is yet to '
+            'be announced. Results are due on 19 March 2027. IIT Madras says all dates are liable to change.\n\n'
+            'DigiLocker: GATE 2027 says all future communication will be through the DigiLocker account used to '
+            'apply, so do not delete it. Helpdesk: helpdesk@gate.iitm.ac.in, 044-2257 8200.\n\n'
+            'Why it matters for jobs: besides M.Tech and PhD admissions, many public sector undertakings use GATE '
+            'scores to shortlist engineers, so check each PSU\'s own notice for the GATE paper and year it accepts.'
+        ),
+        'summary_hi': (
+            'परीक्षा: GATE 2027 (ग्रेजुएट एप्टीट्यूड टेस्ट इन इंजीनियरिंग), आयोजक IIT मद्रास\n'
+            'परीक्षा तिथियाँ: 6-7, 13-14 और 20-21 फरवरी 2027\n'
+            'पालियाँ: सुबह 9:30 से 12:30 और दोपहर 2:30 से 5:30\n'
+            'नया पेपर: रोबोटिक्स एंड ऑटोमेशन (RA); सिलेबस संशोधित\n'
+            'परीक्षा शहर: 4 जनवरी 2027 को; एडमिट कार्ड की तिथि बाद में\n'
+            'परिणाम: 19 मार्च 2027\n'
+            'ध्यान दें: पेपर शेड्यूल अस्थायी है; सभी तिथियाँ बदल सकती हैं, gate2027.iitm.ac.in देखें'
         ),
     },
 ]
@@ -2045,7 +2153,9 @@ class Command(BaseCommand):
                                     ('nicl', 'National Insurance Company Limited (NICL)', 'https://nationalinsurance.nic.co.in'),
                                     ('upessc', 'Uttar Pradesh Education Service Selection Commission (UPESSC)', 'https://upessc.up.gov.in'),
                                     ('kvs', 'Kendriya Vidyalaya Sangathan (KVS)', 'https://kvsangathan.nic.in'),
-                                    ('ukpsc', 'Uttarakhand Public Service Commission (UKPSC)', 'https://psc.uk.gov.in')]:
+                                    ('ukpsc', 'Uttarakhand Public Service Commission (UKPSC)', 'https://psc.uk.gov.in'),
+                                    ('allahabad-high-court', 'Allahabad High Court', 'https://allahabadhighcourt.in'),
+                                    ('iit-madras', 'Indian Institute of Technology Madras', 'https://www.iitm.ac.in')]:
             if not Organization.objects.filter(slug=slug).exists() and \
                     not Organization.objects.filter(name__iexact=name).exists():
                 Organization.objects.create(slug=slug, name=name, website=website)

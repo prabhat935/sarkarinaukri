@@ -84,13 +84,13 @@
                             <a href="{% url 'result_detail' result.pk %}" class="post-item-title">{{ result.display_name }}</a>
                             <div class="post-item-badges">
                                 {% if result.is_official %}<span class="status-badge badge-official">Official</span>{% endif %}
-                                {% if result.result_date %}<span class="status-badge badge-declared">Declared</span>{% endif %}
+                                {% if result.result_date and not result.is_notice %}<span class="status-badge badge-declared">Declared</span>{% endif %}
                             </div>
                         </div>
                         <div class="post-item-meta">
                             <span><i class="fas fa-building"></i> {{ result.organization }}</span>
                             {% if result.state %}<span><i class="fas fa-map-marker-alt"></i> {{ result.state }}</span>{% endif %}
-                            {% if result.result_date %}<span><i class="fas fa-calendar-alt"></i> Declared: {{ result.result_date|date:"d M Y" }}</span>{% endif %}
+                            {% if result.result_date and not result.is_notice %}<span><i class="fas fa-calendar-alt"></i> Declared: {{ result.result_date|date:"d M Y" }}</span>{% endif %}
                             {% if result.selected_candidates %}<span><i class="fas fa-users"></i> {{ result.selected_candidates }} Selected</span>{% endif %}
                             <span class="post-date"><i class="fas fa-clock"></i> {{ result.created_at|date:"d M Y" }}</span>
                         </div>

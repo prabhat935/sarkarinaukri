@@ -44,6 +44,7 @@ ORGANIZATIONS = [
     {'name': 'Electronics Corporation of India Limited (ECIL)', 'slug': 'ecil', 'website': 'https://www.ecil.co.in'},
     {'name': 'Indian Oil Corporation Limited (IOCL)', 'slug': 'iocl', 'website': 'https://iocl.com'},
     {'name': 'Bank of Baroda', 'slug': 'bank-of-baroda', 'website': 'https://www.bankofbaroda.bank.in'},
+    {'name': 'Indian Navy', 'slug': 'indian-navy', 'website': 'https://www.joinindiannavy.gov.in'},
 ]
 
 
@@ -3693,6 +3694,75 @@ VERIFIED_JOBS = [
             'How to apply: online only at bankofbaroda.bank.in under Career > Current Opportunities, from 8 December '
             'to 28 December 2026. Keep your email ID active, because call letters and interview dates are sent only '
             'by email.'
+        ),
+    },
+    {
+        'source': (
+            'Indian Navy advertisement "10+2 (B.Tech) Cadet Entry Scheme (Permanent Commission), Course Commencing '
+            'Jul 2027" (opening 18 Dec 2026, last date 11 Jan 2027), official PDF 10+2_B.Tech_Jul_27_Notification.pdf '
+            'from joinindiannavy.gov.in'
+        ),
+        'slug': 'indian-navy-10-2-btech-cadet-entry-jul-2027',
+        'summary_hi': (
+            'पद: 10+2 (B.Tech) कैडेट एंट्री, जुलाई 2027 कोर्स – कुल 60 (मैकेनिकल इंजीनियरिंग 30, इलेक्ट्रॉनिक्स एवं कम्युनिकेशन 30; महिलाओं के लिए अधिकतम 8)\n'
+            'योग्यता: 12वीं में भौतिकी, रसायन और गणित (PCM) में कम से कम 70% और अंग्रेज़ी में 50% (10वीं या 12वीं में); JEE (Main) 2026 में शामिल होना ज़रूरी\n'
+            'आयु: जन्म 2 जनवरी 2008 से 1 जुलाई 2010 के बीच; केवल अविवाहित पुरुष और महिलाएँ\n'
+            'चयन: JEE (Main) 2026 की CRL रैंक से SSB के लिए शॉर्टलिस्ट, फिर SSB इंटरव्यू (मार्च 2027 से बेंगलुरु, भोपाल, कोलकाता, विशाखापत्तनम) और मेडिकल\n'
+            'प्रशिक्षण: भारतीय नौसेना अकादमी, एझिमाला में 4 वर्ष का B.Tech, खर्च नौसेना देगी; डिग्री JNU से; फिर स्थायी कमीशन\n'
+            'आवेदन: 18 दिसंबर 2026 से 11 जनवरी 2027 तक joinindiannavy.gov.in पर'
+        ),
+        'location': ('Indian Naval Academy, Ezhimala', 'Kannur', 'Kerala', '670310'),
+        'qualification': '12th',
+        'title': 'Indian Navy 10+2 B.Tech Cadet Entry July 2027: 60 Posts, Apply 18 Dec to 11 Jan',
+        'organization': 'indian-navy',
+        'category': 'defence',
+        'vacancies': 60,
+        'application_start_date': datetime.date(2026, 12, 18),
+        'application_end_date': datetime.date(2027, 1, 11),
+        'exam_date': None,
+        'max_age': 19,
+        'min_age': 16,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': Decimal('0'),
+        'application_link': 'https://www.joinindiannavy.gov.in',
+        'meta_description': (
+            'Indian Navy 10+2 B.Tech Cadet Entry Jul 2027: 60 seats for 12th PCM (70%) with JEE Main 2026 rank. '
+            'Free B.Tech at INA. Apply 18 Dec to 11 Jan 2027.'
+        ),
+        'eligibility': (
+            'Who can apply: unmarried men and women who meet the Government of India nationality rules. Only '
+            'unmarried candidates can be trained; a cadet who marries during training is discharged and must repay '
+            'the full training cost.\n\n'
+            'Age: born between 2 January 2008 and 1 July 2010 (both dates included).\n\n'
+            'Education: passed Class 12 (10+2) or equivalent from a recognised board with at least 70% aggregate in '
+            'Physics, Chemistry and Mathematics (PCM), and at least 50% in English in Class 10 or Class 12.\n\n'
+            'JEE (Main): you must have appeared in JEE (Main) 2026 for B.E./B.Tech. You enter your Common Rank List '
+            '(CRL) rank in the application, and the SSB call is based on that rank and the branch you choose.\n\n'
+            'Medical: candidates recommended by the SSB take the medical exam for this entry. Those already declared '
+            'medically fit for NDA/INA June 2027 need not repeat it. There is no relaxation in medical standards.'
+        ),
+        'description': (
+            'The Indian Navy has invited applications for the 10+2 (B.Tech) Cadet Entry Scheme for the course '
+            'starting in July 2027. Selected cadets do a four-year B.Tech at the Indian Naval Academy, Ezhimala, '
+            'and then become Permanent Commissioned Officers in the Navy\'s technical branches.\n\n'
+            'Seats: 60 in all, 30 in Mechanical Engineering and 30 in Electronics and Communication Engineering. '
+            'Up to 8 seats can go to women, 4 in each branch. You choose one branch in the application, and the '
+            'numbers may change with service needs. Apply only once; more than one application cancels your '
+            'candidature.\n\n'
+            'Selection: there is no written exam. Naval Headquarters will set separate cut-offs for each branch '
+            'based on the JEE (Main) 2026 Common Rank List and call shortlisted candidates to the Services Selection '
+            'Board (SSB) at Bengaluru, Bhopal, Kolkata or Visakhapatnam from March 2027, by email and SMS. The merit '
+            'list is made from SSB marks and medical fitness, and joining depends on police and character '
+            'verification and the vacancies. First-time SSB candidates get AC 3-tier rail fare.\n\n'
+            'Training: the Navy pays the whole cost of the B.Tech, including books, and provides clothing and '
+            'messing. The B.Tech degree is awarded by Jawaharlal Nehru University (JNU). Pay, allowances and leave '
+            'after commissioning are explained on joinindiannavy.gov.in.\n\n'
+            'How to apply: register and apply online at www.joinindiannavy.gov.in between 18 December 2026 and 11 '
+            'January 2027. Keep scans of your date-of-birth proof, Class 10 and Class 12 mark sheets and a recent '
+            'colour passport photo ready; an unreadable scan gets the application rejected, and it cannot be changed '
+            'after you submit. Print the application and take it, with original documents, to the SSB. The Navy\'s '
+            'officer entry helpline is 011 2405 1240.'
         ),
     },
 ]

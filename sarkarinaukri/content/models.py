@@ -368,9 +368,14 @@ class ExamResult(models.Model):
         name = short_title(self.exam_name)
         if str(self.exam_year) not in name:
             name = f"{name} {self.exam_year}"
-        if 'Result' not in name and 'Answer Key' not in name:
+        if 'Result' not in name and not self.is_notice:
             name = f"{name} Result"
         return name
+
+    @property
+    def is_notice(self):
+        """Answer key and exam date pages: not a declared result, so no 'Result' wording."""
+        return 'Answer Key' in self.exam_name or 'Exam Date' in self.exam_name
 
     @property
     def is_indexable(self):
