@@ -3596,6 +3596,105 @@ VERIFIED_JOBS = [
             'are sent only by email.'
         ),
     },
+    {
+        'source': (
+            'Bank of Baroda Advertisement No. BOB/HRM/REC/ADVT/2026/21 "Recruitment of Professionals on Fixed Term '
+            'Engagement on Contractual Basis for Various Departments" (online 08.12.2026 to 28.12.2026), official '
+            'PDF from bankofbaroda.bank.in (Career > Current Opportunities): position tables pp.1-6, reservation '
+            'table (grand total 138), fee clause 4, remuneration clause 5, nature of employment clause 6, selection '
+            'clause 9'
+        ),
+        'slug': 'bank-of-baroda-contract-professionals-2026',
+        'summary_hi': (
+            'पद: कुल 138 संविदा (कॉन्ट्रैक्ट) पद, 27 तरह के – डिजिटल बैंकिंग 106, AI इंजीनियर (AVP-I) 15, कैश मैनेजमेंट 9, सूचना सुरक्षा 5, HRMS डेवलपर 3 (विज्ञापन BOB/HRM/REC/ADVT/2026/21)\n'
+            'प्रकृति: नियमित नौकरी नहीं; डिप्टी मैनेजर और AVP-I के लिए 5 वर्ष का अनुबंध (5 वर्ष तक बढ़ सकता है), डिप्टी वाइस प्रेसिडेंट के लिए 3 वर्ष (कुल 5 वर्ष तक)\n'
+            'योग्यता: ज़्यादातर डिजिटल बैंकिंग पदों के लिए किसी भी विषय में स्नातक और बैंक/फिनटेक/पेमेंट्स में 3 वर्ष का अनुभव; तकनीकी पदों के लिए B.E./B.Tech/MCA\n'
+            'आयु (1 दिसंबर 2026 को): पद के अनुसार 23 से 50 वर्ष, ज़्यादातर डिप्टी मैनेजर पदों के लिए 25–40; SC/ST 5, OBC (NCL) 3 वर्ष की छूट\n'
+            'वेतन: तय नहीं; योग्यता, अनुभव, पिछले वेतन और बाज़ार के अनुसार बैंक तय करेगा\n'
+            'चयन: आवेदन जाँच, ऑनलाइन/साइकोमेट्रिक टेस्ट (यदि हो), फिर साक्षात्कार; साक्षात्कार में न्यूनतम 60% (आरक्षित वर्ग 55%)\n'
+            'शुल्क: सामान्य, EWS, OBC ₹850; SC, ST, दिव्यांग, पूर्व सैनिक और महिलाएँ ₹175 (GST सहित)\n'
+            'अंतिम तिथि: 28 दिसंबर 2026 (bankofbaroda.bank.in > Career > Current Opportunities)'
+        ),
+        'location': ('Baroda Corporate Centre, Bandra Kurla Complex', 'Mumbai', 'Maharashtra', '400051'),
+        'qualification': 'graduate',
+        'title': 'Bank of Baroda Contract Recruitment 2026 (138 Posts: Digital Banking, AI, Cyber Security)',
+        'organization': 'bank-of-baroda',
+        'category': 'bank',
+        'vacancies': 138,
+        'application_start_date': datetime.date(2026, 12, 8),
+        'application_end_date': datetime.date(2026, 12, 28),
+        'exam_date': None,
+        'max_age': 50,
+        'min_age': 23,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': Decimal('850'),
+        'application_link': 'https://www.bankofbaroda.bank.in/career/current-opportunities',
+        'meta_description': (
+            'Bank of Baroda 2026: 138 contract posts in digital banking, AI, cyber security and cash management for '
+            'experienced graduates. Apply by 28 Dec 2026.'
+        ),
+        'eligibility': (
+            'All conditions are counted on 1 December 2026, and each post has its own education, experience and '
+            'age limits in the advertisement. Every post needs work experience; there is nothing here for '
+            'freshers. Apply for one post only.\n\n'
+            'Digital Banking Deputy Managers (most of the 106 posts): graduation in any discipline (a two-year MCA, '
+            'MBA or M.Tech. is preferred for some) and usually at least 3 years of experience with a bank, merchant '
+            'acquirer, card network or fintech in online payments, UPI, cards, digital sales, fraud prevention, '
+            'merchant operations or a similar area. Debit Card Support needs 5 years. Age usually 25 to 40. The '
+            'testing, project and product roles ask for a B.E., B.Tech. or MCA in computer science or IT, and some '
+            'have a 25 to 35 or 26 to 36 age band.\n\n'
+            'Assistant Vice President I - AI Engineer (15 posts): full-time B.E., B.Tech., M.E., M.Tech. in Computer '
+            'Science, IT, AI, Data Science or Data Engineering, or MCA; at least 5 years of technical or IT '
+            'experience in IT or banking, of which at least 2 years in AI, ML, Gen AI, data science, analytics, NLP or '
+            'Python. Age 25 to 35.\n\n'
+            'Assistant Vice President I - Acquisition and Relationship Manager, Cash Management (9 posts): '
+            'graduation in any discipline and at least 3 years in cash management or related fields in banking and '
+            'financial services. Age 23 to 35.\n\n'
+            'Information Security (5 posts): B.E. or B.Tech. in computer science, IT or electronics branches, or MCA, '
+            'M.Sc. or M.Tech. in computer science, IT or cyber security, with a set certification: CRISC for '
+            'Cybersecurity Risk Analyst, OSCP for Threat Hunting Expert (both at least 5 years in information '
+            'security, age 28 to 38), and CISSP, CISA or CISM for Deputy SOC Head (12 years in IT or security, 10 of '
+            'them in security, age 35 to 45).\n\n'
+            'Deputy Manager - PeopleSoft Technical Developer, HRMS (3 posts): full-time B.Tech., M.Tech. or MCA and '
+            'at least 5 years of hands-on PeopleSoft HRMS/HCM technical work. Age 26 to 35.\n\n'
+            'Upper age relaxation, where the post has a reserved roster point: SC/ST 5 years and OBC (non-creamy '
+            'layer) 3 years, with further relaxation for persons with disabilities as set out in the advertisement.'
+        ),
+        'description': (
+            'Bank of Baroda has advertised 138 posts of professionals on a fixed-term contract under Advertisement '
+            'No. BOB/HRM/REC/ADVT/2026/21. These are contract jobs, not regular bank officer posts. If you want a '
+            'permanent post, see the Bank\'s separate regular recruitment (Advt 2026/22) for AI Engineers and '
+            'Company Secretariat officers.\n\n'
+            'Posts by department: Digital Banking 106 across 21 roles, Information Technology 15 (Assistant Vice '
+            'President I - AI Engineer), Baroda Cash Management Services 9, Information Security 5 and Human '
+            'Resource Management 3. The biggest Digital Banking roles are Digital Sales (14), Digital Support (13), '
+            'Debit Card Support (13), Merchant Acquiring Operations (10), New Age Mobile Banking App Product Manager '
+            '(10) and ATM / Kiosk Business Unit Manager (7). There are also posts for digital fraud prevention, '
+            'digital marketing platforms, payment aggregators, international digital payments, start-up and '
+            'fintech engagement, testing, project management, ONDC, CBDC and mobile business apps, and two senior '
+            'Deputy Vice President roles.\n\n'
+            'By category, the 138 posts are UR 74, OBC 31, SC 15, EWS 13 and ST 5, with 3 identified for persons '
+            'with disabilities. Some posts, including the 9 cash management posts, are vacancies left unfilled from '
+            'earlier recruitments.\n\n'
+            'Contract terms: Deputy Manager and Assistant Vice President I posts are for an initial 5 years, which '
+            'the Bank may extend by up to another 5 years if your performance is satisfactory. Deputy Vice '
+            'President posts are for 3 years, extendable a year at a time up to 5 years in all. The engagement ends '
+            'on the expiry date unless extended, and in any case at age 60. You can be posted at any office or branch '
+            'in India.\n\n'
+            'Pay: there is no fixed scale. The Bank will offer pay based on your qualifications, experience, '
+            'suitability, last drawn salary and the market rate for the role.\n\n'
+            'Selection: application scrutiny, possibly an online test or psychometric test, and then an interview. '
+            'The Bank shortlists by its own internal criteria, so meeting the minimum eligibility does not '
+            'guarantee a call. The minimum in the interview is 60% for General and EWS candidates and 55% for '
+            'reserved categories.\n\n'
+            'Fee (non-refundable, including GST, plus payment gateway charges): Rs 850 for UR, EWS and OBC; Rs 175 '
+            'for SC, ST, persons with disabilities, ex-servicemen and women.\n\n'
+            'How to apply: online only at bankofbaroda.bank.in under Career > Current Opportunities, from 8 December '
+            'to 28 December 2026. Keep your email ID active, because call letters and interview dates are sent only '
+            'by email.'
+        ),
+    },
 ]
 
 
