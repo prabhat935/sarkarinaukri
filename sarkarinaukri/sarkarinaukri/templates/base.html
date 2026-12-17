@@ -86,6 +86,7 @@
         .sub-nav-list > li > a:hover, .sub-nav-list > li > a:focus { background:#1d4f91; color:#fff; box-shadow:inset 0 -3px 0 #f97316; }
         .sub-nav .dropdown-menu { font-size:.9rem; max-height:75vh; overflow-y:auto; }
         .more-menu .dropdown-header { font-weight:700; color:#0b2e6b; }
+        .sub-nav-guides > a.show { background:#1d4f91; }
         @media (min-width: 992px) { .more-menu.show { display:grid; grid-template-columns:repeat(3, max-content); width:max-content; max-height:none; padding:8px 4px; } .more-col + .more-col { border-left:1px solid #e5e7eb; } .more-col { padding:0 10px; } .more-menu.show { column-gap:6px; } }
         @media (max-width: 991.98px) { .more-col + .more-col { border-top:1px solid #e5e7eb; margin-top:6px; padding-top:6px; } }
         .sub-nav-inner { display:flex; align-items:stretch; }
@@ -202,7 +203,15 @@
                         <li><a href="{% url 'eligibility_finder' %}">{% t "Eligible Jobs" %}</a></li>
                         <li><a href="{% url 'preparation_index' %}">{% t "Preparation" %}</a></li>
                         {% if has_syllabus %}<li><a href="{% url 'syllabus_list' %}">{% t "Syllabus" %}</a></li>{% endif %}
-                        <li><a href="{% url 'article_list' %}">{% t "Exam Guides" %}</a></li>
+                        <li class="dropdown sub-nav-guides"><a href="{% url 'article_list' %}" class="dropdown-toggle" data-bs-toggle="dropdown" data-bs-popper-config='{"strategy":"fixed"}' aria-expanded="false">{% t "Exam Guides" %}</a>
+                            <div class="dropdown-menu">
+                                <a class="dropdown-item" href="{% url 'article_list' %}?category=exam-guide">{% t "Exam Guides" %}</a>
+                                <a class="dropdown-item" href="{% url 'article_list' %}?category=preparation">{% t "Preparation Tips" %}</a>
+                                <a class="dropdown-item" href="{% url 'article_list' %}?category=career">{% t "Career and Salary" %}</a>
+                                <div class="dropdown-divider"></div>
+                                <a class="dropdown-item fw-semibold" href="{% url 'article_list' %}">{% t "All Guides" %} &raquo;</a>
+                            </div>
+                        </li>
                     </ul>
                     <div class="dropdown sub-nav-more">
                         <a href="#" class="dropdown-toggle" data-bs-toggle="dropdown" aria-expanded="false">{% t "More" %}</a>

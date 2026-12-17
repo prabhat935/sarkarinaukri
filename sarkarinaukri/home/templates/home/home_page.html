@@ -55,7 +55,6 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
 .sb-new     .section-box-header { background: linear-gradient(90deg,#be123c,#e11d48); }
 .sb-exams   .section-box-header { background: linear-gradient(90deg,#0f766e,#0d9488); }
 .sb-qual    .section-box-header { background: linear-gradient(90deg,#1e3a8a,#2563eb); }
-.sb-guides  .section-box-header { background: linear-gradient(90deg,#4338ca,#6366f1); }
 .sb-closed  .section-box-header { background: linear-gradient(90deg,#374151,#4b5563); }
 .tag-days { background:#d97706; color:#fff; font-size:.6rem; font-weight:800; padding:2px 6px; border-radius:3px; flex-shrink:0; white-space:nowrap; }
 .tag-days-red { background:#dc2626; }
@@ -69,12 +68,6 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
 .qual-label { font-weight:700; color:#1e293b; font-size:.85rem; }
 .qual-count { font-size:.72rem; color:#475569; }
 .qual-empty { opacity:.55; }
-.guides-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); border-top:1px solid var(--border); }
-.guides-topic { padding:9px 11px 6px; font-size:.75rem; font-weight:800; color:#4338ca; text-transform:uppercase; letter-spacing:.4px; border-bottom:1px solid var(--n-150); }
-.guides-topic span { color:#9ca3af; font-weight:600; }
-.guides-grid .sbody-col { display:flex; flex-direction:column; }
-.guides-more { margin-top:auto; padding:8px 11px; font-size:.78rem; font-weight:700; color:#1d4f91; text-decoration:none; border-top:1px solid var(--n-150); }
-.guides-more:hover { text-decoration:underline; }
 @media (max-width: 900px) { .qual-grid { grid-template-columns:repeat(3,1fr); } }
 @media (max-width: 560px) {
   .qual-grid { grid-template-columns:repeat(2,1fr); }
@@ -352,28 +345,6 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
             </div>
                     {% endif %}
 
-        <!-- EXAM GUIDES BY TOPIC -->
-        {% if guides_by_topic %}
-        <div class="section-box sb-guides">
-            <div class="section-box-header">
-                <h2><i class="fas fa-book-open"></i> {% t "Exam Guides by Topic" %}</h2>
-                <a href="{% url 'article_list' %}" class="section-box-more">{% t "All Guides" %} &raquo;</a>
-            </div>
-            <div class="guides-grid">
-                {% for group in guides_by_topic %}
-                <div class="sbody-col">
-                    <div class="guides-topic"><i class="fas {{ group.icon }}"></i> {{ group.label }} <span>({{ group.total }})</span></div>
-                    {% for article in group.articles %}
-                    <div class="section-box-row">
-                        <a href="{% url 'article_detail' article.slug %}" class="sbr-link">{{ article.title }}</a>
-                    </div>
-                    {% endfor %}
-                    <a href="{% url 'article_list' %}?category={{ group.key }}" class="guides-more">{% t "View all" %} {{ group.total }} &raquo;</a>
-                </div>
-                {% endfor %}
-            </div>
-        </div>
-        {% endif %}
 
         <!-- RECENTLY CLOSED: WHAT'S NEXT -->
         {% if recently_closed %}

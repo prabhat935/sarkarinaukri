@@ -56,7 +56,6 @@ class HomePage(Page):
         context['highlight_lines'] = [top[i:i + 3] for i in range(0, len(top), 3)]
 
         context.update(job_highlights())
-        context['guides_by_topic'] = guides_by_topic()
         context.update(notice_board(listed_admit_cards, listed_results, context['recent_answer_keys']))
 
         return context
