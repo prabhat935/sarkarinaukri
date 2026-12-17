@@ -84,6 +84,8 @@ def notice_board(admit_cards, results, answer_keys, today=None):
     board_jobs = jobs[:BOARD_SIZE]
     for j in board_jobs:
         j.is_new = (today - j.created_at.date()).days <= 7
+        left = (j.application_end_date - today).days if j.application_end_date else None
+        j.days_left = left if left is not None and 0 <= left <= 10 else None
 
     # Upcoming exams first (soonest first), then exams already held (latest first),
     # so the column never leads with an exam that is over.

@@ -2508,6 +2508,111 @@ ADMIT_CARDS = [
             'instructions downloaded with the admit card for the list of items not allowed in the exam room.'
         ),
     },
+    {
+        # Source: DSSSB notice F.No.DSSSB-Exam0EX12/9/2026/Comp.No.396798/4085 dated 04.12.2026 (2 pages,
+        # dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/driver_1.pdf) - "Conduct of Driving Skill
+        # Test for the Post Code-813/24, Driver / Staff Car Driver (Ordinary Grade) / Driver (LMV)"
+        'slug': 'dsssb-driver-813-24-driving-skill-test-admit-card',
+        'exam_name': 'DSSSB Driver / Staff Car Driver (Post Code 813/24) Driving Skill Test (22 December to 7 January)',
+        'organization': 'dsssb',
+        'category': 'state-psc',
+        'exam_date': datetime.date(2026, 12, 22),
+        'admit_card_date': datetime.date(2026, 12, 15),
+        'download_link': 'https://dsssbonline.nic.in/AdmitCardEntry.aspx',
+        'exam_duration': 'One shift',
+        'description': (
+            'The Delhi Subordinate Services Selection Board (DSSSB) will hold the Driving Skill Test for candidates '
+            'shortlisted for Post Code 813/24, Driver / Staff Car Driver (Ordinary Grade) / Driver (LMV) in various '
+            'departments of the Delhi Government. The post was advertised in Vacancy Notice No. 06/2024 dated 5 '
+            'March 2024. The notice about the test is dated 4 December 2026.\n\n'
+            'Test dates: 22, 23, 24, 26, 28, 29, 30 and 31 December 2026, and 1, 2, 4, 5, 6 and 7 January 2027. '
+            'There are two shifts each day. For Shift I, report between 9:00 and 9:30 am; for Shift II, report '
+            'between 11:30 am and 12:00 noon. Your own date and shift are printed on your e-admit card.\n\n'
+            'Venue: Institute of Driving and Traffic Research (IDTR), Sarai Kale Khan, New Delhi 110013.\n\n'
+            'Admit card: download the e-admit card from 15 December 2026 on the DSSSB OARS portal, '
+            'dsssbonline.nic.in. If you could not download it, DSSSB said you could visit the Board office on 17 and '
+            '18 December 2026 between 11 am and 3 pm, or e-mail dsssb-secy@nic.in until 1 pm on 18 December 2026. '
+            'Requests sent any other way are not taken up.\n\n'
+            'Read the scheme of the driving test in the General Instructions to Candidates for Post Code 813/24 on '
+            'dsssb.delhi.gov.in and in the vacancy notice. DSSSB sends updates by SMS and e-mail, but not getting a '
+            'message is not a ground for a new date, so keep checking the DSSSB website and OARS portal.'
+        ),
+        'instructions': (
+            'Check your test date and shift on the e-admit card; the test runs on 14 days from 22 December to 7 January.\n'
+            'Report at IDTR, Sarai Kale Khan, within the reporting time of your shift.\n'
+            'Follow the General Instructions for Post Code 813/24 published on dsssb.delhi.gov.in.'
+        ),
+    },
+    {
+        # Sources: DSSSB notifications F.55(438)/Exam/DSSSB/2025/PF/C.N.359909 - online exam for Post Code 41/22
+        # Physical Education Teacher on 14 and 15.12.2026, and online exam for various post codes on 15.12.2026
+        # (dsssb.delhi.gov.in .../examination_schedule_41_22.pdf and .../exam_schedule_2.pdf); admit card link from
+        # the DSSSB home page "Admit Card link for the exam scheduled from 14th & 15th Dec 2026"
+        'slug': 'dsssb-exams-14-15-december-2026-admit-card',
+        'exam_name': 'DSSSB Exams 14 and 15 December 2026 (PE Teacher 41/22, Delhi Archives and Labour Department Posts)',
+        'organization': 'dsssb',
+        'category': 'teaching',
+        'exam_date': datetime.date(2026, 12, 15),
+        'admit_card_date': datetime.date(2026, 12, 11),
+        'download_link': 'https://cdn.digialm.com/EForms/configuredHtml/1258/103744/IpnEbV4cM7m9V2De6q/login.html',
+        'exam_duration': '2 hours',
+        'description': (
+            'The Delhi Subordinate Services Selection Board (DSSSB) held computer-based tests on 14 and 15 December '
+            '2026 and released one admit card link for both days.\n\n'
+            'Physical Education Teacher, Post Code 41/22, Directorate of Education: on 14 December 2026 in three '
+            'shifts (9 to 11 am, 1 to 3 pm and 5 to 7 pm) and on 15 December 2026 in two shifts (9 to 11 am and 1 to '
+            '3 pm).\n\n'
+            'Other posts on 15 December 2026 (Advertisement 03/26): Technical Assistant (Hindi), Post Code 32/26, '
+            'Department of Delhi Archives, 9 to 11 am; Assistant Archivist Grade I, Post Code 33/26, Department of '
+            'Delhi Archives, 1 to 3 pm; and Electrical Overseer Sub Inspector, Post Code 45/26, Labour Department, '
+            '5 to 7 pm.\n\n'
+            'The exam centre, date and timing were printed on each candidate\'s e-admit card. The exams are now over. '
+            'Answer keys and results will be posted on dsssb.delhi.gov.in, so keep your roll number and login '
+            'details safe.'
+        ),
+        'instructions': (
+            'The exams were held on 14 and 15 December 2026.\n'
+            'Keep your admit card and login details for the answer key and result.\n'
+            'Watch dsssb.delhi.gov.in for the answer key objection link.'
+        ),
+    },
+    {
+        # Source: isro.gov.in/ISTRACRecruitment4.html - Advertisement ISTRAC:02:2026 dated 27.06.2026; "Download
+        # Skill Test Admit Card for shortlisted candidates"; ten lists of candidates shortlisted for the skill test
+        # (dated 18.11.2026, results of the CBT held on 25.09.2026) with document verification and skill test dates
+        'slug': 'isro-istrac-02-2026-skill-test-admit-card',
+        'exam_name': 'ISRO ISTRAC Skill Test 2026 (Technician-B, Technical Assistant and Other Posts, Advt 02/2026)',
+        'organization': 'isro',
+        'category': 'engineering',
+        'exam_date': datetime.date(2026, 12, 16),
+        'admit_card_date': datetime.date(2026, 12, 7),
+        'download_link': 'https://cdn.digialm.com/EForms/configuredHtml/1258/96897/login.html',
+        'exam_duration': 'One day',
+        'description': (
+            'The ISRO Telemetry, Tracking and Command Network (ISTRAC), Bengaluru, has published the lists of '
+            'candidates shortlisted for the skill test after the computer-based test held on 25 September 2026, '
+            'under Advertisement No. ISTRAC:02:2026 dated 27 June 2026. The skill test admit card link is on the '
+            'ISTRAC recruitment page on isro.gov.in.\n\n'
+            'Document verification is held the day before the skill test (on the same day for Technical Assistant '
+            'Mechanical), in the Front Office Conference Hall, ISTRAC, Plot 12 and 13, 3rd Main, 2nd Phase, Peenya '
+            'Industrial Area, Bengaluru 560058. The skill test is held at the same place.\n\n'
+            'Skill test dates by post:\n'
+            'Technician-B Carpenter (002), Draughtsman-B Civil (003) and Draughtsman-B Mechanical (004): 8 December '
+            '2026, report at 6:30 am.\n'
+            'Scientific Assistant Computer Science (007) and Mathematics (008): 9 December 2026, report at 8:00 am.\n'
+            'Technical Assistant Mechanical (006): 10 December 2026, report at 7:30 am.\n'
+            'Library Assistant-A (009) and Cook-A (010): 11 December 2026, report at 8:00 am.\n'
+            'Technical Assistant Electronics (005): 15 December 2026, report at 7:30 am.\n'
+            'Technician-B Electronic Mechanic (001): 16 December 2026, report at 8:00 am.\n\n'
+            'The skill test is qualifying in ISRO recruitment; the final selection list is made from the written '
+            'test marks of those who pass it. The bio-data and declaration forms to bring are on the same page.'
+        ),
+        'instructions': (
+            'Find your roll number in the shortlist for your post code on isro.gov.in.\n'
+            'Bring the skill test admit card, the filled bio-data and declaration forms and your original documents.\n'
+            'The skill tests ran from 8 to 16 December 2026 in Bengaluru.'
+        ),
+    },
 ]
 
 

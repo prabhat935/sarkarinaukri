@@ -116,6 +116,8 @@ HI = {
     'Exam Guides by Topic': 'विषय के अनुसार परीक्षा गाइड',
     'All Guides': 'सभी गाइड',
     'View all': 'सभी देखें',
+    'Closes today': 'आज अंतिम दिन',
+    '1 day left': '1 दिन बाकी',
     'Preparation Tips': 'तैयारी के टिप्स',
     'Career and Salary': 'करियर और वेतन',
     "Recently Closed: What's Next": 'हाल ही में बंद: आगे क्या',
