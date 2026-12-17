@@ -1483,8 +1483,8 @@ VERIFIED_JOBS = [
         'source': 'UKSSSC Advt. No. 84/UKSSSC/2026 dated 17 Nov 2026 (official PDF on sssc.uk.gov.in, in Hindi)',
         'slug': 'uksssc-uniformed-constable-1694-posts-2026',
         'summary_hi': (
-            'पद: वर्दीधारी आरक्षी कुल 1694 पद – नागरिक पुलिस (पुरुष) 464, पीएसी/आईआरबी 284, महिला आरक्षी '
-            '238, फायरमैन 201, वन आरक्षी 171, बंदी रक्षक 117, स्पेशल टाइगर गार्ड 75, सचिवालय रक्षक 54, '
+            'पद: वर्दीधारी आरक्षी कुल 1684 पद – नागरिक पुलिस (पुरुष) 464, पीएसी/आईआरबी 284, महिला आरक्षी '
+            '238, फायरमैन 201, वन आरक्षी 171, बंदी रक्षक 117, स्पेशल टाइगर गार्ड 75, सचिवालय रक्षक 44 (16 दिसम्बर के शुद्धि-पत्र से 54 से घटकर), '
             'आबकारी सिपाही 45, महिला बंदी रक्षक 27, परिवहन आरक्षी 18 (विज्ञापन संख्या 84/2026)\n'
             'योग्यता: इण्टरमीडिएट (12वीं) उत्तीर्ण\n'
             'आयु (01 जुलाई 2026 को): पुलिस, पीएसी/आईआरबी व फायरमैन 18–25; वन आरक्षी व स्पेशल टाइगर गार्ड '
@@ -1499,20 +1499,23 @@ VERIFIED_JOBS = [
             'अंतिम तिथि: 25 दिसम्बर 2026; वन आरक्षी व स्पेशल टाइगर गार्ड के लिए 8 से 30 दिसम्बर 2026\n'
             'आवेदन: केवल sssc.uk.gov.in पर ऑनलाइन'
         ),
-        'update_date': datetime.date(2026, 12, 4),
+        'update_date': datetime.date(2026, 12, 16),
         'update_note': (
-            'Upper age limit raised for Forest Constable (171 posts) and Special Tiger Guard (75 posts): from 25 '
+            'Corrigendum of 16 December 2026 (UKSSSC letter 3011): Secretariat Guard (post code 661/451/84/2026) '
+            'vacancies cut from 54 to 44 on the Secretariat Administration department\'s letter of 14 December, '
+            'so the advertisement now has 1684 posts. New Secretariat Guard split: UR 21, SC 10, OBC 6, EWS 6, ST 1. '
+            'Earlier, on 4 December: upper age limit raised for Forest Constable (171 posts) and Special Tiger Guard (75 posts): from 25 '
             'to 28 years on 1 July 2026, so candidates born between 2 July 1998 and 1 July 2008 can now apply. '
             'For these two posts, apply online from 8 to 30 December 2026; corrections from 31 December 2026 to '
             '2 January 2027. All other terms of Advertisement 84 are unchanged.'
         ),
         'location': ('Thano Road, near Maharana Pratap Sports College, Raipur', 'Dehradun', 'Uttarakhand', '248008'),
         'qualification': '12th',
-        'title': 'UKSSSC Uniformed Constable Recruitment 2026 (1694 Posts: Police, PAC, Fireman, Forest, Jail and More)',
+        'title': 'UKSSSC Uniformed Constable Recruitment 2026 (1684 Posts: Police, PAC, Fireman, Forest, Jail and More)',
         'organization': 'uksssc',
         'category': 'police',
         'state': 'Uttarakhand',
-        'vacancies': 1694,
+        'vacancies': 1684,
         'application_start_date': datetime.date(2026, 11, 25),
         'application_end_date': datetime.date(2026, 12, 25),
         'exam_date': datetime.date(2027, 4, 4),
@@ -1523,7 +1526,7 @@ VERIFIED_JOBS = [
         'application_fee': Decimal('300'),
         'application_link': 'https://sssc.uk.gov.in',
         'meta_description': (
-            'UKSSSC Constable 2026: 1694 posts in Uttarakhand Police, PAC, Fire, Forest, Jail and more. 12th pass, '
+            'UKSSSC Constable 2026: 1684 posts in Uttarakhand Police, PAC, Fire, Forest, Jail and more. 12th pass, '
             'Rs 21,700-69,100. Apply 25 Nov to 25 Dec 2026.'
         ),
         'eligibility': (
@@ -1544,10 +1547,11 @@ VERIFIED_JOBS = [
         'description': (
             'The Uttarakhand Subordinate Service Selection Commission (UKSSSC) has advertised 1694 uniformed '
             'constable (Group C) posts in several state departments under Advertisement No. 84/UKSSSC/2026, '
-            'dated 17 November 2026. All the posts are in pay level 3 (Rs 21,700 to 69,100).\n\n'
+            'dated 17 November 2026; a corrigendum of 16 December 2026 cut Secretariat Guard posts from 54 to 44, '
+            'so the total is now 1684. All the posts are in pay level 3 (Rs 21,700 to 69,100).\n\n'
             'Posts: Uttarakhand Police Constable, civil police (men) 464; Constable PAC/IRB (men) 284; Police '
             'Constable (women) 238; Fireman (men and women) 201; Forest Constable 171; Jail Warder 117; Special '
-            'Tiger Guards 75; Secretariat Guard 54; Excise Constable 45; Women Jail Warder 27; and Transport '
+            'Tiger Guards 75; Secretariat Guard 44 (was 54); Excise Constable 45; Women Jail Warder 27; and Transport '
             'Constable 18.\n\n'
             'Selection has two stages. First, a physical standards test and a physical efficiency test under the '
             'Uttarakhand uniformed constable recruitment rules (2025, as amended in 2026). The efficiency test is '

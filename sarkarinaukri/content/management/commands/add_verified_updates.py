@@ -1359,7 +1359,7 @@ RESULTS = [
         # (exam 8-10 Dec in 14 UP cities, admit card) and 14.12.2026 (objection window 14 Dec 11:00 AM to 16 Dec
         # 11:55 PM on the digialm link, no fee: Rs 500 per objection clause deleted; helpdesk 9986638901)
         'slug': 'allahabad-hc-ro-aro-2026-answer-key',
-        'exam_name': 'Allahabad High Court RO, ARO, Computer Assistant Answer Key 2026: Objections till 16 December',
+        'exam_name': 'Allahabad High Court RO, ARO, Computer Assistant Answer Key 2026: Objection Window Closed',
         'organization': 'allahabad-high-court',
         'category': 'state-psc',
         'exam_year': 2026,
@@ -1367,11 +1367,13 @@ RESULTS = [
         'total_posts': None,
         'result_pdf_link': 'https://www.allahabadhighcourt.in/calendar/itemWiseList.jsp?group=7',
         'meta_description': (
-            'Allahabad HC RO/ARO/Computer Assistant Stage-I (8-10 Dec 2026): objection window open till 16 Dec, '
-            '11:55 pm. No fee. How to object and what is next.'
+            'Allahabad HC RO/ARO/Computer Assistant Stage-I (8-10 Dec 2026): objection window closed 16 Dec. '
+            'Exam details, normalisation and what is next.'
         ),
         'description': (
-            'The High Court of Judicature at Allahabad has opened the objection window for the Stage-I exam of its '
+            'Update of 17 December 2026: the objection window closed at 11:55 pm on 16 December. The High Court '
+            'will decide the objections and then publish the Stage-I result on www.allahabadhighcourt.in.\n\n'
+            'The High Court of Judicature at Allahabad opened the objection window for the Stage-I exam of its '
             'Review Officer / Assistant Review Officer / Computer Assistant Recruitment Examination 2026 '
             '(Advertisement No. 02/2026 dated 1 June 2026). The public notice is dated 14 December 2026 and signed by '
             'the Registrar General.\n\n'
@@ -1380,11 +1382,10 @@ RESULTS = [
             'Gorakhpur, Jhansi, Kanpur, Lucknow, Meerut, Moradabad, Muzaffarnagar, Noida, Prayagraj and Varanasi. '
             'It was conducted by Tata Consultancy Services as a computer based test, not on OMR sheets '
             'as the advertisement first said.\n\n'
-            'Objection dates: the window opened at 11:00 am on 14 December and closes at 11:55 pm on 16 December '
-            '2026. Use the objection form link given in the High Court\'s notice and log in with your details. '
-            'Objections sent any other way, or after the deadline, will not be considered.\n\n'
-            'No fee: the High Court has dropped the clause that required Rs 500 for each objection, so you can '
-            'object to any Stage-I question free of charge.\n\n'
+            'Objection dates: the window was open from 11:00 am on 14 December to 11:55 pm on 16 December 2026, '
+            'through the objection form link given in the High Court\'s notice only.\n\n'
+            'No fee: the High Court had dropped the clause that required Rs 500 for each objection, so objections '
+            'were free of charge.\n\n'
             'Marks and normalisation: because the exam ran in several shifts, the High Court will normalise scores '
             'using the Z-score method it published on 27 November 2026, so your final Stage-I marks may differ from '
             'the raw score you work out from the key.\n\n'
@@ -1394,8 +1395,8 @@ RESULTS = [
         'summary_hi': (
             'परीक्षा: इलाहाबाद हाईकोर्ट समीक्षा अधिकारी / सहायक समीक्षा अधिकारी / कंप्यूटर सहायक भर्ती परीक्षा 2026 (विज्ञापन 02/2026), चरण-I\n'
             'परीक्षा तिथि: 8, 9 और 10 दिसंबर 2026, कई पालियों में, कंप्यूटर आधारित (CBT), उत्तर प्रदेश के 14 शहरों में\n'
-            'आपत्ति: 14 दिसंबर सुबह 11 बजे से 16 दिसंबर 2026 रात 11:55 बजे तक, केवल हाईकोर्ट की सूचना में दिए लिंक से\n'
-            'शुल्क: कोई शुल्क नहीं; प्रति आपत्ति ₹500 वाला नियम हटा दिया गया है\n'
+            'आपत्ति: 14 दिसंबर सुबह 11 बजे से 16 दिसंबर 2026 रात 11:55 बजे तक थी; अब विंडो बंद, आगे चरण-I परिणाम\n'
+            'शुल्क: आपत्ति निःशुल्क थी; प्रति आपत्ति ₹500 वाला नियम हटा दिया गया था\n'
             'अंक: कई पालियों के कारण Z-score नॉर्मलाइजेशन होगा\n'
             'सहायता: 9986638901, allahabadhighcourt.helpdesk@gmail.com'
         ),
