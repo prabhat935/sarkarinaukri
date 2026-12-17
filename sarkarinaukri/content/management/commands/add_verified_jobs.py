@@ -3936,6 +3936,83 @@ VERIFIED_JOBS = [
             'a qualifying typing test is held for four times the number of vacancies, chosen on written-test merit.'
         ),
     },
+    {
+        'source': (
+            'GSSSB Advt No. 456/202627 (Technical Assistant, Class-3, Directorate of ICT and e-Governance, Science and '
+            'Technology Department), 34-page detailed instructions from ojas.gujarat.gov.in (in Gujarati)'
+        ),
+        'slug': 'gsssb-technical-assistant-456-202627',
+        'watch_words': 'Technical Assistant\n456/202627',
+        'summary_hi': (
+            'पद: टेक्निकल असिस्टेंट, वर्ग-3, कुल 25 (सामान्य 13, EWS 2, SEBC 6, SC 1, ST 3); निदेशक, ICT और ई-गवर्नेंस कार्यालय, विज्ञान एवं प्रौद्योगिकी विभाग, गुजरात (विज्ञापन 456/202627)\n'
+            'योग्यता: IT, कंप्यूटर साइंस, कंप्यूटर इंजीनियरिंग, इलेक्ट्रॉनिक्स, इलेक्ट्रॉनिक्स एवं कम्युनिकेशन, कंप्यूटर टेक्नोलॉजी या ICT में B.E./B.Tech; या BCA; या MCA या M.Sc. (IT); साथ में गुजराती या हिंदी का ज्ञान और कंप्यूटर का बुनियादी ज्ञान\n'
+            'आयु (30 दिसंबर 2026 को): 18–37 वर्ष; सामान्य वर्ग की महिलाओं और आरक्षित वर्ग के पुरुषों को 5 वर्ष (अधिकतम 42), आरक्षित वर्ग की महिलाओं को 10 वर्ष (अधिकतम 45) की छूट\n'
+            'वेतन: पहले 5 वर्ष ₹49,600 प्रति माह निश्चित वेतन, फिर लेवल-7 (₹39,900–1,26,600)\n'
+            'चयन: एक चरण की MCQ परीक्षा (CBRT/OMR) – 210 प्रश्न, 3 घंटे; भाग-A 90 अंक, भाग-B (विषय) 120 अंक; गलत उत्तर पर 1/4 अंक कटेगा; दोनों भागों में अलग-अलग 40% ज़रूरी\n'
+            'शुल्क: सामान्य वर्ग ₹500; सभी महिलाएँ, SEBC, SC, ST, EWS, दिव्यांग व पूर्व सैनिक ₹400; परीक्षा देने पर शुल्क वापस\n'
+            'आवेदन: 16 दिसंबर (दोपहर 2 बजे) से 30 दिसंबर 2026 (रात 11:59) तक; शुल्क 2 जनवरी 2027 तक (ojas.gujarat.gov.in)'
+        ),
+        'location': ('Block No. 2, First Floor, Karmayogi Bhavan, Sector 10-A', 'Gandhinagar', 'Gujarat', ''),
+        'qualification': 'graduate',
+        'state': 'Gujarat',
+        'title': 'GSSSB Technical Assistant Recruitment 2026: 25 Posts in ICT and e-Governance, Advt 456/202627',
+        'organization': 'gsssb',
+        'category': 'state-psc',
+        'vacancies': 25,
+        'application_start_date': datetime.date(2026, 12, 16),
+        'application_end_date': datetime.date(2026, 12, 30),
+        'exam_date': None,
+        'max_age': 37,
+        'min_age': 18,
+        'salary_min': Decimal('49600'),
+        'salary_max': None,
+        'application_fee': Decimal('500'),
+        'application_link': 'https://ojas.gujarat.gov.in',
+        'meta_description': (
+            'GSSSB Technical Assistant 2026: 25 Class-3 posts (Advt 456/202627) for B.E. IT/CS, BCA or MCA, Rs 49,600 '
+            'fixed pay. Apply on OJAS by 30 Dec.'
+        ),
+        'eligibility': (
+            'Education: a Bachelor\'s degree in Engineering or Technology in Information Technology, Computer Science, '
+            'Computer Engineering, Electronics, Electronics and Communication, Computer Technology or Information and '
+            'Communication Technology; or a Bachelor of Computer Applications (BCA); or a Master\'s degree in Computer '
+            'Applications (MCA) or Science (IT), from a university set up by a central or state Act or a deemed '
+            'university. You also need adequate knowledge of Gujarati or Hindi or both, and basic computer knowledge '
+            'as laid down by the Gujarat government (a certificate from a training institute, a computer course, '
+            'computer as a subject in your degree or diploma, or Class 10 or 12 passed with computer).\n\n'
+            'Age on 30 December 2026: 18 to 37 years. Relaxation: 5 years for General women and for reserved-category '
+            'men (up to 42), 10 years for reserved-category women (up to 45), 10 to 20 years for candidates with '
+            'disabilities (up to 45), and service period plus 3 years for ex-servicemen. Reserved-category benefits '
+            'are only for candidates who belong to Gujarat. SEBC candidates need a non-creamy layer certificate and '
+            'EWS candidates an EWS certificate issued within the dates given in the notice.'
+        ),
+        'description': (
+            'The Gujarat Subordinate Service Selection Board (GSSSB), Gandhinagar, is recruiting Technical Assistants '
+            '(Class-3) for the office of the Director, ICT and e-Governance, under the Science and Technology '
+            'Department of Gujarat, through Advertisement No. 456/202627.\n\n'
+            'Posts: 25 in all: General 13, EWS 2, SEBC 6, SC 1 and ST 3. Of these, 7 are reserved for women (General '
+            '4, SEBC 2, ST 1). One post is for a candidate with low vision (40 to 80%), and two are counted for '
+            'ex-servicemen. The number of posts may change.\n\n'
+            'Pay: a fixed Rs 49,600 a month for the first five years. After five years of satisfactory service you '
+            'become eligible for regular appointment in Pay Level 7 (Rs 39,900 to Rs 1,26,600) of the 7th Pay '
+            'Commission, subject to the Supreme Court cases named in the notice.\n\n'
+            'Exam: one stage, a multiple-choice test on computer (CBRT) or OMR sheet, at the level of the required '
+            'qualification. One paper of 210 questions in 3 hours, in two parts. Part A (90 marks): reasoning and data '
+            'interpretation 30, quantitative aptitude 30, and the Indian Constitution, current affairs and Gujarati '
+            'and English comprehension 30. Part B (120 marks): questions on the subject of the post. A wrong answer '
+            'costs a quarter of the marks for that question. You need at least 40% in Part A and 40% in Part B '
+            'separately. About twice as many candidates as posts, by merit and category, are called for document '
+            'verification, and the selection list follows.\n\n'
+            'Fee: Rs 500 for General candidates; Rs 400 for all women, SEBC, SC, ST, EWS, candidates with '
+            'disabilities and ex-servicemen, plus the online transaction charge. The fee is refunded to candidates '
+            'who appear for the exam. It is not refunded if your form is rejected.\n\n'
+            'How to apply: apply online on ojas.gujarat.gov.in from 16 December 2026 (2:00 pm) to 30 December 2026 '
+            '(11:59 pm), and pay the fee online by 2 January 2027 (11:59 pm). Keep your certificates with you while '
+            'filling the form and enter details exactly as in them, because wrong details can lead to rejection. The '
+            'category cannot be changed after the form is confirmed. Exam dates and admit cards will be announced on '
+            'gsssb.gujarat.gov.in. For help, the GSSSB office number is 079-23258916.'
+        ),
+    },
 ]
 
 
