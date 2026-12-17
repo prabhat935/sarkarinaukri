@@ -3769,6 +3769,159 @@ VERIFIED_JOBS = [
             'officer entry helpline is 011 2405 1240.'
         ),
     },
+    {
+        'source': 'UPPBPB notice PRPB-B(Lipik Sanvarg)-01/2026 dated 17 Dec 2026 (36-page Hindi advertisement on uppbpb.gov.in)',
+        'slug': 'up-police-si-confidential-asi-clerk-accounts-2026',
+        'summary_hi': (
+            'पद: उ0प्र0 पुलिस उपनिरीक्षक (गोपनीय) 29, सहायक उपनिरीक्षक (लिपिक) 104, सहायक उपनिरीक्षक (लेखा) 18 – कुल 151 पद\n'
+            'वेतन: उपनिरीक्षक (गोपनीय) लेवल-6 (₹35,400–1,12,400); सहायक उपनिरीक्षक लेवल-5 (₹29,200–92,300)\n'
+            'योग्यता: स्नातक (लेखा पद के लिए वाणिज्य स्नातक); हिंदी/अंग्रेजी टंकण; NIELIT "ओ" लेवल; गोपनीय पद के लिए हिंदी आशुलिपि 80 शब्द प्रति मिनट\n'
+            'आयु (01 जुलाई 2026 को): 21 से 28 वर्ष; उ0प्र0 के आरक्षित वर्गों को 5 वर्ष की छूट\n'
+            'चयन: 400 अंकों की ऑफलाइन OMR लिखित परीक्षा, फिर अभिलेख संवीक्षा, शारीरिक मानक परीक्षण और टंकण/आशुलिपि परीक्षा\n'
+            'शुल्क: सामान्य/EWS/OBC ₹500; SC/ST ₹400\n'
+            'आवेदन: 18 दिसंबर 2026 से 17 जनवरी 2027 तक uppbpb.gov.in पर; पहले OTR जरूरी'
+        ),
+        'location': ('Tulsi Ganga Complex, 19-C Vidhan Sabha Marg', 'Lucknow', 'Uttar Pradesh', '226001'),
+        'qualification': 'graduate',
+        'state': 'Uttar Pradesh',
+        'title': 'UP Police SI Confidential, ASI Clerk and ASI Accounts Recruitment 2026 (151 Posts)',
+        'organization': 'upprb',
+        'category': 'police',
+        'vacancies': 151,
+        'application_start_date': datetime.date(2026, 12, 18),
+        'application_end_date': datetime.date(2027, 1, 17),
+        'exam_date': None,
+        'max_age': 28,
+        'min_age': 21,
+        'salary_min': Decimal('29200'),
+        'salary_max': Decimal('112400'),
+        'application_fee': Decimal('500'),
+        'application_link': 'https://uppbpb.gov.in',
+        'meta_description': (
+            'UP Police SI Confidential 29, ASI Clerk 104, ASI Accounts 18: 151 posts. Graduate with typing and O level. '
+            'Apply 18 Dec 2026 to 17 Jan 2027.'
+        ),
+        'eligibility': (
+            'Education: a graduate degree from a recognised university for SI (Confidential) and ASI (Clerk); a '
+            'commerce degree, or a postgraduate diploma in accountancy, for ASI (Accounts). You must hold the '
+            'qualification when you apply; candidates still appearing are not eligible.\n\n'
+            'Typing and shorthand: SI (Confidential) and ASI (Clerk) need Hindi typing at 25 words a minute '
+            '(Inscript keyboard, Unicode) and English typing at 30 words a minute; SI (Confidential) also needs Hindi '
+            'shorthand at 80 words a minute; ASI (Accounts) needs Hindi typing at 15 words a minute. The board '
+            'passes candidates at 85% accuracy.\n\n'
+            'Computer: the NIELIT (formerly DOEACC) "O" level certificate, or a qualification the government '
+            'treats as equivalent, is required for all three posts. Preference goes to candidates with a higher '
+            'NIELIT certificate or a computer degree, a law degree, two years in the Territorial Army or an NCC "B" '
+            'certificate.\n\n'
+            'Age: 21 to 28 years on 1 July 2026, that is, born between 1 July 1998 and 1 July 2005 for General and '
+            'EWS candidates. SC, ST and OBC candidates who are natives of Uttar Pradesh, and UP state government '
+            'employees, get 5 years more (born from 1 July 1993). UP ex-servicemen get 3 years after deducting '
+            'their service.\n\n'
+            'Physical standards (checked, not scored): men need a height of 163 cm (156 cm for ST) and a chest of '
+            '77-82 cm (75-80 cm for ST), with at least 5 cm expansion; women need 150 cm (145 cm for ST) and a '
+            'weight of at least 40 kg. Both men and women can apply.'
+        ),
+        'description': (
+            'The Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB), Lucknow, has advertised 151 '
+            'ministerial posts in UP Police under notice PRPB-B(Lipik Sanvarg)-01/2026 dated 17 December 2026: Sub '
+            'Inspector (Confidential) 29 posts, Assistant Sub Inspector (Clerk) 104 posts and Assistant Sub '
+            'Inspector (Accounts) 18 posts, all Group C.\n\n'
+            'Posts by category: SI (Confidential) UR 14, EWS 2, OBC 7, SC 6. ASI (Clerk) UR 43, EWS 10, OBC 28, SC '
+            '21, ST 2. ASI (Accounts) UR 10, EWS 1, OBC 4, SC 3.\n\n'
+            'Pay: SI (Confidential) is in pay level 6 (Rs 35,400 to 1,12,400, grade pay 4200); the two ASI posts '
+            'are in level 5 (Rs 29,200 to 92,300, grade pay 2800).\n\n'
+            'How to apply: complete the One Time Registration (OTR) on uppbpb.gov.in first, then apply online '
+            'from 18 December 2026 to 17 January 2027. The fee must be paid by 17 January, and 20 January 2027 is '
+            'the last date for fee adjustment. Fee: Rs 500 for General, EWS and OBC candidates and Rs 400 for SC and '
+            'ST candidates. Upload your educational and reservation certificates with the form, and give your '
+            'order of preference for the posts carefully: it cannot be changed later, and posts are allotted on '
+            'merit and that order.\n\n'
+            'Written exam: a 400-mark offline OMR test of 200 objective questions in 2 hours 30 minutes, in four '
+            'sections of 50 questions and 100 marks each: General Hindi and Computer Knowledge; General Knowledge '
+            'and Current Affairs; Numerical and Mental Ability; and Mental Aptitude, Intelligence and Reasoning. '
+            'You need at least 35% in each section and 40% overall. Questions other than General Hindi are in Hindi '
+            'and English. If the exam runs in more than one shift, marks are normalised. The board publishes an '
+            'answer key online and invites objections before the final key.\n\n'
+            'After the written exam: successful candidates are called for document verification and the physical '
+            'standards test, both qualifying, and the board will announce the computer typing and shorthand test '
+            'procedure on its website. Selection follows the Uttar Pradesh Police Clerical, Accounts and '
+            'Confidential Assistant Cadre Service Rules, 2015, as amended. Exam dates and admit cards will be '
+            'posted on uppbpb.gov.in.'
+        ),
+    },
+    {
+        'source': 'UKSSSC Advt. No. 87/UKSSSC/2026 dated 1 Dec 2026, Graduate Level (Group C), 34-page Hindi PDF on sssc.uk.gov.in',
+        'slug': 'uksssc-graduate-level-293-posts-advt-87-2026',
+        'summary_hi': (
+            'पद: स्नातक स्तरीय (समूह ग) कुल 293 पद – ग्राम पंचायत विकास अधिकारी 91, सुपरवाइजर 76, राजस्व उप निरीक्षक (पटवारी) 60, कार्यालय सहायक-तृतीय 30, सहायक समाज कल्याण अधिकारी 18 व अन्य (विज्ञापन 87/2026)\n'
+            'योग्यता: स्नातक; पद के अनुसार अतिरिक्त योग्यता (जैसे हिंदी टंकण 4000 की-डिप्रेशन प्रति घंटा)\n'
+            'आयु (01 जुलाई 2026 को): पटवारी 21–28, लेखपाल 21–35, अन्य पद 21–42 वर्ष; उत्तराखण्ड के SC/ST/OBC को 5 वर्ष की छूट\n'
+            'वेतन: लेवल-2 से लेवल-7 (₹19,900 से ₹1,42,400), पद के अनुसार\n'
+            'चयन: 100 अंकों की ऑफलाइन वस्तुनिष्ठ परीक्षा (2 घंटे, गलत उत्तर पर 1/4 अंक कटेगा); पटवारी/लेखपाल के लिए शारीरिक परीक्षा, कुछ पदों के लिए टंकण परीक्षा\n'
+            'आवेदन: 11 दिसंबर 2026 से 10 जनवरी 2027 तक sssc.uk.gov.in पर; संशोधन 13 से 15 जनवरी 2027\n'
+            'परीक्षा: संभावित 23 मई 2027'
+        ),
+        'location': ('Thano Road, near Maharana Pratap Sports College, Raipur', 'Dehradun', 'Uttarakhand', '248008'),
+        'qualification': 'graduate',
+        'title': 'UKSSSC Graduate Level Recruitment 2026 (293 Posts: Patwari, Lekhpal, VDO, Supervisor and More)',
+        'organization': 'uksssc',
+        'category': 'state-psc',
+        'state': 'Uttarakhand',
+        'vacancies': 293,
+        'application_start_date': datetime.date(2026, 12, 11),
+        'application_end_date': datetime.date(2027, 1, 10),
+        'exam_date': datetime.date(2027, 5, 23),
+        'max_age': 42,
+        'min_age': 21,
+        'salary_min': Decimal('19900'),
+        'salary_max': Decimal('142400'),
+        'application_fee': None,
+        'application_link': 'https://sssc.uk.gov.in',
+        'meta_description': (
+            'UKSSSC Advt 87/2026: 293 graduate level posts incl. Patwari, Lekhpal, Gram Panchayat VDO, Supervisor. '
+            'Apply 11 Dec 2026 to 10 Jan 2027.'
+        ),
+        'eligibility': (
+            'Education: a graduate degree for every post, with extra requirements for some. Assistant Review '
+            'Officer needs Hindi typing on a computer at 4,000 key depressions an hour (the Governor\'s Secretariat '
+            'post also asks for a computer diploma or NIELIT O level), and some welfare posts need particular subjects '
+            'in the degree. Check the exact qualification for your post in the advertisement.\n\n'
+            'Age on 1 July 2026: Revenue Sub Inspector (Patwari) 21 to 28 (born 2 July 1998 to 1 July 2005); '
+            'Revenue Sub Inspector (Lekhpal) 21 to 35 (born 2 July 1991 to 1 July 2005); all other posts 21 to 42 '
+            '(born 2 July 1984 to 1 July 2005). SC, ST and OBC candidates of Uttarakhand get 5 years more and '
+            'disabled candidates 10 years.\n\n'
+            'Uttarakhand link: as for other Group C posts outside UKPSC, you need one of these: registration at '
+            'an employment exchange in Uttarakhand by the last date, an Uttarakhand domicile or permanent residence '
+            'certificate, or Class 10 and 12 passed from institutions in Uttarakhand. Preference goes to candidates '
+            'with two years in the Territorial Army or an NCC B certificate.'
+        ),
+        'description': (
+            'The Uttarakhand Subordinate Service Selection Commission (UKSSSC) has advertised 293 graduate-level '
+            'Group C posts in various state departments under Advertisement No. 87/UKSSSC/2026, dated 1 December '
+            '2026.\n\n'
+            'Posts: Gram Panchayat Vikas Adhikari (Panchayati Raj, various districts) 91; Supervisor (Women '
+            'Empowerment and Child Development) 76; Revenue Sub Inspector (Patwari) 60, in Chamoli 21, Bageshwar 21, '
+            'Pithoragarh 8, Pauri 6 and Nainital 4; Office Assistant III 30 (UJVN Ltd 20, Power Transmission '
+            'Corporation of Uttarakhand 10); Assistant Social Welfare Officer 18; Assistant Minority Welfare Officer '
+            '4; Weaving Teacher 5 and Salesman 3 (Khadi and Village Industries Board); Hostel Superintendent 2; '
+            'Revenue Sub Inspector (Lekhpal) 2 (Pauri and Nainital); and Assistant Review Officer 2 (Governor\'s '
+            'Secretariat and the State Information Commission).\n\n'
+            'Pay: from level 2 (Rs 19,900 to 63,200, Salesman) up to level 7 (Rs 44,900 to 1,42,400, Assistant '
+            'Review Officer at the Governor\'s Secretariat). Most posts, including Patwari, Supervisor and Assistant '
+            'Social Welfare Officer, are in level 5 (Rs 29,200 to 92,300); Gram Panchayat Vikas Adhikari and Office '
+            'Assistant III are in level 4.\n\n'
+            'How to apply: online on sssc.uk.gov.in from 11 December 2026 to 10 January 2027; corrections from 13 to '
+            '15 January 2027. Register with your Aadhaar number and upload your high school certificate and both '
+            'sides of your Aadhaar card to verify name and date of birth, plus your reservation certificates and, '
+            'for posts with physical tests, the hill-area certificate if you claim a relaxation. Pay the fee online '
+            'by card, net banking or UPI; the fee for each category is given in the advertisement.\n\n'
+            'Selection: a 100-mark offline objective test of 2 hours on an OMR sheet, with a quarter mark deducted '
+            'for each wrong answer. The commission gives the tentative exam date as 23 May 2027. UR, EWS and OBC '
+            'candidates need 45% and SC and ST candidates 35% to qualify. Patwari and Lekhpal candidates who pass '
+            'take a physical standards and efficiency test, and for Assistant Review Officer and Office Assistant III '
+            'a qualifying typing test is held for four times the number of vacancies, chosen on written-test merit.'
+        ),
+    },
 ]
 
 

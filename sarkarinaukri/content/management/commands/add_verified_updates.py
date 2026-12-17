@@ -1513,10 +1513,184 @@ RESULTS = [
             'वेतन: तकनीशियन-बी ₹21,700 (लेवल 3), चालक ₹19,900 (लेवल 2) मूल वेतन + भत्ते'
         ),
     },
+    {
+        # Source: ibps.in/index.php/clerical-cadre-xvi/ - "17 Dec 2026 Result Status of Online Preliminary
+        # Examination for CRP-CSA-XVI" (login link); Notification for CRP-CSA-XVI dated 01.08.2026 (age, exam
+        # pattern, penalty, tentative schedule: Main December 2026, provisional allotment March 2027);
+        # Corrigendum and Annexure I updated vacancies as on 29.09.2026 (state totals summed by us: 11,663,
+        # Union Bank of India not reported)
+        'slug': 'ibps-clerk-csa-xvi-prelims-result-2026',
+        'exam_name': 'IBPS Clerk (CRP CSA-XVI) Prelims Result 2026: Status Out, Mains Next',
+        'organization': 'ibps',
+        'category': 'bank',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 17),
+        'total_posts': 11663,
+        'result_pdf_link': 'https://www.ibps.in/index.php/clerical-cadre-xvi/',
+        'meta_description': (
+            'IBPS Clerk CSA-XVI prelims result out on 17 Dec 2026. How to check, Mains pattern (160 questions, '
+            '200 marks) and 11,663 vacancies by state.'
+        ),
+        'description': (
+            'The Institute of Banking Personnel Selection (IBPS) published the result of the online preliminary '
+            'examination of CRP CSA-XVI, its common recruitment of Customer Service Associates (clerks) for the '
+            'public sector banks for the vacancy year 2027-28, on 17 December 2026. The result is shown as a '
+            'result status: log in through the link "Result Status of Online Preliminary Examination for '
+            'CRP-CSA-XVI" on the CRP CSA-XVI page of ibps.in with your registration details, and the page tells '
+            'you whether you are shortlisted for the Main examination.\n\n'
+            'Main examination: the notification of 1 August 2026 gives December 2026 for the online Main '
+            'examination. Shortlisted candidates should watch the same IBPS page for the Main call letter and the '
+            'information handout. Provisional allotment to banks is planned for March 2027.\n\n'
+            'Main exam pattern (160 questions, 200 marks, 2 hours 5 minutes, each test separately timed): '
+            'General/Financial Awareness 40 questions, 50 marks, 20 minutes; General English 40 questions, 40 '
+            'marks, 35 minutes; Reasoning Ability 40 questions, 60 marks, 35 minutes; Quantitative Aptitude 40 '
+            'questions, 50 marks, 35 minutes. A quarter of the marks of a question is deducted for each wrong '
+            'answer; a blank answer loses nothing. You need a minimum score in each test and in total, and the '
+            'cut-offs are fixed state by state according to the vacancies.\n\n'
+            'Only the Main exam counts for merit: the prelims (English 30, Numerical Ability 35 and Reasoning 35 '
+            'questions, 100 marks in one hour) is qualifying, and final merit and allotment are based on the '
+            'marks of the Main examination alone, on merit-cum-preference. IBPS says Main scores will not be '
+            'shared before provisional allotment is complete. Candidates must also be proficient in the official '
+            'language of the state they applied for; the allotted bank can hold a local language test.\n\n'
+            'Vacancies: IBPS updated the indicative vacancies on 29 September 2026. Adding up the state totals in '
+            'that Annexure I gives 11,663 posts (Union Bank of India did not report its numbers). The largest '
+            'are Uttar Pradesh 1,752, Karnataka 1,458, Maharashtra 1,062, West Bengal 951, Gujarat 761, Tamil '
+            'Nadu 698 and Madhya Pradesh 576; Bihar has 491, Punjab 487, Delhi 421, Rajasthan 410, Haryana 199 '
+            'and Uttarakhand 146. IBPS notes that allotment depends on the actual vacancies the banks report.\n\n'
+            'Eligibility reminder: age 20 to 28 years on 1 August 2026 (born between 2 August 1998 and 1 August '
+            '2006), with the usual relaxation for reserved categories, and a graduate degree.'
+        ),
+        'summary_hi': (
+            'परीक्षा: IBPS क्लर्क (CRP CSA-XVI), सार्वजनिक क्षेत्र के बैंकों में ग्राहक सेवा सहयोगी, रिक्ति वर्ष 2027-28\n'
+            'परिणाम: प्रारंभिक परीक्षा का रिजल्ट स्टेटस 17 दिसंबर 2026 को जारी\n'
+            'कैसे देखें: ibps.in पर CRP CSA-XVI पेज के "Result Status" लिंक से अपने रजिस्ट्रेशन विवरण डालकर\n'
+            'मुख्य परीक्षा: दिसंबर 2026 (अधिसूचना के अनुसार); कॉल लेटर इसी पेज पर\n'
+            'मुख्य परीक्षा पैटर्न: 160 प्रश्न, 200 अंक, 2 घंटे 5 मिनट; गलत उत्तर पर 1/4 अंक कटेंगे\n'
+            'मेरिट: केवल मुख्य परीक्षा के अंकों से; प्रारंभिक परीक्षा केवल क्वालिफाइंग\n'
+            'रिक्तियाँ: लगभग 11,663 (29 सितंबर की सूची, हमारी गिनती); उत्तर प्रदेश 1,752, बिहार 491, राजस्थान 410, मध्य प्रदेश 576'
+        ),
+    },
+    {
+        # Source: rpsc.rajasthan.gov.in - Press Note dated 16-12-2026 on exam district information and admit card for
+        # Assistant Prosecution Officer Comp. (Mains) Exam 2026 (Home Dept, Prosecution): Paper I Law 27-12-2026
+        # 10 am-1 pm, Paper II Language 3:30-5:30 pm; district info on SSO portal from 20-12-2026; admit card
+        # 24-12-2026; entry closes 60 minutes before each session
+        'slug': 'rpsc-apo-mains-2026-exam-date',
+        'exam_name': 'RPSC APO Mains Exam Date 2026: 27 December, Admit Card on 24 December',
+        'organization': 'rpsc',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 16),
+        'total_posts': None,
+        'result_pdf_link': 'https://rpsc.rajasthan.gov.in',
+        'meta_description': (
+            'RPSC Assistant Prosecution Officer Mains 2026 on 27 Dec: Law paper 10 am, Language paper 3:30 pm. '
+            'Exam district from 20 Dec, admit card 24 Dec.'
+        ),
+        'description': (
+            'The Rajasthan Public Service Commission (RPSC), Ajmer, will hold the main examination of the Assistant '
+            'Prosecution Officer Competitive Examination 2026 (Home Department, Prosecution) on Sunday 27 December '
+            '2026, according to its press note of 16 December 2026.\n\n'
+            'Timetable: Paper I (Law) from 10:00 am to 1:00 pm, and Paper II (Language) from 3:30 pm to 5:30 pm, on '
+            'the same day.\n\n'
+            'Exam district and admit card: candidates can see the exam district allotted to them from 20 December '
+            '2026 by logging in to the SSO portal (sso.rajasthan.gov.in). Admit cards will be uploaded on 24 '
+            'December 2026 on the RPSC website and the SSO portal.\n\n'
+            'Reporting: entry to the exam centre closes 60 minutes before each session starts, so for Paper I you '
+            'must be inside by 9:00 am and for Paper II by 2:30 pm. Carry the admit card and an original photo '
+            'identity card, and read the instructions printed on the admit card.'
+        ),
+        'summary_hi': (
+            'परीक्षा: RPSC सहायक अभियोजन अधिकारी (APO) प्रतियोगी (मुख्य) परीक्षा 2026, गृह विभाग (अभियोजन)\n'
+            'तिथि: 27 दिसंबर 2026\n'
+            'समय: प्रश्न-पत्र I (विधि) सुबह 10 से 1 बजे; प्रश्न-पत्र II (भाषा) दोपहर 3:30 से 5:30 बजे\n'
+            'परीक्षा जिला: 20 दिसंबर 2026 से SSO पोर्टल पर\n'
+            'प्रवेश-पत्र: 24 दिसंबर 2026 को RPSC वेबसाइट और SSO पोर्टल पर\n'
+            'प्रवेश: हर सत्र शुरू होने से 60 मिनट पहले तक ही'
+        ),
+    },
+    {
+        # Source: rpsc.rajasthan.gov.in - Press Note dated 06-12-2026 on online objections to the model answer key of
+        # Raj. State and Sub. Services Comb. Comp. (Pre.) Exam 2026 (GK and GS), held 06-12-2026: objections
+        # 07-12-2026 to 09-12-2026 midnight on the Recruitment Portal via SSO, Rs 100 per question plus service
+        # charge, with proof from standard books, only once; helpline recruitmenthelpdesk@rajasthan.gov.in
+        'slug': 'rpsc-ras-pre-2026-answer-key',
+        'exam_name': 'RPSC RAS Pre 2026 Answer Key: Objection Window Closed',
+        'organization': 'rpsc',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 6),
+        'total_posts': None,
+        'result_pdf_link': 'https://rpsc.rajasthan.gov.in',
+        'meta_description': (
+            'RPSC RAS/RTS Pre 2026 (6 Dec) model answer key: objections ran 7 to 9 Dec at Rs 100 per question. '
+            'What happens next.'
+        ),
+        'description': (
+            'The Rajasthan Public Service Commission (RPSC) held the Rajasthan State and Subordinate Services '
+            'Combined Competitive (Preliminary) Examination 2026, the RAS/RTS prelims, on 6 December 2026 and put the '
+            'model answer key of the General Knowledge and General Science paper on its website the same day, along '
+            'with the question paper.\n\n'
+            'Objections (now closed): candidates could object online from 7 December to midnight on 9 December 2026, '
+            'by logging in to the SSO portal, choosing the Recruitment Portal and using the "Question Objection" '
+            'link. The fee was Rs 100 per question plus service charge, payable at an e-Mitra kiosk or through the '
+            'portal\'s payment gateway, and not refundable. Objections had to follow the question order of the '
+            'model question paper on the website and be backed by proof from standard, authentic books; objections '
+            'without proof, sent any other way, or by people who did not take the exam were not to be considered, '
+            'and each candidate could object only once.\n\n'
+            'What next: after deciding the objections, RPSC publishes the final answer key and then the prelims '
+            'result. Watch the RPSC website (rpsc.rajasthan.gov.in) for both.'
+        ),
+        'summary_hi': (
+            'परीक्षा: राजस्थान राज्य एवं अधीनस्थ सेवाएं संयुक्त प्रतियोगी (प्रारंभिक) परीक्षा 2026 (RAS/RTS प्री), 6 दिसंबर 2026\n'
+            'मॉडल उत्तर कुंजी: 6 दिसंबर 2026 को RPSC वेबसाइट पर, प्रश्न-पत्र सहित\n'
+            'आपत्ति: 7 से 9 दिसंबर 2026 रात 12 बजे तक थी (अब बंद); SSO पोर्टल के Recruitment Portal से\n'
+            'शुल्क: प्रति प्रश्न ₹100 + सेवा शुल्क; मानक पुस्तकों का प्रमाण जरूरी था\n'
+            'आगे: आपत्तियों के निस्तारण के बाद अंतिम उत्तर कुंजी और प्री परिणाम RPSC वेबसाइट पर'
+        ),
+    },
 ]
 
 
 ADMIT_CARDS = [
+    {
+        # Source: hssc.gov.in - "Notice to the candidates for Physical Measurement Test (PMT) for various posts
+        # against Advertisement No. 01/2026, Category No. 01, 02 and 03 of Police Department, Haryana" dated
+        # 15.12.2026 (170 pages): reserved-category candidates scoring above the General cut-off called
+        # provisionally under the High Court order of 04.05.2026 in CWP 12488 of 2026 (Koshal Kumar vs State of
+        # Haryana); PMT from 18.12.2026, first 7 days male candidates, 4 batches a day; admit card on
+        # adv012026.hryssc.com
+        'slug': 'hssc-police-constable-advt-01-2026-pmt-admit-card',
+        'exam_name': 'HSSC Police Constable PMT 2026 (Advt 01/2026): Extra Reserved-Category Candidates from 18 December',
+        'organization': 'hssc',
+        'category': 'police',
+        'exam_date': datetime.date(2026, 12, 18),
+        'admit_card_date': datetime.date(2026, 12, 15),
+        'download_link': 'https://adv012026.hryssc.com/',
+        'exam_duration': 'One batch',
+        'description': (
+            'The Haryana Staff Selection Commission (HSSC) has called more candidates for the Physical Measurement '
+            'Test (PMT) of the Haryana Police constable recruitment, Advertisement No. 01/2026: Category 01 Male '
+            'Constable (General Duty), Category 02 Female Constable (General Duty) and Category 03 Male Constable '
+            '(Government Railway Police). The notice is dated 15 December 2026.\n\n'
+            'Who is called: following the Punjab and Haryana High Court\'s order of 4 May 2026 (CWP No. 12488 of '
+            '2026, Koshal Kumar and others vs State of Haryana, with connected cases), HSSC is provisionally calling '
+            'reserved-category candidates who scored more than the cut-off marks of the General category. Their '
+            'CET registration numbers are listed in ascending order for each post in the notice on hssc.gov.in. The '
+            'shortlisting is subject to the final outcome of the court cases, and HSSC may correct any error later.\n\n'
+            'PMT schedule: the PMT starts on 18 December 2026. The notice gives the schedule of male candidates for '
+            'the first seven days, in four batches a day at 8:00 am, 10:00 am, 12:00 noon and 2:00 pm, with no entry '
+            'more than 30 minutes after the batch time. Find your batch by your registration number in Annexure A '
+            'of the notice. The schedule for the remaining candidates, including women, will be published later.\n\n'
+            'Admit card: download the provisional admit card from the link for Advertisement 01/2026, '
+            'adv012026.hryssc.com, and carry it with a photo ID to the PMT.'
+        ),
+        'instructions': (
+            'Check your batch date and time in Annexure A of the HSSC notice before you travel.\n'
+            'Reach well before your batch time: entry closes 30 minutes after it.\n'
+            'Carry the provisional admit card and an original photo identity card.'
+        ),
+    },
     {
         # Source: RSSB notice P.8(163)RSSB/Pa-Aa/Li-Gre-II/Kani-Saha-Sa-Si-Bha-Pariksha/2026, RajKaj 25830302 (4 pages,
         # rssb.rajasthan.gov.in/storage/news_item/1796901648.pdf) - "LDC Grade II / Junior Assistant 2026: Typing
