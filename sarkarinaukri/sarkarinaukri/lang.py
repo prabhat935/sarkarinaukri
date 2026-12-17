@@ -115,6 +115,7 @@ HI = {
     'All Notices': 'सभी सूचनाएँ',
     'Exam Guides by Topic': 'विषय के अनुसार परीक्षा गाइड',
     'All Guides': 'सभी गाइड',
+    'View all': 'सभी देखें',
     "Recently Closed: What's Next": 'हाल ही में बंद: आगे क्या',
     'About Sarkari Naukri': 'सरकारी नौकरी (Sarkari Naukri) के बारे में',
     'hp_about': ('सरकारी नौकरी (Sarkari Naukri) पूरे भारत के छात्रों के लिए केंद्र और राज्य सरकार की नौकरियाँ, परिणाम और '

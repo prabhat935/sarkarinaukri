@@ -72,6 +72,9 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
 .guides-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); border-top:1px solid var(--border); }
 .guides-topic { padding:9px 11px 6px; font-size:.75rem; font-weight:800; color:#4338ca; text-transform:uppercase; letter-spacing:.4px; border-bottom:1px solid var(--n-150); }
 .guides-topic span { color:#9ca3af; font-weight:600; }
+.guides-grid .sbody-col { display:flex; flex-direction:column; }
+.guides-more { margin-top:auto; padding:8px 11px; font-size:.78rem; font-weight:700; color:#1d4f91; text-decoration:none; border-top:1px solid var(--n-150); }
+.guides-more:hover { text-decoration:underline; }
 @media (max-width: 900px) { .qual-grid { grid-template-columns:repeat(3,1fr); } }
 @media (max-width: 560px) {
   .qual-grid { grid-template-columns:repeat(2,1fr); }
@@ -354,12 +357,13 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
             <div class="guides-grid">
                 {% for group in guides_by_topic %}
                 <div class="sbody-col">
-                    <div class="guides-topic"><i class="fas {{ group.icon }}"></i> {{ group.label }} <span>({{ group.articles|length }})</span></div>
+                    <div class="guides-topic"><i class="fas {{ group.icon }}"></i> {{ group.label }} <span>({{ group.total }})</span></div>
                     {% for article in group.articles %}
                     <div class="section-box-row">
                         <a href="{% url 'article_detail' article.slug %}" class="sbr-link">{{ article.title }}</a>
                     </div>
                     {% endfor %}
+                    <a href="{% url 'article_list' %}?category={{ group.key }}" class="guides-more">{% t "View all" %} {{ group.total }} &raquo;</a>
                 </div>
                 {% endfor %}
             </div>

@@ -202,12 +202,21 @@ GUIDE_TOPICS = [
 ]
 
 
+GUIDES_PER_TOPIC_MIN, GUIDES_PER_TOPIC_MAX = 5, 8
+
+
 def guides_by_topic():
-    """Every published guide, grouped by topic, newest first."""
+    """Published guides grouped by topic, newest first. Every column shows the same number of guides
+    (the smallest topic's count, kept between 5 and 8) so the columns line up; each column links to
+    its full list."""
     articles = list(Article.published())
     groups = []
     for key, label, icon in GUIDE_TOPICS:
         items = [a for a in articles if a.category == key]
         if items:
-            groups.append({'key': key, 'label': label, 'icon': icon, 'articles': items})
+            groups.append({'key': key, 'label': label, 'icon': icon, 'articles': items, 'total': len(items)})
+    if groups:
+        shown = max(GUIDES_PER_TOPIC_MIN, min(GUIDES_PER_TOPIC_MAX, min(g['total'] for g in groups)))
+        for g in groups:
+            g['articles'] = g['articles'][:shown]
     return groups
