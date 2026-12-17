@@ -143,6 +143,19 @@ class JobDetailView(GoneIfThinMixin, DetailView):
         context['related_jobs'] = written_up_jobs(JobPosting.open_jobs().filter(
             organization=job.organization
         ).exclude(pk=job.pk))[:5]
+
+        # Closed job: point visitors to this body's later stages on the site and to open jobs like it
+        if not job.is_open:
+            from .models import ExamResult, AdmitCard
+            updates = [('result', r) for r in ExamResult.listed(
+                ExamResult.objects.filter(organization=job.organization).order_by('-created_at'))[:3]]
+            updates += [('admit', a) for a in AdmitCard.listed(
+                AdmitCard.objects.filter(organization=job.organization).order_by('-created_at'))[:3]]
+            context['org_updates'] = updates
+            similar = JobPosting.open_jobs().exclude(organization=job.organization)
+            if job.exam_category_id:
+                similar = similar.filter(exam_category=job.exam_category)
+            context['open_similar'] = written_up_jobs(similar.order_by('application_end_date'))[:4]
         
         # Check if user has saved this job
         if self.request.user.is_authenticated:

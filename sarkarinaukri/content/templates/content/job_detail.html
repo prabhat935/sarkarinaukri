@@ -89,6 +89,32 @@
                         <div class="detail-card-body">
                             <h1 class="detail-title">{{ job.title }}</h1>
 
+                            {% if not job.is_open and job.application_end_date %}
+                            <style>
+                            .closed-box { background:#f8fafc; border:1px solid #cbd5e1; border-left:5px solid #64748b; border-radius:10px; padding:12px 16px; margin:12px 0; color:#1e293b; line-height:1.6; font-size:.95rem; }
+                            .closed-box strong { color:#334155; }
+                            .closed-box ul { margin:6px 0 0; padding-left:20px; }
+                            .closed-box h2 { font-size:1rem; margin:10px 0 2px; color:#334155; }
+                            </style>
+                            <div class="closed-box" role="note">
+                                {% if hindi %}
+                                <strong><i class="fas fa-lock"></i> आवेदन {{ job.application_end_date|date:"j M Y" }} को बंद हो चुके हैं।</strong>
+                                अब इस भर्ती में आवेदन नहीं किया जा सकता। जिन्होंने आवेदन किया है, उनके लिए आगे की सूचनाएँ (एडमिट कार्ड, परीक्षा, परिणाम) {{ job.organization }} की आधिकारिक वेबसाइट पर आएँगी; जारी होने पर हम उन्हें यहाँ भी जोड़ते हैं।
+                                {% else %}
+                                <strong><i class="fas fa-lock"></i> Applications closed on {{ job.application_end_date|date:"j M Y" }}.</strong>
+                                You can no longer apply for this recruitment. If you applied, the next steps (admit card, exam, result) will be announced on the official website of {{ job.organization }}; we add them to this site too when they come out.
+                                {% endif %}
+                                {% if org_updates %}
+                                <h2>{% if hindi %}{{ job.organization }} की ताज़ा सूचनाएँ{% else %}Latest from {{ job.organization }} on this site{% endif %}</h2>
+                                <ul>{% for kind, item in org_updates %}<li><a href="{% if kind == 'result' %}{% url 'result_detail' item.pk %}{% else %}{% url 'admit_card_detail' item.pk %}{% endif %}">{{ item.exam_name }}</a></li>{% endfor %}</ul>
+                                {% endif %}
+                                {% if open_similar %}
+                                <h2>{% if hindi %}इसी तरह की भर्तियाँ जिनमें अभी आवेदन चालू है{% else %}Similar jobs still open{% endif %}</h2>
+                                <ul>{% for o in open_similar %}<li><a href="{% url 'job_detail' o.pk %}">{{ o.title }}</a>{% if o.application_end_date %} &middot; {% if hindi %}अंतिम तिथि{% else %}last date{% endif %} {{ o.application_end_date|date:"j M Y" }}{% endif %}</li>{% endfor %}</ul>
+                                {% endif %}
+                            </div>
+                            {% endif %}
+
                             {% if job.update_note %}
                             <div class="upd-note" role="note">
                                 <strong><i class="fas fa-bell"></i> {% t "Update" %}{% if job.update_date %} ({{ job.update_date|date:"j M Y" }}){% endif %}:</strong>

@@ -52,6 +52,9 @@ GK = [
     'modern-india-freedom-struggle-gk-practice',
     'indian-polity-basics-gk-practice',
     'indian-geography-gk-practice',
+    'general-science-physics-gk-practice',
+    'general-science-chemistry-gk-practice',
+    'general-science-biology-gk-practice',
 ]
 
 EXAM_SKILLS = [

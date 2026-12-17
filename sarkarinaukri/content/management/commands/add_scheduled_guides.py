@@ -4116,6 +4116,303 @@ LCM of 10 and 15 = 30 units. A and B together do 3 units a day; A alone does 2. 
 <p>Study geography with a blank map of India: mark the states the Tropic of Cancer crosses, the main rivers and the national parks, and redraw it from memory every week. Learn the lists in this tutorial, then follow the news for new protected areas and UNESCO sites using our guide to <a href="/content/guides/current-affairs-government-exams-best-sources/">current affairs sources</a>.</p>
 """,
     },
+    {
+        'title': 'General Science Physics for Railway, SSC and Police Exams: Units, Motion, Heat, Light, Sound, Electricity and 15 Practice Questions',
+        'slug': 'general-science-physics-gk-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2027, 1, 25),
+        'excerpt': 'Physics questions in railway, SSC and police exams test units, laws of motion, heat, light, sound and electricity. Revise the facts asked most often at NCERT level, then try 15 practice questions.',
+        'meta_description': "General science physics for railway, SSC and police exams: SI units, Newton's laws, heat, light, sound and electricity, with 15 practice questions.",
+        'content': """<p>General science is part of the general awareness or general studies paper in railway exams (the RRB NTPC, Group D and ALP notices name it separately), in SSC exams and in most state police exams. Physics questions are short and factual: units, laws of motion, heat, light, sound and electricity. This tutorial covers the points asked most often, at the level of NCERT class 6 to 10 science, and ends with fifteen practice questions with answers.</p>
+
+<h2>1. Units and Measurement</h2>
+<ul>
+<li>The SI system has <strong>seven base units</strong>: metre (length), kilogram (mass), second (time), ampere (electric current), kelvin (temperature), mole (amount of substance) and candela (luminous intensity).</li>
+<li>Other units are built from these. Force is measured in <strong>newton</strong>, work and energy in <strong>joule</strong>, power in <strong>watt</strong> and pressure in <strong>pascal</strong>.</li>
+<li>A <strong>light year</strong> is a unit of distance, not time: the distance light travels in one year.</li>
+<li>One horsepower is about <strong>746 watts</strong>.</li>
+</ul>
+
+<h2>2. Motion and Force</h2>
+<ul>
+<li><strong>Newton's first law</strong> (law of inertia): a body stays at rest or in uniform motion unless a force acts on it. Passengers fall forward when a bus brakes suddenly because of inertia.</li>
+<li><strong>Newton's second law</strong>: force equals mass multiplied by acceleration (F = m &times; a).</li>
+<li><strong>Newton's third law</strong>: every action has an equal and opposite reaction. Rockets, jet engines and the recoil of a gun follow it.</li>
+<li><strong>Momentum</strong> is mass multiplied by velocity.</li>
+<li>The acceleration due to gravity at the Earth's surface is about <strong>9.8 m/s<sup>2</sup></strong>. On the Moon it is about one-sixth, so a body weighs about one-sixth as much there; its <strong>mass does not change</strong>.</li>
+</ul>
+
+<h2>3. Work, Energy and Power</h2>
+<ul>
+<li>Work is done only when a force moves a body in the direction of the force. Its unit is the joule.</li>
+<li>A moving body has <strong>kinetic energy</strong>; a raised body or a stretched spring has <strong>potential energy</strong>. Energy changes form but is never created or destroyed.</li>
+<li>Power is the rate of doing work. Electricity bills count energy in <strong>kilowatt-hours</strong> (units): a 1,000-watt heater used for one hour uses one unit.</li>
+</ul>
+
+<h2>4. Heat and Temperature</h2>
+<ul>
+<li>To change Celsius to Fahrenheit: <strong>F = (9 &divide; 5) &times; C + 32</strong>. Normal body temperature is about <strong>37 &deg;C, or 98.6 &deg;F</strong>.</li>
+<li>Absolute zero is <strong>0 kelvin = &minus;273.15 &deg;C</strong>.</li>
+<li>Water is densest at <strong>4 &deg;C</strong>, which is why ponds freeze from the top and fish survive below the ice.</li>
+<li>Heat moves by <strong>conduction</strong> (through solids), <strong>convection</strong> (through liquids and gases, as in sea breezes) and <strong>radiation</strong> (needs no medium, as sunlight reaching the Earth).</li>
+</ul>
+
+<h2>5. Light</h2>
+<ul>
+<li>Light travels at about <strong>3 &times; 10<sup>8</sup> metres per second</strong> in vacuum.</li>
+<li>A <strong>concave mirror</strong> is used by dentists, in shaving mirrors and in torches and headlights; a <strong>convex mirror</strong> is used as a rear-view mirror.</li>
+<li><strong>Myopia</strong> (short-sight) is corrected with a concave lens and <strong>hypermetropia</strong> (long-sight) with a convex lens. Lens power is measured in <strong>dioptres</strong>.</li>
+<li>The splitting of white light into seven colours is <strong>dispersion</strong>; a rainbow forms by refraction, dispersion and internal reflection of sunlight in raindrops.</li>
+<li>The sky looks blue because air <strong>scatters</strong> blue light far more than red; the Sun looks red at sunrise and sunset because its light then crosses more air.</li>
+</ul>
+
+<h2>6. Sound</h2>
+<ul>
+<li>Sound needs a medium and <strong>cannot travel through a vacuum</strong>. It travels fastest in solids and slowest in gases; in air it covers roughly 340 metres a second.</li>
+<li>Humans hear roughly <strong>20 Hz to 20,000 Hz</strong>. Below this is <strong>infrasound</strong>; above it is <strong>ultrasound</strong>, used by bats, SONAR and medical scans.</li>
+<li>Loudness is measured in <strong>decibels</strong>. An echo is reflected sound.</li>
+</ul>
+
+<h2>7. Electricity and Magnetism</h2>
+<ul>
+<li><strong>Ohm's law</strong>: V = I &times; R. Resistance is measured in <strong>ohms</strong>.</li>
+<li>An <strong>ammeter</strong> is connected in series and a <strong>voltmeter</strong> in parallel.</li>
+<li>Household supply in India is <strong>220 V AC at 50 Hz</strong>. A <strong>fuse</strong> wire has a low melting point and breaks the circuit when too much current flows.</li>
+<li>An <strong>electric motor</strong> turns electrical energy into motion; a <strong>generator</strong> does the reverse using <strong>electromagnetic induction</strong>, discovered by Michael Faraday.</li>
+</ul>
+
+<h2>Practice Questions</h2>
+<p><strong>1.</strong> What is the SI unit of electric current?</p>
+<details><summary>Show answer</summary><p><strong>Ampere.</strong></p></details>
+<p><strong>2.</strong> Which law of motion is also called the law of inertia?</p>
+<details><summary>Show answer</summary><p>Newton's <strong>first</strong> law.</p></details>
+<p><strong>3.</strong> A rocket rising from its launch pad is an example of which law of motion?</p>
+<details><summary>Show answer</summary><p>Newton's <strong>third</strong> law: the exhaust gases are pushed down and the rocket is pushed up.</p></details>
+<p><strong>4.</strong> The kilowatt-hour (kWh) is a unit of what?</p>
+<details><summary>Show answer</summary><p><strong>Energy</strong> (1 kWh = 3.6 &times; 10<sup>6</sup> joules), not power.</p></details>
+<p><strong>5.</strong> At which temperature do the Celsius and Fahrenheit scales show the same reading?</p>
+<details><summary>Show answer</summary><p><strong>&minus;40</strong> degrees.</p></details>
+<p><strong>6.</strong> At what temperature does water have its highest density?</p>
+<details><summary>Show answer</summary><p><strong>4 &deg;C.</strong></p></details>
+<p><strong>7.</strong> Why does the sky look blue?</p>
+<details><summary>Show answer</summary><p>Because of the <strong>scattering</strong> of sunlight by the gases of the air; blue light is scattered much more than red.</p></details>
+<p><strong>8.</strong> Which mirror is used as the rear-view mirror of a vehicle?</p>
+<details><summary>Show answer</summary><p>A <strong>convex</strong> mirror, because it shows a wider field of view.</p></details>
+<p><strong>9.</strong> Which lens corrects short-sightedness (myopia)?</p>
+<details><summary>Show answer</summary><p>A <strong>concave</strong> (diverging) lens.</p></details>
+<p><strong>10.</strong> Can sound travel through a vacuum?</p>
+<details><summary>Show answer</summary><p><strong>No.</strong> Sound needs a medium such as air, water or a solid.</p></details>
+<p><strong>11.</strong> Sound with a frequency above 20,000 Hz is called what?</p>
+<details><summary>Show answer</summary><p><strong>Ultrasound.</strong> Bats and SONAR use it.</p></details>
+<p><strong>12.</strong> State Ohm's law as a formula.</p>
+<details><summary>Show answer</summary><p><strong>V = I &times; R</strong>: voltage equals current multiplied by resistance.</p></details>
+<p><strong>13.</strong> How is an ammeter connected in a circuit?</p>
+<details><summary>Show answer</summary><p>In <strong>series</strong>. A voltmeter is connected in parallel.</p></details>
+<p><strong>14.</strong> What is the voltage and frequency of household electricity in India?</p>
+<details><summary>Show answer</summary><p><strong>220 volts, 50 hertz.</strong></p></details>
+<p><strong>15.</strong> An electric generator works on which principle?</p>
+<details><summary>Show answer</summary><p><strong>Electromagnetic induction</strong>, discovered by Michael Faraday.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Mass and weight.</strong> Mass stays the same everywhere; weight changes with gravity.</li>
+<li><strong>Light year.</strong> It is a distance, not a time.</li>
+<li><strong>kWh and kW.</strong> The kilowatt is power; the kilowatt-hour is energy.</li>
+<li><strong>Which lens for which defect.</strong> Myopia: concave. Hypermetropia: convex.</li>
+</ul>
+
+<h2>How to Study</h2>
+<p>Read the NCERT science books of classes 6 to 10 chapter by chapter, and make a one-page sheet of units and their quantities. Most physics questions in these exams can be answered from those books. Chemistry and biology tutorials follow in this series; for the rest of the general awareness paper, revise our <a href="/content/guides/indian-geography-gk-practice/">geography of India</a> tutorial.</p>
+""",
+    },
+    {
+        'title': 'General Science Chemistry for Railway, SSC and Police Exams: Atom, Acids and Bases, Metals, Alloys and 15 Practice Questions',
+        'slug': 'general-science-chemistry-gk-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2027, 1, 27),
+        'excerpt': 'Chemistry questions in railway, SSC and police exams test the atom, acids and bases, common chemical names, metals, alloys and gases. Revise them at NCERT level, then try 15 practice questions.',
+        'meta_description': 'General science chemistry for railway, SSC and police exams: atom, acids and bases, chemical names, metals, alloys and gases, with 15 practice questions.',
+        'content': """<p>Chemistry questions in railway, SSC and police exams test everyday facts: the structure of the atom, acids and bases, common chemical names, metals and alloys, and the gases around us. This tutorial covers those topics at the level of NCERT class 6 to 10 science and ends with fifteen practice questions with answers.</p>
+
+<h2>1. Matter and Its States</h2>
+<ul>
+<li>Matter exists as <strong>solid, liquid and gas</strong>. Solids have a fixed shape and volume; liquids have a fixed volume but take the shape of the container; gases have neither.</li>
+<li><strong>Sublimation</strong> is a change from solid straight to gas without becoming liquid. Camphor, naphthalene balls and dry ice (solid carbon dioxide) sublime.</li>
+<li><strong>Evaporation</strong> happens at the surface at any temperature and causes cooling, which is why sweating cools the body. <strong>Boiling</strong> happens throughout the liquid at a fixed temperature.</li>
+</ul>
+
+<h2>2. Structure of the Atom</h2>
+<ul>
+<li>An atom has a nucleus of <strong>protons</strong> (positive) and <strong>neutrons</strong> (no charge), with <strong>electrons</strong> (negative) around it.</li>
+<li>J. J. Thomson discovered the <strong>electron</strong>, Ernest Rutherford showed the atom has a small dense <strong>nucleus</strong>, and James Chadwick discovered the <strong>neutron</strong>.</li>
+<li><strong>Atomic number</strong> = number of protons. <strong>Mass number</strong> = protons + neutrons.</li>
+<li><strong>Isotopes</strong> have the same atomic number but different mass numbers (for example, hydrogen, deuterium and tritium).</li>
+</ul>
+
+<h2>3. Acids, Bases and Salts</h2>
+<ul>
+<li>Acids turn blue litmus <strong>red</strong>; bases turn red litmus <strong>blue</strong>. The pH scale runs from 0 to 14, and <strong>7 is neutral</strong>.</li>
+<li>Natural acids asked often: <strong>citric acid</strong> in lemons and oranges, <strong>acetic acid</strong> in vinegar, <strong>lactic acid</strong> in curd, <strong>formic acid</strong> in ant stings, <strong>tartaric acid</strong> in tamarind and <strong>oxalic acid</strong> in tomatoes. The stomach makes <strong>hydrochloric acid</strong>.</li>
+<li>Common salts and their names: <strong>common salt</strong> sodium chloride (NaCl); <strong>baking soda</strong> sodium hydrogen carbonate (NaHCO<sub>3</sub>); <strong>washing soda</strong> sodium carbonate (Na<sub>2</sub>CO<sub>3</sub>&middot;10H<sub>2</sub>O); <strong>bleaching powder</strong> calcium oxychloride (CaOCl<sub>2</sub>); <strong>quicklime</strong> calcium oxide (CaO); <strong>slaked lime</strong> calcium hydroxide (Ca(OH)<sub>2</sub>).</li>
+<li><strong>Plaster of Paris</strong> (CaSO<sub>4</sub>&middot;&frac12;H<sub>2</sub>O) is made by heating <strong>gypsum</strong> (CaSO<sub>4</sub>&middot;2H<sub>2</sub>O); it sets hard when mixed with water.</li>
+<li>Antacids for acidity are mild bases, such as milk of magnesia (magnesium hydroxide).</li>
+</ul>
+
+<h2>4. Metals, Non-metals and Alloys</h2>
+<ul>
+<li><strong>Mercury</strong> is the only metal that is liquid at room temperature; <strong>bromine</strong> is the liquid non-metal.</li>
+<li><strong>Silver</strong> is the best conductor of electricity, then copper. <strong>Tungsten</strong> has the highest melting point of the metals, so it is used for bulb filaments.</li>
+<li><strong>Rust</strong> is hydrated iron oxide; iron rusts when it meets both air and water. <strong>Galvanisation</strong> coats iron with zinc to stop rusting.</li>
+<li>Alloys: <strong>brass</strong> = copper + zinc; <strong>bronze</strong> = copper + tin; <strong>steel</strong> = iron + a little carbon; <strong>stainless steel</strong> adds chromium and nickel; <strong>solder</strong> = lead + tin.</li>
+</ul>
+
+<h2>5. Chemistry in Daily Life</h2>
+<ul>
+<li><strong>LPG</strong> is mainly butane (with propane). It has no smell of its own, so a strong-smelling compound (ethyl mercaptan) is added to make leaks noticeable.</li>
+<li><strong>CNG</strong> is mainly <strong>methane</strong>.</li>
+<li>Air is about <strong>78% nitrogen and 21% oxygen</strong>, with small amounts of argon and carbon dioxide.</li>
+<li>The <strong>ozone layer</strong> (O<sub>3</sub>) in the stratosphere absorbs harmful ultraviolet rays. It was damaged mainly by <strong>CFCs</strong> once used in refrigerators and sprays.</li>
+<li><strong>Carbon dioxide and methane</strong> are greenhouse gases. Nitrous oxide (N<sub>2</sub>O) is called <strong>laughing gas</strong>.</li>
+<li><strong>Hard water</strong> contains salts of calcium and magnesium, which stop soap from lathering.</li>
+</ul>
+
+<h2>Practice Questions</h2>
+<p><strong>1.</strong> Who discovered the neutron?</p>
+<details><summary>Show answer</summary><p><strong>James Chadwick</strong> (1932).</p></details>
+<p><strong>2.</strong> What does the atomic number of an element tell you?</p>
+<details><summary>Show answer</summary><p>The number of <strong>protons</strong> in the nucleus of its atom.</p></details>
+<p><strong>3.</strong> What are atoms of the same element with different mass numbers called?</p>
+<details><summary>Show answer</summary><p><strong>Isotopes.</strong></p></details>
+<p><strong>4.</strong> What is the pH of a neutral solution?</p>
+<details><summary>Show answer</summary><p><strong>7.</strong> Below 7 is acidic and above 7 is basic.</p></details>
+<p><strong>5.</strong> Which acid is found in an ant sting?</p>
+<details><summary>Show answer</summary><p><strong>Formic acid</strong> (methanoic acid).</p></details>
+<p><strong>6.</strong> Which acid is present in vinegar?</p>
+<details><summary>Show answer</summary><p><strong>Acetic acid</strong> (ethanoic acid).</p></details>
+<p><strong>7.</strong> What is the chemical name of baking soda?</p>
+<details><summary>Show answer</summary><p><strong>Sodium hydrogen carbonate</strong> (sodium bicarbonate), NaHCO<sub>3</sub>.</p></details>
+<p><strong>8.</strong> Plaster of Paris is made by heating which substance?</p>
+<details><summary>Show answer</summary><p><strong>Gypsum</strong> (calcium sulphate dihydrate).</p></details>
+<p><strong>9.</strong> Which metal is liquid at room temperature?</p>
+<details><summary>Show answer</summary><p><strong>Mercury.</strong></p></details>
+<p><strong>10.</strong> Which metal is used for the filament of electric bulbs, and why?</p>
+<details><summary>Show answer</summary><p><strong>Tungsten</strong>, because of its very high melting point.</p></details>
+<p><strong>11.</strong> What is galvanisation?</p>
+<details><summary>Show answer</summary><p>Coating iron or steel with <strong>zinc</strong> to protect it from rusting.</p></details>
+<p><strong>12.</strong> Brass is an alloy of which metals?</p>
+<details><summary>Show answer</summary><p><strong>Copper and zinc.</strong> Bronze is copper and tin.</p></details>
+<p><strong>13.</strong> What is the main component of CNG?</p>
+<details><summary>Show answer</summary><p><strong>Methane.</strong></p></details>
+<p><strong>14.</strong> Which gas makes up the largest share of the air?</p>
+<details><summary>Show answer</summary><p><strong>Nitrogen</strong>, about 78%.</p></details>
+<p><strong>15.</strong> Which chemicals were the main cause of damage to the ozone layer?</p>
+<details><summary>Show answer</summary><p><strong>Chlorofluorocarbons (CFCs).</strong></p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Baking soda and washing soda.</strong> Baking soda is sodium hydrogen carbonate; washing soda is sodium carbonate.</li>
+<li><strong>Brass and bronze.</strong> Brass has zinc; bronze has tin.</li>
+<li><strong>The pH direction.</strong> A lower pH means a stronger acid, not a weaker one.</li>
+</ul>
+
+<h2>How to Study</h2>
+<p>Write the common names and formulae on one page and revise it every few days: these lists give the most marks for the least effort. Revise our <a href="/content/guides/general-science-physics-gk-practice/">physics</a> tutorial too; biology follows next in this series.</p>
+""",
+    },
+    {
+        'title': 'General Science Biology for Railway, SSC and Police Exams: Cell, Human Body, Vitamins, Diseases, Plants and 15 Practice Questions',
+        'slug': 'general-science-biology-gk-practice',
+        'category': 'preparation',
+        'published_date': datetime.date(2027, 1, 29),
+        'excerpt': 'Biology gives the most general science questions in railway, SSC and police exams: the cell, human body, vitamins, diseases and plants. Revise them at NCERT level, then try 15 practice questions.',
+        'meta_description': 'General science biology for railway, SSC and police exams: cell, human body, vitamins and minerals, diseases and plants, with 15 practice questions.',
+        'content': """<p>Biology gives the largest share of general science questions in railway, SSC and police exams: the cell, the human body, nutrition, diseases and plants. This tutorial covers the facts asked most often, at the level of NCERT class 6 to 10 science, and ends with fifteen practice questions with answers.</p>
+
+<h2>1. The Cell</h2>
+<ul>
+<li><strong>Robert Hooke</strong> first saw cells in 1665. The cell is the basic unit of life.</li>
+<li>The <strong>nucleus</strong> controls the cell and holds its genetic material (DNA). <strong>Mitochondria</strong> release energy and are called the powerhouse of the cell. <strong>Ribosomes</strong> make proteins.</li>
+<li>Plant cells have a <strong>cell wall</strong> made of cellulose and <strong>chloroplasts</strong> that contain chlorophyll; animal cells have neither.</li>
+<li>Carl Linnaeus started the two-part (binomial) naming of living things; humans are <em>Homo sapiens</em>.</li>
+</ul>
+
+<h2>2. The Human Body</h2>
+<ul>
+<li>An adult has <strong>206 bones</strong>. The <strong>femur</strong> (thigh bone) is the longest and the <strong>stapes</strong> in the ear the smallest.</li>
+<li>The <strong>skin</strong> is the largest organ and the <strong>liver</strong> the largest gland. The heart has <strong>four chambers</strong>.</li>
+<li>Normal blood pressure is about <strong>120/80 mm Hg</strong>.</li>
+<li><strong>Red blood cells</strong> carry oxygen using haemoglobin and live about 120 days; <strong>white blood cells</strong> fight infection; <strong>platelets</strong> help blood clot.</li>
+<li>Blood group <strong>O</strong> is called the universal donor and <strong>AB</strong> the universal recipient.</li>
+<li>The <strong>pancreas</strong> makes <strong>insulin</strong>; too little insulin leads to diabetes. The <strong>thyroid</strong> needs iodine to make its hormone.</li>
+</ul>
+
+<h2>3. Nutrition: Vitamins and Minerals</h2>
+<ul>
+<li><strong>Vitamin A</strong>: lack causes night blindness. <strong>Vitamin B1</strong>: beriberi. <strong>Vitamin C</strong>: scurvy (bleeding gums). <strong>Vitamin D</strong>: rickets (soft bones); the skin makes it in sunlight. <strong>Vitamin K</strong>: needed for blood clotting.</li>
+<li>Vitamins A, D, E and K dissolve in fat; B and C dissolve in water.</li>
+<li><strong>Iodine</strong> deficiency causes goitre; <strong>iron</strong> deficiency causes anaemia; severe <strong>protein</strong> deficiency in children causes kwashiorkor.</li>
+</ul>
+
+<h2>4. Diseases and Their Causes</h2>
+<ul>
+<li><strong>Bacterial</strong>: tuberculosis, typhoid, cholera, tetanus.</li>
+<li><strong>Viral</strong>: polio, measles, chickenpox, rabies, AIDS (caused by HIV), dengue and COVID-19.</li>
+<li><strong>Protozoan</strong>: malaria, caused by <em>Plasmodium</em> and spread by the female <strong>Anopheles</strong> mosquito. Dengue is spread by the <strong>Aedes</strong> mosquito.</li>
+<li><strong>Edward Jenner</strong> made the first vaccine (against smallpox); <strong>Alexander Fleming</strong> discovered penicillin, the first antibiotic. Antibiotics act on bacteria, not on viruses.</li>
+<li>The <strong>BCG</strong> vaccine is given against tuberculosis.</li>
+</ul>
+
+<h2>5. Plants</h2>
+<ul>
+<li><strong>Photosynthesis</strong>: green leaves use sunlight, carbon dioxide and water, with chlorophyll, to make food (glucose) and give out <strong>oxygen</strong>.</li>
+<li><strong>Xylem</strong> carries water and minerals up from the roots; <strong>phloem</strong> carries food from the leaves.</li>
+<li>Plants lose water through tiny pores (stomata) in the leaves; this is <strong>transpiration</strong>.</li>
+<li><strong>Rhizobium</strong> bacteria in the root nodules of pulses (legumes) fix nitrogen from the air, which is why pulses enrich the soil.</li>
+</ul>
+
+<h2>Practice Questions</h2>
+<p><strong>1.</strong> Who first saw and named the cell?</p>
+<details><summary>Show answer</summary><p><strong>Robert Hooke</strong>, in 1665, in a thin slice of cork.</p></details>
+<p><strong>2.</strong> Which cell part is called the powerhouse of the cell?</p>
+<details><summary>Show answer</summary><p>The <strong>mitochondrion</strong> (plural mitochondria).</p></details>
+<p><strong>3.</strong> Name two parts found in plant cells but not in animal cells.</p>
+<details><summary>Show answer</summary><p>The <strong>cell wall</strong> and <strong>chloroplasts</strong>.</p></details>
+<p><strong>4.</strong> How many bones does an adult human have?</p>
+<details><summary>Show answer</summary><p><strong>206.</strong></p></details>
+<p><strong>5.</strong> Which is the smallest bone in the human body?</p>
+<details><summary>Show answer</summary><p>The <strong>stapes</strong>, in the middle ear.</p></details>
+<p><strong>6.</strong> Which is the largest gland in the human body?</p>
+<details><summary>Show answer</summary><p>The <strong>liver.</strong></p></details>
+<p><strong>7.</strong> Which hormone controls blood sugar, and which organ makes it?</p>
+<details><summary>Show answer</summary><p><strong>Insulin</strong>, made by the <strong>pancreas</strong>.</p></details>
+<p><strong>8.</strong> Which blood cells help blood to clot?</p>
+<details><summary>Show answer</summary><p><strong>Platelets.</strong></p></details>
+<p><strong>9.</strong> Deficiency of which vitamin causes scurvy?</p>
+<details><summary>Show answer</summary><p><strong>Vitamin C.</strong></p></details>
+<p><strong>10.</strong> Deficiency of which vitamin causes rickets?</p>
+<details><summary>Show answer</summary><p><strong>Vitamin D.</strong></p></details>
+<p><strong>11.</strong> Lack of which mineral in the diet causes goitre?</p>
+<details><summary>Show answer</summary><p><strong>Iodine.</strong></p></details>
+<p><strong>12.</strong> Malaria is caused by which organism, and which insect spreads it?</p>
+<details><summary>Show answer</summary><p>The protozoan <strong>Plasmodium</strong>, spread by the female <strong>Anopheles</strong> mosquito.</p></details>
+<p><strong>13.</strong> Is tuberculosis caused by a bacterium or a virus?</p>
+<details><summary>Show answer</summary><p>A <strong>bacterium</strong> (Mycobacterium tuberculosis). The BCG vaccine protects against it.</p></details>
+<p><strong>14.</strong> Who discovered penicillin?</p>
+<details><summary>Show answer</summary><p><strong>Alexander Fleming</strong> (1928).</p></details>
+<p><strong>15.</strong> Which tissue carries water from the roots to the leaves of a plant?</p>
+<details><summary>Show answer</summary><p><strong>Xylem.</strong> Phloem carries food.</p></details>
+
+<h2>Common Mistakes</h2>
+<ul>
+<li><strong>Largest organ and largest gland.</strong> The skin is the largest organ; the liver is the largest gland.</li>
+<li><strong>Malaria is not viral.</strong> It is caused by a protozoan; dengue is the viral one.</li>
+<li><strong>Antibiotics and viruses.</strong> Antibiotics do not work against viral diseases.</li>
+</ul>
+
+<h2>How to Study</h2>
+<p>Make tables: vitamin, deficiency disease and source; disease, cause and how it spreads. Biology repeats the same facts from year to year, so a revised table is worth many marks. See also our <a href="/content/guides/general-science-physics-gk-practice/">physics</a> and <a href="/content/guides/general-science-chemistry-gk-practice/">chemistry</a> tutorials.</p>
+""",
+    },
 ]
 
 

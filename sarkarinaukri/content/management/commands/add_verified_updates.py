@@ -1455,6 +1455,64 @@ RESULTS = [
             'ध्यान दें: पेपर शेड्यूल अस्थायी है; सभी तिथियाँ बदल सकती हैं, gate2027.iitm.ac.in देखें'
         ),
     },
+    {
+        # Source: isro.gov.in/URSCRecruitment13.html - "Notice" (NoticeforCBT_17122026.pdf, bilingual, 1 page) for
+        # Advt No. URSC:04:2026 dated 24.10.2026: CBT on 31 Dec 2026 (Thursday), city and shift by e-mail
+        # shortly, admit card in due course; bilingual advertisement (URSClAdvt2410_24102026.pdf, 21 pages):
+        # dates, pay, written test pattern, skill-test ratios, skill test in Bengaluru only; application last
+        # date extended to 20.11.2026 5 pm (page remark), eligibility date unchanged 13.11.2026
+        'slug': 'isro-ursc-technician-b-driver-cbt-2026',
+        'exam_name': 'ISRO URSC Technician-B and Driver Exam Date 2026: CBT on 31 December',
+        'organization': 'isro',
+        'category': 'engineering',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 17),
+        'total_posts': None,
+        'result_pdf_link': 'https://www.isro.gov.in/URSCRecruitment13.html',
+        'meta_description': (
+            'ISRO URSC Technician-B and Driver CBT on 31 Dec 2026 (Advt URSC:04:2026). City and admit card by e-mail. '
+            'Exam pattern, skill test, pay.'
+        ),
+        'description': (
+            'The U R Rao Satellite Centre (URSC), the ISRO centre in Bengaluru that builds satellites, will hold '
+            'the computer based test (CBT) for its Technician-B, Heavy Vehicle Driver-A, Light Vehicle Driver-A '
+            'and Staff Car Driver-A recruitment on Thursday 31 December 2026. The recruitment was advertised '
+            'under Advertisement No. URSC:04:2026 dated 24 October 2026; online applications closed on 20 '
+            'November 2026 after URSC extended the last date because of a payment gateway glitch.\n\n'
+            'Exam city and shift: URSC says the exam city and shift allotted to each candidate will be sent '
+            'shortly to the e-mail ID given in the application. The admit card, with the exam centre, will also '
+            'be sent by e-mail in due course; the advertisement says no hard copy is posted. Check your inbox and '
+            'spam folder, and the ISRO and URSC websites (www.isro.gov.in, www.ursc.gov.in), regularly.\n\n'
+            'Technician-B written test: 80 multiple-choice questions in 1 hour 30 minutes on the syllabus of '
+            'your ITI trade, with one mark for each correct answer and 0.33 marks deducted for each wrong '
+            'answer. Candidates are called for a trade skill test in the ratio of 1:5 (at least 10 candidates) '
+            'based on the written test. If scores tie, a candidate with a valid NAC score gets preference.\n\n'
+            'Driver written test: 100 multiple-choice questions in 2 hours in four parts: Part A on driving and '
+            'motor vehicle rules (traffic rules, signs, insurance, offences and accident claims), Part B '
+            'elementary English of class 8 level (15 questions), Part C arithmetic of class 10 level (15 '
+            'questions) and Part D general knowledge (20 questions). One mark for each correct answer and 0.25 '
+            'deducted for each wrong one. You need 50% in Part A and 50% in Parts B, C and D together to pass '
+            '(25% lower for reserved categories where the post is reserved). Qualified candidates are called '
+            'for a driving test in the ratio of 1:10.\n\n'
+            'Skill test: held only in Bengaluru. Outstation candidates called for it get second class or sleeper '
+            'train fare (or non-AC bus fare) by the shortest route on proof of travel. The skill test is '
+            'qualifying, with no relaxation of marks for any category.\n\n'
+            'Pay: Technician-B starts at Rs 21,700 a month basic (pay level 3) and the driver posts at Rs 19,900 '
+            '(level 2), plus allowances. The posts are temporary but likely to continue.\n\n'
+            'On exam day carry the admit card sent to your e-mail and an original photo ID. For the skill test, '
+            'bring original certificates (ITI/NTC/NAC, driving licence and experience certificates, caste or EWS '
+            'certificate); government employees need a No Objection Certificate from their employer.'
+        ),
+        'summary_hi': (
+            'परीक्षा: इसरो यू आर राव उपग्रह केंद्र (URSC), बेंगलूरु – तकनीशियन-बी, भारी वाहन चालक-ए, हल्का वाहन चालक-ए, स्टाफ कार चालक-ए (विज्ञापन URSC:04:2026)\n'
+            'CBT तिथि: 31 दिसंबर 2026 (गुरुवार)\n'
+            'परीक्षा शहर व पाली: जल्द ही पंजीकृत ई-मेल पर; एडमिट कार्ड भी ई-मेल से आएगा\n'
+            'तकनीशियन-बी: 80 प्रश्न, 1.5 घंटे, गलत उत्तर पर 0.33 अंक कटेंगे; स्किल टेस्ट 1:5 अनुपात में\n'
+            'चालक पद: 100 प्रश्न, 2 घंटे, गलत उत्तर पर 0.25 अंक कटेंगे; ड्राइविंग टेस्ट 1:10 अनुपात में\n'
+            'स्किल टेस्ट: केवल बेंगलूरु में\n'
+            'वेतन: तकनीशियन-बी ₹21,700 (लेवल 3), चालक ₹19,900 (लेवल 2) मूल वेतन + भत्ते'
+        ),
+    },
 ]
 
 
@@ -2156,7 +2214,8 @@ class Command(BaseCommand):
                                     ('kvs', 'Kendriya Vidyalaya Sangathan (KVS)', 'https://kvsangathan.nic.in'),
                                     ('ukpsc', 'Uttarakhand Public Service Commission (UKPSC)', 'https://psc.uk.gov.in'),
                                     ('allahabad-high-court', 'Allahabad High Court', 'https://allahabadhighcourt.in'),
-                                    ('iit-madras', 'Indian Institute of Technology Madras', 'https://www.iitm.ac.in')]:
+                                    ('iit-madras', 'Indian Institute of Technology Madras', 'https://www.iitm.ac.in'),
+                                    ('isro', 'Indian Space Research Organisation (ISRO)', 'https://www.isro.gov.in')]:
             if not Organization.objects.filter(slug=slug).exists() and \
                     not Organization.objects.filter(name__iexact=name).exists():
                 Organization.objects.create(slug=slug, name=name, website=website)
