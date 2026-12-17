@@ -34,12 +34,17 @@ def notices_feed(request):
     except ValueError:
         limit = 60
     status = request.GET.get('status', 'new')
-    qs = DetectedNotice.objects.all()
+    qs = DetectedNotice.objects.select_related('job')
     if status != 'all':
         qs = qs.filter(status=status)
+    if request.GET.get('matched') == '1':
+        qs = qs.filter(job__isnull=False)
     notices = [
         {'id': n.id, 'source': n.source, 'title': n.title, 'url': n.url, 'page': n.page,
-         'found_at': n.found_at.isoformat(), 'status': n.status}
+         'found_at': n.found_at.isoformat(), 'status': n.status,
+         # the job on the site the notice seems to be about (None if no match)
+         'job': {'id': n.job.pk, 'slug': n.job.slug, 'title': n.job.title, 'is_open': n.job.is_open,
+                 'matched_on': n.matched_on} if n.job else None}
         for n in qs.order_by('-found_at')[:limit]
     ]
     last = DetectorRun.objects.order_by('-started_at').first()

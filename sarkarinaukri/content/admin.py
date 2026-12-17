@@ -102,9 +102,28 @@ class JobPostingAdmin(admin.ModelAdmin):
         ('SEO', {
             'fields': ('meta_description', 'meta_keywords')
         }),
+        ('Official notice tracking (not shown on the site)', {
+            'fields': ('watch_words', 'notices_found'),
+            'description': 'The notice checker ties new official notices to this job when one of these words, '
+                           'or an advertisement number in the title or source line, is in the notice title '
+                           'and the notice comes from the same body. Closed jobs stay watched for a year.',
+        }),
     )
-    readonly_fields = ('created_at', 'updated_at')
+    readonly_fields = ('created_at', 'updated_at', 'notices_found')
     date_hierarchy = 'created_at'
+
+    @admin.display(description='Official notices found for this job')
+    def notices_found(self, obj):
+        if not obj or not obj.pk:
+            return '-'
+        from django.utils.html import format_html_join
+        from .notice_detector import job_watch_words
+        words = ', '.join(w.strip() for w in job_watch_words(obj)) or 'none: add some above'
+        rows = obj.detected_notices.order_by('-found_at')[:15]
+        listed = format_html_join('', '<li><a href="{}" target="_blank" rel="noopener">{}</a> ({}, {})</li>',
+                                  ((n.url, n.title[:110], n.found_at.strftime('%d %b %Y'), n.get_status_display())
+                                   for n in rows))
+        return format_html('<p>Match words in use: {}</p><ul>{}</ul>', words, listed or format_html('<li>None yet</li>'))
 
     # Tell Google (Indexing API) and Bing (IndexNow) straight away when a job
     # is added, edited or removed, instead of waiting for the next crawl.
@@ -264,12 +283,13 @@ class SavedJobAdmin(admin.ModelAdmin):
 class DetectedNoticeAdmin(admin.ModelAdmin):
     """Notices found on official websites by content/notice_detector.py.
     Review them here; write any post by hand from the official PDF."""
-    list_display = ('title_link', 'source', 'found_at', 'status')
-    list_filter = ('status', 'source')
-    search_fields = ('title', 'url')
+    list_display = ('title_link', 'source', 'for_job', 'found_at', 'status')
+    list_filter = ('status', ('job', admin.EmptyFieldListFilter), 'source')
+    search_fields = ('title', 'url', 'job__title')
     list_editable = ('status',)
-    readonly_fields = ('source', 'title', 'url', 'found_at')
-    actions = ['mark_done', 'mark_ignored']
+    readonly_fields = ('source', 'title', 'url', 'found_at', 'matched_on')
+    autocomplete_fields = ('job',)
+    actions = ['mark_done', 'mark_ignored', 'match_again']
     change_list_template = 'admin/content/detectednotice/change_list.html'
 
     def changelist_view(self, request, extra_context=None):
@@ -286,6 +306,23 @@ class DetectedNoticeAdmin(admin.ModelAdmin):
     @admin.display(description='Notice', ordering='title')
     def title_link(self, obj):
         return format_html('<a href="{}" target="_blank" rel="noopener">{}</a>', obj.url, obj.title[:120])
+
+    @admin.display(description='For job on the site', ordering='job__title')
+    def for_job(self, obj):
+        if not obj.job:
+            return '-'
+        from django.urls import reverse
+        job = obj.job
+        state = 'open' if job.is_open else 'closed: look for admit card / result'
+        return format_html('<a href="{}">{}</a><br><small>{} &middot; matched "{}"</small>',
+                           reverse('admin:content_jobposting_change', args=[job.pk]), job.title[:70],
+                           state, obj.matched_on)
+
+    @admin.action(description='Match to jobs on the site again')
+    def match_again(self, request, queryset):
+        from .notice_detector import match_notices
+        n = match_notices(queryset.filter(job__isnull=True))
+        self.message_user(request, f'{n} notice(s) matched to a job.')
 
     @admin.action(description='Mark as posted / handled')
     def mark_done(self, request, queryset):

@@ -207,6 +207,7 @@ VERIFIED_JOBS = [
             'coconutboard.gov.in Vacancy page'
         ),
         'slug': 'coconut-development-board-recruitment-2026',
+        'watch_words': 'Direct Recruitment 2026\nLower Division Clerk\nField Officer',
         'summary_hi': (
             'भर्ती: नारियल विकास बोर्ड (कृषि एवं किसान कल्याण मंत्रालय, भारत सरकार), कोच्चि – सीधी भर्ती, 13 प्रकार के पद, कुल 35 रिक्तियाँ\n'
             'मुख्य पद: निम्न श्रेणी लिपिक 13, क्षेत्र अधिकारी 5, उप निदेशक (विकास) 4, विकास अधिकारी 2, विकास अधिकारी (प्रौद्योगिकी) 2, आशुलिपिक ग्रेड-II 2, और अन्य पदों पर 1-1\n'
@@ -465,6 +466,7 @@ VERIFIED_JOBS = [
             'Civil Police and equivalent posts", from uppbpb.gov.in (in Hindi)'
         ),
         'slug': 'up-police-constable-2026-2954-posts',
+        'watch_words': 'Constable Civil Police\nआरक्षी नागरिक पुलिस\nConstable cadre)-18/2026',
         'summary_hi': (
             'पद: आरक्षी नागरिक पुलिस (पुरुष/महिला) 2060 और आरक्षी विशेष सुरक्षा बल (केवल पुरुष) 894, कुल 2954\n'
             'नागरिक पुलिस वर्गवार: अनारक्षित 825, SC 432, ST 41, OBC 556, EWS 206\n'
@@ -544,6 +546,7 @@ VERIFIED_JOBS = [
             'Inspector Civil Police and equivalent posts", from uppbpb.gov.in (in Hindi)'
         ),
         'slug': 'up-police-si-2026-1668-posts',
+        'watch_words': 'Sub Inspector Civil Police\nउपनिरीक्षक नागरिक पुलिस\nSub Inspector cadre)-25/2026',
         'summary_hi': (
             'पद: उप निरीक्षक नागरिक पुलिस (पुरुष/महिला) 115, प्लाटून कमाण्डर PAC / उप निरीक्षक सशस्त्र पुलिस (पुरुष) 1513, प्लाटून कमाण्डर / उप निरीक्षक विशेष सुरक्षा बल (पुरुष) 40; कुल 1668\n'
             'योग्यता: किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक\n'
@@ -1212,6 +1215,7 @@ VERIFIED_JOBS = [
     {
         'source': 'ASRB F. No. 2(2)/2025-Exam dated 11 Nov 2026 (official PDF on asrb.gov.in)',
         'slug': 'asrb-icar-technical-assistant-t3-t4-2026',
+        'watch_words': '2(2)/2025-Exam\nTechnical Assistant (T-3)',
         'summary_hi': (
             'पद: कुल 1393 – तकनीकी सहायक (T-3) 1254 ICAR संस्थानों में और वरिष्ठ तकनीकी सहायक (T-4) 139 कृषि विज्ञान केंद्रों में\n'
             'योग्यता: चुने गए समूह के अनुसार स्नातक – कृषि समूह के लिए B.Sc कृषि/बागवानी आदि, पशु विज्ञान के लिए B.V.Sc, मत्स्य के लिए B.F.Sc, वर्कशॉप पदों के लिए B.E./B.Tech या डिप्लोमा, IT के लिए BCA/B.Sc CS आदि\n'
@@ -2239,6 +2243,7 @@ VERIFIED_JOBS = [
             'III and SMGS IV" (H.O. HRD Dept., online 01.12.2026 to 15.12.2026), official PDF'
         ),
         'slug': 'punjab-sind-bank-specialist-officers-2026',
+        'watch_words': 'Lateral Recruitment of Specialist Officers',
         'summary_hi': (
             'पद: अनुभवी स्पेशलिस्ट ऑफिसर कुल 171 – मैनेजर (MMGS-II) 155, सीनियर मैनेजर (MMGS-III) 10, चीफ मैनेजर (SMGS-IV) 6; IT, फॉरेक्स, क्रेडिट, साइबर सुरक्षा, ट्रेज़री आदि\n'
             'योग्यता: हर पद के लिए अलग शिक्षा और अनुभव, जैसे मैनेजर-क्रेडिट के लिए स्नातक (60%) या CA/CMA/CFA/MBA फाइनेंस और बैंक में 3 वर्ष का क्रेडिट अनुभव\n'
@@ -2405,6 +2410,7 @@ VERIFIED_JOBS = [
     {
         'source': 'UPSC Examination Notice No. 4/2027-CDS-I dated 02.12.2026 (official PDF on upsc.gov.in)',
         'slug': 'upsc-cds-1-2027',
+        'watch_words': 'CDS-I 2027\nCDS (I) 2027\nCombined Defence Services Examination (I), 2027',
         'summary_hi': (
             'पद: कुल 451 – IMA देहरादून 100, नौसेना अकादमी एझिमाला 26, वायु सेना अकादमी हैदराबाद 32, OTA चेन्नई SSC पुरुष 275, OTA SSC महिला 18 (परीक्षा सूचना 4/2027-CDS-I)\n'
             'योग्यता: IMA व OTA के लिए स्नातक; नौसेना अकादमी के लिए इंजीनियरिंग डिग्री या भौतिकी के साथ B.Sc; वायु सेना अकादमी के लिए 12वीं में भौतिकी व गणित के साथ स्नातक या B.E.; अंतिम वर्ष के छात्र भी आवेदन कर सकते हैं\n'
@@ -2483,6 +2489,7 @@ VERIFIED_JOBS = [
     {
         'source': 'UPSC Examination Notice No. 3/2027 NDA-I dated 02.12.2026 (official PDF on upsc.gov.in)',
         'slug': 'upsc-nda-na-1-2027',
+        'watch_words': 'NDA-I 2027\nNDA & NA (I) 2027\nNational Defence Academy and Naval Academy Examination (I), 2027',
         'summary_hi': (
             'पद: कुल 394 (पुरुष 370, महिला 24) – NDA थल सेना 208, नौसेना 42, वायु सेना 120; नौसेना अकादमी (10+2 कैडेट एंट्री) 24 (परीक्षा सूचना 3/2027)\n'
             'योग्यता: थल सेना के लिए 12वीं पास; वायु सेना, नौसेना और नौसेना अकादमी के लिए भौतिकी, रसायन और गणित के साथ 12वीं पास; 12वीं में पढ़ रहे छात्र भी आवेदन कर सकते हैं\n'
@@ -2945,6 +2952,7 @@ VERIFIED_JOBS = [
             'through GATE 2025/2026), official PDF from nhpcindia.com'
         ),
         'slug': 'nhpc-trainee-engineer-civil-electrical-mech-gate',
+        'watch_words': 'Talent Acquisition/07/2026',
         'summary_hi': (
             'पद: ट्रेनी इंजीनियर कुल 205 – सिविल 64, इलेक्ट्रिकल 76 (NHPC) व 12 (NHDC), मैकेनिकल 48 (NHPC) व 5 (NHDC) (विज्ञापन 07/2026)\n'
             'योग्यता: सिविल, इलेक्ट्रिकल या मैकेनिकल में पूर्णकालिक B.E./B.Tech/B.Sc (Engg) 60% अंकों के साथ (SC, ST, दिव्यांग 50%) और GATE 2025 या 2026 का वैध स्कोर (CE, EE या ME पेपर)\n'
@@ -3018,6 +3026,7 @@ VERIFIED_JOBS = [
             'through GATE 2026), official PDF from nhpcindia.com'
         ),
         'slug': 'nhpc-trainee-ec-env-it-geology-gate-2026',
+        'watch_words': 'Talent Acquisition/09/2026',
         'summary_hi': (
             'पद: कुल 45 – E&C 11, पर्यावरण 10, IT 13, भूविज्ञान (Geology) 7, भूभौतिकी (Geophysicist) 4 (विज्ञापन 09/2026)\n'
             'योग्यता: संबंधित शाखा में B.E./B.Tech, MCA या M.Sc/M.Tech (60% अंक) और GATE 2026 का वैध स्कोर (EC, ES, CS या GG पेपर); अंतिम वर्ष के छात्र पात्र नहीं\n'
@@ -3095,6 +3104,7 @@ VERIFIED_JOBS = [
             '2026, Law through CLAT PG 2026), official PDF from nhpcindia.com'
         ),
         'slug': 'nhpc-trainee-officer-hr-pr-law-2026',
+        'watch_words': 'Talent Acquisition/08/2026',
         'summary_hi': (
             'पद: ट्रेनी ऑफिसर कुल 44 – HR 25, PR 2, लॉ 12 (NHPC) व 2 (NHDC), और दिव्यांगों के लिए विशेष भर्ती में 3 (विज्ञापन 08/2026)\n'
             'योग्यता: HR व PR के लिए संबंधित विषय में दो वर्षीय PG (60%) और UGC NET जून 2026 का स्कोर; लॉ के लिए LLB (60%) और CLAT (PG) 2026 का स्कोर\n'
@@ -3246,6 +3256,7 @@ VERIFIED_JOBS = [
             '2026 and corrigendum of 4 December 2026, from rcfltd.com HR > Recruitment'
         ),
         'slug': 'rcf-technician-trainee-equipment-attendant-2026',
+        'watch_words': '15072026\nTechnician Trainee\nEquipment Attendant',
         'summary_hi': (
             'पद: कुल 56 – टेक्नीशियन ट्रेनी मैकेनिकल 11, इलेक्ट्रिकल 20, इंस्ट्रूमेंटेशन 9; इक्विपमेंट अटेंडेंट ग्रेड-II 16 (विज्ञापन 15072026; जूनियर फायरमैन के 25 पद रद्द)\n'
             'योग्यता: टेक्नीशियन के लिए संबंधित शाखा में तीन वर्षीय डिप्लोमा (55%, SC/ST 50%) और डिप्लोमा के बाद एक वर्ष की BOAT अप्रेंटिसशिप; इक्विपमेंट अटेंडेंट के लिए 10वीं पास, भारी वाहन ड्राइविंग लाइसेंस और 2 वर्ष का भारी वाहन चलाने का अनुभव\n'
@@ -3327,6 +3338,7 @@ VERIFIED_JOBS = [
     {
         'source': 'UKSSSC Advt. No. 85/UKSSSC/2026 dated 25 Nov 2026 (official PDF on sssc.uk.gov.in, in Hindi)',
         'slug': 'uksssc-sub-inspector-200-posts-2026',
+        'watch_words': 'वर्दीधारी उपनिरीक्षक\nUniformed Sub Inspector',
         'summary_hi': (
             'पद: उत्तराखण्ड पुलिस उप निरीक्षक नागरिक पुलिस 93, उप निरीक्षक अभिसूचना 19, प्लाटून कमाण्डर '
             'पीएसी/आईआरबी 81, अग्निशमन द्वितीय अधिकारी 5 और उप आबकारी निरीक्षक 2 (कुल 200 पद, विज्ञापन '
@@ -3707,6 +3719,7 @@ VERIFIED_JOBS = [
             'from joinindiannavy.gov.in'
         ),
         'slug': 'indian-navy-10-2-btech-cadet-entry-jul-2027',
+        'watch_words': 'B.Tech Cadet Entry\nB Tech Cadet Entry Scheme Jul 2027',
         'summary_hi': (
             'पद: 10+2 (B.Tech) कैडेट एंट्री, जुलाई 2027 कोर्स – कुल 60 (मैकेनिकल इंजीनियरिंग 30, इलेक्ट्रॉनिक्स एवं कम्युनिकेशन 30; महिलाओं के लिए अधिकतम 8)\n'
             'योग्यता: 12वीं में भौतिकी, रसायन और गणित (PCM) में कम से कम 70% और अंग्रेज़ी में 50% (10वीं या 12वीं में); JEE (Main) 2026 में शामिल होना ज़रूरी\n'
@@ -3772,6 +3785,7 @@ VERIFIED_JOBS = [
     {
         'source': 'UPPBPB notice PRPB-B(Lipik Sanvarg)-01/2026 dated 17 Dec 2026 (36-page Hindi advertisement on uppbpb.gov.in)',
         'slug': 'up-police-si-confidential-asi-clerk-accounts-2026',
+        'watch_words': 'Lipik Sanvarg\nउपनिरीक्षक (गोपनीय)\nसहायक उपनिरीक्षक (लिपिक)\nSub Inspector Confidential\nASI Clerk',
         'summary_hi': (
             'पद: उ0प्र0 पुलिस उपनिरीक्षक (गोपनीय) 29, सहायक उपनिरीक्षक (लिपिक) 104, सहायक उपनिरीक्षक (लेखा) 18 – कुल 151 पद\n'
             'वेतन: उपनिरीक्षक (गोपनीय) लेवल-6 (₹35,400–1,12,400); सहायक उपनिरीक्षक लेवल-5 (₹29,200–92,300)\n'
@@ -3986,6 +4000,8 @@ class Command(BaseCommand):
                     'update_date': data.get('update_date'),
                     'summary_hi': data.get('summary_hi', ''),
                     'status': 'Active' if end >= datetime.date.today() else 'Closed',
+                    # only when the entry gives them, so words typed in the admin are not wiped
+                    **({'watch_words': data['watch_words']} if data.get('watch_words') else {}),
                 },
             )
             self.stdout.write(f"  {'Created' if created else 'Updated'}: {obj.title[:60]} ({obj.status})")

@@ -79,6 +79,19 @@ SOURCES = [
      'only': r'/clerical-cadre-x[a-z]*/?$', 'all': True},
     {'name': 'IBPS new cycle', 'kind': 'links', 'url': 'https://www.ibps.in/index.php/specialist-officers',
      'only': r'/specialist-officers-x[a-z]*/?$', 'all': True},
+    # Added 2026-12-18 for bodies whose jobs are on the site, after testing each page loads with a
+    # normal secure connection from India (whether Railway's servers can reach them shows in the
+    # first run's report). Menu links on these pages are stored once as baseline and never shown.
+    {'name': 'UP Police', 'kind': 'links', 'url': 'https://uppbpb.gov.in/Home/Notice'},
+    {'name': 'UP Police', 'kind': 'links', 'url': 'https://uppbpb.gov.in/Home/DirectRecruitment'},
+    {'name': 'UPESSC', 'kind': 'links', 'url': 'https://upessc.up.gov.in/'},
+    {'name': 'UKPSC', 'kind': 'links', 'url': 'https://psc.uk.gov.in/candidate-corner/recruitment'},
+    {'name': 'NHPC', 'kind': 'links', 'url': 'https://www.nhpcindia.com/welcome/job'},
+    {'name': 'PSPCL', 'kind': 'links', 'url': 'https://www.pspcl.in/Recruitment'},
+    {'name': 'Coconut Board', 'kind': 'links', 'url': 'https://www.coconutboard.gov.in/Vacancy.aspx'},
+    {'name': 'Allahabad HC', 'kind': 'links', 'url': 'https://www.allahabadhighcourt.in/'},
+    {'name': 'KVS', 'kind': 'links', 'url': 'https://kvsangathan.nic.in/en/recruitments/'},
+    {'name': 'BSEH Haryana', 'kind': 'links', 'url': 'https://www.bseh.org.in/home'},
 ]
 
 # Text that marks a link as a recruitment-related notice (English and Hindi)
@@ -214,12 +227,168 @@ def run_detection(run=None):
             new_total += len(fresh)
         lines.append(f"{source['name']} ({source['url']}): {len(items)} links, {len(fresh)} new"
                      + (' (first check: stored as baseline)' if first_time and fresh else ''))
+    try:
+        matched = match_notices()
+        if matched:
+            lines.append(f'Matched to jobs on the site: {matched}')
+    except Exception as e:  # matching is a helper; never lose the run's report over it
+        logger.exception('Notice matching failed')
+        lines.append(f'Matching to jobs failed ({type(e).__name__})')
     run.finished_at = timezone.now()
     run.new_count = new_total
     run.report = '\n'.join(lines)
     run.save(update_fields=['finished_at', 'new_count', 'report'])
     logger.info('Notice check done: %s new. %s', new_total, ' | '.join(lines))
     return run
+
+
+# ---------------------------------------------------------------------------
+# Matching new notices to jobs already on the site
+#
+# Each job has match words: the editor's own (JobPosting.watch_words) plus the
+# advertisement numbers found in its title, source line and update note, such
+# as "87/UKSSSC/2026" or "CRP-CSA-XVI". A new notice is tied to a job when one
+# of those words is in the notice's title or link AND the notice comes from that
+# job's own body, so a common number like "01/2026" cannot pull in another
+# board's notice. Jobs stay watched for a year after applications close, so
+# their admit cards, answer keys and results are flagged too. Matching only
+# labels notices in the admin and the feed; it never changes a public page.
+
+WATCH_DAYS_AFTER_CLOSE = 365
+
+ADVT_NO = re.compile(
+    r'(?:advt|advertisement|notification|notice|vigyapan|विज्ञापन)\.?\s*(?:no\.?|number|संख्या|सं\.?)?\s*[:.\-]?\s*'
+    r'([A-Za-z0-9]+(?:\s*[/\-]\s*[A-Za-z0-9.]+)+)', re.I)
+CRP_CODE = re.compile(r'\bCRP[\s\-]*[A-Z]+(?:[\s\-]+[A-Z]+)*[\s\-]+[XVIL]+\b')
+CEN_NO = re.compile(r'\bCEN\s*(?:No\.?)?\s*\d+\s*/\s*\d{4}', re.I)
+
+# Words in a source's name that say nothing about which body it is
+_GENERIC = {'new', 'cycle', 'indian', 'india', 'bihar', 'gujarat', 'haryana', 'odisha', 'police', 'board',
+            'the', 'and', 'of'}
+# Source names whose body appears under another name in the site's organisations
+SOURCE_ORG_KEYS = {
+    'UP Police': ['upprb', 'uppbpb', 'police recruitment and promotion board'],
+    'Allahabad HC': ['allahabad high court', 'allahabad hc'],
+    'Coconut Board': ['coconut'],
+    'BSEH Haryana': ['bseh', 'school education haryana'],
+    'Indian Navy': ['navy'],
+    'CSBC Bihar': ['csbc', 'constables'],
+    'OJAS Gujarat': ['gsssb', 'ojas', 'gujarat subordinate'],
+}
+
+
+_FILLER = {'and', 'of', 'the', 'for', 'in', 'to'}
+# Title words that say nothing about which post it is
+_TITLE_NOISE = _FILLER | {'recruitment', 'online', 'form', 'forms', 'posts', 'post', 'vacancy', 'vacancies',
+                          'notification', 'advt', 'no', 'various', 'apply', 'last', 'date', 'seats', 'via',
+                          'through', 'exam', 'examination', 'revised', 'new'}
+
+
+def _norm(text):
+    """Lower case, punctuation and filler words ('and', 'of') dropped, padded so ' 27 2026 ' only
+    matches whole words. Notice titles and match words go through the same function."""
+    words = re.findall(r'[a-z0-9\u0900-\u097f]+', (text or '').lower())
+    return ' ' + ' '.join(w for w in words if w not in _FILLER) + ' '
+
+
+def title_phrase(job):
+    """The first three telling words of the job title, e.g. 'exploration excavation officer' for
+    'BPSC Exploration and Excavation Officer / ... Recruitment 2026', so notices that name the post
+    without an advertisement number are matched too."""
+    head = re.split(r'[:(]', job.title or '', 1)[0]
+    org = job.organization
+    org_words = set(_norm(f'{org.slug} {org.name}').split()) if org else set()
+    org_words |= {w for w in (org.slug.split('-') if org else [])}
+    words = [w for w in _norm(head).split()
+             if w not in _TITLE_NOISE and w not in org_words and not w.isdigit()]
+    phrase = ' '.join(words[:3])
+    return phrase if len(words) >= 2 and len(phrase) >= 10 else ''
+
+
+def _domain(url):
+    from urllib.parse import urlsplit
+    host = urlsplit(url or '').netloc.lower().split(':')[0]
+    return host[4:] if host.startswith('www.') else host
+
+
+def job_watch_words(job):
+    """Normalised match words for one job: the editor's own, then advertisement numbers and IBPS
+    CRP codes found in the job's own text. Very short words are dropped as too likely to clash."""
+    words = [w for w in re.split(r'[,;\n]', job.watch_words or '')]
+    text = ' '.join([job.title or '', job.source_notice or '', job.update_note or ''])
+    advts = ADVT_NO.findall(text)
+    words += advts + CRP_CODE.findall(text) + CEN_NO.findall(text)
+    # Boards often give only the number in a notice title, as in "(Advt No.-84)" for 84/UKSSSC/2026
+    for a in advts:
+        first = re.match(r'\s*(\d+)\s*/\s*[A-Za-z]', a)
+        if first:
+            words.append(f'advt no {first.group(1)}')
+    words.append(title_phrase(job))
+    out = []
+    for w in words:
+        n = _norm(w)
+        if (len(n.strip()) >= 4 and re.search(r'[0-9]', n)) or len(n.strip()) >= 8:
+            if n not in out:
+                out.append(n)
+    return out
+
+
+def source_fits_job(source, page, url, job):
+    """True if a notice found on `page` of `source` can belong to `job`'s organisation."""
+    link = _domain(job.application_link)
+    if link and link in {_domain(page), _domain(url)}:
+        return True
+    org = job.organization
+    org_text = _norm(f'{org.slug} {org.name} {getattr(org, "website", "") or ""}') if org else ' '
+    if org and getattr(org, 'website', '') and _domain(org.website) in {_domain(page), _domain(url)}:
+        return True
+    keys = SOURCE_ORG_KEYS.get(source)
+    if keys is None:
+        if source.startswith('IBPS'):
+            keys = ['ibps']
+        else:
+            keys = [w for w in _norm(source).split() if len(w) >= 3 and w not in _GENERIC]
+    return any(_norm(k) in org_text for k in keys)
+
+
+def watched_jobs():
+    """Written-up jobs that are open or closed within the last year (their admit cards and results
+    still come). Old placeholder listings without a real description are left out."""
+    import datetime
+    from django.db.models import Q
+    from .models import GENERIC_DESCRIPTION_MARKER, JobPosting
+    since = datetime.date.today() - datetime.timedelta(days=WATCH_DAYS_AFTER_CLOSE)
+    return (JobPosting.objects.select_related('organization')
+            .filter(Q(application_end_date__isnull=True) | Q(application_end_date__gte=since))
+            .exclude(description__contains=GENERIC_DESCRIPTION_MARKER))
+
+
+def best_job_for(notice, jobs_with_words):
+    """The job whose longest match word is in the notice, or (None, '')."""
+    hay = _norm(notice.title) + _norm(unquote(notice.url)) + _norm(notice.page)
+    best, best_word = None, ''
+    for job, words in jobs_with_words:
+        for w in words:
+            if w in hay and len(w) > len(best_word) and source_fits_job(notice.source, notice.page, notice.url, job):
+                best, best_word = job, w
+    return best, best_word.strip()
+
+
+def match_notices(queryset=None):
+    """Ties new, not yet matched notices to jobs. Returns how many were matched."""
+    from .models import DetectedNotice
+    if queryset is None:
+        queryset = DetectedNotice.objects.filter(status='new', job__isnull=True)
+    jobs = [(j, job_watch_words(j)) for j in watched_jobs()]
+    jobs = [(j, w) for j, w in jobs if w]
+    count = 0
+    for notice in queryset:
+        job, word = best_job_for(notice, jobs)
+        if job:
+            notice.job, notice.matched_on = job, word[:100]
+            notice.save(update_fields=['job', 'matched_on'])
+            count += 1
+    return count
 
 
 _last_look = 0.0

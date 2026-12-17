@@ -218,6 +218,13 @@ class JobPosting(models.Model):
     # "label: text"; shown as a box on the job page
     summary_hi = models.TextField(blank=True, help_text="Hindi summary, one point per line as 'लेबल: जानकारी'")
     meta_keywords = models.CharField(max_length=160, blank=True)
+    # Used only by the official-notice checker (content/notice_detector.py) to tie new notices to this
+    # job; never shown on the site. Advertisement numbers in the title and source line are used anyway.
+    watch_words = models.TextField(
+        blank=True,
+        help_text="Words that identify this recruitment in official notice titles, one per line, "
+                  "e.g. 'Advt No.-84' or 'CRP-CSA-XVI'. Advertisement numbers in the title and "
+                  "source line are matched automatically. Not shown on the site.")
 
     class Meta:
         ordering = ['-year', '-application_end_date', '-created_at']
@@ -881,6 +888,10 @@ class DetectedNotice(models.Model):
     url = models.URLField(max_length=600, unique=True)
     found_at = models.DateTimeField(auto_now_add=True, db_index=True)
     status = models.CharField(max_length=10, choices=STATUS, default='new', db_index=True)
+    # The job on the site this notice seems to be about (set by the checker's matching)
+    job = models.ForeignKey('JobPosting', null=True, blank=True, on_delete=models.SET_NULL,
+                            related_name='detected_notices', verbose_name='for job')
+    matched_on = models.CharField(max_length=100, blank=True, help_text="Match word found in the notice")
 
     class Meta:
         ordering = ['-found_at']
