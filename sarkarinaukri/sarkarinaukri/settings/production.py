@@ -46,7 +46,7 @@ MIDDLEWARE.append('content.notice_detector.NoticeDetectorMiddleware')
 STORAGES["staticfiles"]["BACKEND"] = "whitenoise.storage.CompressedStaticFilesStorage"
 
 # Bump this string on every deploy to force browsers to re-fetch CSS/JS.
-STATIC_VERSION = "4.1"
+STATIC_VERSION = "4.2"
 
 # Database: use Railway's Postgres via DATABASE_URL
 _database_url = os.environ.get("DATABASE_URL")

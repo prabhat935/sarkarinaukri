@@ -52,15 +52,15 @@
   --shadow-md:   0 4px 6px rgba(0,0,0,.07), 0 2px 4px rgba(0,0,0,.06);
   --shadow-lg:   0 10px 15px rgba(0,0,0,.1), 0 4px 6px rgba(0,0,0,.05);
   --shadow-xl:   0 20px 25px rgba(0,0,0,.1), 0 8px 10px rgba(0,0,0,.04);
-  --card-shadow: 0 1px 3px rgba(0,0,0,.08), 0 6px 20px rgba(15,52,96,.05);
-  --card-hover:  0 4px 12px rgba(0,0,0,.12), 0 14px 32px rgba(15,52,96,.1);
+  --card-shadow: 0 1px 2px rgba(0,0,0,.06);
+  --card-hover:  0 2px 8px rgba(11,46,107,.14);
 
   /* Radius */
   --r-xs:   4px;
-  --r-sm:   6px;
-  --r-md:   10px;
-  --r-lg:   14px;
-  --r-xl:   20px;
+  --r-sm:   4px;
+  --r-md:   6px;
+  --r-lg:   8px;
+  --r-xl:   10px;
   --r-full: 9999px;
 
   /* Easing */
@@ -76,7 +76,7 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
 body {
-  font-family: 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  font-family: 'Noto Sans', 'Noto Sans Devanagari', 'Segoe UI', 'Nirmala UI', system-ui, -apple-system, sans-serif;
   background: var(--bg);
   color: var(--text);
   line-height: 1.6;
@@ -1617,3 +1617,26 @@ input, select, textarea { font-family: inherit; }
   .page-hero .container { flex-direction: column; gap: 12px; }
   .hero-stats { gap: 1.5rem; }
 }
+
+/* ==========================================
+   PORTAL THEME: plain public-information look
+   (white header band, navy menu, square corners).
+   No emblem, flag colours or official wording: this is an independent site.
+   ========================================== */
+.site-header { box-shadow: 0 1px 4px rgba(0,0,0,.12); }
+.main-nav.navbar { background: #fff !important; border-bottom: 3px solid #0b2e6b !important; }
+.main-nav .brand.navbar-brand { color: #0b2e6b !important; }
+.brand-icon { background: #0b2e6b; box-shadow: none; border-radius: 4px; }
+.brand-name { color: #0b2e6b; font-size: 1.12rem; letter-spacing: 0; }
+.brand-name strong { color: #0b2e6b; }
+.brand-hi { font-family: 'Noto Sans Devanagari', 'Nirmala UI', 'Mangal', sans-serif; font-weight: 600; color: #b45309; }
+.brand-sub { color: #475569; font-size: .68rem; }
+.main-nav .navbar-nav .nav-item .nav-link { color: #0b2e6b !important; font-weight: 600; }
+.main-nav .navbar-nav .nav-item .nav-link:hover,
+.main-nav .navbar-nav .nav-item .nav-link.active { color: #0b2e6b !important; background: #eef2f8; }
+.main-nav .navbar-toggler { border: 1px solid #0b2e6b !important; }
+.main-nav .navbar-toggler-icon { filter: none; }
+h1, h2, h3, h4 { letter-spacing: 0; }
+:focus-visible { outline: 3px solid #f59e0b; outline-offset: 2px; }
+#main-content:focus { outline: none; }
+@media (max-width: 480px) { .brand-hi { display: block; font-size: .9rem; } }
