@@ -1696,6 +1696,65 @@ RESULTS = [
             'प्रवेश-पत्र: बोर्ड की वेबसाइट पर परीक्षा से पहले'
         ),
     },
+    {
+        # Source: sebexam.org - "Teacher Eligibility Test-I (TET-I)-2027 Notification", State Examination Board,
+        # Gujarat, Gandhinagar, dated 07.12.2026 (10-page scan, Gujarati): online registration 15.12.2026 (14:00) to
+        # 25.12.2026 (23:59) on ojas.gujarat.gov.in after OTR, fee by net banking 15.12-26.12.2026, tentative exam
+        # 14.02.2027; HSC + 2-yr PTC/D.El.Ed or 4-yr B.El.Ed or 2-yr Diploma in Education (Special Education); final
+        # year D.El.Ed may apply (Education Dept letter ED/0250/12/2026 of 05.12.2026); 150 MCQ, 150 marks, 120 min,
+        # no negative marking, 5 parts of 30; media Gujarati, English, Hindi; fee Rs 250 (SC, ST, SEBC, PH, EWS),
+        # Rs 350 (General) + service charge; pass 60% (90) General, 55% (82) SC/ST/SEBC/PH and EWS; any number of
+        # attempts; helpline 1800 233 7963.
+        'slug': 'gujarat-tet-1-2027-exam-date-apply',
+        'exam_name': 'Gujarat TET-I 2027 Exam Date: 14 February 2027, Apply by 25 December',
+        'organization': 'seb-gujarat',
+        'category': 'teaching',
+        'exam_year': 2027,
+        'result_date': datetime.date(2026, 12, 7),
+        'total_posts': None,
+        'result_pdf_link': 'https://www.sebexam.org',
+        'meta_description': (
+            'Gujarat TET-I 2027 for Class 1-5 teachers: apply on OJAS till 25 Dec 2026, exam 14 Feb 2027. Fee, '
+            'eligibility, pattern and pass marks.'
+        ),
+        'description': (
+            'The State Examination Board (SEB), Gujarat, Gandhinagar, has issued the notification for the Teacher '
+            'Eligibility Test-I (TET-I) 2027, dated 7 December 2026. TET-I is the qualifying test for primary teachers '
+            '(Vidya Sahayak) for Classes 1 to 5 in district and municipal primary schools of Gujarat.\n\n'
+            'Dates: online applications run from 15 December 2026 (2:00 pm) to 25 December 2026 (11:59 pm) on '
+            'ojas.gujarat.gov.in. The fee can be paid by net banking from 15 to 26 December 2026. The exam is '
+            'expected on 14 February 2027.\n\n'
+            'Who can apply: at least HSC (Class 12) pass, plus one of these: a two-year PTC or D.El.Ed, a four-year '
+            'B.El.Ed degree, or a two-year Diploma in Education (Special Education). Students in the final year of '
+            'D.El.Ed can also apply, but only those who have passed and hold the marksheet at the time of '
+            'recruitment will be considered. The recruitment committee checks eligibility, and its decision is '
+            'final.\n\n'
+            'How to apply: you must first complete One Time Registration (OTR) on OJAS. Fill the form in English. '
+            'Name, surname, date of birth and category cannot be corrected later, so check them before you submit. '
+            'Choose one medium only: the paper is set in Gujarati, English and Hindi, and you get the paper in the '
+            'medium of your form.\n\n'
+            'Fee: Rs 250 for SC, ST, SEBC, persons with disabilities and EWS candidates; Rs 350 for General '
+            'candidates. A service charge is extra and the fee is not refunded.\n\n'
+            'Exam pattern: one paper of 150 multiple-choice questions for 150 marks in 120 minutes, with no negative '
+            'marking. It has five parts of 30 questions each: child development and pedagogy; Gujarati (language I); '
+            'English (language II); mathematics; and environment, general knowledge, reasoning and current trends in '
+            'education. The subject questions follow the Class 1 to 5 syllabus, at a difficulty up to Class 10.\n\n'
+            'Pass marks: General candidates need at least 60% (90 marks); SC, ST, SEBC, candidates with disabilities '
+            'and EWS candidates need at least 55% (82 marks). Only those who pass get a certificate with marks. There '
+            'is no limit on attempts, and you can take the test again to improve your score.\n\n'
+            'Note: passing TET-I makes you eligible for appointment as a primary teacher; it does not give a right to '
+            'a job. For questions, the Board\'s toll-free helpline is 1800 233 7963 on office working days.'
+        ),
+        'summary_hi': (
+            'परीक्षा: शिक्षक योग्यता कसौटी-I (TET-I) 2027, राज्य परीक्षा बोर्ड, गुजरात (कक्षा 1 से 5 के शिक्षक)\n'
+            'आवेदन: 15 दिसंबर (दोपहर 2 बजे) से 25 दिसंबर 2026 (रात 11:59) तक ojas.gujarat.gov.in पर, पहले OTR जरूरी\n'
+            'शुल्क: SC, ST, SEBC, दिव्यांग, EWS ₹250; सामान्य ₹350 (+ सेवा शुल्क); नेट बैंकिंग से 26 दिसंबर तक\n'
+            'परीक्षा: 14 फरवरी 2027 (संभावित); 150 प्रश्न, 150 अंक, 120 मिनट, नकारात्मक अंकन नहीं\n'
+            'योग्यता: 12वीं पास + PTC/D.El.Ed या B.El.Ed या विशेष शिक्षा डिप्लोमा; D.El.Ed अंतिम वर्ष वाले भी\n'
+            'माध्यम: गुजराती, अंग्रेज़ी या हिंदी, कोई एक\n'
+            'पास अंक: सामान्य 60% (90 अंक); SC, ST, SEBC, दिव्यांग, EWS 55% (82 अंक)'
+        ),
+    },
 ]
 
 
@@ -2437,7 +2496,8 @@ class Command(BaseCommand):
                                     ('allahabad-high-court', 'Allahabad High Court', 'https://allahabadhighcourt.in'),
                                     ('iit-madras', 'Indian Institute of Technology Madras', 'https://www.iitm.ac.in'),
                                     ('isro', 'Indian Space Research Organisation (ISRO)', 'https://www.isro.gov.in'),
-                                    ('bseh', 'Board of School Education Haryana (BSEH), Bhiwani', 'https://bseh.org.in')]:
+                                    ('bseh', 'Board of School Education Haryana (BSEH), Bhiwani', 'https://bseh.org.in'),
+                                    ('seb-gujarat', 'State Examination Board (SEB), Gujarat', 'https://www.sebexam.org')]:
             if not Organization.objects.filter(slug=slug).exists() and \
                     not Organization.objects.filter(name__iexact=name).exists():
                 Organization.objects.create(slug=slug, name=name, website=website)
