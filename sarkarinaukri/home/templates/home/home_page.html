@@ -218,7 +218,7 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
             <h2 class="board-head bh-jobs"><i class="fas fa-briefcase"></i> {% t "Latest Jobs" %}</h2>
             <ul class="board-list">
                 {% for job in board_jobs %}
-                <li><a href="{% url 'job_detail' job.pk %}">{% if job.is_new %}<span class="tag-new">NEW</span> {% endif %}{{ job.board_name }}</a>
+                <li><a href="{% url 'job_detail' job.pk %}">{{ job.board_name }}</a>
                     {% if job.application_end_date %}<span class="board-date">{% t "Last date" %} {{ job.application_end_date|date:"d M" }}</span>{% endif %}{% if job.days_left is not None %}<span class="tag-closing{% if job.days_left <= 3 %} tag-closing-red{% endif %}">{% if job.days_left == 0 %}{% t "Closes today" %}{% elif job.days_left == 1 %}{% t "1 day left" %}{% else %}{% if hindi %}{{ job.days_left }} दिन बाकी{% else %}{{ job.days_left }} days left{% endif %}{% endif %}</span>{% endif %}{% if job.summary_hi %}<span class="tag-hi" lang="hi" title="Hindi summary on this page">हिंदी सार</span>{% endif %}</li>
                 {% empty %}
                 <li><span>{% t "New job posts appear here as soon as they are published." %}</span></li>
