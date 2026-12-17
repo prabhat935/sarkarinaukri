@@ -799,31 +799,35 @@ RESULTS = [
         # 10.12.2026), 08.12.2026 (Physics, Business Admin, Botany), 09.12.2026 (Political Science, Public
         # Administration), 10.12.2026 (Law, Sociology, Maths), 11.12.2026 (EAFM, Psychology, Drawing) and
         # 14.12.2026 (Chemistry: 88, interviews 02-20.11.2026; English: 39, interviews 07-09.09.2026),
-        # each with roll numbers, TOTAL CANDIDATES and a CUT OFF MARKS table, signed by the RPSC Secretary
+        # each with roll numbers, TOTAL CANDIDATES and a CUT OFF MARKS table, signed by the RPSC Secretary;
+        # 14.12.2026 reserve lists (Chemistry 67, English 12) and 16.12.2026 Urdu main list (10, interviews
+        # 29-30.10.2026, written result 12.08.2026) and reserve list (7), subject to HC Jaipur S.B. Civil Writ
+        # 18018/2026 (interim order 26.11.2026), 3 Urdu results in sealed cover
         'slug': 'rpsc-assistant-professor-2025-result',
         'exam_name': 'RPSC Assistant Professor (College Education) 2025 Result: Main List and Cut-off',
         'organization': 'rpsc',
         'category': 'state-psc',
         'exam_year': 2025,
-        'result_date': datetime.date(2026, 12, 14),
+        'result_date': datetime.date(2026, 12, 16),
         'total_posts': None,
         'result_pdf_link': 'https://rpsc.rajasthan.gov.in/',
         'meta_description': (
-            'RPSC Assistant Professor 2025 final result: main lists for 14 subjects, including Chemistry and '
-            'English (14 Dec 2026), with category-wise cut-off marks.'
+            'RPSC Assistant Professor 2025 result: main lists for 15 subjects, now with Urdu (16 Dec 2026), '
+            'reserve lists and category-wise cut-off marks.'
         ),
         'description': (
             'The Rajasthan Public Service Commission (RPSC), Ajmer, has declared the final result of the '
-            'Assistant Professor (College Education Department) Competitive Exam 2025 for 14 more subjects. For '
+            'Assistant Professor (College Education Department) Competitive Exam 2025 for 15 subjects so far. For '
             'each subject, candidates who had passed the objective written exam were interviewed, and the main '
             'list now shows the roll numbers of those selected, in merit order (M-1, M-2 and so on), with the '
             'cut-off marks of the last selected candidate in each category.\n\n'
             'Subjects and number of candidates in the main list: Chemistry 88, Botany 58, English 39, Maths 38, '
             'Political Science 37, Sociology 26, Economics 21, Physics 21, EAFM 13, Drawing 13, Public '
-            'Administration 9, Psychology 8, Business Administration 6 and Law 5. That is 382 candidates in all. '
-            'Economics came first on 30 November 2026; the others followed between 8 and 14 December, with '
-            'Chemistry and English the latest on 14 December.\n\n'
+            'Administration 9, Urdu 10, Psychology 8, Business Administration 6 and Law 5. That is 392 candidates in '
+            'all. Economics came first on 30 November 2026; the others followed between 8 and 14 December, and '
+            'Urdu is the latest, on 16 December 2026 (interviews held on 29 and 30 October).\n\n'
             'Cut-off marks (general category; GW is women general where it differs):\n'
+            'Urdu (new, 16 Dec): UR 129.26 (GW 105.26), OBC 118.26, EWS 99.65, MBC N.A.\n'
             'Chemistry: UR 119.98, OBC 111.74, SC 104.66 (GW 103.70), MBC 95.02, ST 82.16.\n'
             'English: UR 112.86, SC 98.23, OBC 94.97, MBC 89.18; ex-serviceman UR 75.05.\n'
             'Maths: UR 134.41 (GW 133.19), SC 132.04, OBC 125.19 (GW 124.76), EWS 108.88, ST 108.43, MBC 105.14.\n'
@@ -839,6 +843,14 @@ RESULTS = [
             'Psychology: UR 123.26, EWS 119.94, OBC 105.91, ST 105.63.\n'
             'Business Administration: OBC 132.23, SC 92.58, ST, MBC and EWS N.A.\n'
             'Law: UR 93.60; all other categories N.A.\n\n'
+            'Reserve lists: RPSC also publishes a reserve list (merit numbers R-1, R-2 and so on) for each subject. '
+            'Candidates on it may be recommended for appointment if the College Education Department asks for '
+            'more names within its set time. The latest: Chemistry 67 candidates (cut-off UR 105.67, SC 98.76, '
+            'EWS 94.56, OBC 86.24, ST 79.60), English 12 (UR 95.51, SC 90.12, OBC 88.85) and Urdu 7 (UR 102.74, '
+            'OBC 89.25).\n\n'
+            'The Chemistry, English and Urdu results are subject to the final decision in a writ petition before '
+            'the Rajasthan High Court, Jaipur (S.B. Civil Writ 18018/2026, interim order of 26 November 2026). '
+            'Three Urdu results are kept in a sealed cover because the matter is before a court.\n\n'
             'N.A. means no candidate in that category reached the minimum qualifying marks under the service '
             'rules. In Law, so few candidates qualified that no reserve list could be made. In EAFM, candidates '
             'who took an age or other relaxation (other than in fee) were counted in their own category, as the '
@@ -853,8 +865,9 @@ RESULTS = [
         'summary_hi': (
             'परीक्षा: सहायक आचार्य (कॉलेज शिक्षा विभाग) प्रतियोगी परीक्षा 2025, राजस्थान लोक सेवा आयोग, अजमेर\n'
             'परिणाम: लिखित परीक्षा और साक्षात्कार के बाद 14 विषयों की मुख्य सूची 30 नवंबर से 14 दिसंबर 2026 के बीच जारी\n'
-            'नया (14 दिसंबर): रसायन विज्ञान 88 (कट-ऑफ सामान्य 119.98, OBC 111.74, SC 104.66), अंग्रेज़ी 39 (सामान्य 112.86, SC 98.23, OBC 94.97)\n'
-            'चयनित: रसायन विज्ञान 88, वनस्पति विज्ञान 58, अंग्रेज़ी 39, गणित 38, राजनीति विज्ञान 37, समाजशास्त्र 26, अर्थशास्त्र 21, भौतिकी 21, EAFM 13, चित्रकला 13, लोक प्रशासन 9, मनोविज्ञान 8, व्यवसाय प्रशासन 6, विधि 5 (कुल 382)\n'
+            'नया (16 दिसंबर): उर्दू मुख्य सूची 10 (कट-ऑफ सामान्य 129.26, OBC 118.26, EWS 99.65), आरक्षित सूची 7\n'
+            '14 दिसंबर: रसायन विज्ञान 88 (कट-ऑफ सामान्य 119.98, OBC 111.74, SC 104.66), अंग्रेज़ी 39 (सामान्य 112.86, SC 98.23, OBC 94.97); आरक्षित सूची रसायन 67, अंग्रेज़ी 12\n'
+            'चयनित: रसायन विज्ञान 88, वनस्पति विज्ञान 58, अंग्रेज़ी 39, गणित 38, राजनीति विज्ञान 37, समाजशास्त्र 26, अर्थशास्त्र 21, भौतिकी 21, EAFM 13, चित्रकला 13, उर्दू 10, लोक प्रशासन 9, मनोविज्ञान 8, व्यवसाय प्रशासन 6, विधि 5 (कुल 392)\n'
             'गणित कट-ऑफ: सामान्य 134.41, SC 132.04, OBC 125.19, EWS 108.88, ST 108.43, MBC 105.14\n'
             'वनस्पति विज्ञान कट-ऑफ: सामान्य 115.48, OBC 101.92, EWS 96.81, SC 93.68, ST 89.99\n'
             'राजनीति विज्ञान कट-ऑफ: सामान्य 102.38, EWS 96.75, MBC 89.21, OBC 87.52, SC 83.12, ST 81.35\n'
@@ -1753,6 +1766,48 @@ RESULTS = [
             'योग्यता: 12वीं पास + PTC/D.El.Ed या B.El.Ed या विशेष शिक्षा डिप्लोमा; D.El.Ed अंतिम वर्ष वाले भी\n'
             'माध्यम: गुजराती, अंग्रेज़ी या हिंदी, कोई एक\n'
             'पास अंक: सामान्य 60% (90 अंक); SC, ST, SEBC, दिव्यांग, EWS 55% (82 अंक)'
+        ),
+    },
+    {
+        # Source: mppsc.mp.gov.in - "Provisional Answer Key - Law Officer Exam 2026, Dated 15/12/2026": notice
+        # No. 1392/69/2011/P-9, Indore, 15.12.2026, signed by the Controller of Examinations: exam under Advt
+        # 14/2026 dated 04.11.2026 held on 13.12.2026 in one session; objections online with the prescribed fee
+        # and references (book, author, page, year, edition) within 5 days of the link opening; no letters;
+        # combined key for sets A-D, Part A General Studies and Part B Law, questions 1-150
+        'slug': 'mppsc-law-officer-2026-answer-key',
+        'exam_name': 'MPPSC Law Officer 2026 Answer Key: Provisional Key Out, Objections Online',
+        'organization': 'mppsc',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 15),
+        'total_posts': None,
+        'result_pdf_link': 'https://mppsc.mp.gov.in',
+        'meta_description': (
+            'MPPSC Law Officer 2026 provisional answer key (exam 13 Dec, Advt 14/2026) for sets A to D. Objections '
+            'online within 5 days, with references.'
+        ),
+        'description': (
+            'The Madhya Pradesh Public Service Commission (MPPSC), Indore, has published the provisional answer key '
+            'of the Law Officer Examination 2026, by a notice dated 15 December 2026. The exam was held on 13 '
+            'December 2026 in a single session, under Advertisement No. 14/2026 dated 4 November 2026.\n\n'
+            'What the key covers: one combined key for all four question booklet sets (A, B, C and D), for Part A '
+            '(General Studies) and Part B (Law), questions 1 to 150. Find your set on your copy of the question '
+            'paper, then read the answer in that set\'s column.\n\n'
+            'Objections: if you think an answer or a question is wrong, file an objection online on '
+            'mppsc.mp.gov.in within 5 days from the date the link opens, and pay the fee fixed for it. Each '
+            'objection must give proof: the name of the reference book, its author, the page, the year of '
+            'publication and the edition, with the document attached. Objections after the 5 days, and objections '
+            'sent by letter, are not accepted.\n\n'
+            'What next: the Commission will decide the objections and then publish the final answer key and the '
+            'result. Watch the MPPSC website for both.'
+        ),
+        'summary_hi': (
+            'परीक्षा: विधि अधिकारी परीक्षा 2026, मध्यप्रदेश लोक सेवा आयोग, इंदौर (विज्ञापन 14/2026, दिनांक 4 नवंबर 2026)\n'
+            'परीक्षा तिथि: 13 दिसंबर 2026, एक सत्र\n'
+            'प्रावधिक उत्तर कुंजी: 15 दिसंबर 2026; सेट A, B, C, D की संयुक्त कुंजी (खंड अ सामान्य अध्ययन, खंड ब विधि)\n'
+            'आपत्ति: लिंक खुलने से 5 दिन के भीतर mppsc.mp.gov.in पर ऑनलाइन, निर्धारित शुल्क के साथ\n'
+            'प्रमाण: संदर्भ ग्रंथ का नाम, लेखक, पृष्ठ, प्रकाशन वर्ष, संस्करण और दस्तावेज़ लगाना जरूरी; पत्र से आपत्ति मान्य नहीं\n'
+            'आगे: आपत्तियों के बाद अंतिम उत्तर कुंजी और परिणाम आयोग की वेबसाइट पर'
         ),
     },
 ]
