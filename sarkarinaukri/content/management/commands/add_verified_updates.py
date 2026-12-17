@@ -1649,6 +1649,53 @@ RESULTS = [
             'आगे: आपत्तियों के निस्तारण के बाद अंतिम उत्तर कुंजी और प्री परिणाम RPSC वेबसाइट पर'
         ),
     },
+    {
+        # Source: bseh.org.in - Circular 25 (press note, 18.11.2026): HTET-2026 on 26.12.2026 (Sat) and 27.12.2026
+        # (Sun), apply 18.11-27.11.2026, correction 28-29.11 (no change of level, category, home state, PH later),
+        # one registration may cover several levels, more than one registration cancels; Circular 26 (25.11.2026):
+        # same exam dates, fee by 27.11; Circular 27 (16.12.2026): candidates with more than one application for the
+        # same level must email the proforma to assplexam@bseh.org.in by 18.12.2026 or both applications are
+        # cancelled; Circular 28 (16.12.2026): Special HTET-2027 only for in-service teachers of Haryana govt
+        # schools, exam 10.01.2027 (Sun), apply 18.12-21.12.2026 23:59, correction till 22.12.2026 23:59.
+        'slug': 'htet-2026-exam-date-special-htet-2027',
+        'exam_name': 'HTET 2026 Exam Date: 26 and 27 December; Special HTET for Govt Teachers on 10 January 2027',
+        'organization': 'bseh',
+        'category': 'teaching',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 16),
+        'total_posts': None,
+        'result_pdf_link': 'https://bseh.org.in',
+        'meta_description': (
+            'HTET 2026 is on 26-27 Dec. Duplicate applicants must reply by 18 Dec. Special HTET for in-service Haryana '
+            'govt teachers: 10 Jan 2027, apply 18-21 Dec.'
+        ),
+        'description': (
+            'The Board of School Education Haryana (BSEH), Bhiwani, conducts the Haryana Teacher Eligibility Test '
+            '(HTET). Its circulars give the following dates.\n\n'
+            'HTET 2026: the exam will be held on Saturday 26 December and Sunday 27 December 2026. Online applications '
+            'ran from 18 to 27 November 2026, and details could be corrected on 28 and 29 November. The level, '
+            'category, home state and disability option cannot be changed after applying.\n\n'
+            'Duplicate applications (circular of 16 December 2026): one registration can cover more than one level, '
+            'but some candidates registered more than once for the same level. Their list is on the BSEH website. '
+            'Anyone named in it must fill the proforma given on the website and email it to the Board by 18 December '
+            '2026. If no reply reaches the Board by then, both applications will be cancelled.\n\n'
+            'Special HTET January 2027 (circular of 16 December 2026): a separate test only for in-service teachers '
+            'working in government schools of Haryana, held under the direction of the Directorate of Secondary '
+            'Education. The exam is on Sunday 10 January 2027. Apply online on bseh.org.in from 18 December to 21 '
+            'December 2026 (11:59 pm). Details can be corrected online until 22 December 2026 (11:59 pm); no '
+            'requests are accepted after that. Other candidates cannot apply for this special test.\n\n'
+            'What next: the Board will announce the admit cards for HTET 2026 on bseh.org.in before the exam. Check '
+            'the information bulletin on the website for the levels, subjects and rules.'
+        ),
+        'summary_hi': (
+            'परीक्षा: हरियाणा अध्यापक पात्रता परीक्षा (HTET) 2026, हरियाणा विद्यालय शिक्षा बोर्ड, भिवानी\n'
+            'तिथि: 26 दिसंबर (शनिवार) और 27 दिसंबर 2026 (रविवार)\n'
+            'एक ही लेवल के लिए दो बार आवेदन करने वाले: सूची bseh.org.in पर; प्रोफार्मा 18 दिसंबर 2026 तक ई-मेल करें, नहीं तो दोनों आवेदन रद्द\n'
+            'स्पेशल HTET 2027: केवल हरियाणा के सरकारी स्कूलों में कार्यरत शिक्षकों के लिए; परीक्षा 10 जनवरी 2027\n'
+            'स्पेशल HTET आवेदन: 18 से 21 दिसंबर 2026 (रात 11:59) तक; सुधार 22 दिसंबर 2026 तक\n'
+            'प्रवेश-पत्र: बोर्ड की वेबसाइट पर परीक्षा से पहले'
+        ),
+    },
 ]
 
 
@@ -2389,7 +2436,8 @@ class Command(BaseCommand):
                                     ('ukpsc', 'Uttarakhand Public Service Commission (UKPSC)', 'https://psc.uk.gov.in'),
                                     ('allahabad-high-court', 'Allahabad High Court', 'https://allahabadhighcourt.in'),
                                     ('iit-madras', 'Indian Institute of Technology Madras', 'https://www.iitm.ac.in'),
-                                    ('isro', 'Indian Space Research Organisation (ISRO)', 'https://www.isro.gov.in')]:
+                                    ('isro', 'Indian Space Research Organisation (ISRO)', 'https://www.isro.gov.in'),
+                                    ('bseh', 'Board of School Education Haryana (BSEH), Bhiwani', 'https://bseh.org.in')]:
             if not Organization.objects.filter(slug=slug).exists() and \
                     not Organization.objects.filter(name__iexact=name).exists():
                 Organization.objects.create(slug=slug, name=name, website=website)

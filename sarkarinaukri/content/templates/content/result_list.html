@@ -96,7 +96,7 @@
                         </div>
                     </div>
                     <div class="post-item-actions">
-                        <a href="{% url 'result_detail' result.pk %}" class="btn-detail">View Result</a>
+                        <a href="{% url 'result_detail' result.pk %}" class="btn-detail">{% if result.is_notice %}View Details{% else %}View Result{% endif %}</a>
                     </div>
                 </div>
                 {% endfor %}
