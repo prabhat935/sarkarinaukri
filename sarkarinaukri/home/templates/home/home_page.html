@@ -230,7 +230,7 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
             <h2 class="board-head bh-admit"><i class="fas fa-id-card"></i> {% t "Admit Card" %}</h2>
             <ul class="board-list">
                 {% for card in board_admit_cards %}
-                <li><a href="{% url 'admit_card_detail' card.pk %}">{% if card.is_new %}<span class="tag-new">NEW</span> {% endif %}{{ card.board_name }}</a>
+                <li><a href="{% url 'admit_card_detail' card.pk %}">{{ card.board_name }}</a>
                     {% if card.exam_date %}<span class="board-date">{% if card.exam_held %}{% t "Exam held" %} {% else %}{% t "Exam" %} {% endif %}{{ card.exam_date|date:"d M" }}</span>{% endif %}</li>
                 {% empty %}
                 <li><span>{% t "Admit cards appear here when recruiters release them." %}</span></li>
@@ -242,7 +242,7 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
             <h2 class="board-head bh-result"><i class="fas fa-square-poll-vertical"></i> {% t "Result & Answer Key" %}</h2>
             <ul class="board-list">
                 {% for r in board_results %}
-                <li><a href="{{ r.url }}">{% if r.is_new %}<span class="tag-new">NEW</span> {% endif %}{{ r.title }}</a>
+                <li><a href="{{ r.url }}">{{ r.title }}</a>
                     <span class="board-date">{% t r.kind %}{% if r.date %} &middot; {{ r.date|date:"d M" }}{% endif %}</span>{% if r.has_hi %}<span class="tag-hi" lang="hi" title="Hindi summary on this page">हिंदी सार</span>{% endif %}</li>
                 {% empty %}
                 <li><span>{% t "Results and answer keys appear here when they are declared." %}</span></li>
