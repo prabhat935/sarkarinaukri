@@ -71,6 +71,9 @@ def board_title(name):
     return short if len(short) >= 12 else name
 
 
+BOARD_SIZE = 30  # entries in each homepage board column (phones show the first 10)
+
+
 def notice_board(admit_cards, results, answer_keys, today=None):
     """The homepage notice board, newest first: latest jobs, admit cards, and
     results with answer keys, plus a mixed "latest updates" line."""
@@ -78,7 +81,7 @@ def notice_board(admit_cards, results, answer_keys, today=None):
     today = today or date.today()
     jobs = sorted(written_up_jobs(JobPosting.open_jobs().select_related('organization')),
                   key=lambda j: j.created_at, reverse=True)
-    board_jobs = jobs[:20]
+    board_jobs = jobs[:BOARD_SIZE]
     for j in board_jobs:
         j.is_new = (today - j.created_at.date()).days <= 7
 
@@ -87,7 +90,7 @@ def notice_board(admit_cards, results, answer_keys, today=None):
     upcoming = sorted((c for c in admit_cards if c.exam_date and c.exam_date >= today), key=lambda c: c.exam_date)
     held = sorted((c for c in admit_cards if not (c.exam_date and c.exam_date >= today)),
                   key=lambda c: c.exam_date or c.created_at.date(), reverse=True)
-    cards = (upcoming + held)[:20]
+    cards = (upcoming + held)[:BOARD_SIZE]
     for c in cards:
         c.board_name = board_title(c.exam_name)
         c.is_new = (today - c.created_at.date()).days <= 7
@@ -111,7 +114,7 @@ def notice_board(admit_cards, results, answer_keys, today=None):
     updates += [{'title': x['title'], 'label': x['kind'], 'url': x['url'], 'created': x['created']} for x in res[:4]]
     updates.sort(key=lambda u: u['created'], reverse=True)
 
-    return {'board_jobs': board_jobs, 'board_admit_cards': cards, 'board_results': res[:20],
+    return {'board_jobs': board_jobs, 'board_admit_cards': cards, 'board_results': res[:BOARD_SIZE],
             'latest_updates': updates[:12]}
 
 
