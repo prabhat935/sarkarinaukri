@@ -92,6 +92,28 @@ SOURCES = [
     {'name': 'Allahabad HC', 'kind': 'links', 'url': 'https://www.allahabadhighcourt.in/'},
     {'name': 'KVS', 'kind': 'links', 'url': 'https://kvsangathan.nic.in/en/recruitments/'},
     {'name': 'BSEH Haryana', 'kind': 'links', 'url': 'https://www.bseh.org.in/home'},
+    # Added 2026-12-19: more state boards, central police forces, PSUs and high courts, each tested to
+    # load with a normal secure connection and to list notices in plain HTML. Not added because they
+    # failed that test (checked by hand instead): UPSSSC, RSSB, MPESB, Punjab SSSB, WBPSC, HPPSC (outdated
+    # TLS), BEL, Coast Guard, KPSC, JKSSB, PGIMER, BPSSC (certificate does not verify), Supreme Court,
+    # Kerala PSC (refuse automated clients), Army (503), HSSC, AIIMS, SBI, RBI, BHEL (JavaScript pages).
+    {'name': 'BSSC Bihar', 'kind': 'links', 'url': 'https://bssc.bihar.gov.in/NoticeBoard.htm'},
+    {'name': 'JSSC Jharkhand', 'kind': 'links', 'url': 'https://jssc.jharkhand.gov.in/'},
+    {'name': 'TNPSC', 'kind': 'links', 'url': 'https://www.tnpsc.gov.in/English/Notification.aspx'},
+    {'name': 'Punjab PSC', 'kind': 'links',
+     'url': 'https://ppsc.gov.in/index.aspx?page=1486&tabid=43&tablinkid=4526&tablinkyes=1'},
+    {'name': 'BSF', 'kind': 'links', 'url': 'https://rectt.bsf.gov.in/updates'},
+    {'name': 'CISF', 'kind': 'links', 'url': 'https://cisfrectt.cisf.gov.in/'},
+    {'name': 'ITBP', 'kind': 'links', 'url': 'https://recruitment.itbpolice.nic.in/'},
+    {'name': 'ITBP', 'kind': 'links', 'url': 'https://recruitment.itbpolice.nic.in/statics/results'},
+    {'name': 'CRPF', 'kind': 'links', 'url': 'https://rect.crpf.gov.in/'},
+    {'name': 'Coal India', 'kind': 'links', 'url': 'https://www.coalindia.in/career-cil/jobs-coal-india/'},
+    {'name': 'ONGC', 'kind': 'links', 'url': 'https://ongcindia.com/web/eng/career/recruitment-notice'},
+    {'name': 'ONGC', 'kind': 'links', 'url': 'https://ongcindia.com/web/eng/career/results'},
+    {'name': 'CSIR', 'kind': 'links', 'url': 'https://www.csir.res.in/en/career-opportunities/recruitment'},
+    {'name': 'Delhi HC', 'kind': 'links', 'url': 'https://delhihighcourt.nic.in/web/recruitment-results-current'},
+    {'name': 'Patna HC', 'kind': 'links', 'url': 'https://patnahighcourt.gov.in/notices/recruitments'},
+    {'name': 'Rajasthan HC', 'kind': 'links', 'url': 'https://hcraj.nic.in/hcraj/recruitment.php'},
 ]
 
 # Text that marks a link as a recruitment-related notice (English and Hindi)
