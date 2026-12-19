@@ -48,6 +48,7 @@ ORGANIZATIONS = [
     {'name': 'CSIR-National Metallurgical Laboratory (NML)', 'slug': 'csir-nml', 'website': 'https://www.nml.res.in'},
     {'name': 'Jammu & Kashmir Bank (J&K Bank)', 'slug': 'jk-bank', 'website': 'https://www.jkb.bank.in'},
     {'name': 'Himachal Pradesh Rajya Chayan Aayog (HPRCA)', 'slug': 'hprca', 'website': 'https://hprca.hp.gov.in'},
+    {'name': 'PGIMER Chandigarh', 'slug': 'pgimer', 'website': 'https://pgimer.edu.in'},
 ]
 
 
@@ -4247,6 +4248,97 @@ VERIFIED_JOBS = [
             'your Class 10 certificate and upload a recent photo and signature (JPG or PNG, up to 1 MB each). A four-day '
             'correction window opens after the closing date, for a fee. Category, BPL and EWS certificates must be valid '
             'on the closing date and on the day of document verification.'
+        ),
+    },
+    {
+        'source': (
+            'PGIMER Chandigarh Advertisement No. PGI/RC/057/2026/3502 dated 11.12.2026: recruitment notice and '
+            '33-page detailed guidelines for 47 Group B and C posts, from the PGIMER recruitment portal'
+        ),
+        'slug': 'pgimer-group-b-c-47-posts-3502-2026',
+        'watch_words': 'PGI/RC/057/2026/3502\nGroup B\nMasalchi',
+        'summary_hi': (
+            'पद: कुल 47 – हिंदी अनुवादक 1, ऑडिटरी वर्बल थेरेपिस्ट 1, जूनियर टेक्नीशियन (टेलीमेडिसिन) 1, फार्मासिस्ट ग्रेड-II 9, प्रोजेक्शनिस्ट 1, डाटा एंट्री ऑपरेटर ग्रेड-A 3, स्टाफ कार ड्राइवर 1, फोटोग्राफिक असिस्टेंट 1, डेंटल ऑपरेटिंग रूम असिस्टेंट 3, मसालची/बेयरर 19, सिक्योरिटी गार्ड 7 (विज्ञापन PGI/RC/057/2026/3502)\n'
+            'योग्यता: पद के अनुसार 10वीं से स्नातकोत्तर तक – जैसे मसालची व सिक्योरिटी गार्ड के लिए 10वीं, DEO के लिए 12वीं और 8000 की-डिप्रेशन प्रति घंटा, फार्मासिस्ट के लिए D.Pharm और पंजीकरण\n'
+            'आयु (30 जनवरी 2027 को): सभी पदों के लिए 18–30 वर्ष; SC/ST 5, OBC 3, दिव्यांग 10 वर्ष छूट\n'
+            'वेतन: लेवल-1 (₹18,000) से लेवल-6 (₹35,400–1,12,400) तक, पद के अनुसार\n'
+            'चयन: 100 प्रश्नों का CBT (100 मिनट, केवल अंग्रेज़ी में), गलत उत्तर पर 0.25 अंक कटेगा; DEO, ड्राइवर और गार्ड के लिए स्किल/शारीरिक परीक्षा; कोई इंटरव्यू नहीं\n'
+            'शुल्क: सामान्य/OBC/EWS ₹1,500; SC/ST ₹800; दिव्यांग शुल्क मुक्त\n'
+            'आवेदन: 14 दिसंबर 2026 से 30 जनवरी 2027 तक pgimer.edu.in (होम पेज पर Recruitment लिंक) से ऑनलाइन'
+        ),
+        'location': ('Sector 12', 'Chandigarh', 'Chandigarh', '160012'),
+        'qualification': '10th',
+        'state': '',
+        'title': 'PGIMER Chandigarh Group B and C Recruitment 2026: 47 Posts, Advt PGI/RC/057/2026/3502',
+        'organization': 'pgimer',
+        'category': 'medical',
+        'vacancies': 47,
+        'application_start_date': datetime.date(2026, 12, 14),
+        'application_end_date': datetime.date(2027, 1, 30),
+        'exam_date': None,
+        'max_age': 30,
+        'min_age': 18,
+        'salary_min': Decimal('18000'),
+        'salary_max': Decimal('112400'),
+        'application_fee': Decimal('1500'),
+        'application_link': 'https://pgimer.edu.in',
+        'meta_description': (
+            'PGIMER Chandigarh 2026: 47 Group B and C posts incl. Masalchi, Pharmacist, Security Guard and DEO. '
+            'Age 18-30, CBT, no interview. Apply by 30 Jan 2027.'
+        ),
+        'eligibility': (
+            'Age for every post: 18 to 30 years on 30 January 2027, the last date. Relaxation: SC/ST 5 years, OBC 3, '
+            'PwBD 10 (15 with SC/ST, 13 with OBC, up to 56 at most), central government civilian employees with 3 years '
+            'of regular service 5 to 10 years by category (up to 40, 43 or 45), permanent PGIMER employees 10 years, '
+            'ex-servicemen as per rules (for Group C, military service plus 3 years), widows and divorced or judicially '
+            'separated women up to 35 (OBC 38, SC/ST 40), and others listed in the notice. Reserved candidates who use '
+            'an age relaxation are not considered for unreserved posts.\n\n'
+            'Qualifications by post:\n'
+            'Hindi Translator: a Master\'s degree in Hindi or English with the other language at degree level (or the '
+            'other combinations in the notice), or a Bachelor\'s degree with both languages plus a translation diploma '
+            'or two years of Hindi-English translation work in government.\n'
+            'Auditory Verbal Therapist: a Bachelor\'s degree in Speech and Hearing or in Audiology and Speech Language '
+            'Pathology.\n'
+            'Junior Technician (Telemedicine): a Bachelor\'s degree in Computer Science.\n'
+            'Pharmacist Grade-II: Class 10, a Diploma in Pharmacy, and registration under the Pharmacy Act, 1948.\n'
+            'Projectionist: Class 12 with sound Hindi and experience handling and repairing projectors.\n'
+            'Data Entry Operator Grade A: Class 12 and a data-entry speed of at least 8,000 key depressions an hour.\n'
+            'Staff Car Driver (Ordinary Grade): Class 10, a heavy-vehicle driving licence, knowledge of motor mechanism '
+            'and three years of driving experience including heavy vehicles.\n'
+            'Photographic Assistant: Class 10 with an ITI certificate in the trade, or one year of dark-room work.\n'
+            'Dental Operating Room Assistant Grade-III: Class 10 with science and five years of experience in the job.\n'
+            'Masalchi/Bearer Grade-II: Class 10.\n'
+            'Security Guard Grade-II: Class 10 (relaxable for some ex-servicemen); men 167 cm tall with an 80 cm chest, '
+            'women 155 cm (162 cm and 76 cm chest for hill-area residents); and a physical efficiency test.'
+        ),
+        'description': (
+            'The Postgraduate Institute of Medical Education and Research (PGIMER), Chandigarh, is filling 47 Group B '
+            'and C posts by direct recruitment through Advertisement No. PGI/RC/057/2026/3502 dated 11 December 2026.\n\n'
+            'Posts, pay level and number: Hindi Translator (Group B, Level 6, Rs 35,400 to Rs 1,12,400) 1 UR; Auditory '
+            'Verbal Therapist (Group B, Level 6) 1 UR; Junior Technician (Telemedicine) (Level 5, Rs 29,200 to '
+            'Rs 92,300) 1 UR; Pharmacist Grade-II (Level 5) 9 (UR 6, SC 1, ST 1, OBC 1); Projectionist (Level 5) 1 UR; '
+            'Data Entry Operator Grade A (Level 4, Rs 25,500 to Rs 81,100) 3 (UR 2, ST 1); Staff Car Driver Ordinary '
+            'Grade (Level 2, Rs 19,900 to Rs 63,200) 1 OBC; Photographic Assistant (Level 2) 1 UR; Dental Operating '
+            'Room Assistant Grade-III (Level 2) 3 (SC 1, OBC 1, EWS 1); Masalchi/Bearer Grade-II (Level 1, Rs 18,000 '
+            'to Rs 56,900) 19 (UR 8, SC 5, OBC 3, EWS 3); Security Guard Grade-II (Level 1) 7 (UR 3, SC 1, ST 1, OBC 2). '
+            'Some posts include backlog and PwBD vacancies, listed in the notice. Numbers may change.\n\n'
+            'Selection: a computer-based test of 100 multiple-choice questions in 100 minutes, in English only, one '
+            'mark each, with 0.25 marks cut for each wrong answer. The questions follow the qualification of the post. '
+            'You need 40% (General and EWS) or 35% (SC, ST and OBC); reserved candidates on unreserved posts need 40%. '
+            'Three candidates per post are shortlisted (five where a skill test applies) for scrutiny of documents. '
+            'Data Entry Operators take a speed test, drivers a trade test, and Security Guards a physical efficiency '
+            'test (long jump, high jump, 100 m, 792 m race and obstacles for men; qualifying marks 25 for men and 15 '
+            'for women). There is no interview: final merit is by CBT marks, after document verification. Exam cities: '
+            'Amritsar, Bengaluru, Bhopal, Chandigarh/Mohali, Dehradun, Delhi/NCR, Hyderabad, Jaipur, Jammu, Kolkata, '
+            'Lucknow, Patna and Shimla, given first come first served.\n\n'
+            'Fee: Rs 1,500 for General, OBC and EWS; Rs 800 for SC and ST; no fee for PwBD; plus transaction charges. '
+            'Pay online by card or net banking (PGIMER asks applicants to avoid UPI). Apply and pay separately for each '
+            'post.\n\n'
+            'How to apply: online from 14 December 2026 to 30 January 2027 through the Recruitment link on the '
+            'pgimer.edu.in home page. Register with your correct name, date of birth, mobile number and email (these '
+            'cannot be changed later), then log in to complete the form and upload your certificates. OBC (non-creamy '
+            'layer) and EWS certificates must be issued between 1 April 2026 and 30 January 2027. All notices, admit '
+            'cards and results appear only on pgimer.edu.in. Recruitment cell: 0172-2755579.'
         ),
     },
 ]
