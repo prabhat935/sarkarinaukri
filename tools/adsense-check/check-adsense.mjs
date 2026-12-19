@@ -39,7 +39,7 @@ const cache = new Map();
 async function get(url, { follow = true } = {}) {
   const key = `${follow}|${url}`;
   if (cache.has(key)) return cache.get(key);
-  const p = (async () => {
+  const once = async () => {
     const t0 = Date.now();
     try {
       const res = await fetch(url, {
@@ -53,6 +53,19 @@ async function get(url, { follow = true } = {}) {
     } catch (e) {
       return { url, status: 0, error: e.message, body: '', ms: Date.now() - t0 };
     }
+  };
+  // A request that never got an answer (timeout or dropped connection) is tried once more, because the
+  // path from this machine to the host sometimes stalls for ~60s while the server itself answers in
+  // milliseconds. The retry is reported as a warning so repeated stalls stay visible; a second failure
+  // is still an error.
+  const p = (async () => {
+    const first = await once();
+    if (first.status !== 0) return first;
+    const second = await once();
+    if (second.status !== 0) {
+      warn('Network', new URL(url).pathname, `First request failed (${first.error}); a retry loaded it in ${(second.ms / 1000).toFixed(1)}s.`);
+    }
+    return second;
   })();
   cache.set(key, p);
   return p;
