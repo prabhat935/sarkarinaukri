@@ -49,6 +49,7 @@ ORGANIZATIONS = [
     {'name': 'Jammu & Kashmir Bank (J&K Bank)', 'slug': 'jk-bank', 'website': 'https://www.jkb.bank.in'},
     {'name': 'Himachal Pradesh Rajya Chayan Aayog (HPRCA)', 'slug': 'hprca', 'website': 'https://hprca.hp.gov.in'},
     {'name': 'PGIMER Chandigarh', 'slug': 'pgimer', 'website': 'https://pgimer.edu.in'},
+    {'name': 'Goa Staff Selection Commission (GSSC)', 'slug': 'goa-gssc', 'website': 'https://gssc.goa.gov.in'},
 ]
 
 
@@ -4339,6 +4340,163 @@ VERIFIED_JOBS = [
             'cannot be changed later), then log in to complete the form and upload your certificates. OBC (non-creamy '
             'layer) and EWS certificates must be issued between 1 April 2026 and 30 January 2027. All notices, admit '
             'cards and results appear only on pgimer.edu.in. Recruitment cell: 0172-2755579.'
+        ),
+    },
+    {
+        'source': (
+            'Goa Staff Selection Commission Advertisement No. 5 of Year 2026 dated 14.12.2026 (detailed, 44 pages, '
+            'No. 1/198/2026-GSSC) and its brief advertisement, from gssc.goa.gov.in'
+        ),
+        'slug': 'goa-gssc-group-c-676-posts-advt-5-2026',
+        'watch_words': 'Advertisement No. 5 of Year 2026\nMulti Tasking Staff\nLight Vehicle Driver',
+        'summary_hi': (
+            'पद: कुल 676 ग्रुप-C पद, गोवा सरकार के विभागों में – मल्टी टास्किंग स्टाफ 507, लाइट व्हीकल ड्राइवर 52, सेलर 42, मिल्कमैन 23, मेस सर्वेंट 8, हैवी व्हीकल ड्राइवर 5, पुलिस कांस्टेबल (बैंड) 5 और 19 अन्य पद (विज्ञापन 5/2026)\n'
+            'योग्यता: 10वीं पास या संबंधित ट्रेड में ITI, साथ में कोंकणी का ज्ञान; MTS के लिए कम से कम 1 वर्ष का अनुभव (अप्रेंटिस, सरकारी या निजी संस्था); ड्राइवर के लिए संबंधित ड्राइविंग लाइसेंस\n'
+            'ज़रूरी: गोवा का 15 वर्ष का निवास प्रमाण पत्र और गोवा एम्प्लॉयमेंट एक्सचेंज में पंजीकरण\n'
+            'आयु: अधिकतम 45 वर्ष; SC/ST 5, OBC 3, दिव्यांग 10 वर्ष छूट (अधिकतम 56)\n'
+            'वेतन: लेवल-1 (MTS आदि) और लेवल-2 (ड्राइवर, सेलर आदि)\n'
+            'चयन: दो चरण का CBT (CBT-I केवल छंटनी; कोंकणी में 10 में से 4 अंक ज़रूरी), कुछ पदों पर स्किल टेस्ट और कंप्यूटर प्रोफिशिएंसी टेस्ट; कोई नेगेटिव मार्किंग नहीं\n'
+            'शुल्क: UR ₹200, OBC व EWS ₹100, SC/ST ₹50, दिव्यांग शुल्क नहीं\n'
+            'अंतिम तिथि: 4 जनवरी 2027 (gssc.goa.gov.in पर ऑनलाइन)'
+        ),
+        'location': ('6th Floor, SPACES Building, Patto Plaza', 'Panaji', 'Goa', '403001'),
+        'qualification': '10th',
+        'state': 'Goa',
+        'title': 'Goa GSSC Recruitment 2026: 676 Group C Posts incl. 507 MTS and 52 Drivers, Advt 5/2026',
+        'organization': 'goa-gssc',
+        'category': 'state-psc',
+        'vacancies': 676,
+        'application_start_date': datetime.date(2026, 12, 14),
+        'application_end_date': datetime.date(2027, 1, 4),
+        'exam_date': None,
+        'max_age': 45,
+        'min_age': None,
+        'salary_min': Decimal('18000'),
+        'salary_max': Decimal('63200'),
+        'application_fee': Decimal('200'),
+        'application_link': 'https://gssc.goa.gov.in',
+        'meta_description': (
+            'Goa GSSC Advt 5/2026: 676 Group C posts incl. 507 MTS, 52 LMV drivers and 42 sailors for 10th pass Goa '
+            'residents. Apply online by 4 Jan 2027.'
+        ),
+        'eligibility': (
+            'For all posts: you must hold a valid certificate of 15 years of residence in Goa issued by the competent '
+            'authority, be registered with the Employment Exchange, Goa, and know Konkani (Marathi is desirable). The '
+            'Konkani test in the exam is compulsory.\n\n'
+            'Education: Class 10 (Secondary School Certificate) from a recognised board, or an ITI course in the '
+            'relevant trade (accepted only for posts related to technical work), plus the post-wise requirements. For '
+            'example: Multi Tasking Staff needs at least one year of work experience as an apprentice under the '
+            'Apprentices Act or in a government, semi-government, educational or private establishment of the kinds '
+            'listed in the notice (candidates with disabilities are exempt from the experience). Light Vehicle Driver '
+            'and Heavy Vehicle Driver need a driving licence for that class of vehicle. Sailor needs the Maritime '
+            'School New Entrants Course (Deck or Engine), swimming and good eyesight and hearing. Dhobi needs three '
+            'years in a licensed laundry and Assistant Cook two years in a hotel or restaurant. Check your post in the '
+            'detailed advertisement.\n\n'
+            'Age: not more than 45 years on 4 January 2027, the last date. Relaxation: up to 5 years for government '
+            'servants; SC/ST 5 years, OBC 3, PwD 10 (15 for SC/ST, 13 for OBC), ex-servicemen as per rules, with 56 '
+            'years as the upper limit for everyone. OBC candidates without a valid Goa OBC certificate (including the '
+            'creamy layer) must apply as UR.'
+        ),
+        'description': (
+            'The Goa Staff Selection Commission (GSSC), Panaji, is recruiting for 676 Group C posts in departments of '
+            'the Government of Goa through Advertisement No. 5 of 2026, dated 14 December 2026.\n\n'
+            'Posts: Multi Tasking Staff 507 in 47 departments (UR 273, ST 61, SC 11, OBC 122, EWS 40; 31 for PwD, 19 '
+            'for ex-servicemen and 5 for meritorious sportspersons); Light Vehicle Driver 52 (UR 29, ST 4, OBC 15, EWS '
+            '4; 3 for ex-servicemen); Sailor 42 in the River Navigation Department (UR 24, ST 6, OBC 12); Milkman 23; '
+            'Mess Servant 8; Heavy Vehicle Driver 5; Police Constable (Band) 5; Barber 4; Dhobi 3; Police Constable '
+            '(Cook Helper) 3; Ahya 3; Police Constable (Sweeper) 2; Library Attendant (Art and Culture) 2; Field Worker '
+            '2; Bailiff 2; Court Master 2; Field Khalasis 2; and one post each of Motorcycle Rider, Ticket Collector, '
+            'Assistant Cook (Lok Bhavan), Library Attendant (Museums), Field Assistant, Maid Servant, Waiter, Assistant '
+            'Dhobi-cum-Helper and Assistant Cook (Women and Child Development). The numbers may change under the Goa '
+            '(Contractual Employees Regularization in Service) Rules, 2026.\n\n'
+            'Pay: Level 1 for Multi Tasking Staff, Milkman, Mess Servant, Ahya, Library Attendant, Field Worker, '
+            'Bailiff, Court Master, Field Assistant, Field Khalasis and the other Level-1 posts; Level 2 for the '
+            'drivers, Sailor, Police Constables, Barber, Dhobi, Motorcycle Rider, Ticket Collector and Assistant Cook '
+            '(Lok Bhavan).\n\n'
+            'Selection: a two-tier computer-based test with no negative marking. CBT-I is common to all 26 posts and '
+            'only screens candidates (English 20, numerical ability 10, reasoning 20 and Konkani 10 marks; 60 marks, '
+            '75 minutes). You must get at least 4 of the 10 Konkani marks to be considered. Five times the number of '
+            'posts in each category go on to CBT-II, which has a post-specific part (for drivers, traffic rules and '
+            'vehicle maintenance), and merit is decided by CBT-II. Passing marks are 45% for UR, 40% for OBC and 35% '
+            'for SC, ST and PwD. Some posts also have a qualifying skill test (instrument test for the band, cooking '
+            'test for cooks and cook helpers, milking test for milkmen) or a computer proficiency test. Selected '
+            'candidates are allotted departments in order of merit.\n\n'
+            'Fee: UR Rs 200, OBC and EWS Rs 100, SC and ST Rs 50, PwD nil, paid online (net banking, card or UPI). '
+            'Apply and pay separately for each post, but you sit only one CBT-I for all of them.\n\n'
+            'How to apply: online only at gssc.goa.gov.in by 4 January 2027, after reading the Commission\'s '
+            'instructions. Keep your residence certificate, employment exchange card, birth certificate, caste, EWS, '
+            'disability, ex-servicemen and experience certificates ready, and upload a recent passport-size photo. '
+            'Exam dates will be announced on the website and in local newspapers.'
+        ),
+    },
+    {
+        'source': (
+            'Goa Staff Selection Commission Advertisement No. 6 of Year 2026 dated 15.12.2026 (detailed, 8 pages, '
+            'No. 1/200/2026-GSSC) and its brief advertisement, from gssc.goa.gov.in'
+        ),
+        'slug': 'goa-gssc-fso-veterinary-assistant-advt-6-2026',
+        'watch_words': 'Advertisement No. 6 of Year 2026\nFood Safety Officer\nVeterinary Assistant',
+        'summary_hi': (
+            'पद: फूड सेफ्टी ऑफिसर 5 (UR 2, ST 1, OBC 2; खाद्य एवं औषधि प्रशासन निदेशालय, लेवल-5) और वेटरनरी असिस्टेंट 27 (UR 13, ST 4, SC 1, OBC 7, EWS 2; पशुपालन विभाग, लेवल-4) (विज्ञापन 6/2026)\n'
+            'योग्यता: फूड सेफ्टी ऑफिसर – फूड/डेयरी/ऑयल टेक्नोलॉजी, बायोटेक्नोलॉजी, कृषि या पशु चिकित्सा विज्ञान, बायोकेमिस्ट्री या माइक्रोबायोलॉजी में डिग्री, या केमिस्ट्री में मास्टर्स, या मेडिसिन की डिग्री; वेटरनरी असिस्टेंट – 12वीं या डिप्लोमा और स्टॉक असिस्टेंट/स्टॉकमैन ट्रेनिंग कोर्स; दोनों के लिए कोंकणी का ज्ञान\n'
+            'आयु: अधिकतम 45 वर्ष; SC/ST 5, OBC 3, दिव्यांग 10 वर्ष छूट\n'
+            'चयन: दो चरण का CBT (CBT-I केवल छंटनी, कोंकणी में 10 में से 4 अंक ज़रूरी); वेटरनरी असिस्टेंट के लिए कंप्यूटर प्रोफिशिएंसी टेस्ट भी\n'
+            'शुल्क: UR ₹400, OBC व EWS ₹200, SC/ST ₹100, दिव्यांग शुल्क नहीं\n'
+            'अंतिम तिथि: 5 जनवरी 2027 (gssc.goa.gov.in पर ऑनलाइन)'
+        ),
+        'location': ('6th Floor, SPACES Building, Patto Plaza', 'Panaji', 'Goa', '403001'),
+        'qualification': '12th',
+        'state': 'Goa',
+        'title': 'Goa GSSC Food Safety Officer and Veterinary Assistant Recruitment 2026 (32 Posts, Advt 6/2026)',
+        'organization': 'goa-gssc',
+        'category': 'state-psc',
+        'vacancies': 32,
+        'application_start_date': datetime.date(2026, 12, 15),
+        'application_end_date': datetime.date(2027, 1, 5),
+        'exam_date': None,
+        'max_age': 45,
+        'min_age': None,
+        'salary_min': Decimal('25500'),
+        'salary_max': Decimal('92300'),
+        'application_fee': Decimal('400'),
+        'application_link': 'https://gssc.goa.gov.in',
+        'meta_description': (
+            'Goa GSSC Advt 6/2026: 5 Food Safety Officer (Level 5) and 27 Veterinary Assistant (Level 4) posts, '
+            'Konkani needed. Apply online by 5 Jan 2027.'
+        ),
+        'eligibility': (
+            'Food Safety Officer (5 posts): a degree in Food Technology, Dairy Technology, Biotechnology, Oil '
+            'Technology, Agricultural Science, Veterinary Science, Biochemistry or Microbiology, or a Master\'s degree in '
+            'Chemistry, or a degree in Medicine, from a recognised university, or another qualification notified by the '
+            'central government. Selected candidates must complete the training laid down by the Food Authority.\n\n'
+            'Veterinary Assistant (27 posts): the Higher Secondary School Certificate (Class 12), or an AICTE-approved '
+            'diploma from a state board of technical education, plus a training course certificate for Stock '
+            'Assistant or Stockman from a recognised institute.\n\n'
+            'For both: knowledge of Konkani (Marathi desirable), a valid 15-year residence certificate for Goa and '
+            'registration with the Employment Exchange, Goa.\n\n'
+            'Age: not more than 45 years on 5 January 2027. Relaxation: up to 5 years for government servants; SC/ST '
+            '5 years, OBC 3, PwD 10 (15 for SC/ST, 13 for OBC), ex-servicemen as per rules, subject to 56 years at most.'
+        ),
+        'description': (
+            'The Goa Staff Selection Commission (GSSC) is recruiting for two Group C posts through Advertisement No. 6 '
+            'of 2026, dated 15 December 2026.\n\n'
+            'Posts: Food Safety Officer, Directorate of Food and Drugs Administration, 5 posts (UR 2, ST 1, OBC 2), Pay '
+            'Level 5. Veterinary Assistant, Department of Animal Husbandry and Veterinary Services, 27 posts (UR 13, ST '
+            '4, SC 1, OBC 7, EWS 2, of which 1 is for a candidate with a locomotor disability), Pay Level 4. The numbers '
+            'may change under the Goa (Contractual Employees Regularization in Service) Rules, 2026.\n\n'
+            'Selection: a separate two-tier computer-based test for each post, with no negative marking. CBT-I '
+            '(60 marks, 75 minutes) is for screening only: English and comprehension 20, numerical ability 10, '
+            'reasoning 20 and Konkani 10; you need at least 4 of the 10 Konkani marks. CBT-II (80 marks, 100 minutes) '
+            'has English 20, numerical ability 10, reasoning 10 and a 40-mark subject test (for Food Safety Officer: '
+            'food safety standards and law, food technology, microbiology, chemistry and nutrition, food analysis, '
+            'processing and packaging). Fifteen times the posts are called to CBT-II for Food Safety Officer and five '
+            'times for Veterinary Assistant. Veterinary Assistants then take a qualifying computer proficiency test '
+            '(MS Word typing and a table; 12.5 of 25 marks to pass). Merit is by CBT-II marks. Passing marks are 45% '
+            'for UR, 40% for OBC and 35% for SC, ST and PwD.\n\n'
+            'Fee: UR Rs 400, OBC and EWS Rs 200, SC and ST Rs 100, PwD nil, paid online (net banking, card or UPI).\n\n'
+            'How to apply: online only at gssc.goa.gov.in by 5 January 2027. (The brief advertisement prints the last '
+            'date as 05/01/2026, an evident misprint; the detailed advertisement gives 05/01/2027.) Exam dates will be '
+            'announced on the website and in local newspapers.'
         ),
     },
 ]
