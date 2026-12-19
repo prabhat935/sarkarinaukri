@@ -116,7 +116,9 @@ def notice_board(admit_cards, results, answer_keys, today=None):
     updates += [{'title': x['title'], 'label': x['kind'], 'url': x['url'], 'created': x['created']} for x in res[:4]]
     updates.sort(key=lambda u: u['created'], reverse=True)
 
-    return {'board_jobs': board_jobs, 'board_admit_cards': cards, 'board_results': res[:BOARD_SIZE],
+    # All three columns show the same number of entries: as many as the shortest column has
+    rows = min(len(board_jobs), len(cards), len(res), BOARD_SIZE) or BOARD_SIZE
+    return {'board_jobs': board_jobs[:rows], 'board_admit_cards': cards[:rows], 'board_results': res[:rows],
             'latest_updates': updates[:12]}
 
 
