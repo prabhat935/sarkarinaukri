@@ -401,17 +401,20 @@ RESULTS = [
         # (8 pages); Vice Principal KVS (uploaded 11.12.2026); Assistant Commissioner KVS & NVS (07.12.2026); PGT
         # (Biotechnology) KVS (05.12.2026); Finance Officer KVS (04.12.2026); NVS PGT (regional languages) 05.12.2026;
         # NVS Tier-II result notices 28.08, 05.09 and 14.09.2026. Each panel is split by organisation and category.
+        # Added 19.12.2026: TGT (Library)/Librarian KVS & NVS and TGT (Sanskrit) KVS panel, File No.
+        # 11053/17/2026/KVS(HQ)/RPS dated 18.12.2026 (22 pages); KVS notification F.No. 11-E-II038/1/2026-Estt-II
+        # dated 18.12.2026 on preferences via on-boarding.kvs.gov.in
         'slug': 'kvs-nvs-recruitment-01-2025-select-panels',
         'exam_name': 'KVS and NVS Recruitment 01/2025 Final Result: Select Panels for Principal, PGT and Other Posts',
         'organization': 'kvs',
         'category': 'teaching',
         'exam_year': 2025,
-        'result_date': datetime.date(2026, 12, 11),
+        'result_date': datetime.date(2026, 12, 18),
         'total_posts': None,
         'result_pdf_link': 'https://kvsangathan.nic.in/en/recruitment/',
         'meta_description': (
-            'KVS and NVS Recruitment 01/2025 final select panels: Principal, Vice Principal, PGT Physics, Chemistry, '
-            'Biology and more, December 2026.'
+            'KVS NVS 01/2025 final select panels: Principal, PGT, TGT Librarian and Sanskrit (18 Dec). How KVS '
+            'selected candidates choose a school.'
         ),
         'description': (
             'Kendriya Vidyalaya Sangathan (KVS) and Navodaya Vidyalaya Samiti (NVS) are publishing the final select '
@@ -421,6 +424,8 @@ RESULTS = [
             'NVS) and then by category (UR, OBC, EWS, SC, ST), with a column for horizontal reservation where it '
             'applies.\n\n'
             'Panels published in December 2026:\n'
+            'Trained Graduate Teacher (Library) / Librarian, KVS and NVS, and TGT (Sanskrit), KVS: notice File No. '
+            '11053/17/2026/KVS(HQ)/RPS dated 18 December 2026, a 22-page panel.\n'
             'Post Graduate Teacher (Physics, Chemistry, Biology), KVS and NVS: notice dated 11 December 2026, a '
             '29-page panel.\n'
             'Principal, KVS and NVS: notice dated 11 December 2026, an 8-page panel.\n'
@@ -433,6 +438,13 @@ RESULTS = [
             'regularly for further updates. The selection is provisional and subject to the final outcome of any '
             'court cases on the subject pending before any court in India. The notices are signed by the '
             'Additional Commissioner (Administration), KVS headquarters, New Delhi.\n\n'
+            'Choosing your school (KVS): a KVS notification of 18 December 2026 says that, as results are '
+            'declared, candidates selected for KVS who had already given their preferred KVS Regions must now give '
+            'their preferences for a Kendriya Vidyalaya or Regional Office inside those Regions. This is done only '
+            'on the KVS On-Boarding Portal, on-boarding.kvs.gov.in; the last date is shown after you register '
+            'there. Preferences sent by e-mail, post or by hand are not accepted, no extension is given, and anyone '
+            'who misses the date may be placed wherever KVS decides. Preferences cannot be changed later, and they '
+            'do not guarantee a particular school: postings depend on clear vacancies.\n\n'
             'Earlier stages: NVS published Tier-II exam results under the same notification on 28 August 2026, on 5 '
             'September 2026 (PGT Hindi, TGT Hindi and Principal) and on 14 September 2026 (Junior Secretariat '
             'Assistant).\n\n'
@@ -443,6 +455,8 @@ RESULTS = [
         'summary_hi': (
             'भर्ती: केंद्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय समिति (NVS), भर्ती अधिसूचना 01/2025\n'
             'परिणाम: पद-वार अंतिम चयन पैनल दिसंबर 2026 में जारी हो रहे हैं\n'
+            'नया पैनल: TGT (पुस्तकालय)/पुस्तकालयाध्यक्ष (KVS और NVS) तथा TGT (संस्कृत) (KVS), 18 दिसंबर 2026\n'
+            'स्कूल की पसंद: KVS में चयनित उम्मीदवार on-boarding.kvs.gov.in पर विद्यालय/क्षेत्रीय कार्यालय की पसंद भरें; अंतिम तिथि पंजीकरण के बाद पोर्टल पर\n'
             'जारी पैनल: प्राचार्य और PGT (भौतिकी, रसायन, जीव विज्ञान) 11 दिसंबर; उप प्राचार्य 11 दिसंबर; सहायक आयुक्त 7 दिसंबर\n'
             'अन्य: PGT (बायोटेक्नोलॉजी) 5 दिसंबर, NVS PGT (क्षेत्रीय भाषाएँ) 5 दिसंबर, वित्त अधिकारी 4 दिसंबर\n'
             'सूची में: टियर-2 रोल नंबर और नाम, KVS और NVS अलग-अलग, श्रेणी-वार\n'
@@ -1017,7 +1031,7 @@ RESULTS = [
         'total_posts': 4256,
         'result_pdf_link': 'https://www.ibps.in/index.php/rural-bank-xv/',
         'meta_description': (
-            'IBPS RRB PO 2026: prelims result out 11 Dec, Mains call letter out 15 Dec. Mains pattern, interview '
+            'IBPS RRB PO 2026: prelims result 11 Dec, Mains call letter 15 Dec, scores 18 Dec. Mains pattern, interview '
             'and 4,256 vacancies by state.'
         ),
         'description': (
@@ -1030,6 +1044,9 @@ RESULTS = [
             'RRBs-XV page of ibps.in. If you qualified in the prelims, download the call letter from that page; '
             'your Main exam date, time and venue are printed on it. The same day IBPS also released the Online Exam '
             'Call Letters for Officer Scale-II and Scale-III, which have a single exam with no prelims.\n\n'
+            'Update, 18 December 2026: IBPS has released the Scores of the Online Preliminary Examination for '
+            'Officer Scale-I on the same page. Log in with the same details to see your marks in Reasoning and '
+            'Quantitative Aptitude.\n\n'
             'How to check: open the CRP RRBs-XV page on ibps.in and click "Result Status of Online Preliminary '
             'Examination for CRP-RRBs-XV-Officer Scale-I". Log in with the details the page asks for (registration or roll '
             'number with password or date of birth). The result shows whether you qualified for the Main exam. The prelims had '
@@ -1060,6 +1077,7 @@ RESULTS = [
         'summary_hi': (
             'परिणाम: IBPS RRB अधिकारी स्केल-I (असिस्टेंट मैनेजर) प्रारंभिक परीक्षा का परिणाम 11 दिसंबर 2026 को जारी\n'
             'नया (15 दिसंबर 2026): स्केल-I मुख्य परीक्षा का कॉल लेटर, सूचना पुस्तिका और मॉक टेस्ट ibps.in के CRP RRBs-XV पेज पर; स्केल-II और III के कॉल लेटर भी जारी\n'
+            'स्कोर (18 दिसंबर 2026): प्रारंभिक परीक्षा के अंक भी उसी पेज पर लॉगिन से देखें\n'
             'कैसे देखें: ibps.in पर CRP RRBs-XV पेज खोलें, पंजीकरण/रोल नंबर और पासवर्ड/जन्मतिथि से लॉगिन करें\n'
             'मुख्य परीक्षा: 200 प्रश्न, 200 अंक, 120 मिनट; तर्कशक्ति 50, कंप्यूटर 20, सामान्य जागरूकता 40, अंग्रेज़ी या हिंदी 40, संख्यात्मक अभियोग्यता 50 अंक\n'
             'नकारात्मक अंकन: हर गलत उत्तर पर उस प्रश्न के 1/4 अंक कटेंगे\n'
