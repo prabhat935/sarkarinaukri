@@ -45,6 +45,9 @@ ORGANIZATIONS = [
     {'name': 'Indian Oil Corporation Limited (IOCL)', 'slug': 'iocl', 'website': 'https://iocl.com'},
     {'name': 'Bank of Baroda', 'slug': 'bank-of-baroda', 'website': 'https://www.bankofbaroda.bank.in'},
     {'name': 'Indian Navy', 'slug': 'indian-navy', 'website': 'https://www.joinindiannavy.gov.in'},
+    {'name': 'CSIR-National Metallurgical Laboratory (NML)', 'slug': 'csir-nml', 'website': 'https://www.nml.res.in'},
+    {'name': 'Jammu & Kashmir Bank (J&K Bank)', 'slug': 'jk-bank', 'website': 'https://www.jkb.bank.in'},
+    {'name': 'Himachal Pradesh Rajya Chayan Aayog (HPRCA)', 'slug': 'hprca', 'website': 'https://hprca.hp.gov.in'},
 ]
 
 
@@ -4011,6 +4014,239 @@ VERIFIED_JOBS = [
             'filling the form and enter details exactly as in them, because wrong details can lead to rejection. The '
             'category cannot be changed after the form is confirmed. Exam dates and admit cards will be announced on '
             'gsssb.gujarat.gov.in. For help, the GSSSB office number is 079-23258916.'
+        ),
+    },
+    {
+        'source': (
+            'CSIR-NML Advt. No. 01/2026 dated 27.11.2026 (Technician (1)/Group II (1), 25 pages, bilingual) and '
+            'NML notice No. 2-NML(196)/2026-E.I of 11.12.2026 on the application portal, from nml.res.in'
+        ),
+        'slug': 'csir-nml-technician-01-2026',
+        'watch_words': 'Technician\n01/2026\nnml_tech',
+        'summary_hi': (
+            'पद: टेक्नीशियन (1)/ग्रुप-II (1), कुल 28 (UR 14, EWS 5, OBC 1, SC 1, ST 7); CSIR-राष्ट्रीय धातुकर्म प्रयोगशाला (NML), जमशेदपुर (विज्ञापन 01/2026)\n'
+            'ट्रेड: फिटर 3, टर्नर 3, इलेक्ट्रीशियन 3, लैब असिस्टेंट (केमिकल प्लांट) 7, फाउंड्रीमैन 1, वेल्डर 1, ड्राफ्ट्समैन (सिविल) 2, COPA 3, CHNM 1, ड्राइवर कम मैकेनिक 1, हॉस्पिटल हाउसकीपिंग 2, प्लंबर 1\n'
+            'योग्यता: विज्ञान विषयों के साथ 10वीं में कम से कम 55% अंक, साथ में संबंधित ट्रेड में ITI; या 2 वर्ष अप्रेंटिस प्रशिक्षण; या सरकारी संस्था में 3 वर्ष का अनुभव\n'
+            'आयु (8 जनवरी 2027 को): 18–28 वर्ष; SC/ST 5, OBC 3 वर्ष छूट (आरक्षित पदों पर)\n'
+            'वेतन: लेवल-2 (₹19,900–63,200), जमशेदपुर में कुल लगभग ₹37,000 प्रति माह\n'
+            'चयन: ट्रेड टेस्ट (केवल क्वालिफाइंग), फिर लिखित परीक्षा (3 पेपर, 150 प्रश्न, 2.5 घंटे); मेरिट पेपर-II और III के अंकों से\n'
+            'शुल्क: ₹500; SC, ST, दिव्यांग, महिलाएँ, CSIR कर्मचारी व पात्र पूर्व सैनिक शुल्क मुक्त\n'
+            'आवेदन: 15 दिसंबर 2026 (सुबह 10 बजे) से 8 जनवरी 2027 (शाम 5 बजे) तक, tiru.ngri.res.in/nml_tech पर; 15 दिसंबर से पहले भरे फॉर्म हटा दिए गए हैं'
+        ),
+        'location': ('Burmamines', 'Jamshedpur', 'Jharkhand', '831007'),
+        'qualification': '10th',
+        'state': '',
+        'title': 'CSIR NML Technician Recruitment 2026: 28 Posts for 10th + ITI in 12 Trades, Advt 01/2026',
+        'organization': 'csir-nml',
+        'category': 'engineering',
+        'vacancies': 28,
+        'application_start_date': datetime.date(2026, 12, 15),
+        'application_end_date': datetime.date(2027, 1, 8),
+        'exam_date': None,
+        'max_age': 28,
+        'min_age': 18,
+        'salary_min': Decimal('19900'),
+        'salary_max': Decimal('63200'),
+        'application_fee': Decimal('500'),
+        'application_link': 'https://tiru.ngri.res.in/nml_tech/',
+        'meta_description': (
+            'CSIR-NML Jamshedpur Technician 2026: 28 Level-2 posts in 12 trades for 10th (55%) + ITI. '
+            'Trade test and written exam. Apply online by 8 Jan 2027.'
+        ),
+        'eligibility': (
+            'Education, for every trade: Class 10 (SSC or equivalent) with science subjects and at least 55% marks, '
+            'plus one of these in the trade you apply for: (a) an ITI certificate or a national or state trade '
+            'certificate; or (b) two years of full-time training as an apprentice from a recognised institution; or '
+            '(c) three years of work experience in that trade in a ministry, department, public sector undertaking or '
+            'autonomous body of the central or a state government. Qualifications and experience are counted up to the '
+            'last date, 8 January 2027.\n\n'
+            'Age on 8 January 2027: 18 to 28 years. Relaxation, only where the post is reserved for your category: '
+            '5 years for SC and ST, 3 years for OBC (non-creamy layer). Also up to 5 years for employees of CSIR, '
+            'government departments, autonomous bodies and PSUs; up to 35 years (40 for SC/ST) for widows and divorced '
+            'or judicially separated women who have not remarried; 10 years for candidates with benchmark disabilities '
+            '(15 for SC/ST, 13 for OBC); and the usual relaxation for ex-servicemen. Applicants must be Indian citizens.'
+        ),
+        'description': (
+            'CSIR-National Metallurgical Laboratory (NML), Jamshedpur, a laboratory of the Council of Scientific and '
+            'Industrial Research, is recruiting Technician (1) / Group II (1) staff through Advertisement No. 01/2026 '
+            'dated 27 November 2026. These are regular Group C posts.\n\n'
+            'Posts: 28 in all (UR 14, EWS 5, OBC 1, SC 1, ST 7), by trade and post code: T-01 Fitter 3, T-02 Turner 3, '
+            'T-03 Electrician 3, T-04 Laboratory Assistant (Chemical Plant) 7, T-05 Foundryman 1, T-06 Welder 1, '
+            'T-07 Draughtsman (Civil) 2, T-08 Computer Operator and Programming Assistant (COPA) 3, T-09 Computer '
+            'Hardware and Networking Maintenance 1, T-10 Driver cum Mechanic (Light Motor Vehicle) 1, T-11 Hospital '
+            'House Keeping 2 and T-12 Plumber 1. One T-04 post is for a candidate with a locomotor disability and one '
+            'T-08 post for a blind or low-vision candidate; three posts are for ex-servicemen. The numbers are '
+            'provisional and may change.\n\n'
+            'Pay: Level 2 of the pay matrix (Rs 19,900 to Rs 63,200), about Rs 37,000 a month in total at the start '
+            'with allowances in Jamshedpur. New staff come under the National Pension System. The usual posting is NML '
+            'Jamshedpur, but two T-04 posts are for the Digha centre and two for the NML Madras centre, and staff can '
+            'be posted to any CSIR laboratory. Probation is two years.\n\n'
+            'Selection: a screening committee shortlists applicants for a trade test, which is qualifying only. Those '
+            'who pass take a written exam (OMR or computer based, 150 questions in 2 hours 30 minutes, in Hindi and '
+            'English, at the level of Class 10 + ITI or Class 12). Paper I: mental ability, 50 questions for 100 marks, '
+            'no negative marking. Paper II: general awareness 25 and English 25 questions, 3 marks each. Paper III: '
+            'the trade subject, 50 questions for 150 marks. Papers II and III carry one negative mark per wrong answer '
+            'and are checked only for candidates who reach the cut-off in Paper I. The merit list is made from Papers '
+            'II and III.\n\n'
+            'Fee: Rs 500 per post code, paid online through SBI Collect from the form. SC, ST, PwBD, women, CSIR '
+            'employees and ex-servicemen eligible for reservation pay nothing. The fee is not refunded.\n\n'
+            'How to apply: online only at tiru.ngri.res.in/nml_tech (linked from nml.res.in) from 15 December 2026, '
+            '10:00 am, to 8 January 2027, 5:00 pm. Register once and send a separate application and fee for each post '
+            'code. Upload your photo (up to 50 KB), signature (up to 30 KB) and PDFs of your Class 10 certificate and '
+            'marks sheet, ITI, apprentice or experience certificate, fee receipt and category certificate. Government '
+            'employees need a no-objection certificate. NML says forms filled during a trial run before 15 December '
+            'were deleted, so anyone who applied early must apply again. Help: recruitment2025@admn.nml.in, '
+            'phone 0657-2345158.'
+        ),
+    },
+    {
+        'source': (
+            'J&K Bank notification "Engagement of Apprentices under Apprentices Act, 1961", Ref. JKB/HR/Rectt/2026-523 '
+            'dated 02-12-2026 (7 pages), from jkb.bank.in'
+        ),
+        'slug': 'jk-bank-apprentice-614-2026',
+        'watch_words': 'Apprentice\nJKB/HR/Rectt/2026-523',
+        'summary_hi': (
+            'सीटें: 614 अप्रेंटिस (जम्मू-कश्मीर के 20 ज़िलों में 579, लद्दाख में 35: कारगिल 15, लेह 20); जम्मू एंड कश्मीर बैंक\n'
+            'योग्यता: किसी भी विषय में स्नातक; केवल जम्मू-कश्मीर और लद्दाख के डोमिसाइल; अपने डोमिसाइल ज़िले के लिए ही आवेदन\n'
+            'आयु (1 अक्टूबर 2026 को): 20–28 वर्ष; आरक्षित वर्गों को सरकारी नियमों से छूट, पर अनुबंध के दिन अधिकतम 35 वर्ष\n'
+            'स्टाइपेंड: ₹12,300 प्रति माह (₹1,500 सरकार DBT से) + ₹1,250 तक वाहन भत्ता; प्रशिक्षण 12 महीने\n'
+            'चयन: कोई परीक्षा नहीं – स्नातक के प्रतिशत अंकों से ज़िलेवार मेरिट, फिर दस्तावेज़ सत्यापन\n'
+            'पात्र नहीं: जो पहले अप्रेंटिसशिप कर चुके हैं या स्नातक के बाद 1 वर्ष या अधिक का अनुभव रखते हैं\n'
+            'आवेदन: चरण 1 – 7 से 21 दिसंबर 2026 तक apprenticeshipindia.gov.in पर; चरण 2 – 22 से 26 दिसंबर तक ईमेल से मिलने वाला अतिरिक्त फॉर्म (दोनों ज़रूरी)'
+        ),
+        'location': ('Corporate Headquarters, M.A. Road', 'Srinagar', 'Jammu and Kashmir', ''),
+        'qualification': 'graduate',
+        'state': 'Jammu and Kashmir',
+        'title': 'J&K Bank Apprentice 2026-27: 614 Slots for Graduates of J&K and Ladakh, No Exam',
+        'organization': 'jk-bank',
+        'category': 'bank',
+        'vacancies': 614,
+        'application_start_date': datetime.date(2026, 12, 7),
+        'application_end_date': datetime.date(2026, 12, 26),
+        'exam_date': None,
+        'max_age': 28,
+        'min_age': 20,
+        'salary_min': Decimal('12300'),
+        'salary_max': None,
+        'application_fee': None,
+        'application_link': 'https://www.apprenticeshipindia.gov.in/candidate-login',
+        'meta_description': (
+            'J&K Bank Apprentice 2026: 614 one-year seats for graduates from J&K and Ladakh, Rs 12,300 stipend, merit '
+            'by marks. NAPS by 21 Dec, form by 26 Dec.'
+        ),
+        'eligibility': (
+            'Domicile: only domiciles of the Union Territories of Jammu and Kashmir and Ladakh, with a domicile '
+            'certificate. You apply only for your own domicile district (or cluster in Ladakh).\n\n'
+            'Education: a graduate degree in any subject from a recognised university, held on the date you apply.\n\n'
+            'Age on 1 October 2026: 20 to 28 years. SC, ST, OBC, PwBD and other categories get the usual government '
+            'relaxation, but nobody can be over 35 on the day the contract is made on the NAPS portal.\n\n'
+            'Not eligible: anyone who has already done or is doing an apprenticeship under the Apprentices Act (with '
+            'J&K Bank or elsewhere), anyone with one year or more of training or job experience after their '
+            'qualification, and anyone whose apprenticeship was ended for their own misconduct.'
+        ),
+        'description': (
+            'Jammu & Kashmir Bank is taking 614 apprentices for one year of on-the-job training in its branches and '
+            'offices under the National Apprenticeship Promotion Scheme (NAPS), by a notification dated 2 December 2026 '
+            '(Ref. JKB/HR/Rectt/2026-523). This is training, not a job: the bank does not offer employment afterwards.\n\n'
+            'Seats: 579 in Jammu and Kashmir, by district: Anantnag 55, Bandipora 13, Baramulla 38, Budgam 35, Doda 32, '
+            'Ganderbal 16, Jammu 22, Kathua 28, Kishtwar 17, Kulgam 18, Kupwara 26, Poonch 23, Pulwama 42, Rajouri 29, '
+            'Ramban 12, Reasi 22, Samba 18, Shopian 15, Srinagar 98, Udhampur 20. In Ladakh 35: Kargil 15 and Leh 20. '
+            'Reservation follows the rules of each Union Territory.\n\n'
+            'Stipend: Rs 12,300 a month (the bank pays Rs 10,800 and the government Rs 1,500 directly by DBT), plus up '
+            'to Rs 1,250 a month for travel on self-declaration. Training runs 10 am to 5 pm on working days, with 12 '
+            'days of casual leave in the year. Your mobile number, Aadhaar and bank account must be linked and DBT '
+            'enabled. Apprentices who finish the course get a one-year age relaxation and 2.5 bonus marks out of 100 in '
+            'the written test when J&K Bank later recruits Banking Associates.\n\n'
+            'Selection: no exam. A district-wise merit list is made from your graduation percentage (up to two '
+            'decimal places; the older candidate goes first on a tie). Shortlisted candidates are told by email and '
+            'called for document verification, followed by a medical fitness check. A waiting list of 50% of the seats '
+            'is kept for one year.\n\n'
+            'How to apply, in two compulsory steps. Step A, 7 to 21 December 2026: register on apprenticeshipindia.gov.in, '
+            'complete your profile 100%, search the establishment "JAMMU AND KASHMIR BANK LIMITED" and apply for '
+            '"Customer Service Associate - Financial Services v2.0". Upload your graduation marks sheets, Class 10 '
+            'certificate, domicile certificate and category certificate (if any), and enter your percentage. Step B, '
+            '22 to 26 December 2026: fill in the Additional Application Form whose link the bank emails to those who '
+            'applied on NAPS, using the same email and mobile number. Updates appear only on jkb.bank.in. Help: '
+            'apprenticeship@jkbmail.com.'
+        ),
+    },
+    {
+        'source': (
+            'HPRCA Advertisement No. 17/2026 dated 16.12.2026 (Sub Fire Officer and Fireman, Job Trainee, 12 pages, '
+            'scanned), from hprca.hp.gov.in'
+        ),
+        'slug': 'hprca-sub-fire-officer-fireman-17-2026',
+        'watch_words': '17/2026\n26063\n26064\nFireman',
+        'summary_hi': (
+            'पद: सब फायर ऑफिसर (जॉब ट्रेनी) 12 (पोस्ट कोड 26063) और फायरमैन (जॉब ट्रेनी) 220 (पोस्ट कोड 26064); अग्निशमन सेवाएँ, हिमाचल प्रदेश (विज्ञापन 17/2026)\n'
+            'योग्यता: सब फायर ऑफिसर – विज्ञान में स्नातक या किसी भी ट्रेड में B.E.; फायरमैन – हिमाचल होम गार्ड्स का सदस्य या पूर्व सैनिक, 12वीं पास (या आर्मी फर्स्ट क्लास सर्टिफिकेट), होम गार्ड्स का बेसिक कोर्स और एलिमेंट्री फायर कोर्स\n'
+            'शारीरिक मानक: ऊँचाई 165 सेमी, छाती 80–85 सेमी, वज़न 52 किग्रा, बिना चश्मे के 6/6 दृष्टि\n'
+            'आयु (1 जनवरी 2026 को): 18–45 वर्ष; हिमाचल के SC, ST, OBC, दिव्यांग, सरकारी कर्मचारी व पूर्व सैनिकों को 5 वर्ष छूट\n'
+            'वेतन: निश्चित राशि – सब फायर ऑफिसर ₹22,860, फायरमैन ₹21,500 प्रति माह (जॉब ट्रेनी)\n'
+            'चयन: 120 अंकों की CBT/लिखित परीक्षा (1.5 घंटे), फिर शारीरिक मानक और दक्षता परीक्षा\n'
+            'शुल्क: सभी वर्गों के लिए ₹800\n'
+            'आवेदन: 21 दिसंबर 2026 (सुबह 10 बजे) से 15 जनवरी 2027 (रात 11:59) तक hprca.hp.gov.in पर, पहले OTR पंजीकरण ज़रूरी'
+        ),
+        'location': ('', 'Hamirpur', 'Himachal Pradesh', '177001'),
+        'qualification': '12th',
+        'state': 'Himachal Pradesh',
+        'title': 'HPRCA Fireman and Sub Fire Officer Recruitment 2026 (232 Posts, Advt 17/2026)',
+        'organization': 'hprca',
+        'category': 'state-psc',
+        'vacancies': 232,
+        'application_start_date': datetime.date(2026, 12, 21),
+        'application_end_date': datetime.date(2027, 1, 15),
+        'exam_date': None,
+        'max_age': 45,
+        'min_age': 18,
+        'salary_min': Decimal('21500'),
+        'salary_max': Decimal('22860'),
+        'application_fee': Decimal('800'),
+        'application_link': 'https://hprca.hp.gov.in',
+        'meta_description': (
+            'HPRCA Advt 17/2026: 220 Fireman and 12 Sub Fire Officer job-trainee posts in HP Fire Services, '
+            'Rs 21,500-22,860. Apply 21 Dec to 15 Jan 2027.'
+        ),
+        'eligibility': (
+            'Sub Fire Officer (post code 26063): a graduate degree in science, or a B.E. degree in any trade, from a '
+            'recognised university.\n\n'
+            'Fireman (post code 26064): you must be a member of the Himachal Home Guards or an ex-serviceman; have passed '
+            'Class 12 (10+2) or hold the Army 1st Class Certificate; and have passed the basic training course of the '
+            'Himachal Home Guards and the Elementary Fire Course of the HP Fire Service Department. An ex-serviceman '
+            'sponsored by the Ex-Servicemen Employment Cell who has not done the fire course must pass it within a year '
+            'of appointment.\n\n'
+            'Physical standards for both posts: height 165 cm, chest 80 cm (85 cm expanded), weight 52 kg, eyesight '
+            '6/6 without glasses. Knowledge of the customs, ways and dialects of Himachal Pradesh is desirable.\n\n'
+            'Age on 1 January 2026: 18 to 45 years. Five years of relaxation for Himachal domiciles of the SC, ST, OBC '
+            'and PwD categories, Himachal government employees and Himachal ex-servicemen. You must have passed Class 10 '
+            'and 12 from a school in Himachal Pradesh, unless you are a bona fide Himachali. Reserved-category candidates '
+            'from other states are treated as General.'
+        ),
+        'description': (
+            'Himachal Pradesh Rajya Chayan Aayog (HPRCA), Hamirpur, is recruiting for the Director General cum Director, '
+            'Fire Services, Himachal Pradesh, through Advertisement No. 17/2026 dated 16 December 2026. Both posts are '
+            'on a job-trainee basis under the state Job Trainee Scheme 2025, at a fixed monthly amount.\n\n'
+            'Posts: Sub Fire Officer (Job Trainee), post code 26063, 12 posts (General 7, EWS 1, SC 2, OBC 2), Rs 22,860 '
+            'a month. Fireman (Job Trainee), post code 26064, 220 posts (General 90, EWS 27, General WFF 4, SC 39, SC BPL '
+            '9, SC WFF 1, ST 7, ST BPL 1, OBC 32, OBC BPL 8, OBC WFF 2), Rs 21,500 a month. The number of posts may go up '
+            'or down. Selected Sub Fire Officers do the Basic Fire Fighting Course at the State Fire Training Centre and '
+            'then the Sub Fire Officer Course at the National Fire Service College, Nagpur.\n\n'
+            'Selection: a computer-based or written screening test of 120 multiple-choice questions, one mark each, in '
+            '1 hour 30 minutes. It covers the subjects of the required qualification, general knowledge with Himachal '
+            'Pradesh GK and current affairs, and everyday science, logical reasoning, social science, and general '
+            'English and Hindi at Class 10 level. You need at least 45% (40% for SC, ST, OBC and Wards of Freedom '
+            'Fighters); multi-shift scores are normalised. The physical standards and physical efficiency test come '
+            'after the CBT. Physical test for Sub Fire Officer: 100 m in 15 seconds, high jump 120 cm, broad jump 3.60 m '
+            'and 800 m in 3 minutes. For Fireman: 100 m carrying a 50 kg sandbag in 1 minute and climbing a rope up to '
+            '12 feet.\n\n'
+            'Fee: Rs 800 for every category (Rs 100 exam fee plus Rs 700 processing fee), paid online. It is not '
+            'refunded.\n\n'
+            'How to apply: register first on the One Time Registration (OTR) portal, then fill in the online application '
+            'on hprca.hp.gov.in from 21 December 2026 (10:00 am) to 15 January 2027 (11:59 pm). Enter your details as in '
+            'your Class 10 certificate and upload a recent photo and signature (JPG or PNG, up to 1 MB each). A four-day '
+            'correction window opens after the closing date, for a fee. Category, BPL and EWS certificates must be valid '
+            'on the closing date and on the day of document verification.'
         ),
     },
 ]
