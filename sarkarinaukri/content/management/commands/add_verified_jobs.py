@@ -52,6 +52,7 @@ ORGANIZATIONS = [
     {'name': 'Goa Staff Selection Commission (GSSC)', 'slug': 'goa-gssc', 'website': 'https://gssc.goa.gov.in'},
     {'name': 'DRDO - Armament Research and Development Establishment (ARDE), Pune', 'slug': 'drdo-arde', 'website': 'https://drdo.gov.in'},
     {'name': 'DRDO - Centre for High Energy Systems and Sciences (CHESS), Hyderabad', 'slug': 'drdo-chess', 'website': 'https://drdo.gov.in'},
+    {'name': 'Bank of Maharashtra', 'slug': 'bank-of-maharashtra', 'website': 'https://bankofmaharashtra.bank.in'},
 ]
 
 
@@ -4655,6 +4656,100 @@ VERIFIED_JOBS = [
             'Campus, PO Vignyana Kancha, Hyderabad 500069. Applications by email are not accepted. The notice sets the '
             'last date as 21 days from its publication in Employment News; the DRDO vacancies page lists 31 December '
             '2026 as the end date, so post your form well before then.'
+        ),
+    },
+    {
+        'source': (
+            'Bank of Maharashtra notification AX1/HRM/Generalist Officer/Phase II/2026-27 dated 15.12.2026 '
+            '"Recruitment of Generalist Officers in Scale II - Project 2026-27" (23 pages) and the corrigendum of '
+            '15.12.2026 on exam centres, both from bankofmaharashtra.bank.in/current-openings'
+        ),
+        'slug': 'bank-of-maharashtra-generalist-officer-ii-2026',
+        'watch_words': 'Generalist Officer\nbomgeooct26',
+        'summary_hi': (
+            'पद: जनरलिस्ट ऑफिसर स्केल II, कुल 500 स्थायी पद (SC 75, ST 37, OBC 135, EWS 50, सामान्य 203; इनमें 20 दिव्यांग)\n'
+            'योग्यता: किसी भी विषय में स्नातक/इंटीग्रेटेड डुअल डिग्री या चार्टर्ड अकाउंटेंट, और किसी शेड्यूल्ड सरकारी या निजी बैंक में ऑफिसर के रूप में योग्यता के बाद कम से कम 3 वर्ष का स्थायी पूर्णकालिक अनुभव (संविदा अनुभव मान्य नहीं)\n'
+            'आयु (31 अक्टूबर 2026 को): 22 से 35 वर्ष; SC/ST 5, OBC (NCL) 3, दिव्यांग 10 से 15 वर्ष की छूट\n'
+            'वेतन (मूल): ₹64,820–93,960 और DA, HRA आदि भत्ते; 6 महीने की परिवीक्षा, 2 वर्ष का ₹3 लाख का बॉन्ड\n'
+            'चयन: ऑनलाइन परीक्षा (150 प्रश्न, 150 अंक, 2 घंटे, 0.25 नकारात्मक अंक), फिर 1:3 के अनुपात में साक्षात्कार; अंतिम मेरिट 75:25\n'
+            'शुल्क: सामान्य, EWS, OBC ₹1,180; SC, ST, दिव्यांग ₹118 (GST सहित)\n'
+            'आवेदन: 16 से 31 दिसंबर 2026 तक केवल ऑनलाइन (bankofmaharashtra.bank.in > Current Openings)'
+        ),
+        'location': ('Montclaire, 134/1, Baner-Pashan Link Road, Pashan', 'Pune', 'Maharashtra', '411021'),
+        'qualification': 'graduate',
+        'state': '',
+        'title': 'Bank of Maharashtra Generalist Officer Scale II Recruitment 2026 (500 Posts)',
+        'organization': 'bank-of-maharashtra',
+        'category': 'bank',
+        'vacancies': 500,
+        'application_start_date': datetime.date(2026, 12, 16),
+        'application_end_date': datetime.date(2026, 12, 31),
+        'exam_date': None,
+        'max_age': 35,
+        'min_age': 22,
+        'salary_min': Decimal('64820'),
+        'salary_max': Decimal('93960'),
+        'application_fee': Decimal('1180'),
+        'application_link': 'https://ibpsreg.ibps.in/bomgeooct26/',
+        'meta_description': (
+            'Bank of Maharashtra 2026: 500 Generalist Officer Scale II posts for graduates with 3 years of bank '
+            'officer experience. Age 22-35. Apply online by 31 Dec 2026.'
+        ),
+        'eligibility': (
+            'All conditions are counted on 31 October 2026.\n\n'
+            'Education: a bachelor\'s degree or integrated dual degree in any subject from a university or institute '
+            'recognised by the Government of India or its regulators, or Chartered Accountant. CMA, CFA or ICWA is '
+            'desirable but not required. Enter your graduation percentage to two decimals; if you got a CGPA, convert '
+            'it to a percentage and keep the university\'s conversion certificate for the interview. Percentages are '
+            'not rounded up (59.99% counts as less than 60%).\n\n'
+            'Experience: at least 3 years of work as an officer in a scheduled public sector or scheduled private '
+            'sector bank, after getting the qualifying degree. Only full-time experience as a permanent employee '
+            'counts; contract service does not, and a gap in service can lead to cancellation. Experience in credit '
+            'or as a branch head or in-charge is preferred.\n\n'
+            'Age: 22 to 35 years. Upper age relaxation: SC/ST 5 years, OBC (non-creamy layer) 3 years, PwBD 10 years '
+            '(OBC 13, SC/ST 15), 5 years for ex-servicemen and commissioned officers (including ECOs and SSCOs) with 5 '
+            'years of military service, and 5 years for persons affected by the 1984 riots.\n\n'
+            'Nationality: Indian citizen, or a subject of Nepal or Bhutan, or another category listed in the notice '
+            'with a Government of India eligibility certificate. Candidates with an adverse character report, or who '
+            'were found guilty in a departmental inquiry, cannot apply.'
+        ),
+        'description': (
+            'Bank of Maharashtra, a public sector bank, is recruiting 500 Generalist Officers in Middle Management '
+            'Scale II under its notification AX1/HRM/Generalist Officer/Phase II/2026-27 dated 15 December 2026. '
+            'These are permanent posts for experienced bankers: selected officers work in branches as Branch Manager '
+            'or officer and can be posted anywhere in India. The work covers branch operations and customer service, '
+            'appraising and monitoring retail, agriculture and MSME loans, recovery, KYC and AML compliance, reports, '
+            'and bringing in deposits and new customers.\n\n'
+            'Posts by category: SC 75, ST 37, OBC 135, EWS 50 and UR 203 (total 500), including 5 posts each for '
+            'orthopedically challenged, visually impaired, hearing impaired and intellectual or multiple disability '
+            'candidates. The bank says the number is provisional and may change.\n\n'
+            'Pay: Scale II basic pay of Rs 64,820 rising to Rs 93,960 (64820-2340/1-67160-2680/10-93960), plus DA, HRA '
+            'or lease rent, CCA, medical and other allowances as per bank rules. Probation is 6 months, and selected '
+            'candidates sign a bond of Rs 3 lakh to serve at least 2 years.\n\n'
+            'Selection: an online test, screening of documents, and an interview. The online test has 150 questions '
+            'for 150 marks in 2 hours, with separate timing for each section: English Language 20 questions (20 '
+            'minutes), Quantitative Aptitude 20 (20 minutes), Reasoning Ability 20 (20 minutes) and Professional '
+            'Knowledge 90 on banking and management (60 minutes). A quarter of the marks for a question is cut for each '
+            'wrong answer; blank answers lose nothing. About three candidates per post are called for a 100-mark '
+            'interview. The test and interview are weighted 75:25 in the final merit list. The minimum mark in each is '
+            '50% for UR and EWS and 45% for SC, ST, OBC and PwBD. If few people apply, the bank may skip the online '
+            'test and select through interview only.\n\n'
+            'Exam centres: a corrigendum dated 15 December 2026 revised the centre list. It now includes Guntur/'
+            'Vijayawada, Visakhapatnam and Kurnool (Andhra Pradesh), Shimla and Bilaspur (Himachal Pradesh), Dehradun '
+            'and Haldwani (Uttarakhand), Mapusa (Goa), and centres in Assam, Bihar, Chandigarh, Chhattisgarh, Delhi '
+            'NCR, Gujarat, Jharkhand, Karnataka, Kerala, Madhya Pradesh, Maharashtra (ten cities), Odisha, Rajasthan, '
+            'Tamil Nadu, Telangana, Uttar Pradesh and West Bengal. The bank may allot any centre; change requests are '
+            'not accepted.\n\n'
+            'Fee (non-refundable, online only): Rs 1,000 plus GST = Rs 1,180 for UR, EWS and OBC; Rs 100 plus GST = Rs '
+            '118 for SC, ST and PwBD.\n\n'
+            'How to apply: go to bankofmaharashtra.bank.in/current-openings and open the "Application Link" under '
+            '"Recruitment of Generalist Officers in Scale II ~ Project 2026-27". Register, then upload your photo, '
+            'signature, left thumb impression and a handwritten declaration (in English, not in capital letters), '
+            'along with a short resume, ID and address proof, date of birth proof and the other documents the notice '
+            'lists, and pay the fee. Apply only once. Online application and fee payment are open from 16 December '
+            'to 31 December 2026; the exam or interview date will be announced later. For help, email '
+            'bomrpcell@bankofmaharashtra.bank.in with "Recruitment of Generalist Officers in Scale II in Bank of '
+            'Maharashtra 2026-27" in the subject.'
         ),
     },
 ]
