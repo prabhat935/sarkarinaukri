@@ -53,6 +53,7 @@ ORGANIZATIONS = [
     {'name': 'DRDO - Armament Research and Development Establishment (ARDE), Pune', 'slug': 'drdo-arde', 'website': 'https://drdo.gov.in'},
     {'name': 'DRDO - Centre for High Energy Systems and Sciences (CHESS), Hyderabad', 'slug': 'drdo-chess', 'website': 'https://drdo.gov.in'},
     {'name': 'Bank of Maharashtra', 'slug': 'bank-of-maharashtra', 'website': 'https://bankofmaharashtra.bank.in'},
+    {'name': 'Chhattisgarh Staff Selection Board (CGSSB, formerly CG Vyapam)', 'slug': 'cgssb', 'website': 'https://cgssb.cgstate.gov.in'},
 ]
 
 
@@ -1221,7 +1222,11 @@ VERIFIED_JOBS = [
         ),
     },
     {
-        'source': 'ASRB F. No. 2(2)/2025-Exam dated 11 Nov 2026 (official PDF on asrb.gov.in)',
+        'source': (
+            'ASRB F. No. 2(2)/2025-Exam dated 11 Nov 2026 (official PDF on asrb.gov.in); date extension notice '
+            'F. No. 2(2)/2025-Exam (Pt-II) dated 17 Dec 2026; fisheries qualification notice F. No. 7(3)/2026-Exam '
+            'dated 18 Dec 2026'
+        ),
         'slug': 'asrb-icar-technical-assistant-t3-t4-2026',
         'watch_words': '2(2)/2025-Exam\nTechnical Assistant (T-3)',
         'summary_hi': (
@@ -1232,7 +1237,8 @@ VERIFIED_JOBS = [
             'चयन: साक्षात्कार नहीं – 100 प्रश्नों की प्रारंभिक परीक्षा (केवल क्वालिफाइंग, 0.25 नेगेटिव मार्किंग), फिर 300 अंकों की मुख्य परीक्षा (गलत उत्तर पर 1 अंक कटेगा); मेरिट केवल मुख्य परीक्षा से\n'
             'ध्यान दें: केवल एक समूह में आवेदन; T-3 और T-4 दोनों चुनने पर वरीयता बाद में नहीं बदलेगी\n'
             'शुल्क: UR ₹300 (दोनों पद ₹600); EWS, OBC ₹150 (₹300); महिला, SC, ST, दिव्यांग, ट्रांसजेंडर व पूर्व सैनिक निःशुल्क\n'
-            'अंतिम तिथि: 17 दिसंबर 2026, रात 11:59 बजे (asrb.gov.in); सुधार 18–20 दिसंबर'
+            'मत्स्य (फील्ड/फार्म व लैब टेक्नीशियन) समूह: केरल हाईकोर्ट के आदेश पर B.Sc एक्वाकल्चर, B.Sc जूलॉजी, B.Sc इंडस्ट्रियल फिशरीज़ और B.Sc जूलॉजी (मॉडल 2 एक्वाकल्चर) वाले भी अस्थायी रूप से आवेदन कर सकते हैं; उम्मीदवारी केस के फैसले पर निर्भर\n'
+            'अंतिम तिथि: बढ़कर 31 दिसंबर 2026, रात 11:59 बजे (asrb.gov.in)'
         ),
         'location': ('Chayan Bhavan, Pusa Campus', 'New Delhi', 'Delhi', '110012'),
         'qualification': 'graduate',
@@ -1241,7 +1247,7 @@ VERIFIED_JOBS = [
         'category': 'ssc-central',
         'vacancies': 1393,
         'application_start_date': datetime.date(2026, 11, 18),
-        'application_end_date': datetime.date(2026, 12, 17),
+        'application_end_date': datetime.date(2026, 12, 31),
         'exam_date': None,
         'max_age': 30,
         'min_age': 21,
@@ -1251,7 +1257,7 @@ VERIFIED_JOBS = [
         'application_link': 'https://www.asrb.gov.in',
         'meta_description': (
             'ICAR Technical Assistant 2026: 1393 T-3 and T-4 posts for agriculture, veterinary, fisheries, '
-            'engineering, IT and library graduates. Apply by 17 Dec 2026.'
+            'engineering, IT and library graduates. Apply by 31 Dec 2026.'
         ),
         'eligibility': (
             'A bachelor\'s degree in the subject that matches the functional group you apply for, completed '
@@ -1261,6 +1267,10 @@ VERIFIED_JOBS = [
             'Agricultural/Mechanical, Electrical, Electronics): B.E./B.Tech or a three-year diploma in that '
             'branch. Library: a bachelor\'s in Library (and Information) Science. IT: BCA, B.Sc. Computer '
             'Science/IT, or B.E./B.Tech in IT, CS or ECE.\n\n'
+            'Fisheries field/farm and laboratory technician group: under a Kerala High Court order of 16 December '
+            '2026 (WP(C) No. 43825/2026), candidates with B.Sc. Aquaculture, B.Sc. Zoology, B.Sc. Industrial '
+            'Fisheries or B.Sc. Zoology (Model 2 Aquaculture) may also apply for now. Their candidature depends on '
+            'the outcome of the case, and the fee is not refunded if it goes against them.\n\n'
             'Age on 17 December 2026: 21 to 30 years. Upper age relaxation: 5 years for SC/ST, 3 years for '
             'OBC (Non-Creamy Layer), 10 years for PwBD, and 3 years after deducting military service for '
             'ex-servicemen. In-service ICAR technical staff can apply up to 40 (UR).'
@@ -1291,8 +1301,11 @@ VERIFIED_JOBS = [
             'Fee: Rs 300 for one post (T-3 or T-4) or Rs 600 for both if you are UR; Rs 150 or Rs 300 for EWS '
             'and OBC. Women, SC, ST, PwBD, transgender and ex-servicemen candidates pay nothing. The fee is paid '
             'through Bharatkosh, and a payment without a submitted form is neither counted nor refunded.\n\n'
-            'Important dates: apply online at asrb.gov.in from 18 November to 17 December 2026 (11:59 pm); fee '
-            'payment closes at the same time. A correction window runs from 18 to 20 December 2026. The '
+            'Important dates: online applications opened on 18 November 2026. The original last date of 17 '
+            'December was extended by ASRB\'s notice of 17 December 2026: you can now register and apply until 31 '
+            'December 2026 (11:59 pm). The original notification set a correction window of 18 to 20 December; '
+            'the extension notice does not give new correction dates or change the 17 December cut-off date for '
+            'age and qualification, so check asrb.gov.in for any later notice. The '
             'preliminary exam is expected in February 2027, and the mains date will be announced later.\n\n'
             'Tips: ASRB checks documents only after the final result, so a wrong category or a certificate in '
             'the wrong format can cost you the job at the last step. Get your caste, EWS or OBC (Non-Creamy '
@@ -4750,6 +4763,92 @@ VERIFIED_JOBS = [
             'to 31 December 2026; the exam or interview date will be announced later. For help, email '
             'bomrpcell@bankofmaharashtra.bank.in with "Recruitment of Generalist Officers in Scale II in Bank of '
             'Maharashtra 2026-27" in the subject.'
+        ),
+    },
+    {
+        'source': (
+            'CGSSB detailed advertisement (Vistrit Vigyapan) for Group-1 Class III Engineering Service, exam code '
+            'G10027 (18 pages), press note No. SSB/Exam F-20/2026/4941 dated 15.12.2026 and short advertisement No. '
+            'SSB/Exam/2026/2342 dated 23.11.2026, all from cgssb.cgstate.gov.in'
+        ),
+        'slug': 'cgssb-sub-engineer-g10027-2026',
+        'watch_words': 'G10027\nउप अभियंता',
+        'summary_hi': (
+            'पद: उप अभियंता, कुल 215 – सिविल 197, विद्युत 17, विद्युत/यांत्रिकी 1 (परीक्षा कोड G10027); जल संसाधन विभाग में सबसे अधिक 100 पद\n'
+            'योग्यता: संबंधित शाखा (सिविल/इलेक्ट्रिकल/मैकेनिकल) में तीन वर्षीय डिप्लोमा या B.E./B.Tech, आवेदन की अंतिम तिथि तक\n'
+            'आयु (1 जनवरी 2026 को): न्यूनतम 21 वर्ष; अधिकतम 30 वर्ष, छत्तीसगढ़ के मूल निवासियों के लिए 35 और 31.12.2028 तक 5 वर्ष अतिरिक्त छूट; SC/ST/OBC 5 वर्ष, राज्य की महिलाओं को 10 वर्ष; सभी छूट मिलाकर अधिकतम 45 वर्ष\n'
+            'वेतन: लेवल-8 (वेतन बैंड ₹9,300–34,800, ग्रेड पे ₹4,200); कुछ पद लेवल-10 (ग्रेड पे ₹4,400)\n'
+            'परीक्षा: 14 मार्च 2027, सुबह 10:00 से 12:15, 5 संभागीय मुख्यालयों में; हर गलत उत्तर पर 1/4 अंक कटेगा; न्यूनतम अंक अनारक्षित 33%, आरक्षित व दिव्यांग 23%\n'
+            'शुल्क: सामान्य ₹350, OBC ₹250, SC/ST/दिव्यांग ₹200; परीक्षा देने वाले छत्तीसगढ़ के मूल निवासियों को शुल्क वापस\n'
+            'आवेदन: 15 दिसंबर 2026 से 8 जनवरी 2027 शाम 5 बजे तक (cgssb.cgstate.gov.in); सुधार 9–11 जनवरी 2027'
+        ),
+        'location': ('North Block, Sector-19, Atal Nagar', 'Nava Raipur', 'Chhattisgarh', '492002'),
+        'qualification': '12th',
+        'state': 'Chhattisgarh',
+        'title': 'CGSSB Sub Engineer Recruitment 2026 (215 Posts, Civil and Electrical, Exam G10027)',
+        'organization': 'cgssb',
+        'category': 'engineering',
+        'vacancies': 215,
+        'application_start_date': datetime.date(2026, 12, 15),
+        'application_end_date': datetime.date(2027, 1, 8),
+        'exam_date': datetime.date(2027, 3, 14),
+        'max_age': 30,
+        'min_age': 21,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': Decimal('350'),
+        'application_link': 'https://cgssb.cgstate.gov.in/Post?PostID=G10027ONLINE',
+        'meta_description': (
+            'Chhattisgarh CGSSB Sub Engineer 2026: 215 civil and electrical posts for diploma or B.E. holders. '
+            'Apply 15 Dec to 8 Jan 2027; exam 14 March 2027.'
+        ),
+        'eligibility': (
+            'Education (by the last date of application): Sub Engineer (Civil) needs a three-year diploma or a B.E./'
+            'B.Tech in Civil Engineering; Sub Engineer (Electrical) needs a three-year diploma or B.E./B.Tech in '
+            'Electrical Engineering; Sub Engineer (Electrical/Mechanical) needs a three-year diploma or B.E./B.Tech '
+            'in Electrical or Mechanical Engineering, all from a recognised institute.\n\n'
+            'Age, counted on 1 January 2026: at least 21 years. The upper limit is 30 years, or 35 for local '
+            'residents of Chhattisgarh. Until 31 December 2028, local residents (educated unemployed) get 5 more '
+            'years on top of that. SC, ST and OBC candidates get 5 years, local women 10 years, and serving state '
+            'government, corporation and board employees, contract staff and Home Guards may apply up to 45. Whatever '
+            'combination of relaxations applies, no one can be older than 45.\n\n'
+            'You are not eligible if you have more than one living spouse (or married a person who has one), were '
+            'convicted of a crime against women, or married before the legal minimum age. Only candidates with a '
+            'permanent benchmark disability certificate get the PwBD reservation.'
+        ),
+        'description': (
+            'The Chhattisgarh Staff Selection Board (CGSSB, which has taken over from CG Vyapam under the Chhattisgarh '
+            'Staff Selection Board Act 2026) is holding a written exam, code G10027, for 215 Sub Engineer posts in '
+            'Group-1 Class III Engineering Service of the state government: Sub Engineer (Civil) 197, Sub Engineer '
+            '(Electrical) 17 and Sub Engineer (Electrical/Mechanical) 1. All posts are state-level.\n\n'
+            'Where the posts are: the Water Resources Department (Engineer-in-Chief office) has the largest share, '
+            '100 civil posts. Other civil posts are in the Chhattisgarh State Agricultural Marketing (Mandi) Board '
+            '(17 current and 7 backlog), the State Industrial Development Corporation, municipal corporations, '
+            'Panchayat and Rural Development, the Tribal and Scheduled Caste Development Department, the State '
+            'Warehousing Corporation, the Raipur Development Authority and Town and Country Planning. Electrical posts '
+            'are with the Chief Electrical Inspector (13), Rural Engineering Service (3) and the Industrial '
+            'Development Corporation (1). Each department and post has its own code (A01 to A09, B01 to B03, C01); '
+            'you must list the codes you want in order of preference when you apply, and this order cannot be '
+            'changed later.\n\n'
+            'Pay: most posts are at Level 8 (pay band Rs 9,300 to 34,800 with grade pay Rs 4,200); the posts in the '
+            'State Industrial Development Corporation are at Level 10 (grade pay Rs 4,400).\n\n'
+            'Selection: a single written exam of multiple-choice questions on 14 March 2027, from 10:00 am to 12:15 '
+            'pm, at the five divisional headquarters. Each right answer gets 1 mark and a quarter mark is cut for '
+            'each wrong one; marks for any deleted question go to everyone. The minimum qualifying mark is 33% for '
+            'unreserved candidates and 23% for reserved and PwBD candidates. Ties are broken by age (older first), '
+            'then by marks in each part of the syllabus in order. CGSSB then publishes a final allotment list '
+            '("List-B") post- and department-wise, based on marks, your preferences and reservation; there is no '
+            'waiting list. Selected candidates must complete Aadhaar authentication and upload their documents within '
+            '15 days, and the department then checks documents and medical fitness before issuing appointment '
+            'letters. The selection is subject to the final order of the Supreme Court in SLP(C) No. 19668/2022.\n\n'
+            'Fee (online): Rs 350 for general, Rs 250 for OBC, Rs 200 for SC, ST and PwBD candidates. Local '
+            'residents of Chhattisgarh who sit the exam get the fee refunded to the same bank account it was paid '
+            'from.\n\n'
+            'How to apply: first create or update your profile on the CGSSB profile portal, then fill the online '
+            'application for exam G10027 at cgssb.cgstate.gov.in from 15 December 2026 to 8 January 2027 (5:00 pm). '
+            'Mistakes can be corrected from 9 to 11 January 2027 (5:00 pm). Admit cards are expected on 5 March 2027. '
+            'The syllabus for each branch, exam instructions and the list of documents needed for each post are on '
+            'the same exam page. Helpline: 0771-2972780.'
         ),
     },
 ]
