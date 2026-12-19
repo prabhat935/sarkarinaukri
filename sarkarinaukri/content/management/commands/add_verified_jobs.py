@@ -5019,6 +5019,151 @@ VERIFIED_JOBS = [
             'upload a no-objection certificate with the online form.'
         ),
     },
+    {
+        'source': (
+            'HPRCA Advertisement No. 20/2026 dated 19.12.2026 (Assistant Forest Guards, Post Code 26084, 14 pages), '
+            'from hprca.hp.gov.in/advertisements'
+        ),
+        'slug': 'hprca-assistant-forest-guard-468-advt-20-2026',
+        'watch_words': '20/2026\n26084',
+        'summary_hi': (
+            'पद: सहायक वन रक्षक (Assistant Forest Guard), कुल 468 पद, 13 वन वृत्तों (Forest Circle) में – सबसे अधिक मंडी 64, शिमला 51, नाहन 50; इनमें वन मित्रों के लिए अलग कोटा\n'
+            'नियुक्ति: नियमित नहीं – वन विभाग की योजना के तहत लगभग 5 वर्ष के लिए, ₹16,000 प्रति माह निश्चित मानदेय\n'
+            'योग्यता: 12वीं पास; हिमाचल का मूल निवासी (बोनाफाइड) और संबंधित वन वृत्त का स्थायी निवासी\n'
+            'आयु (1 जनवरी 2026 को): 18 से 35 वर्ष; हिमाचल के SC/ST/OBC/दिव्यांग, सरकारी कर्मचारी और पूर्व सैनिकों को 5 वर्ष की छूट\n'
+            'शारीरिक मानक: पुरुष ऊँचाई 165 सेमी, छाती 79 सेमी (+5); महिला ऊँचाई 150 सेमी, छाती 74 सेमी (+5); ST को छूट\n'
+            'शारीरिक परीक्षा (क्वालिफाइंग): पुरुष 1.6 किमी 6 मिनट 15 सेकंड में, 6 पुल-अप, 9 फुट खाई; महिला 1.6 किमी 8 मिनट में, 9 फुट लंबी कूद, ज़िग-ज़ैग बैलेंस; वन मित्रों को छूट\n'
+            'चयन: पहले शारीरिक परीक्षा, फिर 120 प्रश्नों की लिखित/CBT परीक्षा; हर वृत्त की अलग मेरिट सूची\n'
+            'शुल्क: सभी वर्ग ₹800\n'
+            'आवेदन: 26 दिसंबर 2026 से 27 जनवरी 2027 रात 11:59 बजे तक (hprca.hp.gov.in, पहले OTR पंजीकरण)'
+        ),
+        'location': ('', 'Hamirpur', 'Himachal Pradesh', '177001'),
+        'qualification': '12th',
+        'state': 'Himachal Pradesh',
+        'title': 'HP Assistant Forest Guard Recruitment 2026 (468 Posts, HPRCA Advt 20/2026)',
+        'organization': 'hprca',
+        'category': 'state-psc',
+        'vacancies': 468,
+        'application_start_date': datetime.date(2026, 12, 26),
+        'application_end_date': datetime.date(2027, 1, 27),
+        'exam_date': None,
+        'max_age': 35,
+        'min_age': 18,
+        'salary_min': Decimal('16000'),
+        'salary_max': Decimal('16000'),
+        'application_fee': Decimal('800'),
+        'application_link': 'https://hprca.hp.gov.in',
+        'meta_description': (
+            'HP Assistant Forest Guard 2026: 468 posts in 13 forest circles for 12th pass Himachalis, Rs 16,000 a '
+            'month. Apply 26 Dec 2026 to 27 Jan 2027.'
+        ),
+        'eligibility': (
+            'Eligibility is counted on the closing date, 27 January 2027 (age on 1 January 2026).\n\n'
+            'Education: 10+2 from a recognised board or university.\n\n'
+            'Residence: you must be a bona fide Himachali and a permanent resident of the forest circle you apply '
+            'for. You must also be physically fit and must never have been involved in a criminal act.\n\n'
+            'Age: 18 to 35 years. Upper age relaxation of up to 5 years for SC, ST, OBC and PwBD candidates who are '
+            'domiciles of Himachal Pradesh, for HP government employees and for HP ex-servicemen.\n\n'
+            'Physical standards: men at least 165 cm tall with a chest of 79 cm unexpanded and 5 cm expansion; women '
+            'at least 150 cm with a chest of 74 cm and 5 cm expansion. Scheduled Tribe candidates get up to 5 cm off '
+            'the height and 4 cm off the chest. Serving Van Mitras are exempt from the physical standards and the '
+            'physical test because they passed them when they were engaged.'
+        ),
+        'description': (
+            'The Himachal Pradesh Rajya Chayan Aayog (HPRCA), Hamirpur, has advertised 468 posts of Assistant Forest '
+            'Guard in the HP Forest Department under Advertisement No. 20/2026 (Post Code 26084). This is not a '
+            'regular government post: selected candidates are engaged circle-wise for a tentative period of five '
+            'years on a fixed honorarium of Rs 16,000 a month, under the Forest Department\'s scheme for engaging '
+            'Assistant Forest Guards (notification of 27 October 2026, amended on 9 December 2026).\n\n'
+            'Posts by forest circle: Mandi 64, Shimla 51, Nahan 50, Dharamshala 45, Hamirpur 44, Chamba 43, Rampur '
+            '37, Kullu 34, Bilaspur 28, Solan 27, Wildlife Shimla 20, Wildlife Dharamshala 15 and Great Himalayan '
+            'National Park (Shamshi) 10. In every circle roughly half of the posts are kept for Van Mitras, and the '
+            'rest are open to other eligible candidates; each circle has its own category-wise break-up in the '
+            'notice.\n\n'
+            'Selection: first a physical standards and efficiency test, held circle-wise by Forest Department '
+            'committees, which you only need to pass. Men must run 1.6 km in 6 minutes 15 seconds, do 6 pull-ups and '
+            'clear a 9-foot ditch; women must run 1.6 km in 8 minutes, long-jump 9 feet and complete a zig-zag '
+            'balance. Then a computer-based or written screening test of 120 one-mark multiple-choice questions in '
+            'one and a half hours, scaled to 100, on general knowledge (including Himachal Pradesh), current affairs, '
+            'everyday science, reasoning, social science, and English and Hindi of matric standard. The results go '
+            'to the Principal Chief Conservator of Forests, and a separate merit list is made for each forest '
+            'circle.\n\n'
+            'Fee: Rs 800 for every category (Rs 100 exam fee plus Rs 700 processing fee), online only. A four-day '
+            'correction window follows the closing date, with a Rs 100 fee.\n\n'
+            'How to apply: register on HPRCA\'s One Time Registration (OTR) portal, then fill the Online Recruitment '
+            'Application at hprca.hp.gov.in from 26 December 2026 (10:00 am) to 27 January 2027 (11:59 pm). '
+            'Reservation benefits apply only to bona fide residents of Himachal Pradesh. Help: 01972-222204 or '
+            'hp-rca@hp.gov.in on working days, 10 am to 5 pm.'
+        ),
+    },
+    {
+        'source': (
+            'HPRCA Advertisement No. 19/2026 dated 17.12.2026 (Junior Coaches, Job Trainee, Post Codes 26070 to 26083, '
+            '20 pages), from hprca.hp.gov.in/advertisements'
+        ),
+        'slug': 'hprca-junior-coach-job-trainee-advt-19-2026',
+        'watch_words': '19/2026\nJunior Coach',
+        'summary_hi': (
+            'पद: जूनियर कोच (जॉब ट्रेनी), युवा सेवा एवं खेल विभाग, हिमाचल प्रदेश; कुल 14 पद, हर खेल में 1 – जिम फिटनेस (पुरुष, महिला), तैराकी (पुरुष, महिला), कुश्ती, टेबल टेनिस, बॉक्सिंग, कबड्डी, बैडमिंटन, वॉलीबॉल, लॉन टेनिस, जूडो, बास्केटबॉल, हॉकी\n'
+            'नियुक्ति: जॉब ट्रेनी स्कीम-2025 के तहत, ₹23,000 प्रति माह निश्चित राशि\n'
+            'योग्यता: स्नातक और संबंधित खेल में SAI संस्थान से एक वर्ष का कोचिंग डिप्लोमा (जिम फिटनेस के लिए SAI या UGC मान्य विश्वविद्यालय से स्ट्रेंथ कंडीशनिंग व फिटनेस डिप्लोमा); 10वीं और 12वीं हिमाचल के स्कूल से, यदि बोनाफाइड हिमाचली नहीं हैं\n'
+            'आयु (1 जनवरी 2026 को): 18 से 45 वर्ष; हिमाचल के आरक्षित वर्गों को 5 वर्ष की छूट\n'
+            'चयन: 120 अंकों की CBT/लिखित परीक्षा (1.5 घंटे)\n'
+            'शुल्क: सभी वर्ग ₹800 (हर पद के लिए)\n'
+            'आवेदन: 22 दिसंबर 2026 से 18 जनवरी 2027 रात 11:59 बजे तक (hprca.hp.gov.in)'
+        ),
+        'location': ('', 'Hamirpur', 'Himachal Pradesh', '177001'),
+        'qualification': 'graduate',
+        'state': 'Himachal Pradesh',
+        'title': 'HPRCA Junior Coach (Job Trainee) Recruitment 2026 (14 Posts, Advt 19/2026)',
+        'organization': 'hprca',
+        'category': 'state-psc',
+        'vacancies': 14,
+        'application_start_date': datetime.date(2026, 12, 22),
+        'application_end_date': datetime.date(2027, 1, 18),
+        'exam_date': None,
+        'max_age': 45,
+        'min_age': 18,
+        'salary_min': Decimal('23000'),
+        'salary_max': Decimal('23000'),
+        'application_fee': Decimal('800'),
+        'application_link': 'https://hprca.hp.gov.in',
+        'meta_description': (
+            'HPRCA Junior Coach 2026: 14 Job Trainee posts in 12 sports for graduates with a SAI coaching diploma, '
+            'Rs 23,000 a month. Apply 22 Dec to 18 Jan 2027.'
+        ),
+        'eligibility': (
+            'Eligibility is counted on the closing date, 18 January 2027 (age on 1 January 2026).\n\n'
+            'Education: a bachelor\'s degree from a recognised or deemed university, and a one-year diploma in '
+            'coaching in the sport concerned from an institution run by the Sports Authority of India (SAI). For the '
+            'two Gym Fitness posts the diploma must be in Strength Conditioning and Fitness, from SAI or a '
+            'UGC-recognised university. Outstanding sportspersons who have done well at state or national level are '
+            'preferred. If you are not a bona fide Himachali, you must have passed matriculation and 10+2 from a '
+            'school in Himachal Pradesh.\n\n'
+            'Age: 18 to 45 years. Upper age relaxation of up to 5 years for SC, ST, OBC and PwBD candidates who are '
+            'domiciles of Himachal Pradesh, for HP government employees and for HP ex-servicemen.'
+        ),
+        'description': (
+            'The Himachal Pradesh Rajya Chayan Aayog (HPRCA), Hamirpur, has advertised 14 posts of Junior Coach '
+            '(Job Trainee) for the Directorate of Youth Services and Sports, Himachal Pradesh, under Advertisement '
+            'No. 19/2026. Selected candidates are engaged as Job Trainees under the state\'s Job Trainee Scheme 2025 '
+            'on a consolidated fixed amount of Rs 23,000 a month.\n\n'
+            'Posts (one each, with its post code and category): Gym Fitness Male 26070 (UR), Gym Fitness Female '
+            '26071 (UR), Swimming Male 26072 (UR), Swimming Female 26073 (SC), Wrestling 26074 (OBC), Table Tennis '
+            '26075 (UR), Boxing 26076 (EWS), Kabaddi 26077 (SC), Badminton 26078 (UR), Volleyball 26079 (OBC), Lawn '
+            'Tennis 26080 (UR), Judo 26081 (UR), Basketball 26082 (UR) and Hockey 26083 (OBC). Apply separately for '
+            'each post you want.\n\n'
+            'Selection: a computer-based or written screening test of 120 one-mark multiple-choice questions in one '
+            'and a half hours, covering the subject of the qualification (coaching in your sport) plus general '
+            'knowledge including Himachal Pradesh, current affairs, everyday science, reasoning, social science, and '
+            'English and Hindi of matric standard.\n\n'
+            'Fee: Rs 800 for every category (Rs 100 exam fee plus Rs 700 processing fee), online only. A four-day '
+            'correction window follows the closing date, with a Rs 100 fee.\n\n'
+            'How to apply: register on HPRCA\'s One Time Registration (OTR) portal, then fill the Online Recruitment '
+            'Application at hprca.hp.gov.in from 22 December 2026 (10:00 am) to 18 January 2027 (11:59 pm). '
+            'Reservation benefits apply only to bona fide residents of Himachal Pradesh.'
+        ),
+    },
 ]
 
 
