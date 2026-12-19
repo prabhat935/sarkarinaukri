@@ -50,6 +50,7 @@ ORGANIZATIONS = [
     {'name': 'Himachal Pradesh Rajya Chayan Aayog (HPRCA)', 'slug': 'hprca', 'website': 'https://hprca.hp.gov.in'},
     {'name': 'PGIMER Chandigarh', 'slug': 'pgimer', 'website': 'https://pgimer.edu.in'},
     {'name': 'Goa Staff Selection Commission (GSSC)', 'slug': 'goa-gssc', 'website': 'https://gssc.goa.gov.in'},
+    {'name': 'DRDO - Armament Research and Development Establishment (ARDE), Pune', 'slug': 'drdo-arde', 'website': 'https://drdo.gov.in'},
 ]
 
 
@@ -4497,6 +4498,86 @@ VERIFIED_JOBS = [
             'How to apply: online only at gssc.goa.gov.in by 5 January 2027. (The brief advertisement prints the last '
             'date as 05/01/2026, an evident misprint; the detailed advertisement gives 05/01/2027.) Exam dates will be '
             'announced on the website and in local newspapers.'
+        ),
+    },
+    {
+        'source': (
+            'DRDO ARDE Pune Advertisement No. ARDE/HRD/NATS/2027/01 (graduate and diploma apprentices, 5 pages) and '
+            'ARDE/HRD/NAPS/2027/01 (ITI apprentices, 5 pages), both published 09.12.2026 on drdo.gov.in'
+        ),
+        'slug': 'drdo-arde-pune-apprentice-105-2027',
+        'watch_words': 'ARDE/HRD/NATS/2027/01\nARDE/HRD/NAPS/2027/01\nWMHPUC000042\nE05202702691',
+        'summary_hi': (
+            'सीटें: कुल 105 अप्रेंटिस – ग्रेजुएट 30 (कंप्यूटर 4, इलेक्ट्रिकल 1, मैकेनिकल 9, इंस्ट्रूमेंटेशन 2, ENTC 10, मेटलर्जी 2, लाइब्रेरी साइंस 1, मास कम्युनिकेशन 1), डिप्लोमा 8 (इलेक्ट्रिकल 1, मैकेनिकल 6, ENTC 1), ITI 67 (COPA 19, फिटर 12, मशीनिस्ट 8, टर्नर 7, इलेक्ट्रीशियन 4 और अन्य ट्रेड); DRDO की प्रयोगशाला ARDE, पुणे\n'
+            'योग्यता: ग्रेजुएट – पिछले 5 वर्षों में संबंधित शाखा में B.E./B.Tech (या B.Lib.I.Sc., BMCJ); डिप्लोमा – पिछले 5 वर्षों में इंजीनियरिंग डिप्लोमा; ITI – संबंधित ट्रेड में NCVT/SCVT प्रमाण पत्र; केवल नियमित कोर्स\n'
+            'आयु: अंतिम तिथि को कम से कम 18 वर्ष\n'
+            'स्टाइपेंड: ग्रेजुएट ₹15,000, डिप्लोमा ₹14,000, ITI ₹13,000 प्रति माह; प्रशिक्षण 12 महीने\n'
+            'चयन: पुणे में इंटरव्यू और/या लिखित परीक्षा (ग्रेजुएट, डिप्लोमा) या ट्रेड टेस्ट (ITI)\n'
+            'आवेदन: ग्रेजुएट/डिप्लोमा – nats.education.gov.in पर (स्थापना कोड WMHPUC000042); ITI – apprenticeshipindia.gov.in पर (कोड E05202702691); 10 दिसंबर 2026 से 1 जनवरी 2027 तक'
+        ),
+        'location': ('Dr. Homi Bhabha Marg, Pashan', 'Pune', 'Maharashtra', '411021'),
+        'qualification': '10th',
+        'state': '',
+        'title': 'DRDO ARDE Pune Apprentice 2026-27: 105 Slots for B.E., Diploma and ITI Holders',
+        'organization': 'drdo-arde',
+        'category': 'defence',
+        'vacancies': 105,
+        'application_start_date': datetime.date(2026, 12, 10),
+        'application_end_date': datetime.date(2027, 1, 1),
+        'exam_date': None,
+        'max_age': None,
+        'min_age': 18,
+        'salary_min': Decimal('13000'),
+        'salary_max': Decimal('15000'),
+        'application_fee': None,
+        'application_link': 'https://nats.education.gov.in',
+        'meta_description': (
+            'DRDO ARDE Pune apprentices 2026-27: 30 graduate, 8 diploma and 67 ITI seats, stipend Rs 13,000-15,000. '
+            'Apply on NATS or NAPS by 1 Jan 2027.'
+        ),
+        'eligibility': (
+            'Graduate apprentices (30): a B.E. or B.Tech in the listed branch, or a Bachelor of Library and Information '
+            'Science (Library Science) or Bachelor of Mass Communication and Journalism (Mass Communication), from a '
+            'recognised Indian university.\n\n'
+            'Diploma apprentices (8): a diploma in engineering in the listed branch from a state board of technical '
+            'education or a recognised Indian university.\n\n'
+            'For graduates and diploma holders: you must have passed in the last five years, through a regular (not '
+            'part-time) course. Anyone who has already finished apprenticeship training with the same qualification is '
+            'not eligible.\n\n'
+            'ITI apprentices (67): an ITI in the trade with an NCVT or SCVT certificate, done as a regular course. If '
+            'you have already done one apprenticeship, you may apply only if at least a year has passed since you '
+            'finished it and the new one is in a different trade (two at most); the government DBT share is paid only '
+            'for first-time training.\n\n'
+            'Age: at least 18 years on 1 January 2027, the last date. Any relaxation follows the Apprentices Act, 1961 '
+            'and the NATS/NAPS rules. Only Indian nationals can apply.'
+        ),
+        'description': (
+            'The Armament Research and Development Establishment (ARDE), Pune, a DRDO laboratory that designs weapon '
+            'systems for the armed forces, is taking apprentices for one year of training under the Apprentices Act, '
+            '1961. There are two advertisements, both published on 9 December 2026. This is training, not a job: '
+            'ARDE does not offer employment afterwards.\n\n'
+            'Graduate apprentices, Advt ARDE/HRD/NATS/2027/01: 30 seats. Computer Engineering 4, Electrical 1, '
+            'Mechanical 9, Instrumentation 2, Electronics and Telecommunication (ENTC) 10, Metallurgy 2, Library '
+            'Science 1 and Mass Communication 1. Stipend Rs 15,000 a month.\n\n'
+            'Diploma apprentices, same advertisement: 8 seats. Electrical 1, Mechanical 6 and ENTC 1. Stipend Rs 14,000 '
+            'a month.\n\n'
+            'ITI apprentices, Advt ARDE/HRD/NAPS/2027/01: 67 seats. COPA 19, Fitter 12, Machinist 8, Turner 7, '
+            'Electrician 4, Draughtsman (Mechanical) 3, Mechanic Machine Tool Maintenance 2, Mechanic Motor Vehicle 2, '
+            'Photographer 2, Welder 2, Carpenter 2, and one each of Machinist Grinder, Refrigeration and Air '
+            'Conditioning, DTPO and Electroplater. Stipend Rs 13,000 a month.\n\n'
+            'The seat numbers are indicative and may go up or down. Reservation for SC, ST, OBC and PwD follows the '
+            'apprenticeship rules. Any DBT amount on top of the stipend is paid through the regional Board of '
+            'Apprenticeship Training.\n\n'
+            'Selection: shortlisted graduates and diploma holders attend an interview and/or written test at Pune; ITI '
+            'candidates take a trade test at Pune. Selected candidates get an offer letter by email and must accept it '
+            'within 3 days and join within 15 days, with a medical fitness certificate; police verification must be '
+            'done within 30 days. No travel, boarding or lodging costs are paid.\n\n'
+            'How to apply, 10 December 2026 to 1 January 2027 (no fee): graduates and diploma holders register on the '
+            'NATS 2.0 portal (nats.education.gov.in) and apply to "Armament Research and Development Establishment", '
+            'establishment ID WMHPUC000042. ITI holders register on apprenticeshipindia.gov.in and apply to the same '
+            'establishment, code E05202702691. Applications by email or post are not accepted. ARDE has handed the '
+            'selection process to an agency, Majestic Solutions India Pvt Ltd, Chakan, Pune (sshinde9@ymail.com; '
+            '8855055686, 7559440853, 9922963496), and asks candidates to contact the agency, not ARDE.'
         ),
     },
 ]
