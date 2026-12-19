@@ -252,6 +252,32 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
         </div>
     </div>
 </section>
+<script>
+/* Side by side, long titles wrap to two lines, so one column ends lower than the others and leaves
+   empty space under them. End every column at the height of the shortest one by hiding the last
+   entries that would run past it (they stay on the "View all" pages). Stacked on phones: no change. */
+(function () {
+    var lists = document.querySelectorAll('#closing-soon .board-list');
+    function even() {
+        var all = [];
+        lists.forEach(function (ul) {
+            var items = Array.prototype.slice.call(ul.children);
+            items.forEach(function (li) { li.style.display = ''; });
+            all.push(items);
+        });
+        if (window.innerWidth <= 900 || lists.length < 2) return;
+        var bottom = function (ul, li) { return li.getBoundingClientRect().bottom - ul.getBoundingClientRect().top; };
+        var h = Infinity;
+        all.forEach(function (items, i) { if (items.length) h = Math.min(h, bottom(lists[i], items[items.length - 1])); });
+        all.forEach(function (items, i) {
+            items.forEach(function (li) { if (bottom(lists[i], li) > h + 2) li.style.display = 'none'; });
+        });
+    }
+    even();
+    var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(even, 150); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(even);
+})();
+</script>
 
 <section class="hp-sections">
     <div class="container">
