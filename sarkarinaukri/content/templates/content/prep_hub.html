@@ -38,6 +38,21 @@
 .prep-plan-cta span span { font-size: 14px; opacity: .92; }
 .prep-plan-go { margin-left: auto; font-size: 22px; }
 .prep-empty { font-size: 14px; color: #64748b; margin: 0; }
+.prep-exams { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; font-size: 14px; }
+.prep-exams th, .prep-exams td { padding: 10px 12px; border-bottom: 1px solid #f1f5f9; text-align: left; vertical-align: top; }
+.prep-exams th { background: #f8fafc; color: #0f172a; font-weight: 700; }
+.prep-exams td:first-child { font-weight: 600; color: #0f172a; }
+.prep-table-wrap { overflow-x: auto; }
+.prep-compact { list-style: none; padding: 8px 4px; margin: 0; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; columns: 2 260px; column-gap: 12px; }
+.prep-compact li { break-inside: avoid; }
+.prep-compact a { display: block; padding: 6px 12px; text-decoration: none; color: #1e293b; font-weight: 600; font-size: 14px; }
+.prep-compact a:hover { color: #1d4ed8; }
+.prep-notes { list-style: none; padding: 0; margin: 0; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; overflow: hidden; }
+.prep-notes li { padding: 10px 16px; border-bottom: 1px solid #f1f5f9; font-size: 14px; }
+.prep-notes li:last-child { border-bottom: 0; }
+.prep-notes a { color: #1e293b; font-weight: 600; text-decoration: none; }
+.prep-notes a:hover { color: #1d4ed8; }
+.prep-notes small { color: #64748b; margin-left: 6px; }
 </style>
 {% endblock %}
 
@@ -81,8 +96,42 @@
                     </ol>
                 </div>
 
-                {% for heading, articles in sections %}
+                {% if hub.exams %}
+                <h2 class="prep-section-title">Exams in this group</h2>
+                <div class="prep-table-wrap">
+                <table class="prep-exams">
+                    <thead><tr><th>Exam</th><th>Conducted by</th><th>Minimum qualification</th><th>Selection stages</th></tr></thead>
+                    <tbody>
+                    {% for name, by, qual, stages in hub.exams %}
+                    <tr><td>{{ name }}</td><td>{{ by }}</td><td>{{ qual }}</td><td>{{ stages }}</td></tr>
+                    {% endfor %}
+                    </tbody>
+                </table>
+                </div>
+                <p class="prep-empty" style="margin-top:8px;">The stages are the usual ones for each exam. Each year's official notice gives the exact pattern, marks and physical standards, and it is the final word.</p>
+                {% endif %}
+
+                {% if results or admit_cards %}
+                <h2 class="prep-section-title">Latest notices for {{ hub.name }}</h2>
+                <ul class="prep-notes">
+                    {% for c in admit_cards %}
+                    <li><a href="{% url 'admit_card_detail' c.pk %}">{{ c.exam_name }}</a><small>Admit card &middot; exam {{ c.exam_date|date:"d M Y" }}</small></li>
+                    {% endfor %}
+                    {% for r in results %}
+                    <li><a href="{% url 'result_detail' r.pk %}">{{ r.display_name }}</a><small>{% if r.is_notice %}Notice{% else %}Result{% endif %}{% if r.result_date %} &middot; {{ r.result_date|date:"d M Y" }}{% endif %}</small></li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+
+                {% for heading, articles, shared in sections %}
                 <h2 class="prep-section-title">{{ heading }}</h2>
+                {% if shared %}
+                <ol class="prep-compact">
+                    {% for a in articles %}
+                    <li><a href="{% url 'article_detail' a.slug %}">{{ a.short }}</a></li>
+                    {% endfor %}
+                </ol>
+                {% else %}
                 <ul class="prep-list">
                     {% for a in articles %}
                     <li><a href="{% url 'article_detail' a.slug %}">
@@ -91,6 +140,7 @@
                     </a></li>
                     {% endfor %}
                 </ul>
+                {% endif %}
                 {% endfor %}
             </div>
 

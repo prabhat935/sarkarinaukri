@@ -7,6 +7,8 @@
 
 {% block extra_css %}
 <style>
+.prep-hub-exams { list-style: none; padding: 0; margin: 6px 0 8px; font-size: 13px; color: #475569; line-height: 1.5; }
+.prep-hub-exams strong { color: #0f172a; font-weight: 600; }
 .prep-hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; margin: 24px 0 8px; }
 .prep-hub-card { display: flex; gap: 16px; align-items: flex-start; background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 20px; text-decoration: none; color: inherit; box-shadow: 0 2px 8px rgba(15, 23, 42, .06); transition: box-shadow .2s, transform .2s; }
 .prep-hub-card:hover { box-shadow: 0 8px 24px rgba(15, 23, 42, .12); transform: translateY(-2px); }
@@ -55,6 +57,7 @@
                     <span>
                         <h2 class="prep-hub-name">{{ hub.name }}</h2>
                         <p class="prep-hub-covers">{{ hub.covers }}</p>
+                        {% if hub.exams %}<ul class="prep-hub-exams">{% for name, by, qual, stages in hub.exams %}<li><strong>{{ name }}</strong>: {{ qual }}</li>{% endfor %}</ul>{% endif %}
                         <span class="prep-hub-count">{{ hub.guide_count }} guides and tutorials &rarr;</span>
                     </span>
                 </a>

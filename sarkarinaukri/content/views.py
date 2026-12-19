@@ -18,7 +18,7 @@ class GoneIfThinMixin:
     pointing to real content, so neither visitors nor search engines land on
     an empty page. Only entries with a real write-up are shown."""
     def is_substantial(self, obj):
-        return obj.is_indexable
+        return getattr(obj, 'has_writeup', obj.is_indexable)
 
     def get(self, request, *args, **kwargs):
         self.object = self.get_object()
@@ -641,12 +641,21 @@ def preparation_hub(request, slug):
     """Everything for one exam group: guides, tutorials, tools and open jobs."""
     from django.http import Http404
     from django.urls import reverse
-    from .prep_hubs import HUBS, HUBS_BY_SLUG
+    from .prep_hubs import HUBS, HUBS_BY_SLUG, SHARED_LISTS
     hub = HUBS_BY_SLUG.get(slug)
     if hub is None:
         raise Http404('No such preparation page')
-    sections = [(heading, arts) for heading, group in hub['sections']
+    # (heading, articles, shared): shared tutorial lists appear as short titles only
+    sections = [(heading, arts, any(group is g for g in SHARED_LISTS)) for heading, group in hub['sections']
                 if (arts := _hub_articles(group))]
+    for _, arts, shared in sections:
+        if shared:
+            for a in arts:
+                a.short = a.title.split(':')[0]
+    results = [r for r in ExamResult.listed(ExamResult.objects.filter(hub['jobs']).select_related('organization')
+                                            .order_by('-created_at'))][:6]
+    admit_cards = [c for c in AdmitCard.listed(AdmitCard.objects.filter(hub['jobs']).select_related('organization')
+                                               .order_by('-exam_date'))][:6]
     tools = [(reverse(name), label) for name, label in hub['tools']]
     jobs = written_up_jobs(
         JobPosting.open_jobs().filter(hub['jobs']).select_related('organization')
@@ -657,6 +666,8 @@ def preparation_hub(request, slug):
         'sections': sections,
         'tools': tools,
         'jobs': jobs[:10],
+        'results': results,
+        'admit_cards': admit_cards,
         'other_hubs': [h for h in HUBS if h['slug'] != slug],
         'has_plan': slug in PLANS,
     })

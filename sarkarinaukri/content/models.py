@@ -83,6 +83,12 @@ GENERIC_DESCRIPTION_MARKER = 'has been officially notified for recruitment in'
 # worth indexing; shorter ones are just a title and a link.
 MIN_INDEXABLE_WORDS = 150
 
+# Dated pages stay on the site but leave search results once they are out of date,
+# the same way closed jobs do (noindex and out of the sitemap):
+ADMIT_CARD_INDEX_DAYS = 30    # days after the exam date
+ANSWER_KEY_INDEX_DAYS = 90    # days after an answer key page's date
+RESULT_INDEX_DAYS = 183       # days after a result or exam-date page's date
+
 
 def word_count(*texts):
     return sum(len((t or '').split()) for t in texts)
@@ -101,7 +107,8 @@ def substantive(queryset, *text_fields):
     long_enough = Q()
     for f in text_fields:
         long_enough |= Q(**{f'_len_{f}__gte': MIN_INDEXABLE_WORDS * 2})
-    return [o for o in queryset.annotate(**annotations).filter(long_enough) if o.is_indexable]
+    return [o for o in queryset.annotate(**annotations).filter(long_enough)
+            if getattr(o, 'has_writeup', o.is_indexable)]
 
 
 def written_up_jobs(queryset):
@@ -385,8 +392,20 @@ class ExamResult(models.Model):
         return 'Answer Key' in self.exam_name or 'Exam Date' in self.exam_name
 
     @property
-    def is_indexable(self):
+    def has_writeup(self):
         return word_count(self.description) >= MIN_INDEXABLE_WORDS
+
+    @property
+    def is_out_of_date(self):
+        from datetime import date
+        when = self.result_date or self.created_at.date()
+        days = ANSWER_KEY_INDEX_DAYS if 'Answer Key' in self.exam_name else RESULT_INDEX_DAYS
+        return (date.today() - when).days > days
+
+    @property
+    def is_indexable(self):
+        """In search results: a real write-up that is not out of date."""
+        return self.has_writeup and not self.is_out_of_date
 
     @classmethod
     def listed(cls, queryset=None):
@@ -428,8 +447,18 @@ class AdmitCard(models.Model):
         return f"{short_title(self.exam_name)} Admit Card"
 
     @property
-    def is_indexable(self):
+    def has_writeup(self):
         return word_count(self.description, self.instructions) >= MIN_INDEXABLE_WORDS
+
+    @property
+    def is_out_of_date(self):
+        from datetime import date
+        return (date.today() - self.exam_date).days > ADMIT_CARD_INDEX_DAYS
+
+    @property
+    def is_indexable(self):
+        """In search results: a real write-up whose exam is not long over."""
+        return self.has_writeup and not self.is_out_of_date
 
     @classmethod
     def listed(cls, queryset=None):

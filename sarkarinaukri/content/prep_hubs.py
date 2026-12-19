@@ -91,6 +91,17 @@ HUBS = [
             'Work through the maths tutorials in order for the written test.',
             'Train for the running test from the start, not after the written exam.',
         ],
+        # One row per exam: (exam, conducted by, minimum qualification, selection stages)
+        'exams': [
+            ('State Police Constable', 'State police recruitment board', '10th or 12th pass (varies by state)',
+             'Written test, physical efficiency and measurement test, documents, medical'),
+            ('State Police Sub Inspector', 'State police board or state service commission', 'Graduation',
+             'Written test, physical test, documents and medical; some states add an interview'),
+            ('SSC GD Constable (CAPF, Assam Rifles)', 'Staff Selection Commission', '10th pass',
+             'Computer based test, physical efficiency and standard test, medical'),
+            ('SSC CPO: SI in Delhi Police and CAPFs', 'Staff Selection Commission', 'Graduation',
+             'Paper 1, physical test, Paper 2, medical'),
+        ],
         'sections': [
             ('Start here: exam guide', [
                 'police-jobs-india-2026-guide',
@@ -142,6 +153,19 @@ HUBS = [
             'Practise typing daily if your post has a skill test.',
             'Learn when to guess under negative marking, then take timed mock tests.',
         ],
+        # One row per exam: (exam, conducted by, minimum qualification, selection stages)
+        'exams': [
+            ('SSC CGL', 'Staff Selection Commission', 'Graduation',
+             'Tier 1 and Tier 2 computer based tests; skill or typing test for some posts'),
+            ('SSC CHSL', 'Staff Selection Commission', '12th pass',
+             'Tier 1 computer based test, Tier 2 with a typing or skill test'),
+            ('SSC MTS and Havaldar', 'Staff Selection Commission', '10th pass',
+             'Computer based test; physical test for Havaldar'),
+            ('SSC GD Constable', 'Staff Selection Commission', '10th pass',
+             'Computer based test, physical efficiency and standard test, medical'),
+            ('SSC Stenographer Grade C and D', 'Staff Selection Commission', '12th pass',
+             'Computer based test, stenography skill test'),
+        ],
         'sections': [
             ('Start here: exam guides', [
                 'ssc-cgl-2026-complete-guide',
@@ -190,6 +214,21 @@ HUBS = [
             'Follow current affairs regularly for the general awareness section.',
             'Prepare your documents early; railway posts also need a medical test.',
         ],
+        # One row per exam: (exam, conducted by, minimum qualification, selection stages)
+        'exams': [
+            ('RRB NTPC (Graduate posts)', 'Railway Recruitment Boards', 'Graduation',
+             'CBT 1, CBT 2, typing or aptitude test for some posts, documents, medical'),
+            ('RRB NTPC (Undergraduate posts)', 'Railway Recruitment Boards', '12th pass',
+             'CBT 1, CBT 2, typing test for clerk posts, documents, medical'),
+            ('RRB Group D (Level 1)', 'Railway Recruitment Boards', '10th pass or ITI',
+             'Computer based test, physical efficiency test, documents, medical'),
+            ('RRB ALP (Assistant Loco Pilot)', 'Railway Recruitment Boards', '10th with ITI, or diploma',
+             'CBT 1, CBT 2, computer based aptitude test, documents, medical'),
+            ('RRB JE', 'Railway Recruitment Boards', 'Engineering diploma or degree',
+             'CBT 1, CBT 2, documents, medical'),
+            ('Act Apprentice', 'Railway Recruitment Cells', '10th with ITI',
+             'Merit list of 10th and ITI marks, no written exam'),
+        ],
         'sections': [
             ('Start here: exam guide', [
                 'railway-jobs-2026-complete-guide',
@@ -235,6 +274,21 @@ HUBS = [
             'Work through the maths tutorials in order, then practise data interpretation sets.',
             'Build a daily current affairs and banking awareness habit for the mains.',
             'Take sectional timed tests: each section has its own time limit.',
+        ],
+        # One row per exam: (exam, conducted by, minimum qualification, selection stages)
+        'exams': [
+            ('IBPS PO', 'IBPS, for public sector banks', 'Graduation',
+             'Prelims, mains, interview'),
+            ('IBPS Clerk', 'IBPS, for public sector banks', 'Graduation',
+             'Prelims, mains, local language test; no interview'),
+            ('IBPS RRB Officer Scale-I and Office Assistant', 'IBPS, for regional rural banks', 'Graduation',
+             'Prelims and mains; interview for officers only'),
+            ('SBI PO', 'State Bank of India', 'Graduation',
+             'Prelims, mains, then psychometric test, group exercise and interview'),
+            ('SBI Clerk (Junior Associates)', 'State Bank of India', 'Graduation',
+             'Prelims, mains, local language test'),
+            ('RBI Grade B and other officer posts', 'Reserve Bank of India', 'Graduation with the marks the notice sets',
+             'Phase I, Phase II, interview'),
         ],
         'sections': [
             ('Start here: exam guide', [
@@ -284,6 +338,17 @@ HUBS = [
             'Plan prelims and mains preparation together, not one after the other.',
             'Practise arithmetic for CSAT and the CDS/NDA mathematics paper.',
         ],
+        # One row per exam: (exam, conducted by, minimum qualification, selection stages)
+        'exams': [
+            ('Civil Services (IAS, IPS, IFS and others)', 'Union Public Service Commission', 'Graduation',
+             'Prelims, mains (written), personality test'),
+            ('CDS (IMA, INA, AFA, OTA)', 'Union Public Service Commission',
+             'Graduation; engineering for INA; physics and maths for AFA',
+             'Written exam, SSB interview, medical'),
+            ('NDA and NA', 'Union Public Service Commission',
+             '12th pass; physics and maths for Air Force and Navy wings',
+             'Written exam (maths and general ability), SSB interview, medical'),
+        ],
         'sections': [
             ('Start here: exam guides', [
                 'upsc-civil-services-2026-guide',
@@ -309,3 +374,7 @@ HUBS = [
 ]
 
 HUBS_BY_SLUG = {h['slug']: h for h in HUBS}
+
+# Lists that several hubs share: shown as short titles only, so the hub pages do not repeat
+# the same guide descriptions word for word
+SHARED_LISTS = [MATHS, REASONING, ENGLISH, GK, EXAM_SKILLS]
