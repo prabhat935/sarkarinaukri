@@ -54,6 +54,7 @@ ORGANIZATIONS = [
     {'name': 'DRDO - Centre for High Energy Systems and Sciences (CHESS), Hyderabad', 'slug': 'drdo-chess', 'website': 'https://drdo.gov.in'},
     {'name': 'Bank of Maharashtra', 'slug': 'bank-of-maharashtra', 'website': 'https://bankofmaharashtra.bank.in'},
     {'name': 'Chhattisgarh Staff Selection Board (CGSSB, formerly CG Vyapam)', 'slug': 'cgssb', 'website': 'https://cgssb.cgstate.gov.in'},
+    {'name': 'Rani Lakshmi Bai Central Agricultural University (RLBCAU), Jhansi', 'slug': 'rlbcau', 'website': 'https://rlbcau.ac.in'},
 ]
 
 
@@ -4849,6 +4850,173 @@ VERIFIED_JOBS = [
             'Mistakes can be corrected from 9 to 11 January 2027 (5:00 pm). Admit cards are expected on 5 March 2027. '
             'The syllabus for each branch, exam instructions and the list of documents needed for each post are on '
             'the same exam page. Helpline: 0771-2972780.'
+        ),
+    },
+    {
+        'source': (
+            'HPRCA Advertisement No. 16/2026 dated 16.12.2026 (Clerk LDR, Post Code 26062, 11 pages) and its '
+            'corrigendum HPRCA-H(3)-PC-91/2026 dated 19.12.2026, both from hprca.hp.gov.in/advertisements'
+        ),
+        'slug': 'hprca-clerk-ldr-26062-advt-16-2026',
+        'watch_words': '16/2026\n26062',
+        'summary_hi': (
+            'पद: क्लर्क (LDR – सीमित सीधी भर्ती), नियमित आधार पर, सचिवालय प्रशासन विभाग; कुल 17 (सामान्य 13, SC 4), पोस्ट कोड 26062\n'
+            'कौन आवेदन कर सकता है: केवल हिमाचल प्रदेश सरकार के विभागों के नियमित श्रेणी-IV (Class-IV) कर्मचारी जिनकी 5 वर्ष की सेवा हो (या नियमित सेवा के साथ दैनिक वेतन/अनुबंध की लगातार सेवा मिलाकर 5 वर्ष); विधानसभा, हाईकोर्ट, लोक सेवा आयोग, बोर्ड-निगम आदि के कर्मचारी पात्र नहीं\n'
+            'योग्यता: स्नातक, कंप्यूटर पर अंग्रेज़ी टाइपिंग 30 या हिंदी टाइपिंग 25 शब्द प्रति मिनट, वर्ड प्रोसेसिंग का ज्ञान\n'
+            'आयु: 18 से 45 वर्ष (1 जनवरी 2026 को); 19 दिसंबर के शुद्धिपत्र के अनुसार पहले से सरकारी सेवा में कार्यरत उम्मीदवारों पर ऊपरी आयु सीमा लागू नहीं\n'
+            'वेतन: HP पे मैट्रिक्स लेवल-3 और ₹800 सचिवालय वेतन\n'
+            'चयन: 120 अंकों की CBT/लिखित परीक्षा (1.5 घंटे), फिर क्वालिफाइंग टाइपिंग टेस्ट\n'
+            'शुल्क: सभी वर्गों के लिए ₹800\n'
+            'आवेदन: 21 दिसंबर 2026 से 15 जनवरी 2027 रात 11:59 बजे तक (hprca.hp.gov.in, पहले OTR पंजीकरण)'
+        ),
+        'location': ('', 'Hamirpur', 'Himachal Pradesh', '177001'),
+        'qualification': 'graduate',
+        'state': 'Himachal Pradesh',
+        'title': 'HPRCA Clerk LDR Recruitment 2026 (17 Posts, Advt 16/2026, for HP Class-IV Employees)',
+        'organization': 'hprca',
+        'category': 'state-psc',
+        'vacancies': 17,
+        'application_start_date': datetime.date(2026, 12, 21),
+        'application_end_date': datetime.date(2027, 1, 15),
+        'exam_date': None,
+        'max_age': 45,
+        'min_age': 18,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': Decimal('800'),
+        'application_link': 'https://hprca.hp.gov.in',
+        'meta_description': (
+            'HPRCA Clerk LDR 2026: 17 Secretariat Clerk posts only for regular Class-IV employees of HP government '
+            'departments. Apply 21 Dec to 15 Jan 2027.'
+        ),
+        'eligibility': (
+            'This is a Limited Direct Recruitment (LDR): it is not open to the general public. Eligibility is counted '
+            'on the closing date, 15 January 2027.\n\n'
+            'Service: you must be a regular Class-IV employee of a Himachal Pradesh government department with five '
+            'years of service, or five years of regular service combined with continuous service on daily wages or '
+            'on contract (as amended by the corrigendum of 19 December 2026). Employees of the HP Vidhan Sabha, the '
+            'High Court and its subordinate offices, the HP Administrative Tribunal, the HP Public Service '
+            'Commission, and boards, corporations and autonomous bodies cannot apply.\n\n'
+            'Education and skills: a bachelor\'s degree from a recognised university; a typing speed on a computer '
+            'of at least 30 words per minute in English or 25 in Hindi; knowledge of word processing; and anything '
+            'else required by the Clerk recruitment and promotion rules of the Secretariat Administration Services. '
+            'Knowledge of the customs and dialects of Himachal Pradesh is desirable. You must have passed '
+            'matriculation and 10+2 from a school in Himachal Pradesh unless you are a bona fide Himachali.\n\n'
+            'Age: 18 to 45 years on 1 January 2026. The corrigendum adds that the upper age limit does not apply to '
+            'candidates already in government service, including those appointed on ad hoc or contract basis, '
+            'unless they were already over-age when they were first appointed.'
+        ),
+        'description': (
+            'The Himachal Pradesh Rajya Chayan Aayog (HPRCA), Hamirpur, has advertised 17 regular posts of Clerk in '
+            'the Secretariat Administration Department under Advertisement No. 16/2026 (Post Code 26062). These '
+            'posts are filled by Limited Direct Recruitment, a channel that lets serving Class-IV staff of HP '
+            'government departments move up to a clerical post. Of the 17 posts, 13 are general (unreserved) and 4 '
+            'are for Scheduled Caste (unreserved) candidates. HPRCA says the number may change, and similar '
+            'requisitions received up to 31 March 2027 or the exam date may be added.\n\n'
+            'Pay: Level 3 of the pay matrix under the HP Civil Services (Revised Pay) Rules, 2022, plus a Secretariat '
+            'pay of Rs 800 a month.\n\n'
+            'Selection: a computer-based or written screening test of 120 multiple-choice questions (1 mark each) '
+            'in one and a half hours, followed by a typing test that only needs to be passed. The test covers the '
+            'subjects of the qualifying degree, general knowledge including Himachal Pradesh and current affairs, '
+            'everyday science, reasoning, social science, general English and Hindi of matric standard, and word '
+            'processing on a computer. The minimum mark is 45% for general and 40% for SC, ST, OBC and wards of '
+            'freedom fighters; HPRCA may lower these by up to 5 points if too few qualify. Because fewer than 30 posts '
+            'are advertised, five candidates per post are shortlisted for the typing test by merit. A category-wise '
+            'waiting list is kept for one year.\n\n'
+            'Fee: Rs 800 for every category (Rs 100 exam fee plus Rs 700 processing fee), paid online. A four-day '
+            'correction window opens after the closing date, with a Rs 100 fee.\n\n'
+            'How to apply: register on HPRCA\'s One Time Registration (OTR) portal, then fill the Online Recruitment '
+            'Application at hprca.hp.gov.in from 21 December 2026 (10:00 am) to 15 January 2027 (11:59 pm). Keep a '
+            'printout of the form; you will need it with your original certificates at document verification. '
+            'Reservation benefits apply only to bona fide residents of Himachal Pradesh.'
+        ),
+    },
+    {
+        'source': (
+            'RLBCAU Jhansi Advertisement No. RLBCAU/09/2026 dated 17.11.2026 "Recruitment Notice for Various '
+            'Positions" (31 pages), official PDF from rlbcau.ac.in (Recruitment > Regular)'
+        ),
+        'slug': 'rlbcau-jhansi-faculty-82-posts-09-2026',
+        'watch_words': 'RLBCAU/09/2026',
+        'summary_hi': (
+            'पद: कुल 82 नियमित पद – प्रोफेसर 33, एसोसिएट प्रोफेसर 27, असिस्टेंट प्रोफेसर 21 और कंप्ट्रोलर 1; कृषि, पशु चिकित्सा, मत्स्य, वानिकी और बागवानी विषयों में (रानी लक्ष्मी बाई केंद्रीय कृषि विश्वविद्यालय, झांसी)\n'
+            'योग्यता (असिस्टेंट प्रोफेसर): संबंधित विषय में कम से कम 60% अंकों के साथ मास्टर डिग्री और ICAR-ASRB/UGC-CSIR NET, या संबंधित विषय में PhD और NAAS रेटिंग 4.0 से अधिक वाली पत्रिकाओं में 2 शोध पत्र; पशु चिकित्सा विषयों के लिए B.V.Sc & A.H. (55%) और पशु चिकित्सा परिषद में पंजीकरण भी\n'
+            'योग्यता (प्रोफेसर/एसोसिएट प्रोफेसर): PhD और क्रमशः 10 वर्ष/8 वर्ष का अनुभव तथा प्रकाशन\n'
+            'आयु (अंतिम तिथि को, "preferably"): असिस्टेंट प्रोफेसर 40, एसोसिएट प्रोफेसर 47, प्रोफेसर 57 वर्ष से कम; आरक्षित वर्गों को नियमानुसार छूट\n'
+            'वेतन: 7वें वेतन आयोग का अकादमिक लेवल – असिस्टेंट प्रोफेसर 10A, एसोसिएट प्रोफेसर 13A, प्रोफेसर 14\n'
+            'चयन: स्कोर कार्ड से स्क्रीनिंग (इंटरव्यू के लिए कम से कम 60%), फिर साक्षात्कार; भार प्रोफेसर/एसोसिएट 70:30, असिस्टेंट प्रोफेसर 80:20\n'
+            'शुल्क: ₹1,000; SC/ST/दिव्यांग ₹500; महिलाएँ निःशुल्क; हर पद के लिए अलग आवेदन\n'
+            'अंतिम तिथि: ऑनलाइन 24 दिसंबर 2026 शाम 5 बजे तक; हस्ताक्षरित प्रिंटआउट डाक से 31 दिसंबर 2026 तक रजिस्ट्रार, RLBCAU, ग्वालियर रोड, झांसी-284003 पहुँचना चाहिए'
+        ),
+        'location': ('Gwalior Road', 'Jhansi', 'Uttar Pradesh', '284003'),
+        'qualification': 'pg',
+        'state': 'Uttar Pradesh',
+        'title': 'RLBCAU Jhansi Professor, Assistant Professor Recruitment 2026 (82 Posts, Advt 09/2026)',
+        'organization': 'rlbcau',
+        'category': 'teaching',
+        'vacancies': 82,
+        'application_start_date': datetime.date(2026, 11, 18),
+        'application_end_date': datetime.date(2026, 12, 24),
+        'exam_date': None,
+        'max_age': 40,
+        'min_age': None,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': Decimal('1000'),
+        'application_link': 'https://rlbcaurec.samarth.edu.in/',
+        'meta_description': (
+            'RLBCAU Jhansi 2026: 82 regular Professor, Associate Professor and Assistant Professor posts in '
+            'agriculture and veterinary science. Apply online by 24 Dec 2026.'
+        ),
+        'eligibility': (
+            'Age is counted on the last date of the advertisement. The limits are "preferable" rather than strict, '
+            'and SC, ST, OBC and PwBD candidates get relaxation as per UGC and Government of India rules.\n\n'
+            'Assistant Professor (Academic Level 10A, preferably under 40): a master\'s degree in the relevant '
+            'subject with at least 60% marks (or equivalent grade) and the National Eligibility Test (NET) of '
+            'ICAR-ASRB or UGC-CSIR; or a doctorate in the relevant subject with two research papers in journals with '
+            'a NAAS rating above 4.0. For veterinary subjects you also need a recognised veterinary qualification, '
+            'registration with a State Veterinary Council or the Veterinary Council of India, and a B.V.Sc. & A.H. '
+            'with at least 55%.\n\n'
+            'Associate Professor (Academic Level 13A, preferably under 47): a doctorate in the relevant subject, 8 '
+            'years of experience as a scientist, lecturer or extension specialist (or equivalent in PB-3), and '
+            'published work. Veterinary subjects also need the veterinary registration, B.V.Sc. & A.H. (55%) and a '
+            'veterinary master\'s (55%).\n\n'
+            'Professor (Level 14, preferably under 57): a doctorate, 10 years of experience of which 8 years in '
+            'PB-3 and 2 years as Associate Professor or Senior Scientist (or equivalent in PB-4), and at least 10 '
+            'publications. Veterinary subjects carry the same added requirements as above.\n\n'
+            'Comptroller (Level 14): a master\'s degree with 55% and 15 years of experience as described in the '
+            'notice; it can be filled by direct recruitment, deputation or contract.'
+        ),
+        'description': (
+            'Rani Lakshmi Bai Central Agricultural University (RLBCAU), Jhansi, a central university set up by an '
+            'Act of Parliament in 2014, has advertised 82 regular posts under Advertisement No. RLBCAU/09/2026 '
+            'dated 17 November 2026: 33 Professors, 27 Associate Professors, 21 Assistant Professors and one '
+            'Comptroller.\n\n'
+            'Subjects: the posts cover agricultural economics, engineering and extension, agronomy, entomology, '
+            'plant pathology, genetics and plant breeding, soil science, fruit science, floriculture, plantation '
+            'and spice crops, post-harvest management, molecular biology, forestry (forest biology, products, '
+            'protection and resource management), fisheries and aquaculture, and a large group of veterinary '
+            'subjects such as animal nutrition, livestock production and products, veterinary medicine, surgery, '
+            'pathology, parasitology, pharmacology, public health and extension. Each subject and level has its '
+            'own post code (P-1 to P-33, ASP-1 to ASP-27, AP-1 to AP-21, C-1), and a few posts are reserved for '
+            'PwBD candidates. Reservation: Professor 14 UR, 9 OBC, 5 SC, 2 ST, 3 EWS; Associate Professor 10 UR, 6 '
+            'OBC, 5 SC, 2 ST, 4 EWS; Assistant Professor 6 UR, 5 OBC, 4 SC, 3 ST, 3 EWS. Some posts are backlog '
+            'vacancies or re-advertised.\n\n'
+            'Pay: 7th Pay Commission academic pay levels: Level 10A for Assistant Professor, 13A for Associate '
+            'Professor and 14 for Professor and Comptroller.\n\n'
+            'Selection: applications are screened with a score card for each post (degrees, experience, '
+            'publications and so on). Only candidates with at least 60% in screening are called for interview, '
+            'about three per post, and call letters are sent by email only. The final result weights screening and '
+            'interview 70:30 for Professor and Associate Professor, and 80:20 for Assistant Professor.\n\n'
+            'Fee: Rs 1,000 per post; Rs 500 for SC, ST and PwBD; women pay nothing, and there is no fee for the '
+            'Comptroller post. Pay online only; the fee is not refunded.\n\n'
+            'How to apply: apply online through the university website (Samarth portal), with a separate form and '
+            'fee for each post, from 18 November to 24 December 2026 (5:00 pm). Then send a signed printout of the '
+            'application with all the enclosures you uploaded, by Indian Post, to the Registrar, Rani Lakshmi Bai '
+            'Central Agricultural University, Gwalior Road, Jhansi 284003, so that it reaches by 31 December 2026. '
+            'Write "Application for the post of ..." and the post code on the envelope, or the form will be '
+            'rejected. Candidates in government or public sector service must apply through proper channel and '
+            'upload a no-objection certificate with the online form.'
         ),
     },
 ]
