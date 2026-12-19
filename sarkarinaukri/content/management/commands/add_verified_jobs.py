@@ -51,6 +51,7 @@ ORGANIZATIONS = [
     {'name': 'PGIMER Chandigarh', 'slug': 'pgimer', 'website': 'https://pgimer.edu.in'},
     {'name': 'Goa Staff Selection Commission (GSSC)', 'slug': 'goa-gssc', 'website': 'https://gssc.goa.gov.in'},
     {'name': 'DRDO - Armament Research and Development Establishment (ARDE), Pune', 'slug': 'drdo-arde', 'website': 'https://drdo.gov.in'},
+    {'name': 'DRDO - Centre for High Energy Systems and Sciences (CHESS), Hyderabad', 'slug': 'drdo-chess', 'website': 'https://drdo.gov.in'},
 ]
 
 
@@ -4578,6 +4579,82 @@ VERIFIED_JOBS = [
             'establishment, code E05202702691. Applications by email or post are not accepted. ARDE has handed the '
             'selection process to an agency, Majestic Solutions India Pvt Ltd, Chakan, Pune (sshinde9@ymail.com; '
             '8855055686, 7559440853, 9922963496), and asks candidates to contact the agency, not ARDE.'
+        ),
+    },
+    {
+        'source': (
+            'DRDO CHESS Hyderabad advertisement No. CHESS/75/75500/APPR/Advt-4/2026 dated 01.12.2026 (engagement of '
+            'graduate and diploma apprentices, 3 pages), listed on drdo.gov.in on 10.12.2026 with end date 31.12.2026'
+        ),
+        'slug': 'drdo-chess-hyderabad-apprentice-25-2026',
+        'watch_words': 'CHESS/75/75500/APPR/Advt-4/2026\nCHESS',
+        'summary_hi': (
+            'सीटें: कुल 25 अप्रेंटिस – ग्रेजुएट (B.E./B.Tech) 10: कंप्यूटर साइंस/IT 2, इलेक्ट्रॉनिक्स 3, मैकेनिकल 3, केमिकल 2; डिप्लोमा 15: कंप्यूटर/IT 5, इलेक्ट्रॉनिक्स 4, मैकेनिकल 5, केमिकल 1; DRDO की प्रयोगशाला CHESS, हैदराबाद\n'
+            'योग्यता: संबंधित शाखा में नियमित B.E./B.Tech या डिप्लोमा, 2022 से 2026 के बीच पास; स्नातकोत्तर और 1 वर्ष या अधिक अनुभव/प्रशिक्षण वाले पात्र नहीं\n'
+            'स्टाइपेंड: ग्रेजुएट ₹12,300, डिप्लोमा ₹10,900 प्रति माह; प्रशिक्षण 12 महीने\n'
+            'चयन: कोई परीक्षा नहीं – योग्यता परीक्षा के प्रतिशत अंकों से\n'
+            'आवेदन: पहले nats.education.gov.in पर पंजीकरण, फिर Annexure-A फॉर्म भरकर दस्तावेज़ों के साथ स्पीड पोस्ट से निदेशक, CHESS, RCI कैंपस, विज्ञानकंचा, हैदराबाद-500069 को; केवल ऑफलाइन\n'
+            'अंतिम तिथि: एम्प्लॉयमेंट न्यूज़ में विज्ञापन से 21 दिन; DRDO वेबसाइट पर अंतिम तिथि 31 दिसंबर 2026'
+        ),
+        'location': ('RCI Campus, PO Vignyana Kancha', 'Hyderabad', 'Telangana', '500069'),
+        'qualification': '12th',
+        'state': '',
+        'title': 'DRDO CHESS Hyderabad Apprentice 2026: 25 Slots for B.E./B.Tech and Diploma Engineers',
+        'organization': 'drdo-chess',
+        'category': 'defence',
+        'vacancies': 25,
+        'application_start_date': datetime.date(2026, 12, 10),
+        'application_end_date': datetime.date(2026, 12, 31),
+        'exam_date': None,
+        'max_age': None,
+        'min_age': None,
+        'salary_min': Decimal('10900'),
+        'salary_max': Decimal('12300'),
+        'application_fee': None,
+        'application_link': 'https://nats.education.gov.in',
+        'meta_description': (
+            'DRDO CHESS Hyderabad apprentices: 10 B.E./B.Tech and 15 diploma seats (2022-2026 pass-outs), stipend '
+            'Rs 10,900-12,300, merit-based. Post by 31 Dec.'
+        ),
+        'eligibility': (
+            'Graduate apprentices: a regular B.E. or B.Tech in one of the listed branches. Computer group: Computer '
+            'Science and Engineering, Communication and Computer Engineering, Computer Science and IT, Computer Science '
+            'and Systems Engineering, Computer Technology and IT, Information and Communication Technology, Information '
+            'Science and Engineering. Electronics group: Electronics, Electronics and Telecommunication, Instrumentation, '
+            'Electrical and Electronics, Electronics and Communication, Electronics and Instrumentation, Applied '
+            'Electronics and Instrumentation, Control, Electronics and Computer, Embedded Systems. Mechanical group: '
+            'Mechanical, Manufacturing, Manufacturing Process and Automation, Marine, Material Science, Mechanical and '
+            'Production, Mechanical (Refrigeration and Air-Conditioning), Mechatronics. Chemical group: Chemical '
+            'Engineering or Chemical Technology.\n\n'
+            'Technician (diploma) apprentices: a regular diploma in Computer Science, IT or Communication; Electronics, '
+            'Telecommunication, Instrumentation, Electrical and Electronics or Electronics and Communication; '
+            'Mechanical, Manufacturing or Production; or Chemical Engineering or Chemical Technology.\n\n'
+            'For both: you must have passed in 2022, 2023, 2024, 2025 or 2026 as a regular candidate. Post-graduates '
+            'cannot apply, and neither can anyone with one year or more of training or job experience after the '
+            'qualification. You must be registered on the NATS 2.0 portal. Reservation for SC, ST and OBC follows the '
+            'apprenticeship rules.'
+        ),
+        'description': (
+            'The Centre for High Energy Systems and Sciences (CHESS), a DRDO laboratory in Hyderabad, is engaging '
+            'apprentices for one year under the Apprentices Act, 1961, through advertisement No. '
+            'CHESS/75/75500/APPR/Advt-4/2026 dated 1 December 2026. Training does not give any right to a job in '
+            'DRDO.\n\n'
+            'Seats: 25 in all. Graduate (degree) apprentices 10: computer science and IT branches 2, electronics '
+            'branches 3, mechanical branches 3 and chemical 2; stipend Rs 12,300 a month. Technician (diploma) '
+            'apprentices 15: computer science and IT 5, electronics 4, mechanical 5 and chemical 1; stipend Rs 10,900 a '
+            'month. CHESS may change the number of seats.\n\n'
+            'Selection: no exam. Candidates are chosen on the percentage of marks in the qualifying degree or diploma. '
+            'Selected candidates must bring a medical fitness certificate and their original documents when they join; '
+            'credentials are checked before the apprenticeship contract is made. No travel allowance, accommodation or '
+            'transport is provided.\n\n'
+            'How to apply (offline only): first register on the NATS 2.0 portal (nats.education.gov.in); applications '
+            'from unregistered candidates are rejected. Then download the application form (Annexure-A) from the CHESS '
+            'notice on drdo.gov.in, type it out, and send it by speed post with self-attested copies of your '
+            'qualification, proof of birth and caste certificate, in an envelope marked "Applications for the Vacancy '
+            'of Apprenticeship", to: The Director, Centre for High Energy Systems and Sciences (CHESS), DRDO, RCI '
+            'Campus, PO Vignyana Kancha, Hyderabad 500069. Applications by email are not accepted. The notice sets the '
+            'last date as 21 days from its publication in Employment News; the DRDO vacancies page lists 31 December '
+            '2026 as the end date, so post your form well before then.'
         ),
     },
 ]
