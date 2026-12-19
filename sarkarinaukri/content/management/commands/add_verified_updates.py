@@ -2613,6 +2613,52 @@ ADMIT_CARDS = [
             'The skill tests ran from 8 to 16 December 2026 in Bengaluru.'
         ),
     },
+    {
+        # Source: BSEH press note, Circular No. 29 dated 18.12.2026 (bseh.org.in/uploads/files/
+        # b15973f37f27f95289237266da1a1898.pdf, "Press Note regarding HTET-2026"): exam 26.12.2026 (Sat) and
+        # 27.12.2026 (Sun); admit card on www.bseh.org.in from 19.12.2026; reporting 2 h 10 min early; items
+        # allowed and banned; scribe procedure (SPL-1, SPL-2, Appendix-G)
+        'slug': 'htet-2026-admit-card',
+        'exam_name': 'HTET 2026 Admit Card (Haryana TET, Exam 26 and 27 December)',
+        'organization': 'bseh',
+        'category': 'teaching',
+        'exam_date': datetime.date(2026, 12, 26),
+        'admit_card_date': datetime.date(2026, 12, 19),
+        'download_link': 'https://bseh.org.in/home',
+        'exam_duration': '',
+        'description': (
+            'The Board of School Education Haryana (BSEH), Bhiwani, will hold the Haryana Teacher Eligibility Test '
+            '(HTET) 2026 on Saturday 26 December and Sunday 27 December 2026. According to the Board\'s press note '
+            '(Circular No. 29, dated 18 December 2026), eligible candidates can download their admit card from the '
+            'Board\'s official website, bseh.org.in, from 19 December 2026.\n\n'
+            'What to take to the centre: a colour print of the admit card, which has a Centre copy and a Candidate '
+            'copy. Paste on both the same colour photo you uploaded while registering and sign it yourself '
+            '(self-attested). Also take a black ball point pen and the original of the photo identity card you gave '
+            'in your application, which is also printed on the admit card.\n\n'
+            'Reporting time: reach the centre 2 hours 10 minutes before the exam starts. Every candidate is checked '
+            'with a metal detector at the gate, and biometric data is captured, so arriving late can cost you entry. '
+            'The exam centre and the subject cannot be changed.\n\n'
+            'Not allowed inside: jewellery of any metal (rings, earrings, chains, necklaces, pendants, brooches and '
+            'the like), cameras, watches, calculators, mobile phones, pagers, Bluetooth devices, earphones, purses, '
+            'log tables, health bands, any electronic gadget, plastic pouches, blank or printed paper and written '
+            'chits. Women candidates may wear a mangalsutra, bindi and sindoor, and baptised Sikh candidates may '
+            'carry their religious symbols.\n\n'
+            'Scribe: a blind candidate, or one with a disability of 40% or more who cannot write, can ask for a '
+            'scribe. Fill the SPL-1, SPL-2 and Appendix-G forms from bseh.org.in after the admit card is out, with a '
+            'certificate from the Medical Board or Chief Medical Officer (CMO) and two passport-size photos of the '
+            'scribe, whose education must not be above Class 12. Submit them at the Board headquarters up to five '
+            'days before the exam (9 am to 4:30 pm), or to the centre superintendent up to two days before the exam '
+            '(1 pm to 4 pm).\n\n'
+            'BSEH is also holding a separate Special HTET on 10 January 2027 only for in-service government '
+            'teachers of Haryana; it has its own registration portal.'
+        ),
+        'instructions': (
+            'Download the admit card from bseh.org.in from 19 December and print it in colour.\n'
+            'Paste your registration photo on both copies and self-attest them.\n'
+            'Carry a black ball point pen and your original photo ID.\n'
+            'Reach the centre 2 hours 10 minutes before the exam; no jewellery or electronic items.'
+        ),
+    },
 ]
 
 
