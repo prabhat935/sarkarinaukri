@@ -258,6 +258,8 @@ HI = {
     'Take it again': 'फिर से दें',
     'Answers and explanations': 'उत्तर और व्याख्या',
     'Ready for a full test?': 'पूरे टेस्ट के लिए तैयार?',
+    'CGL GK': 'CGL सामान्य ज्ञान',
+    'CGL English': 'CGL अंग्रेज़ी',
 }
 
 

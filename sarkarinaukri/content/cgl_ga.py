@@ -1,0 +1,406 @@
+"""
+SSC CGL General Awareness practice.
+
+The syllabus follows the Notice of Combined Graduate Level Examination, 2026
+(ssc.gov.in, uploaded 21.05.2026): para 13.10.2 (Tier-I General Awareness)
+and para 13.11.4 (Tier-II, Paper-I, Section-II, Part B). The notice describes
+the area in prose (history, culture, geography, economic scene, general
+policy, scientific research, current events and everyday science); the topic
+headings below are our split of that text. Pattern figures: paras 13.8 and 13.9.
+
+Same data shape as cgl_quant.py. Only stable, static facts are used here;
+current affairs change every year and are left to a monthly source.
+Question ids are permanent and must not clash with other CGL modules.
+"""
+from .cgl_quant import NOTICE  # noqa: F401
+from .cgl_mocks import _q
+
+PATTERN = [
+    ('Tier-I', 'General Awareness', '25 questions, 50 marks',
+     'One hour for all four subjects, with a 15-minute timer for each subject',
+     '0.50 mark cut for each wrong answer', 'Graduation level, in Hindi and English'),
+    ('Tier-II, Paper-I', 'General Awareness (Section-II, Part B)', '25 questions, 3 marks each',
+     'One hour for Section-II, with a 20-minute timer for General Awareness',
+     '1 mark cut for each wrong answer', 'In Hindi and English'),
+]
+
+SYLLABUS = [
+    ('History', [
+        ('Ancient India', 'history', 'ancient-indian-history-gk-practice', ''),
+        ('Medieval India', 'history', 'medieval-indian-history-gk-practice', ''),
+        ('Modern India and the freedom struggle', 'history', 'modern-india-freedom-struggle-gk-practice', ''),
+    ]),
+    ('Culture', [
+        ('Dance, music, festivals and monuments', None, None, ''),
+        ('Books and authors', None, None, ''),
+    ]),
+    ('Geography', [
+        ('Physical geography of India', 'geography', 'indian-geography-gk-practice', ''),
+        ('Rivers, soils, crops and resources', 'geography', 'indian-geography-gk-practice', ''),
+        ('World geography and India\'s neighbours', None, None, ''),
+    ]),
+    ('Polity and general policy', [
+        ('Constitution: Articles, Parts and Amendments', 'polity', 'indian-polity-basics-gk-practice', ''),
+        ('Parliament, President and the courts', 'polity', 'indian-polity-basics-gk-practice', ''),
+        ('Government schemes and policies', None, None, ''),
+    ]),
+    ('Economic scene', [
+        ('Banking, the RBI and budget basics', None, None, ''),
+        ('Taxes, GST and economic terms', None, None, ''),
+    ]),
+    ('Science and scientific research', [
+        ('Physics in everyday life', 'science', 'general-science-physics-gk-practice', ''),
+        ('Chemistry in everyday life', 'science', 'general-science-chemistry-gk-practice', ''),
+        ('Biology and the human body', 'science', 'general-science-biology-gk-practice', ''),
+        ('Space, defence and scientific research', None, None, ''),
+    ]),
+    ('Current events', [
+        ('National and international events, awards, sports and appointments', None,
+         'current-affairs-government-exams-best-sources', 'Changes every year: follow one monthly source'),
+    ]),
+]
+
+TOPICS = [
+    {
+        'slug': 'polity',
+        'name': 'Indian Polity',
+        'name_hi': 'भारतीय राजव्यवस्था',
+        'tutorial': 'indian-polity-basics-gk-practice',
+        'title': 'SSC CGL Polity GK: 12 Practice Questions',
+        'h1': 'SSC CGL Polity Practice: Constitution, Parliament and Key Articles',
+        'meta': 'SSC CGL polity practice: the Articles, Parts and Amendments that are asked most, common traps, and '
+                '12 questions with explanations.',
+        'why': 'Polity is the most predictable part of General Awareness. The same Articles, Parts and Amendments '
+               'come back every year, so a few hours of focused revision gives steady marks.',
+        'must_know': [
+            'Part III (Articles 12 to 35) holds the Fundamental Rights, Part IV (Articles 36 to 51) the Directive '
+            'Principles, and Part IV-A (Article 51A) the Fundamental Duties.',
+            'Key Articles: 14 equality before law, 17 abolition of untouchability, 19 six freedoms, 21 life and '
+            'personal liberty, 21A education, 32 constitutional remedies, 368 amendment.',
+            'Emergencies: Article 352 national emergency, 356 President\'s Rule in a state, 360 financial emergency.',
+            'Borrowed features: parliamentary system from the UK, Fundamental Rights from the USA, Directive '
+            'Principles from Ireland, emergency powers from Germany, a federation with a strong centre from Canada.',
+            'Big Amendments: 42nd (1976) added Fundamental Duties; 44th (1978) moved the right to property out of '
+            'Fundamental Rights; 61st lowered the voting age to 18; 73rd and 74th set up local bodies; 86th made '
+            'education a Fundamental Right.',
+        ],
+        'shortcuts': [
+            'Learn Articles in ranges by Part, not one at a time. If you know the range, you can rule out options.',
+            'Emergency trio: 352, 356, 360. The middle one (356) is the state one.',
+            'For "borrowed from" questions link one word to each country: rights–USA, directives–Ireland, '
+            'parliament–UK, emergency–Germany.',
+        ],
+        'traps': [
+            'Adopted is not the same as commenced: the Constitution was adopted on 26 November 1949 and came into '
+            'force on 26 January 1950.',
+            'The Vice-President chairs the Rajya Sabha. The Speaker presides over the Lok Sabha and over joint '
+            'sittings.',
+            'Education became a Fundamental Right through Article 21A (86th Amendment, 2002). Article 45 now deals '
+            'with early childhood care.',
+        ],
+        'examples': [
+            ('Which Article lets a citizen go straight to the Supreme Court when a Fundamental Right is violated?',
+             ['Fundamental Rights are in Part III, Articles 12 to 35, so the answer lies in that range.',
+              'Remedies come at the end of that Part: Article 32, the Right to Constitutional Remedies.',
+              'Do not confuse it with Article 226, under which High Courts issue writs.']),
+            ('A tax bill is first introduced in the Rajya Sabha. Is this allowed?',
+             ['A bill only about taxes is a Money Bill (Article 110).',
+              'Under Article 109 a Money Bill can be introduced only in the Lok Sabha.',
+              'So it is not allowed. The Rajya Sabha can only suggest changes, within 14 days.']),
+        ],
+        'questions': [
+            _q('gp01', 'Which Article of the Constitution provides equality before law?',
+               ['Article 14', 'Article 19', 'Article 21', 'Article 32'],
+               'Article 14 guarantees equality before law and equal protection of the laws.'),
+            _q('gp02', 'Free and compulsory education for children aged 6 to 14 is a Fundamental Right under:',
+               ['Article 21A', 'Article 45', 'Article 24', 'Article 51A'],
+               'Article 21A was added by the 86th Amendment in 2002.'),
+            _q('gp03', 'The Directive Principles of State Policy are in which Part of the Constitution?',
+               ['Part IV', 'Part III', 'Part IV-A', 'Part V'],
+               'Part IV (Articles 36 to 51). Part III is Fundamental Rights; Part IV-A is Fundamental Duties.'),
+            _q('gp04', 'The idea of Directive Principles was taken from the constitution of which country?',
+               ['Ireland', 'USA', 'United Kingdom', 'Canada'],
+               'The Directive Principles were modelled on the Irish constitution.'),
+            _q('gp05', 'Who is the ex-officio Chairman of the Rajya Sabha?',
+               ['The Vice-President', 'The President', 'The Speaker of the Lok Sabha', 'The Prime Minister'],
+               'Article 64 makes the Vice-President the ex-officio Chairman of the Council of States.'),
+            _q('gp06', 'A Money Bill can be introduced only in:',
+               ['The Lok Sabha', 'The Rajya Sabha', 'Either House', 'A joint sitting of both Houses'],
+               'Article 109: a Money Bill starts only in the Lok Sabha.'),
+            _q('gp07', 'Who decides whether a bill is a Money Bill?',
+               ['The Speaker of the Lok Sabha', 'The President', 'The Finance Minister',
+                'The Chairman of the Rajya Sabha'],
+               'Under Article 110(3) the Speaker\'s decision on this is final.'),
+            _q('gp08', 'A national emergency is declared under which Article?',
+               ['Article 352', 'Article 356', 'Article 360', 'Article 368'],
+               '352 is national emergency, 356 President\'s Rule in a state, 360 financial emergency.'),
+            _q('gp09', 'How many Fundamental Duties are there in the Constitution today?', ['11', '10', '12', '9'],
+               'The 42nd Amendment added 10; the 86th Amendment added the eleventh (education of children).'),
+            _q('gp10', 'On which date was the Constitution of India adopted?',
+               ['26 November 1949', '26 January 1950', '15 August 1947', '9 December 1946'],
+               'It was adopted on 26 November 1949 (Constitution Day) and came into force on 26 January 1950.'),
+            _q('gp11', 'What is the term of a member of the Rajya Sabha?', ['6 years', '5 years', '4 years', '2 years'],
+               'Members serve six years; one-third of them retire every two years.'),
+            _q('gp12', 'Which Schedule of the Constitution lists the official languages?',
+               ['Eighth Schedule', 'Seventh Schedule', 'Tenth Schedule', 'Ninth Schedule'],
+               'The Eighth Schedule lists 22 languages. The Seventh has the Union, State and Concurrent Lists; the '
+               'Tenth covers anti-defection.'),
+        ],
+        'summary_hi': [
+            'भाग III (अनुच्छेद 12–35) मौलिक अधिकार, भाग IV (36–51) नीति निदेशक तत्व, भाग IV-A (51A) मौलिक कर्तव्य।',
+            'आपातकाल: 352 राष्ट्रीय, 356 राज्य में राष्ट्रपति शासन, 360 वित्तीय।',
+            'संविधान 26 नवंबर 1949 को अपनाया गया और 26 जनवरी 1950 को लागू हुआ।',
+            'राज्यसभा के सभापति उपराष्ट्रपति हैं; धन विधेयक केवल लोकसभा में पेश होता है।',
+        ],
+    },
+    {
+        'slug': 'history',
+        'name': 'Indian History',
+        'name_hi': 'भारतीय इतिहास',
+        'tutorial': 'modern-india-freedom-struggle-gk-practice',
+        'title': 'SSC CGL History GK: 12 Practice Questions',
+        'h1': 'SSC CGL History Practice: Ancient, Medieval and Modern India',
+        'meta': 'SSC CGL history practice: a timeline from the Harappans to 1947, dynasty orders, freedom-struggle '
+                'dates, common traps and 12 questions with explanations.',
+        'why': 'History usually gives three to five General Awareness questions in Tier-I. Most of them test order '
+               'and dates, so a clean timeline in your head is worth more than long notes.',
+        'must_know': [
+            'Big frame: Harappan civilisation (about 2600 to 1900 BCE), Mauryas (about 321 to 185 BCE), Guptas '
+            '(4th to 6th century CE), Delhi Sultanate (1206 to 1526), Mughals (1526 to 1857), Crown rule (1858 to '
+            '1947).',
+            'Battles: Tarain 1191 and 1192, Panipat 1526, 1556 and 1761, Plassey 1757, Buxar 1764.',
+            'Freedom struggle order: Congress founded 1885, Partition of Bengal 1905, Champaran 1917, Jallianwala '
+            'Bagh 1919, Non-Cooperation 1920 to 1922, Dandi March 1930, Quit India 1942.',
+            'Buddha\'s four places: born at Lumbini, enlightened at Bodh Gaya, first sermon at Sarnath, died at '
+            'Kushinagar.',
+            'Delhi Sultanate dynasties in order: Slave (Mamluk), Khalji, Tughlaq, Sayyid, Lodi.',
+        ],
+        'shortcuts': [
+            'Learn events with their year and in order. Many questions ask which came first.',
+            'Remember the six great Mughals as Babur, Humayun, Akbar, Jahangir, Shah Jahan, Aurangzeb.',
+            'Keep a two-column list of "leader – slogan or book". These questions are common and quick.',
+        ],
+        'traps': [
+            'A. O. Hume founded the Congress; W. C. Bonnerjee presided over its first session. Read whether the '
+            'question asks "founded" or "presided".',
+            'Bengal was partitioned in 1905. The partition was annulled in 1911, the same year the capital was moved '
+            'to Delhi.',
+            'Chandragupta Maurya (Maurya dynasty) and Chandragupta I and II (Gupta dynasty) are different kings.',
+        ],
+        'examples': [
+            ('Arrange in order: Quit India, Dandi March, Non-Cooperation, Champaran.',
+             ['Write the years: Champaran 1917, Non-Cooperation 1920, Dandi March 1930, Quit India 1942.',
+              'So the order is Champaran, Non-Cooperation, Dandi March, Quit India.']),
+            ('Where did Gautama Buddha attain enlightenment?',
+             ['Recall the four places in the order of his life: Lumbini, Bodh Gaya, Sarnath, Kushinagar.',
+              'Enlightenment is the second: Bodh Gaya, under the Bodhi tree.']),
+        ],
+        'questions': [
+            _q('gh01', 'A dockyard of the Harappan civilisation has been found at:',
+               ['Lothal', 'Kalibangan', 'Harappa', 'Banawali'],
+               'Lothal in Gujarat had a brick dockyard, showing sea trade.'),
+            _q('gh02', 'Where did Gautama Buddha give his first sermon?', ['Sarnath', 'Bodh Gaya', 'Kushinagar', 'Lumbini'],
+               'The first sermon, at the deer park in Sarnath near Varanasi, is called Dharmachakra Pravartana.'),
+            _q('gh03', 'Who wrote the Arthashastra?', ['Kautilya', 'Kalidasa', 'Banabhatta', 'Megasthenes'],
+               'Kautilya (Chanakya), adviser to Chandragupta Maurya, wrote this work on statecraft.'),
+            _q('gh04', 'Which Gupta ruler is called the "Napoleon of India"?',
+               ['Samudragupta', 'Chandragupta II', 'Skandagupta', 'Kumaragupta I'],
+               'Historian V. A. Smith called Samudragupta this because of his many conquests.'),
+            _q('gh05', 'Who founded the Slave (Mamluk) dynasty of the Delhi Sultanate?',
+               ['Qutb-ud-din Aibak', 'Iltutmish', 'Balban', 'Alauddin Khalji'],
+               'Qutb-ud-din Aibak founded it in 1206.'),
+            _q('gh06', 'Which Mughal emperor started the Din-i-Ilahi?', ['Akbar', 'Babur', 'Humayun', 'Jahangir'],
+               'Akbar started Din-i-Ilahi in 1582.'),
+            _q('gh07', 'Which Vijayanagara ruler wrote the Telugu work "Amuktamalyada"?',
+               ['Krishnadevaraya', 'Harihara I', 'Bukka I', 'Devaraya II'],
+               'Krishnadevaraya of the Tuluva dynasty wrote it.'),
+            _q('gh08', 'The Revolt of 1857 began at:', ['Meerut', 'Delhi', 'Kanpur', 'Lucknow'],
+               'Sepoys rose at Meerut on 10 May 1857 and marched to Delhi.'),
+            _q('gh09', 'In which year was Bengal partitioned?', ['1905', '1911', '1909', '1919'],
+               'Lord Curzon partitioned Bengal in 1905; it was annulled in 1911.'),
+            _q('gh10', 'Gandhiji called off the Non-Cooperation Movement after the violence at:',
+               ['Chauri Chaura', 'Jallianwala Bagh', 'Champaran', 'Kakori'],
+               'A police station was burnt at Chauri Chaura in February 1922, and Gandhiji stopped the movement.'),
+            _q('gh11', 'In which year was the Quit India Movement launched?', ['1942', '1940', '1945', '1930'],
+               'It was launched at the Bombay session of the Congress on 8 August 1942.'),
+            _q('gh12', 'Who said, "Swaraj is my birthright and I shall have it"?',
+               ['Bal Gangadhar Tilak', 'Gopal Krishna Gokhale', 'Lala Lajpat Rai', 'Bipin Chandra Pal'],
+               'Tilak, one of the Lal-Bal-Pal leaders, made this declaration.'),
+        ],
+        'summary_hi': [
+            'समयरेखा याद रखें: हड़प्पा, मौर्य, गुप्त, दिल्ली सल्तनत (1206–1526), मुगल (1526–1857)।',
+            'युद्ध: तराइन 1191/1192, पानीपत 1526/1556/1761, प्लासी 1757, बक्सर 1764।',
+            'स्वतंत्रता संग्राम: 1905 बंगाल विभाजन, 1917 चंपारण, 1919 जलियांवाला, 1930 दांडी, 1942 भारत छोड़ो।',
+            'बुद्ध: जन्म लुंबिनी, ज्ञान बोधगया, पहला उपदेश सारनाथ, निर्वाण कुशीनगर।',
+        ],
+    },
+    {
+        'slug': 'geography',
+        'name': 'Indian Geography',
+        'name_hi': 'भारतीय भूगोल',
+        'tutorial': 'indian-geography-gk-practice',
+        'title': 'SSC CGL Geography GK: 12 Practice Questions',
+        'h1': 'SSC CGL Geography Practice: Rivers, Soils, Passes and Places in India',
+        'meta': 'SSC CGL geography practice: India\'s extent, rivers, soils, crops, passes and neighbours, common '
+                'traps, and 12 questions with explanations.',
+        'why': 'Geography questions in CGL are mostly about India: where something is, which river or soil, and the '
+               '"largest, longest, highest" type. A map and a list of superlatives cover most of them.',
+        'must_know': [
+            'India lies between about 8°4′ N and 37°6′ N, and 68°7′ E and 97°25′ E. Indian Standard Time is based '
+            'on 82°30′ E, 5 hours 30 minutes ahead of GMT.',
+            'Narmada and Tapi flow west into the Arabian Sea through rift valleys and form estuaries. The Mahanadi, '
+            'Godavari, Krishna and Kaveri flow east into the Bay of Bengal and form deltas.',
+            'Soils: black (regur) soil suits cotton, alluvial soil suits wheat and rice, laterite forms in heavy '
+            'rain areas, and red soil gets its colour from iron.',
+            'Neighbours by land: Pakistan, Afghanistan, China, Nepal, Bhutan, Bangladesh and Myanmar. Sri Lanka is '
+            'across the Palk Strait.',
+            'Passes: Zoji La links Srinagar and Leh, Nathu La links Sikkim and Tibet, Shipki La links Himachal and '
+            'Tibet, Bomdi La is in Arunachal Pradesh.',
+        ],
+        'shortcuts': [
+            'Learn with a blank map. Placing a fact on a map makes it far easier to recall than a list.',
+            'Keep one list of superlatives: largest state, longest river, highest dam, wettest place, and so on.',
+            'Group facts by state: lake, dance, national park and crop for each state together.',
+        ],
+        'traps': [
+            'Indira Point (Great Nicobar) is India\'s southernmost point. Kanyakumari is the southern tip of the '
+            'mainland.',
+            'Tehri is the highest dam in India; Hirakud is the longest.',
+            'Mawsynram and Cherrapunji are both in Meghalaya; Mawsynram gets more rain.',
+        ],
+        'examples': [
+            ('Which of these rivers flows west and does not form a delta: Godavari, Narmada, Krishna, Mahanadi?',
+             ['West-flowing rivers run through narrow rift valleys and end in estuaries, not deltas.',
+              'Of the four, only the Narmada flows west, so it is the answer.']),
+            ('Which crop grows best in black soil?',
+             ['Black soil holds moisture well and is rich in lime, iron and magnesium.',
+              'It is also called black cotton soil because cotton grows best in it.']),
+        ],
+        'questions': [
+            _q('gg01', 'Which is the southernmost point of India?',
+               ['Indira Point', 'Kanyakumari', 'Rameswaram', 'Point Calimere'],
+               'Indira Point on Great Nicobar is the southernmost point; Kanyakumari is the tip of the mainland.'),
+            _q('gg02', 'Indian Standard Time is based on which longitude?', ['82°30′ E', '80° E', '77°30′ E', '85° E'],
+               'IST is taken from 82°30′ E, which is 5 hours 30 minutes ahead of GMT.'),
+            _q('gg03', 'Which of these rivers flows west into the Arabian Sea?',
+               ['Narmada', 'Godavari', 'Krishna', 'Mahanadi'],
+               'The Narmada flows west through a rift valley. The other three flow east into the Bay of Bengal.'),
+            _q('gg04', 'Which is the highest peak of the Western Ghats?',
+               ['Anamudi', 'Doddabetta', 'Mahendragiri', 'Guru Shikhar'],
+               'Anamudi in Kerala is the highest peak in South India. Guru Shikhar is in the Aravallis.'),
+            _q('gg05', 'Black soil is best suited for growing:', ['Cotton', 'Tea', 'Rice', 'Rubber'],
+               'Black soil holds moisture, which suits cotton; it is also called black cotton soil.'),
+            _q('gg06', 'Which state is the largest producer of tea in India?',
+               ['Assam', 'West Bengal', 'Kerala', 'Tamil Nadu'],
+               'Assam produces the most tea, followed by West Bengal.'),
+            _q('gg07', 'The Palk Strait separates India from:', ['Sri Lanka', 'Maldives', 'Myanmar', 'Bangladesh'],
+               'The Palk Strait lies between Tamil Nadu and northern Sri Lanka.'),
+            _q('gg08', 'Which is the highest dam in India?',
+               ['Tehri Dam', 'Bhakra Dam', 'Hirakud Dam', 'Sardar Sarovar Dam'],
+               'Tehri on the Bhagirathi is the highest. Hirakud on the Mahanadi is the longest.'),
+            _q('gg09', 'Loktak Lake, with its floating islands (phumdis), is in:',
+               ['Manipur', 'Mizoram', 'Assam', 'Meghalaya'],
+               'Loktak is in Manipur; Keibul Lamjao, the floating national park, is on it.'),
+            _q('gg10', 'Which pass links Srinagar with Leh?', ['Zoji La', 'Nathu La', 'Shipki La', 'Bomdi La'],
+               'Zoji La is on the Srinagar–Leh road. Nathu La is in Sikkim, Shipki La in Himachal Pradesh.'),
+            _q('gg11', 'What is the capital of the Union Territory of Lakshadweep?',
+               ['Kavaratti', 'Port Blair', 'Silvassa', 'Daman'],
+               'Kavaratti is the capital. Port Blair (Sri Vijaya Puram) is the capital of Andaman and Nicobar.'),
+            _q('gg12', 'Mawsynram, one of the wettest places on Earth, is in:',
+               ['Meghalaya', 'Assam', 'Sikkim', 'Arunachal Pradesh'],
+               'Mawsynram is in the Khasi Hills of Meghalaya, near Cherrapunji.'),
+        ],
+        'summary_hi': [
+            'भारतीय मानक समय 82°30′ पूर्व देशांतर पर आधारित है, जो GMT से 5:30 घंटे आगे है।',
+            'नर्मदा और तापी पश्चिम की ओर बहकर अरब सागर में गिरती हैं और डेल्टा नहीं बनातीं।',
+            'काली मिट्टी कपास के लिए सबसे अच्छी है।',
+            'सबसे दक्षिणी बिंदु इंदिरा पॉइंट है; सबसे ऊंचा बांध टिहरी, सबसे लंबा हीराकुड।',
+        ],
+    },
+    {
+        'slug': 'science',
+        'name': 'General Science',
+        'name_hi': 'सामान्य विज्ञान',
+        'tutorial': 'general-science-biology-gk-practice',
+        'title': 'SSC CGL General Science: 12 Practice Questions',
+        'h1': 'SSC CGL General Science Practice: Physics, Chemistry and Biology Basics',
+        'meta': 'SSC CGL general science practice: units, mirrors, common chemical names, vitamins and the human '
+                'body, with common traps and 12 questions with explanations.',
+        'why': 'The notice asks for "everyday observation and experience in their scientific aspect". In practice '
+               'that means school-level physics, chemistry and biology, and it is one of the larger parts of General '
+               'Awareness.',
+        'must_know': [
+            'Units: force newton, work and energy joule, power watt, pressure pascal, frequency hertz, current '
+            'ampere, resistance ohm, charge coulomb.',
+            'A convex mirror gives a wide, upright view (rear-view mirrors). A concave mirror converges light '
+            '(shaving mirrors, torch reflectors). Short sight is corrected with a concave lens, long sight with a '
+            'convex lens.',
+            'Common names: baking soda is sodium hydrogen carbonate (NaHCO₃), washing soda is sodium carbonate, '
+            'laughing gas is nitrous oxide (N₂O), dry ice is solid carbon dioxide.',
+            'Vitamin deficiencies: A night blindness, B1 beriberi, C scurvy, D rickets, K slow clotting of blood.',
+            'Human body: an adult has 206 bones; the liver is the largest gland; the pancreas makes insulin; the '
+            'mitochondria are the cell\'s powerhouse.',
+        ],
+        'shortcuts': [
+            'Acids in food: lemon has citric acid, vinegar acetic acid, curd lactic acid, tamarind tartaric acid.',
+            'Most units are named after scientists (Newton, Joule, Watt, Pascal, Hertz). Match the scientist\'s work '
+            'to the quantity.',
+            'For vitamins, learn the deficiency and one food source together: C with citrus fruit and amla, D with '
+            'sunlight.',
+        ],
+        'traps': [
+            'O negative is the universal donor; AB positive is the universal recipient. Do not swap them.',
+            'Baking soda (NaHCO₃) and washing soda (Na₂CO₃·10H₂O) are different compounds.',
+            'Sound needs a medium and cannot travel through a vacuum; light can.',
+        ],
+        'examples': [
+            ('Why is a convex mirror used as a rear-view mirror?',
+             ['A convex mirror always gives an upright, smaller image.',
+              'Because the image is smaller, the mirror shows a much wider area behind the vehicle.',
+              'So it is the right choice for a rear-view mirror.']),
+            ('Bleeding gums are a sign of the deficiency of which vitamin?',
+             ['Bleeding and swollen gums are a symptom of scurvy.',
+              'Scurvy is caused by a lack of vitamin C, found in citrus fruit and amla.']),
+        ],
+        'questions': [
+            _q('gs01', 'Which mirror is used as a rear-view mirror in vehicles?',
+               ['Convex mirror', 'Concave mirror', 'Plane mirror', 'Cylindrical mirror'],
+               'A convex mirror gives an upright, smaller image and a wide field of view.'),
+            _q('gs02', 'What is the SI unit of force?', ['Newton', 'Joule', 'Watt', 'Pascal'],
+               'Force is measured in newtons. Joule is energy, watt is power, pascal is pressure.'),
+            _q('gs03', 'Sound cannot travel through:', ['A vacuum', 'Water', 'Steel', 'Air'],
+               'Sound needs a medium. It travels fastest in solids such as steel.'),
+            _q('gs04', 'Which gas is known as laughing gas?',
+               ['Nitrous oxide (N₂O)', 'Nitric oxide (NO)', 'Nitrogen dioxide (NO₂)', 'Ammonia (NH₃)'],
+               'Nitrous oxide is used as a mild anaesthetic and is called laughing gas.'),
+            _q('gs05', 'What is the chemical name of baking soda?',
+               ['Sodium hydrogen carbonate', 'Sodium carbonate', 'Calcium carbonate', 'Sodium chloride'],
+               'Baking soda is NaHCO₃. Sodium carbonate is washing soda.'),
+            _q('gs06', 'What does iron need in order to rust?',
+               ['Both oxygen and water', 'Only oxygen', 'Only water', 'Carbon dioxide'],
+               'Rusting needs both oxygen (air) and water (moisture).'),
+            _q('gs07', 'Which acid is found in lemon?', ['Citric acid', 'Acetic acid', 'Lactic acid', 'Tartaric acid'],
+               'Citrus fruits contain citric acid. Vinegar has acetic acid and curd lactic acid.'),
+            _q('gs08', 'Lack of vitamin C causes:', ['Scurvy', 'Rickets', 'Beriberi', 'Night blindness'],
+               'Scurvy comes from lack of vitamin C. Rickets is vitamin D, beriberi B1, night blindness A.'),
+            _q('gs09', 'Which organ makes insulin?', ['Pancreas', 'Liver', 'Kidney', 'Thyroid'],
+               'The beta cells of the islets of Langerhans in the pancreas make insulin.'),
+            _q('gs10', 'Which blood group is called the universal donor?',
+               ['O negative', 'AB positive', 'A positive', 'B negative'],
+               'O negative red cells carry no A, B or Rh antigens. AB positive is the universal recipient.'),
+            _q('gs11', 'Which part of the cell is called its powerhouse?',
+               ['Mitochondria', 'Nucleus', 'Ribosome', 'Golgi body'],
+               'Mitochondria release energy from food in the form of ATP.'),
+            _q('gs12', 'How many bones does an adult human body have?', ['206', '208', '212', '196'],
+               'An adult has 206 bones; a newborn has many more, some of which join as it grows.'),
+        ],
+        'summary_hi': [
+            'इकाइयां: बल न्यूटन, ऊर्जा जूल, शक्ति वाट, दाब पास्कल, आवृत्ति हर्ट्ज।',
+            'पीछे देखने के लिए उत्तल दर्पण; बेकिंग सोडा = सोडियम हाइड्रोजन कार्बोनेट।',
+            'विटामिन की कमी: A रतौंधी, B1 बेरी-बेरी, C स्कर्वी, D रिकेट्स।',
+            'वयस्क में 206 हड्डियां; इंसुलिन अग्न्याशय बनाता है; O निगेटिव सर्वदाता।',
+        ],
+    },
+]
+
+TOPICS_BY_SLUG = {t['slug']: t for t in TOPICS}

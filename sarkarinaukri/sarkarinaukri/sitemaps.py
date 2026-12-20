@@ -168,10 +168,14 @@ class PreparationSitemap(HttpsSitemap):
         from content.study_plans import PLANS
         from content.cgl_quant import TOPICS as CGL_QUANT
         from content.cgl_reasoning import TOPICS as CGL_REASONING
+        from content.cgl_ga import TOPICS as CGL_GA
+        from content.cgl_english import TOPICS as CGL_ENGLISH
         return ([''] + [h['slug'] for h in HUBS]
                 + ['plan:' + k for k in PLANS]
                 + ['cglq:'] + ['cglq:' + t['slug'] for t in CGL_QUANT]
-                + ['cglr:'] + ['cglr:' + t['slug'] for t in CGL_REASONING] + ['cglm:'])
+                + ['cglr:'] + ['cglr:' + t['slug'] for t in CGL_REASONING] + ['cglm:']
+                + ['cglg:'] + ['cglg:' + t['slug'] for t in CGL_GA]
+                + ['cgle:'] + ['cgle:' + t['slug'] for t in CGL_ENGLISH])
 
     def location(self, slug):
         if not slug:
@@ -180,6 +184,14 @@ class PreparationSitemap(HttpsSitemap):
             return reverse('cgl_quant_index')
         if slug.startswith('cglq:'):
             return reverse('cgl_quant_topic', args=[slug[5:]])
+        if slug == 'cglg:':
+            return reverse('cgl_ga_index')
+        if slug.startswith('cglg:'):
+            return reverse('cgl_ga_topic', args=[slug[5:]])
+        if slug == 'cgle:':
+            return reverse('cgl_english_index')
+        if slug.startswith('cgle:'):
+            return reverse('cgl_english_topic', args=[slug[5:]])
         if slug == 'cglm:':
             return reverse('cgl_mock_index')
         if slug == 'cglr:':

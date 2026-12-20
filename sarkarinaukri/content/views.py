@@ -712,6 +712,7 @@ CGL_SUBJECTS = {
         'sub': 'Quantitative Aptitude (Tier-I) and Mathematical Abilities (Tier-II)',
         'source_paras': 'para 13.10.3 for Tier-I and para 13.11.1 for Tier-II',
         'daily_title': 'SSC CGL Daily Maths Quiz',
+        'pattern_note': 'Tier-I is used for shortlisting. Tier-II Paper-I is common to all posts; its maths and reasoning together make up Section-I.',
     },
     'reasoning': {
         'module': 'content.cgl_reasoning',
@@ -726,6 +727,40 @@ CGL_SUBJECTS = {
         'sub': 'General Intelligence and Reasoning (Tier-I) and Reasoning (Tier-II)',
         'source_paras': 'para 13.10.1 for Tier-I and para 13.11.2 for Tier-II',
         'daily_title': 'SSC CGL Daily Reasoning Quiz',
+        'pattern_note': 'Tier-I is used for shortlisting. Tier-II Paper-I is common to all posts; its maths and reasoning together make up Section-I.',
+    },
+    'ga': {
+        'module': 'content.cgl_ga',
+        'index_url': 'cgl_ga_index', 'topic_url': 'cgl_ga_topic', 'daily_url': 'cgl_ga_daily',
+        'state_key': 's_ga', 'icon': 'fa-globe-asia', 'crumb': 'CGL GK', 'short': 'CGL GK practice',
+        'lower': 'general awareness',
+        'page_title': 'SSC CGL General Awareness Syllabus and GK Practice',
+        'og_title': 'SSC CGL General Awareness Syllabus and Practice',
+        'meta': 'SSC CGL General Awareness syllabus from the official 2026 notice, split into topics, with GK '
+                'practice questions, a daily quiz and progress tracking.',
+        'h1': 'SSC CGL General Awareness: Syllabus and GK Practice, Topic by Topic',
+        'sub': 'General Awareness (Tier-I) and General Awareness (Tier-II, Section-II)',
+        'source_paras': 'para 13.10.2 for Tier-I and para 13.11.4 for Tier-II',
+        'daily_title': 'SSC CGL Daily GK Quiz',
+        'pattern_note': 'Tier-I is used for shortlisting. In Tier-II Paper-I, General Awareness and English together '
+                        'make up Section-II. Current affairs change every year, so pair this page with one monthly '
+                        'current affairs source.',
+    },
+    'english': {
+        'module': 'content.cgl_english',
+        'index_url': 'cgl_english_index', 'topic_url': 'cgl_english_topic', 'daily_url': 'cgl_english_daily',
+        'state_key': 's_english', 'icon': 'fa-spell-check', 'crumb': 'CGL English', 'short': 'CGL English practice',
+        'lower': 'English',
+        'page_title': 'SSC CGL English Syllabus and Topic-wise Practice',
+        'og_title': 'SSC CGL English Syllabus and Practice',
+        'meta': 'SSC CGL English syllabus from the official 2026 notice, topic by topic, with grammar and '
+                'vocabulary practice, a daily quiz and progress tracking.',
+        'h1': 'SSC CGL English: Syllabus and Practice, Topic by Topic',
+        'sub': 'English Comprehension (Tier-I) and English Language and Comprehension (Tier-II)',
+        'source_paras': 'para 13.10.4 for Tier-I and para 13.11.3 for Tier-II',
+        'daily_title': 'SSC CGL Daily English Quiz',
+        'pattern_note': 'Tier-I is used for shortlisting. In Tier-II Paper-I, English has the most questions of any '
+                        'part (45 of 70 in Section-II), so it carries a lot of weight.',
     },
 }
 
@@ -733,7 +768,8 @@ CGL_SUBJECTS = {
 def _cgl(subject):
     import importlib
     subj = CGL_SUBJECTS[subject]
-    other = next(v for k, v in CGL_SUBJECTS.items() if k != subject)
+    keys = list(CGL_SUBJECTS)
+    other = CGL_SUBJECTS[keys[(keys.index(subject) + 1) % len(keys)]]  # next subject, in a loop
     return subj, other, importlib.import_module(subj['module'])
 
 
