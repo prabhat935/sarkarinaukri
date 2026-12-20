@@ -260,6 +260,20 @@ HI = {
     'Ready for a full test?': 'पूरे टेस्ट के लिए तैयार?',
     'CGL GK': 'CGL सामान्य ज्ञान',
     'CGL English': 'CGL अंग्रेज़ी',
+    'Free SSC CGL practice': 'मुफ़्त SSC CGL अभ्यास',
+    'Maths': 'गणित',
+    'Reasoning': 'रीज़निंग',
+    'General Awareness': 'सामान्य जागरूकता',
+    'English': 'अंग्रेज़ी',
+    'Topic-wise questions': 'टॉपिक के अनुसार प्रश्न',
+    'Polity, history, science': 'राजव्यवस्था, इतिहास, विज्ञान',
+    'Grammar, vocabulary': 'व्याकरण, शब्दावली',
+    'Full mock test': 'पूरा मॉक टेस्ट',
+    '100 questions, timed': '100 प्रश्न, समय के साथ',
+    'All exam preparation': 'सभी परीक्षाओं की तैयारी',
+    'Syllabus and study plans': 'सिलेबस और पढ़ाई की योजना',
+    'Daily quiz': 'दैनिक क्विज़',
+    'original questions with explanations; your progress stays in this browser.': 'व्याख्या सहित मौलिक प्रश्न; आपकी प्रगति इसी ब्राउज़र में रहती है।',
 }
 
 
