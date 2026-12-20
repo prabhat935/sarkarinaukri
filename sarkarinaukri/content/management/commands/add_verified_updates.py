@@ -1897,6 +1897,105 @@ RESULTS = [
             'आगे: पदों के लगभग पांच गुना अभ्यर्थी शारीरिक मानक, दस्तावेज़, BVAT और मेडिकल के लिए बुलाए जाएंगे'
         ),
     },
+    {
+        # Source: cwceportal.com/careers - Advertisement No CWC/I-Manpower/DR/Rectt/2026/01 dated 17.10.2026 (Table-A,
+        # page 1-2), notice of 26.10.2026, Information Handout (English) for the online examination, and the IBPS
+        # call letter page linked from it (download 12.12.2026 to 31.12.2026)
+        'slug': 'cwc-call-letter-2026-am-je-exam',
+        'exam_name': 'CWC Admit Card 2026: Assistant Manager and Junior Executive Call Letter Out',
+        'organization': 'cwc',
+        'category': '',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 12),
+        'total_posts': 327,
+        'result_pdf_link': 'https://cwceportal.com/careers',
+        'meta_description': (
+            'CWC call letter for 327 Assistant Manager and Junior Executive posts: download by 31 Dec. Exam pattern '
+            'and what to carry.'
+        ),
+        'description': (
+            'The Central Warehousing Corporation (CWC) has put up the call letters for the online examination under '
+            'its Advertisement No CWC/I-Manpower/DR/Rectt/2026/01 of 17 October 2026. Call letters can be downloaded '
+            'from 12 December to 31 December 2026, through the "Call letter download" links on the careers page of '
+            'cwceportal.com. Log in with your registration number (or roll number) and your password or date of '
+            'birth. The exam date, time and venue are printed on the call letter, so download it early and read it '
+            'carefully. Applications for this recruitment closed on 15 November 2026.\n\n'
+            'Posts (327 in all): Assistant Manager (General) 70, Assistant Manager (Technical) 60, Assistant Manager '
+            '(Finance) 10, Assistant Manager (Engineering-Civil) 22, Assistant Manager (Engineering-Electrical) 5, '
+            'Assistant Manager (Engineering-Mechanical) 4, Junior Executive (General) 78 and Junior Executive '
+            '(Technical) 78. Assistant Managers are in the E-1 scale of Rs 40,000 to 1,40,000 and Junior Executives in '
+            'the S-V scale of Rs 29,000 to 93,000. The age limit for every post was 18 to 28 years on 15 November '
+            '2026, with relaxation for reserved categories.\n\n'
+            'Exam pattern: every post has an objective test of 200 questions for 200 marks in 2 hours 30 minutes, '
+            'followed by a descriptive test of 2 questions for 30 marks in 30 minutes. Each wrong objective answer '
+            'costs one quarter of the marks for that question. Assistant Manager (General): Reasoning and Computer '
+            'Aptitude 60, English 40, Data Interpretation and Quantitative Aptitude 60, General Awareness 40. '
+            'Assistant Manager (Technical, Finance and Engineering): professional knowledge 60, General Awareness 40, '
+            'English 40, Reasoning 30, Data Interpretation and Quantitative Aptitude 30; you need at least 40 percent '
+            '(35 percent for reserved categories) in the professional knowledge part. Junior Executive (General and '
+            'Technical): Reasoning, Data Interpretation and Quantitative Aptitude, General Awareness and English, 50 '
+            'marks each. In the descriptive test the minimum is also 40 percent (35 percent for reserved '
+            'categories). Expect to spend about four hours at the venue.\n\n'
+            'On exam day: carry the printed call letter with your photograph pasted on it, and an original photo '
+            'identity proof with a photocopy, as the information handout explains. Reach the venue at the reporting '
+            'time on the call letter, since late entry is not allowed.'
+        ),
+        'summary_hi': (
+            'भर्ती: केंद्रीय भंडारण निगम (CWC), विज्ञापन CWC/I-Manpower/DR/Rectt/2026/01, कुल 327 पद\n'
+            'पद: असिस्टेंट मैनेजर (जनरल 70, टेक्निकल 60, फाइनेंस 10, सिविल 22, इलेक्ट्रिकल 5, मैकेनिकल 4), जूनियर एग्जीक्यूटिव (जनरल 78, टेक्निकल 78)\n'
+            'कॉल लेटर: 12 से 31 दिसंबर 2026 तक cwceportal.com के करियर पेज से डाउनलोड करें\n'
+            'परीक्षा तिथि, समय और केंद्र: कॉल लेटर पर छपे होंगे\n'
+            'परीक्षा पैटर्न: 200 प्रश्न, 200 अंक, ढाई घंटे; फिर 30 अंक की वर्णनात्मक परीक्षा, 30 मिनट\n'
+            'नकारात्मक अंकन: हर गलत उत्तर पर उस प्रश्न के एक-चौथाई अंक कटेंगे\n'
+            'साथ लाएं: फोटो लगा कॉल लेटर और मूल फोटो पहचान पत्र व उसकी फोटोकॉपी'
+        ),
+    },
+    {
+        # Source: upsc.gov.in Examination Final Results - press note FR_ESME_2026_Eng_17122026.pdf dated 17.12.2026
+        # (paras 2 to 7, merit lists on pages 4 to 13)
+        'slug': 'upsc-ese-2026-final-result',
+        'exam_name': 'UPSC ESE 2026 Final Result: 469 Candidates Recommended (Engineering Services)',
+        'organization': 'upsc',
+        'category': 'engineering',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 17),
+        'total_posts': 540,
+        'result_pdf_link': 'https://www.upsc.gov.in/uploads/2026/12/FR_ESME_2026_Eng_17122026.pdf',
+        'meta_description': (
+            'UPSC Engineering Services 2026 final result: 469 recommended in Civil, Mechanical, Electrical and E&T. '
+            'Branch-wise numbers.'
+        ),
+        'description': (
+            'The Union Public Service Commission (UPSC) declared the final result of the Engineering Services '
+            'Examination (ESE) 2026 on 17 December 2026. The list is based on the written (Main) examination held '
+            'in June 2026 and the personality test interviews held in September and October 2026. The result PDF '
+            'gives the roll numbers and names of recommended candidates in order of merit, branch by branch, and a '
+            'Hindi version is also on the UPSC website.\n\n'
+            'Candidates recommended (469 in all): Civil Engineering 216, Mechanical Engineering 84, Electrical '
+            'Engineering 64 and Electronics and Telecommunication Engineering 105. Category-wise, the total is '
+            'General 157, EWS 46, OBC 149, SC 80 and ST 37, and it includes 23 candidates with benchmark '
+            'disabilities.\n\n'
+            'Vacancies reported by the government: 540 Group A and Group B posts (Civil 257, Mechanical 89, '
+            'Electrical 73 and Electronics and Telecommunication 121). Fewer candidates were recommended than the '
+            'number of vacancies, so UPSC is keeping a reserve list of 128 candidates (Civil 76, Mechanical 10, '
+            'Electrical 14 and Electronics and Telecommunication 28) under Rule 13 of the ESE Rules 2026.\n\n'
+            'Provisional candidature: for 117 recommended candidates, listed by roll number in the press note, the '
+            'candidature is provisional. Services and posts will be allotted by rank and by the preferences the '
+            'candidates gave, and appointments depend on the vacancies actually available.\n\n'
+            'Marks: UPSC says the marks of candidates are likely to be put on its website within fifteen days of '
+            'the result. For questions about the result, the UPSC call centre is on 011-40303444 and 011-24041001, '
+            'from 9 am to 8 pm.'
+        ),
+        'summary_hi': (
+            'परिणाम: UPSC इंजीनियरिंग सेवा परीक्षा (ESE) 2026 का अंतिम परिणाम 17 दिसंबर 2026 को जारी\n'
+            'अनुशंसित उम्मीदवार: कुल 469 (सिविल 216, मैकेनिकल 84, इलेक्ट्रिकल 64, इलेक्ट्रॉनिक्स एवं दूरसंचार 105)\n'
+            'वर्गवार: सामान्य 157, EWS 46, OBC 149, SC 80, ST 37\n'
+            'सरकार द्वारा बताई गई रिक्तियां: 540 (ग्रुप A और B)\n'
+            'आरक्षित सूची: 128 उम्मीदवार\n'
+            '117 उम्मीदवारों की उम्मीदवारी अस्थायी (प्रोविजनल) है\n'
+            'अंक: परिणाम के लगभग 15 दिन के भीतर UPSC वेबसाइट पर'
+        ),
+    },
 ]
 
 
@@ -2791,7 +2890,8 @@ class Command(BaseCommand):
                                     ('isro', 'Indian Space Research Organisation (ISRO)', 'https://www.isro.gov.in'),
                                     ('bseh', 'Board of School Education Haryana (BSEH), Bhiwani', 'https://bseh.org.in'),
                                     ('seb-gujarat', 'State Examination Board (SEB), Gujarat', 'https://www.sebexam.org'),
-                                    ('cisf', 'Central Industrial Security Force (CISF)', 'https://cisfrectt.cisf.gov.in')]:
+                                    ('cisf', 'Central Industrial Security Force (CISF)', 'https://cisfrectt.cisf.gov.in'),
+                                    ('cwc', 'Central Warehousing Corporation (CWC)', 'https://cwceportal.com')]:
             if not Organization.objects.filter(slug=slug).exists() and \
                     not Organization.objects.filter(name__iexact=name).exists():
                 Organization.objects.create(slug=slug, name=name, website=website)
