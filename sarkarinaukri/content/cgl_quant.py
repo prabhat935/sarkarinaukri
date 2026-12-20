@@ -40,14 +40,14 @@ SYLLABUS = [
         ('Percentage', 'percentage', 'percentages-government-exams-practice', ''),
         ('Ratio and proportion', 'ratio-proportion', 'ratio-proportion-government-exams-practice', ''),
         ('Square roots', None, None, ''),
-        ('Averages', None, 'average-government-exams-practice', ''),
-        ('Interest (simple and compound)', None, 'simple-compound-interest-government-exams', ''),
+        ('Averages', 'averages', 'average-government-exams-practice', ''),
+        ('Interest (simple and compound)', 'interest', 'simple-compound-interest-government-exams', ''),
         ('Profit and loss', 'profit-loss-discount', 'profit-loss-discount-government-exams-practice', ''),
         ('Discount', 'profit-loss-discount', 'profit-loss-discount-government-exams-practice', ''),
         ('Partnership business', 'ratio-proportion', 'ratio-proportion-government-exams-practice', ''),
         ('Mixture and alligation', None, 'mixture-alligation-government-exams-practice', ''),
         ('Time and distance', None, 'time-speed-distance-government-exams-practice', ''),
-        ('Time and work', None, 'time-and-work-government-exams-practice', ''),
+        ('Time and work', 'time-work', 'time-and-work-government-exams-practice', ''),
     ]),
     ('Algebra', [
         ('Basic algebraic identities of school algebra and elementary surds', None,
@@ -379,6 +379,309 @@ TOPICS = [
             'मध्यानुपाती = √(ab); चतुर्थानुपाती d = bc ÷ a; तृतीयानुपाती = b² ÷ a।',
             'साझेदारी में लाभ का बँटवारा पूँजी × समय के अनुपात में।',
             'x निकालने के बाद असली राशि निकालना न भूलें।',
+        ],
+    },
+    {
+        'slug': 'averages',
+        'name': 'Averages',
+        'name_hi': 'औसत',
+        'tutorial': 'average-government-exams-practice',
+        'title': 'SSC CGL Averages Practice: Rules, Shortcuts, Traps and 12 Questions',
+        'meta': 'SSC CGL averages practice: sum and count rules, replacement and new-member shortcuts, average speed '
+                'and 12 questions with explanations.',
+        'why': 'Averages are named in the SSC CGL syllabus, and the same idea appears inside data interpretation, '
+               'cricket-score, age and speed questions. Nearly every averages question becomes easy once you '
+               'switch from averages to totals.',
+        'must_know': [
+            'Average = sum ÷ count, so sum = average × count. Work with sums, then divide at the end.',
+            'If every value goes up by k, the average goes up by k. If every value is multiplied by k, the '
+            'average is multiplied by k.',
+            'For evenly spaced numbers (consecutive, consecutive odd, and so on), the average is '
+            '(first + last) ÷ 2, which is also the middle number.',
+            'The average of two groups is a weighted average: (n₁ × a₁ + n₂ × a₂) ÷ (n₁ + n₂), not '
+            '(a₁ + a₂) ÷ 2.',
+            'If equal distances are covered at speeds x and y, the average speed is 2xy ÷ (x + y).',
+        ],
+        'shortcuts': [
+            'Replacement: when one person is replaced and the average of n people rises by d, the new person '
+            'is n × d more than the person who left.',
+            'Average of the first n natural numbers = (n + 1) ÷ 2; of the first n odd numbers = n; of the first '
+            'n even numbers = n + 1.',
+            'Assumed average: pick a round number near the values, average the differences from it, and add '
+            'that back. Useful for adding five or six marks quickly.',
+        ],
+        'traps': [
+            'Averaging two averages when the groups are of different sizes. A bigger group pulls the average '
+            'towards its own value.',
+            'Taking the simple average of two speeds. 40 km/h one way and 60 km/h back is 48 km/h, not 50.',
+            'Forgetting that the count changes when someone joins or leaves. Recalculate the total with the new '
+            'count.',
+        ],
+        'examples': [
+            ('The average of five numbers is 24. When one number is removed, the average of the rest is 22. '
+             'Which number was removed?',
+             ['Sum of five numbers = 5 × 24 = 120.',
+              'Sum of the remaining four = 4 × 22 = 88.',
+              'Removed number = 120 − 88 = 32.']),
+            ('Class A has 30 students with an average of 60 marks, and class B has 20 students with an average '
+             'of 70. What is the average of all 50 students?',
+             ['Totals: A = 30 × 60 = 1,800 and B = 20 × 70 = 1,400.',
+              'Combined average = (1,800 + 1,400) ÷ 50 = 3,200 ÷ 50 = 64.',
+              'Not 65: the larger class A pulls the average towards 60.']),
+        ],
+        'questions': [
+            {'id': 'av01', 'q': 'What is the average of the first 25 natural numbers?',
+             'options': ['12.5', '13', '12', '26'], 'ans': 1,
+             'why': 'Average of 1 to n is (n + 1) ÷ 2 = 26 ÷ 2 = 13.'},
+            {'id': 'av02', 'q': 'The average of 7 numbers is 18. If the number 30 is taken out, what is the average '
+                                'of the remaining numbers?',
+             'options': ['16', '15', '17', '14'], 'ans': 0,
+             'why': 'Total = 7 × 18 = 126. Without 30 the total is 96, and 96 ÷ 6 = 16.'},
+            {'id': 'av03', 'q': 'The average weight of 8 people goes up by 1.5 kg when one of them, who weighs 65 kg, '
+                                'is replaced by a new person. What does the new person weigh?',
+             'options': ['75 kg', '77 kg', '78 kg', '80 kg'], 'ans': 1,
+             'why': 'The total rose by 8 × 1.5 = 12 kg, so the new person is 12 kg heavier than 65 kg: 77 kg.'},
+            {'id': 'av04', 'q': 'A batsman scores 87 runs in his 17th innings and this raises his average by 3. What '
+                                'is his average after the 17th innings?',
+             'options': ['42', '36', '39', '38'], 'ans': 2,
+             'why': 'Let the new average be x. Then 16(x − 3) + 87 = 17x, so 16x − 48 + 87 = 17x and x = 39. '
+                    'Shortcut: 87 − 16 × 3 = 39.'},
+            {'id': 'av05', 'q': 'A car goes from A to B at 40 km/h and comes back by the same road at 60 km/h. What '
+                                'is its average speed for the whole journey?',
+             'options': ['50 km/h', '45 km/h', '52 km/h', '48 km/h'], 'ans': 3,
+             'why': 'Equal distances, so average speed = 2 × 40 × 60 ÷ (40 + 60) = 4,800 ÷ 100 = 48 km/h.'},
+            {'id': 'av06', 'q': 'The average of three numbers is 28. The first is twice the second, and the second is '
+                                'twice the third. What is the largest number?',
+             'options': ['48', '36', '24', '42'], 'ans': 0,
+             'why': 'Let the third be x: the numbers are 4x, 2x and x, total 7x = 3 × 28 = 84, so x = 12. The '
+                    'largest is 4x = 48.'},
+            {'id': 'av07', 'q': 'The average age of a family of five is 24 years. The youngest member is 8 years old. '
+                                'What is the average age of the other four?',
+             'options': ['26 years', '27 years', '28 years', '30 years'], 'ans': 2,
+             'why': 'Total = 5 × 24 = 120. Without the youngest: 112 ÷ 4 = 28 years.'},
+            {'id': 'av08', 'q': 'The average of 11 results is 50. The average of the first six is 49 and of the last '
+                                'six is 52. What is the sixth result?',
+             'options': ['50', '56', '54', '52'], 'ans': 1,
+             'why': 'The sixth result is counted in both groups: 6 × 49 + 6 × 52 − 11 × 50 = 294 + 312 − 550 = 56.'},
+            {'id': 'av09', 'q': 'What is the average of the first 10 even numbers?',
+             'options': ['11', '10', '12', '10.5'], 'ans': 0,
+             'why': 'The first n even numbers average n + 1. Check: 2 to 20 gives (2 + 20) ÷ 2 = 11.'},
+            {'id': 'av10', 'q': 'A man\'s average monthly income is ₹12,000 for the first 4 months of a year and '
+                                '₹15,000 for the remaining 8 months. What is his average monthly income for the year?',
+             'options': ['₹13,500', '₹14,500', '₹14,000', '₹13,000'], 'ans': 2,
+             'why': '(4 × 12,000 + 8 × 15,000) ÷ 12 = (48,000 + 1,20,000) ÷ 12 = ₹14,000. A weighted average, not '
+                    '₹13,500.'},
+            {'id': 'av11', 'q': 'The average marks of 40 students was found to be 72. Later it was noticed that a '
+                                'score of 64 had been entered as 46. What is the correct average?',
+             'options': ['71.55', '72.45', '72.40', '72.50'], 'ans': 1,
+             'why': 'The total was 64 − 46 = 18 too low, so the average rises by 18 ÷ 40 = 0.45 to 72.45.'},
+            {'id': 'av12', 'q': 'The average of five consecutive odd numbers is 61. What is the largest of them?',
+             'options': ['67', '63', '69', '65'], 'ans': 3,
+             'why': 'The average is the middle number, 61. The five numbers are 57, 59, 61, 63 and 65.'},
+        ],
+        'summary_hi': [
+            'औसत = योग ÷ संख्या; पहले योग निकालें, फिर भाग दें।',
+            'दो समूहों का औसत भारित होता है: (n₁a₁ + n₂a₂) ÷ (n₁ + n₂)।',
+            'बराबर दूरी x और y की गति से: औसत गति = 2xy ÷ (x + y)।',
+            'एक व्यक्ति बदलने पर n लोगों का औसत d बढ़े, तो नया व्यक्ति पुराने से n × d अधिक।',
+            'लगातार संख्याओं का औसत = (पहली + आखिरी) ÷ 2, यानी बीच की संख्या।',
+        ],
+    },
+    {
+        'slug': 'interest',
+        'name': 'Simple and Compound Interest',
+        'name_hi': 'साधारण और चक्रवृद्धि ब्याज',
+        'tutorial': 'simple-compound-interest-government-exams',
+        'title': 'SSC CGL Simple and Compound Interest Practice: Formulas, Traps and 12 Questions',
+        'meta': 'SSC CGL simple and compound interest practice: formulas, CI minus SI shortcuts, half-yearly rates '
+                'and 12 questions with explanations.',
+        'why': 'Interest (simple and compound) is in the SSC CGL syllabus. Compound interest is really successive '
+               'percentage change, so the percentage rules you already know do most of the work.',
+        'must_know': [
+            'Simple interest (SI) = P × R × T ÷ 100, where P is the principal, R the rate per year and T the '
+            'time in years. Amount = P + SI.',
+            'Compound interest: Amount = P × (1 + R ÷ 100)ᵀ, and CI = Amount − P.',
+            'For 2 years: CI − SI = P × (R ÷ 100)².',
+            'For 3 years: CI − SI = P × (R ÷ 100)² × (3 + R ÷ 100).',
+            'Compounded half-yearly: use half the rate and twice the number of periods.',
+        ],
+        'shortcuts': [
+            'CI for 2 years at R% is (2R + R² ÷ 100) percent of the principal. At 10% that is 21%.',
+            'A sum doubles at simple interest in T years when R = 100 ÷ T.',
+            'Under compound interest, if a sum becomes x times in n years, it becomes x² times in 2n years and '
+            'x³ times in 3n years.',
+        ],
+        'traps': [
+            'Leaving time in months. 8 months is 8 ÷ 12 = 2/3 of a year.',
+            'Giving the amount when the question asks for the interest, or the other way round.',
+            'Using the simple interest formula for compound interest over more than one year.',
+        ],
+        'examples': [
+            ('What is the difference between compound and simple interest on ₹8,000 for 2 years at 5% a year?',
+             ['For 2 years, CI − SI = P × (R ÷ 100)².',
+              '= 8,000 × (5 ÷ 100)² = 8,000 × 0.0025 = ₹20.',
+              'Check: SI = 800; CI = 8,000 × 1.05² − 8,000 = 8,820 − 8,000 = 820; difference 20.']),
+            ('A sum at simple interest amounts to ₹7,200 in 2 years and ₹8,400 in 5 years. Find the principal '
+             'and the rate.',
+             ['The extra 3 years earn 8,400 − 7,200 = ₹1,200, so interest is ₹400 a year.',
+              'Two years of interest = 800, so the principal = 7,200 − 800 = ₹6,400.',
+              'Rate = 400 ÷ 6,400 × 100 = 6.25% a year.']),
+        ],
+        'questions': [
+            {'id': 'in01', 'q': 'What is the simple interest on ₹5,000 at 8% a year for 3 years?',
+             'options': ['₹1,200', '₹1,000', '₹1,250', '₹1,500'], 'ans': 0,
+             'why': 'SI = 5,000 × 8 × 3 ÷ 100 = ₹1,200.'},
+            {'id': 'in02', 'q': 'At what rate of simple interest will a sum double itself in 8 years?',
+             'options': ['10%', '12.5%', '8%', '15%'], 'ans': 1,
+             'why': 'Doubling means the interest equals the principal: R × 8 = 100, so R = 12.5%.'},
+            {'id': 'in03', 'q': 'What is the compound interest on ₹10,000 for 2 years at 10% a year, compounded '
+                                'annually?',
+             'options': ['₹2,000', '₹2,200', '₹2,100', '₹2,050'], 'ans': 2,
+             'why': 'Two years at 10% is 2 × 10 + 10² ÷ 100 = 21% of the principal = ₹2,100.'},
+            {'id': 'in04', 'q': 'What is the difference between compound and simple interest on ₹15,000 for 2 years '
+                                'at 6% a year?',
+             'options': ['₹45', '₹50', '₹60', '₹54'], 'ans': 3,
+             'why': 'CI − SI = 15,000 × (6 ÷ 100)² = 15,000 × 0.0036 = ₹54.'},
+            {'id': 'in05', 'q': 'A sum lent at simple interest amounts to ₹6,600 in 2 years and ₹7,200 in 3 years. '
+                                'What is the sum?',
+             'options': ['₹5,400', '₹5,000', '₹6,000', '₹4,800'], 'ans': 0,
+             'why': 'One year\'s interest = 7,200 − 6,600 = 600. Two years\' interest = 1,200, so the sum = '
+                    '6,600 − 1,200 = ₹5,400.'},
+            {'id': 'in06', 'q': 'What will ₹8,000 amount to in one year at 10% a year, compounded half-yearly?',
+             'options': ['₹8,800', '₹8,820', '₹8,840', '₹8,400'], 'ans': 1,
+             'why': 'Half-yearly: 5% for 2 periods. 8,000 × 1.05 × 1.05 = ₹8,820.'},
+            {'id': 'in07', 'q': 'At compound interest, a sum becomes 3 times itself in 4 years. In how many years will '
+                                'it become 9 times itself?',
+             'options': ['12 years', '16 years', '8 years', '6 years'], 'ans': 2,
+             'why': '9 = 3², so it takes twice as long: 2 × 4 = 8 years. (At simple interest the answer would be '
+                    'different.)'},
+            {'id': 'in08', 'q': 'The simple interest on a sum for 4 years at 7% a year is ₹1,260. What is the sum?',
+             'options': ['₹4,200', '₹4,800', '₹5,000', '₹4,500'], 'ans': 3,
+             'why': 'P = SI × 100 ÷ (R × T) = 1,260 × 100 ÷ 28 = ₹4,500.'},
+            {'id': 'in09', 'q': 'What is the difference between compound and simple interest on ₹10,000 for 3 years '
+                                'at 10% a year?',
+             'options': ['₹300', '₹310', '₹331', '₹320'], 'ans': 1,
+             'why': 'CI − SI = P × (R ÷ 100)² × (3 + R ÷ 100) = 10,000 × 0.01 × 3.1 = ₹310. Check: CI = 3,310 and '
+                    'SI = 3,000.'},
+            {'id': 'in10', 'q': 'What is the simple interest on ₹3,600 for 8 months at 10% a year?',
+             'options': ['₹240', '₹288', '₹180', '₹300'], 'ans': 0,
+             'why': '8 months = 2/3 year. SI = 3,600 × 10 × 2/3 ÷ 100 = ₹240.'},
+            {'id': 'in11', 'q': 'A sum at compound interest becomes ₹4,840 in 2 years at 10% a year. What is the sum?',
+             'options': ['₹4,400', '₹4,000', '₹3,800', '₹4,200'], 'ans': 1,
+             'why': 'P × 1.1² = 4,840, so P = 4,840 ÷ 1.21 = ₹4,000.'},
+            {'id': 'in12', 'q': 'A bank pays 10% a year compounded half-yearly. What is the equivalent annual rate '
+                                '(compounded once a year)?',
+             'options': ['10%', '10.5%', '10.25%', '11%'], 'ans': 2,
+             'why': 'Two half-years at 5%: 5 + 5 + (5 × 5) ÷ 100 = 10.25%.'},
+        ],
+        'summary_hi': [
+            'साधारण ब्याज = P × R × T ÷ 100; मिश्रधन = मूलधन + ब्याज।',
+            'चक्रवृद्धि मिश्रधन = P × (1 + R ÷ 100)ᵀ।',
+            '2 साल का अंतर: CI − SI = P × (R ÷ 100)²; 3 साल: P × (R ÷ 100)² × (3 + R ÷ 100)।',
+            'छमाही चक्रवृद्धि: दर आधी और समय की अवधियाँ दोगुनी।',
+            'महीनों को साल में बदलें (8 महीने = 2/3 साल) और देखें कि ब्याज पूछा है या मिश्रधन।',
+        ],
+    },
+    {
+        'slug': 'time-work',
+        'name': 'Time and Work',
+        'name_hi': 'समय और कार्य',
+        'tutorial': 'time-and-work-government-exams-practice',
+        'title': 'SSC CGL Time and Work Practice: LCM Method, Pipes and 12 Questions',
+        'meta': 'SSC CGL time and work practice: per-day rates, the LCM method, men-days-hours, pipes and leaks, '
+                'and 12 questions with explanations.',
+        'why': 'Time and work is in the SSC CGL syllabus, and pipes-and-cisterns questions use exactly the same '
+               'method. Think in work per day, never in days, and these become quick.',
+        'must_know': [
+            'If A finishes a job in n days, A does 1/n of it each day.',
+            'People working together add their daily work. A alone in a days and B alone in b days together '
+            'take ab ÷ (a + b) days.',
+            'LCM method: call the whole job the LCM of the days, then each person\'s units per day are whole '
+            'numbers.',
+            'For groups: (men × days × hours) ÷ work stays the same, so M₁D₁H₁ ÷ W₁ = M₂D₂H₂ ÷ W₂.',
+            'A pipe that fills adds to the work; a pipe or leak that empties takes away.',
+        ],
+        'shortcuts': [
+            'If A is k times as efficient as B, A takes 1/k of the time B takes.',
+            'If A and B together take x days and A alone takes y days, B alone takes xy ÷ (y − x) days.',
+            'When people work for the same number of days, pay is shared in the ratio of their efficiency.',
+        ],
+        'traps': [
+            'Adding days instead of daily work. 10 days and 15 days together is 6 days, not 25.',
+            'Forgetting to subtract a leak or an emptying pipe.',
+            'When someone leaves part-way, first count the work already done, then divide what is left.',
+        ],
+        'examples': [
+            ('A can do a job in 12 days and B in 18 days. How long will they take together?',
+             ['Take the job as LCM(12, 18) = 36 units.',
+              'A does 36 ÷ 12 = 3 units a day; B does 36 ÷ 18 = 2 units a day; together 5 units a day.',
+              'Time = 36 ÷ 5 = 7.2 days. Same as 12 × 18 ÷ (12 + 18) = 216 ÷ 30.']),
+            ('A and B together finish a job in 10 days, and A alone takes 15 days. How long does B take alone?',
+             ['B\'s daily work = 1/10 − 1/15 = 3/30 − 2/30 = 1/30.',
+              'So B alone takes 30 days.',
+              'Shortcut: xy ÷ (y − x) = 10 × 15 ÷ 5 = 30.']),
+        ],
+        'questions': [
+            {'id': 'tw01', 'q': 'A can do a piece of work in 20 days and B in 30 days. In how many days can they finish '
+                                'it together?',
+             'options': ['12 days', '25 days', '15 days', '10 days'], 'ans': 0,
+             'why': '20 × 30 ÷ (20 + 30) = 600 ÷ 50 = 12 days.'},
+            {'id': 'tw02', 'q': 'A and B together can finish a job in 8 days. A alone can do it in 12 days. How long '
+                                'will B take alone?',
+             'options': ['20 days', '24 days', '16 days', '28 days'], 'ans': 1,
+             'why': 'B = 8 × 12 ÷ (12 − 8) = 96 ÷ 4 = 24 days.'},
+            {'id': 'tw03', 'q': '12 men can finish a piece of work in 18 days. How many days will 27 men take to finish '
+                                'it?',
+             'options': ['6 days', '9 days', '8 days', '10 days'], 'ans': 2,
+             'why': 'Men × days stays the same: 12 × 18 = 216 man-days, and 216 ÷ 27 = 8 days.'},
+            {'id': 'tw04', 'q': 'A is twice as efficient as B, and together they finish a job in 14 days. How long '
+                                'would A take alone?',
+             'options': ['28 days', '42 days', '18 days', '21 days'], 'ans': 3,
+             'why': 'A does 2 units a day and B 1, so the job is 3 × 14 = 42 units. A alone takes 42 ÷ 2 = 21 days.'},
+            {'id': 'tw05', 'q': 'Pipe A can fill a tank in 6 hours and pipe B can empty it in 9 hours. If both are '
+                                'opened together on an empty tank, how long will it take to fill?',
+             'options': ['18 hours', '15 hours', '12 hours', '3 hours'], 'ans': 0,
+             'why': 'Each hour: 1/6 − 1/9 = 3/18 − 2/18 = 1/18 of the tank, so 18 hours.'},
+            {'id': 'tw06', 'q': 'A can do a job in 10 days and B in 15 days. They work together for 4 days, and then A '
+                                'leaves. How many more days will B take to finish the job?',
+             'options': ['4 days', '5 days', '6 days', '3 days'], 'ans': 1,
+             'why': 'Take the job as 30 units: A does 3 a day, B 2. In 4 days they do 20 units. B does the last 10 '
+                    'units in 10 ÷ 2 = 5 days.'},
+            {'id': 'tw07', 'q': 'A, B and C can do a job in 12, 15 and 20 days respectively. How long will they take '
+                                'working together?',
+             'options': ['6 days', '4 days', '5 days', '7 days'], 'ans': 2,
+             'why': 'Job = LCM 60 units. Daily work: A 5, B 4, C 3, total 12. Time = 60 ÷ 12 = 5 days.'},
+            {'id': 'tw08', 'q': 'A alone can do a job in 6 days and B alone in 12 days. Working together they finish it '
+                                'and are paid ₹4,500. What is A\'s share?',
+             'options': ['₹2,250', '₹1,500', '₹2,500', '₹3,000'], 'ans': 3,
+             'why': 'They work the same days, so pay follows efficiency. A does 1/6 a day and B 1/12, a ratio of '
+                    '2 : 1. A gets 2/3 × 4,500 = ₹3,000.'},
+            {'id': 'tw09', 'q': '20 men working 8 hours a day finish a job in 12 days. How many days will 16 men working '
+                                '10 hours a day take to do the same job?',
+             'options': ['12 days', '10 days', '15 days', '9.6 days'], 'ans': 0,
+             'why': '20 × 8 × 12 = 1,920 man-hours. 16 men × 10 hours = 160 man-hours a day, so 1,920 ÷ 160 = '
+                    '12 days.'},
+            {'id': 'tw10', 'q': 'A finishes 2/3 of a job in 10 days. B alone can do the whole job in 20 days. How long '
+                                'will they take together to do the whole job?',
+             'options': ['9 days', '8 4/7 days', '8 days', '7 1/2 days'], 'ans': 1,
+             'why': 'A does the whole job in 10 ÷ 2/3 = 15 days. Together: 15 × 20 ÷ 35 = 300 ÷ 35 = 8 4/7 days.'},
+            {'id': 'tw11', 'q': 'A tap can fill a tank in 4 hours, but because of a leak it takes 5 hours. How long '
+                                'would the leak take to empty a full tank?',
+             'options': ['9 hours', '10 hours', '20 hours', '16 hours'], 'ans': 2,
+             'why': 'The leak empties 1/4 − 1/5 = 1/20 of the tank each hour, so it empties a full tank in '
+                    '20 hours.'},
+            {'id': 'tw12', 'q': 'A can do a job in 16 days. A works alone for 4 days, then B joins and together they '
+                                'finish the rest in 6 days. How long would B take alone?',
+             'options': ['12 days', '24 days', '20 days', '16 days'], 'ans': 3,
+             'why': 'A works 10 days in all and does 10/16 of the job. B does the other 6/16 in 6 days, which is '
+                    '1/16 a day, so B alone takes 16 days.'},
+        ],
+        'summary_hi': [
+            'कोई काम n दिन में पूरा करे तो रोज़ 1/n काम करता है; साथ में काम करने पर रोज़ का काम जोड़ें।',
+            'A अकेले a दिन, B अकेले b दिन: साथ में ab ÷ (a + b) दिन।',
+            'LCM विधि: पूरा काम = दिनों का LCM, फिर हर व्यक्ति की रोज़ की इकाइयाँ निकालें।',
+            'M₁D₁H₁ ÷ W₁ = M₂D₂H₂ ÷ W₂ (आदमी × दिन × घंटे)।',
+            'भरने वाला नल जोड़ें, खाली करने वाला नल या रिसाव घटाएं।',
         ],
     },
 ]
