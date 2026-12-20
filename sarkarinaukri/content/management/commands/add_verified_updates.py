@@ -2067,6 +2067,194 @@ RESULTS = [
             'आगे: मूल प्रमाणपत्रों की जांच के बाद संबंधित विभाग नियुक्ति पत्र जारी करेगा'
         ),
     },
+    {
+        # Source: Delhi High Court, Recruitment > Results (current), "Final Result of Despatch Rider-cum-Process
+        # Server (Open) Examination-2025", dated 17-12-2026, 13 pages, signed by the Registrar General
+        # (delhihighcourt.nic.in/files/2026-12/recuritment/final_result_process_server.pdf). 170 candidates listed;
+        # 12 "Recommended for appointment"; max marks 265 = prelims 100 + scooty road test 75 + motorcycle road test
+        # 75 + interview 15; note 1 on 'Pass' candidates. Category split not given here (scan, OCR unreliable).
+        'slug': 'delhi-hc-despatch-rider-process-server-result',
+        'exam_name': 'Delhi High Court Despatch Rider-cum-Process Server Final Result 2025 Exam (17 Dec 2026)',
+        'organization': 'delhi-high-court',
+        'category': 'state-psc',
+        'exam_year': 2025,
+        'result_date': datetime.date(2026, 12, 17),
+        'total_posts': 12,
+        'result_pdf_link': 'https://delhihighcourt.nic.in/files/2026-12/recuritment/final_result_process_server.pdf',
+        'meta_description': (
+            'Delhi High Court Despatch Rider-cum-Process Server (Open) Exam 2025 final result of 17 Dec 2026: 12 '
+            'recommended. Marks scheme and what Pass means.'
+        ),
+        'description': (
+            'The Delhi High Court has published the final result of the Despatch Rider-cum-Process Server (Open) '
+            'Examination 2025. The result is dated 17 December 2026 and signed by the Registrar General, and it is '
+            'on the High Court website under Recruitment > Results.\n\n'
+            'Who is in the list: the 13-page result lists 170 candidates by roll number, with their marks in each '
+            'stage and a remark. 12 candidates are marked "Recommended for appointment", each against a vacancy of '
+            'a stated category. Others are marked "Pass", "Not shortlisted for document verification", or absent '
+            'in the skill tests or interview.\n\n'
+            'How the marks add up: the total is out of 265 marks. The preliminary exam carries 100 marks, the skill '
+            'test on a scooty in real road traffic 75, the skill test on a motorcycle in real road traffic 75, and '
+            'the interview 15.\n\n'
+            'What "Pass" means: according to note 1 of the result, conditions written against a "Pass" remark have '
+            'to be met only if the High Court writes to the candidate, if and when their candidature is considered '
+            'for filling the existing vacancies. So a "Pass" is not an offer of appointment.\n\n'
+            'Recommended candidates: some recommendations are subject to producing documents, such as certificates '
+            'for Class 12 and graduation. Watch for a letter from the High Court and keep your original documents '
+            'ready.\n\n'
+            'Earlier stages of this exam: the skill test result was published on 15 September 2026 (tests held on '
+            '23 and 30 August 2026), and the list of candidates shortlisted for document verification on 14 October '
+            '2026.'
+        ),
+        'summary_hi': (
+            'परीक्षा: दिल्ली हाईकोर्ट डिस्पैच राइडर-कम-प्रोसेस सर्वर (ओपन) परीक्षा 2025\n'
+            'अंतिम परिणाम: 17 दिसंबर 2026, रजिस्ट्रार जनरल द्वारा जारी\n'
+            'सूची: 170 अभ्यर्थी; 12 की नियुक्ति के लिए अनुशंसा\n'
+            'अंक: कुल 265 = प्रारंभिक परीक्षा 100 + स्कूटी टेस्ट 75 + मोटरसाइकिल टेस्ट 75 + साक्षात्कार 15\n'
+            '"Pass" का अर्थ नियुक्ति का प्रस्ताव नहीं है; रिक्तियां भरते समय ही हाईकोर्ट संपर्क करेगा'
+        ),
+    },
+    {
+        # Source: SSC notice No. E/37/2026-C-2 Section dated 15.12.2026, "Sub-Inspector in Delhi Police and CAPFs
+        # Examination, 2026 (Paper-I): Uploading of Tentative Answer Keys along with Candidates' Response Sheet(s)"
+        # (ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/SICPO_2026_P1_Tentative_asnwer_key_15122026.pdf):
+        # CBE 23.11-28.11.2026 and 02.12.2026; challenges 15.12.2026 6 PM to 18.12.2026 6 PM, Rs 50 per question.
+        'slug': 'ssc-si-dp-capf-2026-paper-1-answer-key',
+        'exam_name': 'SSC SI Delhi Police and CAPFs 2026 Paper-I Answer Key (Challenge Window Closed 18 Dec)',
+        'organization': 'ssc',
+        'category': 'police',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 15),
+        'total_posts': None,
+        'result_pdf_link': 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/'
+                           'SICPO_2026_P1_Tentative_asnwer_key_15122026.pdf',
+        'meta_description': (
+            'SSC SI in Delhi Police and CAPFs 2026 Paper-I tentative answer key and response sheets: challenges ran '
+            '15 to 18 Dec at Rs 50 a question. What next.'
+        ),
+        'description': (
+            'The Staff Selection Commission (SSC) published the tentative answer keys and candidates\' response '
+            'sheets for Paper-I of the Sub-Inspector in Delhi Police and CAPFs Examination 2026 on 15 December 2026.'
+            '\\n\\n'
+            'About the exam: Paper-I was a computer based exam held from 23 to 28 November 2026 and on 2 December '
+            '2026 (the re-exam for one shift) at centres across the country.\\n\\n'
+            'Challenge window (now closed): candidates could log in on ssc.gov.in with their Registration Number and '
+            'password and challenge answers from 6:00 pm on 15 December to 6:00 pm on 18 December 2026, paying Rs 50 '
+            'for each question challenged. SSC said it would not accept challenges after that time or by any other '
+            'mode, and that the response sheets and keys would not be available after the window closed.\\n\\n'
+            'Things to know about the key: in the challenge module the order of questions and options is the same '
+            'for everyone in a shift, so it may differ from what you saw in the exam, but your own selected answers '
+            'are shown correctly. Challenges could be raised only in the language in which you took the exam. If you '
+            'saved the question paper, SSC says it is for your personal use and self-analysis only.\\n\\n'
+            'What next: SSC will review the challenges, finalise the key and then declare the Paper-I result, which '
+            'decides who goes on to the physical tests (PST/PET). Check ssc.gov.in for the result notice.'
+        ),
+        'summary_hi': (
+            'परीक्षा: SSC दिल्ली पुलिस और CAPF में सब-इंस्पेक्टर परीक्षा 2026, पेपर-I\\n'
+            'परीक्षा: 23 से 28 नवंबर 2026 और 2 दिसंबर 2026 (CBT)\\n'
+            'उत्तर कुंजी: 15 दिसंबर 2026 को जारी, रिस्पॉन्स शीट के साथ\\n'
+            'आपत्ति: 15 दिसंबर शाम 6 बजे से 18 दिसंबर 2026 शाम 6 बजे तक, ₹50 प्रति प्रश्न (अब बंद)\\n'
+            'आगे: अंतिम उत्तर कुंजी के बाद पेपर-I का परिणाम, फिर PST/PET'
+        ),
+    },
+    {
+        # Source: SSC write-up File No. E/20/2024-C-2 Section, "Multi Tasking (Non-Technical) Staff, and Havaldar
+        # (CBIC & CBN) Examination, 2025: Declaration of First Round of Tentative Allocation (FRTA)", notice board
+        # entry of 18.12.2026 (ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/result_writeup_18122026.pdf):
+        # CBE 04.02-20.02.2026; Havaldar PET/PST 6534 appeared, 6374 qualified; vacancies MTS 6588 (18-25) + 977
+        # (18-27) = 7565, Havaldar 1018; shortlisted for IV: MTS 7565, Havaldar 988; qualifying marks UR 30%,
+        # OBC/EWS 25%, others 20%; withheld 491, not processed 33, sealed cover 19; sliding/IV at regional office
+        # cities, schedule later; final keys and marks after final result.
+        'slug': 'ssc-mts-havaldar-2025-frta-result',
+        'exam_name': 'SSC MTS and Havaldar 2025 Result: First Round of Allocation (FRTA), 7565 MTS and 988 Havaldar',
+        'organization': 'ssc',
+        'category': 'ssc-central',
+        'exam_year': 2025,
+        'result_date': datetime.date(2026, 12, 18),
+        'total_posts': 8583,
+        'result_pdf_link': 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/'
+                           'result_writeup_18122026.pdf',
+        'meta_description': (
+            'SSC MTS and Havaldar 2025 first round of tentative allocation (18 Dec 2026): 7565 MTS and 988 Havaldar '
+            'shortlisted for identity verification.'
+        ),
+        'description': (
+            'The Staff Selection Commission (SSC) has declared the First Round of Tentative Allocation (FRTA) for the '
+            'Multi Tasking (Non-Technical) Staff and Havaldar (CBIC and CBN) Examination 2025. The notice was put on '
+            'the SSC notice board on 18 December 2026.\\n\\n'
+            'Who is shortlisted: 7,565 candidates for MTS and 988 for Havaldar have been provisionally shortlisted '
+            'for identity verification in this first round. Vacancies are 7,565 for MTS (6,588 in the 18 to 25 '
+            'years age group and 977 in the 18 to 27 years group) and 1,018 for Havaldar, so 8,583 in all. Separate '
+            'state-wise and category-wise cut-offs were fixed for the two MTS age groups, and candidates eligible '
+            'for both were first considered in the 18 to 25 group.\\n\\n'
+            'How selection was made: the exam was held from 4 to 20 February 2026, and marks were normalised '
+            'because it ran in several shifts. Selection is on Session-II marks. For Havaldar, candidates also had '
+            'to pass the physical tests held by CBIC: 6,534 appeared and 6,374 qualified. To be considered, '
+            'candidates needed at least 30% in each session (UR), 25% (OBC and EWS) or 20% (others). Candidates '
+            'were considered only for the posts and states they chose in the application.\\n\\n'
+            'Sliding and identity verification: SSC has introduced a sliding mechanism so that seats left by absent '
+            'candidates can be filled. Identity verification and sliding will be held in the cities of the SSC '
+            'regional offices, and the schedule will be put on ssc.gov.in. Anyone who does not attend in person '
+            'will be treated as absent and left out of the final result.\\n\\n'
+            'Other points: the results of 491 candidates are withheld for suspected malpractice, 33 were not '
+            'processed because of cancellation or debarment, and 19 are in sealed cover because of court cases. '
+            'Ties were broken by General Awareness marks in Session-II, then Session-I marks, then age (older '
+            'first). Final answer keys and marks will be published after the final result. The PDF has the '
+            'state-wise and category-wise cut-offs and roll number lists.'
+        ),
+        'summary_hi': (
+            'परीक्षा: SSC मल्टी टास्किंग (नॉन-टेक्निकल) स्टाफ और हवलदार (CBIC और CBN) परीक्षा 2025\\n'
+            'घोषणा: पहला अस्थायी आवंटन (FRTA), 18 दिसंबर 2026\\n'
+            'चयनित (पहचान सत्यापन के लिए): MTS 7,565 और हवलदार 988\\n'
+            'रिक्तियां: MTS 7,565 (18-25 आयु वर्ग 6,588, 18-27 आयु वर्ग 977), हवलदार 1,018\\n'
+            'अगला चरण: क्षेत्रीय कार्यालय शहरों में स्लाइडिंग/पहचान सत्यापन; न आने पर अंतिम परिणाम से बाहर\\n'
+            'रोके गए परिणाम: 491 (संदिग्ध अनुचित साधन), 19 सीलबंद (कोर्ट केस)'
+        ),
+    },
+    {
+        # Source: SSC write-up No. HQ-C11017/3/2025-C-1 (E-12770), "Declaration of Final Result of Combined Hindi
+        # Translators Examination, 2025", notice board entry of 14.12.2026
+        # (ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final Result_Write-Up_CHTE_2025_14122026.pdf):
+        # FRTA 05.11.2026, IV 18.11.2026 physical; FIX 274, FLOAT 228, new allocation 30 = 532; recommended UR 228,
+        # SC 82, ST 38, OBC 137, EWS 47 = 532; OH 3, HH 2, VH 5, PwD-Others 2; posts J01-J23 etc. (para 7).
+        'slug': 'ssc-chte-2025-final-result',
+        'exam_name': 'SSC Combined Hindi Translators Exam 2025 Final Result: 532 Recommended',
+        'organization': 'ssc',
+        'category': 'ssc-central',
+        'exam_year': 2025,
+        'result_date': datetime.date(2026, 12, 14),
+        'total_posts': 532,
+        'result_pdf_link': 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/'
+                           'Final%20Result_Write-Up_CHTE_2025_14122026.pdf',
+        'meta_description': (
+            'SSC Combined Hindi Translators Exam 2025 final result (14 Dec 2026): 532 recommended for Junior '
+            'Translator and similar Group B posts, by category.'
+        ),
+        'description': (
+            'The Staff Selection Commission (SSC) has declared the final result of the Combined Hindi Translators '
+            'Examination (CHTE) 2025. The notice was put on the SSC notice board on 14 December 2026.\\n\\n'
+            'How many: 532 candidates have been provisionally recommended against 532 vacancies: UR 228, SC 82, '
+            'ST 38, OBC 137 and EWS 47. The total includes 27 EWS, 7 SC and 72 OBC candidates who qualified at the '
+            'unreserved standard. Among persons with disabilities, 3 OH, 2 HH, 5 VH and 2 PwD-Others candidates are '
+            'recommended.\\n\\n'
+            'How the final list was made: SSC first declared the First Round of Tentative Allocation on 5 November '
+            '2026. Identity verification was held in person on 18 November 2026, where each selected candidate chose '
+            'to FIX (keep the allotted post) or FLOAT (stay in the running for a better choice). 274 chose fix and '
+            '228 float, and 30 seats left by absent candidates were given to others. Anyone who did not attend was '
+            'treated as absent and left out. Posts were allotted on merit and the post preferences given online.\\n\\n'
+            'Posts: the recommendations are for Junior Translator, Junior Hindi Translator and similar Group B posts '
+            'in central ministries and offices such as the Ministry of Defence, CBIC, CBDT, the Central Passport '
+            'Office, the Railway Board and TRAI. The PDF gives the post codes, the departments and the marks of the '
+            'last selected candidate in each post and category.'
+        ),
+        'summary_hi': (
+            'परीक्षा: SSC संयुक्त हिंदी अनुवादक परीक्षा (CHTE) 2025\\n'
+            'अंतिम परिणाम: 14 दिसंबर 2026\\n'
+            'अनुशंसित: कुल 532 (UR 228, SC 82, ST 38, OBC 137, EWS 47)\\n'
+            'दिव्यांग: OH 3, HH 2, VH 5, अन्य 2\\n'
+            'प्रक्रिया: पहला आवंटन 5 नवंबर, पहचान सत्यापन 18 नवंबर 2026 (FIX 274, FLOAT 228, नया आवंटन 30)'
+        ),
+    },
 ]
 
 
@@ -2963,7 +3151,8 @@ class Command(BaseCommand):
                                     ('seb-gujarat', 'State Examination Board (SEB), Gujarat', 'https://www.sebexam.org'),
                                     ('cisf', 'Central Industrial Security Force (CISF)', 'https://cisfrectt.cisf.gov.in'),
                                     ('cwc', 'Central Warehousing Corporation (CWC)', 'https://cwceportal.com'),
-                                    ('ossc', 'Odisha Staff Selection Commission (OSSC)', 'https://www.ossc.gov.in')]:
+                                    ('ossc', 'Odisha Staff Selection Commission (OSSC)', 'https://www.ossc.gov.in'),
+                                    ('delhi-high-court', 'Delhi High Court', 'https://delhihighcourt.nic.in')]:
             if not Organization.objects.filter(slug=slug).exists() and \
                     not Organization.objects.filter(name__iexact=name).exists():
                 Organization.objects.create(slug=slug, name=name, website=website)
