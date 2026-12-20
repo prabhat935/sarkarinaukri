@@ -1,0 +1,139 @@
+{% extends "base.html" %}
+{% load lang %}
+
+{% block title %}Free SSC CGL Tier-I Mock Test, 2026 Pattern - Sarkari Naukri{% endblock %}
+{% block meta_description %}Free SSC CGL Tier-I mock test on the 2026 pattern: 100 questions in four sections, 15 minutes each, 2 marks right and 0.50 cut for wrong, with a full score card and explanations.{% endblock %}
+{% block og_title %}Free SSC CGL Tier-I Mock Test (2026 pattern){% endblock %}
+{% block og_description %}100 questions, four 15-minute sections, negative marking and a full score card with explanations. Free, no sign-up.{% endblock %}
+{% block body_class %}page-prep{% endblock %}
+
+{% block extra_css %}{% include "content/includes/cgl_assets.html" %}
+<style>
+.cm-list { display: grid; gap: 12px; }
+.cm-card { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 16px 18px; }
+.cm-card h3 { margin: 0 0 4px; font-size: 18px; }
+.cm-card p { margin: 0; color: #475569; font-size: 14px; }
+.cm-card .cq-btn { margin-left: auto; }
+.cm-last { font-size: 13px; color: #334155; margin-top: 4px !important; }
+.cm-hist td:last-child, .cm-hist th:last-child { text-align: right; }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="page-wrapper cq">
+    <div class="page-hero">
+        <div class="container">
+            <div class="page-hero-icon"><i class="fas fa-stopwatch"></i></div>
+            <div class="page-hero-body">
+                <nav class="page-hero-eyebrow">
+                    <a href="/">{% t "Home" %}</a>
+                    <span class="sep">&rsaquo;</span>
+                    <a href="{% url 'preparation_index' %}">{% t "Preparation" %}</a>
+                    <span class="sep">&rsaquo;</span>
+                    <span class="current">{% t "CGL Mock Test" %}</span>
+                </nav>
+                <h1 class="page-hero-title">SSC CGL Tier-I Mock Test: full length, timed, free</h1>
+                <p class="page-hero-sub">100 {% t "questions" %} &middot; 200 {% t "marks" %} &middot; 60 {% t "minutes" %} &middot; {% t "no sign-up" %}</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="list-section">
+        <div class="container">
+            <p class="cq-lead">Practice pages teach one topic at a time. A mock test checks something different: whether you can
+            keep your speed and accuracy for a full hour, under the same section timers and negative marking as the real
+            Tier-I. Every question here is written for this site, and each one has a short explanation in the score card.</p>
+
+            <h2 class="cq-h2">{% t "Mock tests" %}</h2>
+            <div class="cm-list">
+                {% for m in mocks %}
+                <div class="cm-card" data-mock="{{ m.slug }}">
+                    <div>
+                        <h3>{{ m.name }}</h3>
+                        <p>{{ m.total }} {% t "questions" %}: {% for s in m.sections %}{{ s.name }} ({{ s.count }}){% if not forloop.last %}, {% endif %}{% endfor %}</p>
+                        <p class="cm-last" hidden></p>
+                    </div>
+                    <a class="cq-btn" href="{% url 'cgl_mock_test' m.slug %}">{% t "Start the test" %}</a>
+                </div>
+                {% endfor %}
+            </div>
+
+            <h2 class="cq-h2">{% t "Exam pattern" %}: Tier-I</h2>
+            <div class="cq-wrap">
+                <table class="cq-table">
+                    <thead><tr><th>Section</th><th>Questions</th><th>Marks</th><th>Time</th></tr></thead>
+                    <tbody>
+                        {% for s in mocks.0.sections %}
+                        <tr><td>{{ forloop.counter }}. {{ s.name }}</td><td>{{ s.count }}</td><td>50</td><td>{{ minutes }} minutes</td></tr>
+                        {% endfor %}
+                        <tr><th>Total</th><th>100</th><th>200</th><th>60 minutes</th></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="cq-note">Each right answer gets {{ mark_right }} marks and each wrong answer loses {{ mark_wrong }} marks.
+            A question you leave gets nothing and loses nothing. As in the real exam, each section has its own
+            {{ minutes }}-minute timer: when it runs out the section closes and the next one opens, and you cannot go back to
+            a closed section. Source: <a href="{{ notice.url }}" rel="noopener" target="_blank">{{ notice.name }}</a> (SSC, {{ notice.date }}), para 13.8.</p>
+
+            <h2 class="cq-h2">{% t "How to get the most from a mock" %}</h2>
+            <div class="cq-box cq-tip">
+                <ul>
+                    <li>Sit it in one go, in a quiet place, with a pen and rough paper. Pausing the tab does not pause the timer.</li>
+                    <li>Do not guess blindly. With 0.50 cut per wrong answer, a pure guess among four options loses marks on average;
+                        a guess after you have ruled out two options gains on average.</li>
+                    <li>Use <b>Mark for review</b> on questions you want to come back to within the same section.</li>
+                    <li>After the test, spend as long on the score card as on the test. Read every wrong and skipped question, then
+                        practise that topic on the <a href="{% url 'cgl_quant_index' %}">maths</a> or
+                        <a href="{% url 'cgl_reasoning_index' %}">reasoning</a> pages.</li>
+                    <li>Look at the time used per section. A section where you ran out of time needs speed work; a section with many
+                        wrong answers needs concept work.</li>
+                </ul>
+            </div>
+
+            <div id="cm-history-wrap" hidden>
+                <h2 class="cq-h2">{% t "Your past attempts" %}</h2>
+                <div class="cq-wrap">
+                    <table class="cq-table cm-hist">
+                        <thead><tr><th>Date</th><th>Test</th><th>Right / Wrong / Left</th><th>Score of 200</th></tr></thead>
+                        <tbody id="cm-history"></tbody>
+                    </table>
+                </div>
+                <p class="cq-note">Saved only in this browser. SSC normalises scores across shifts, so your real marks can differ
+                from a raw score; compare your own attempts with each other.</p>
+            </div>
+
+            <p class="cq-note" style="margin-top:24px">The questions are practice questions in the style of the syllabus, not
+            questions from any SSC paper. For the official notice, syllabus and dates, see <a href="https://ssc.gov.in" rel="noopener" target="_blank">ssc.gov.in</a>.</p>
+        </div>
+    </section>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+(function () {
+    var hist = [];
+    try { hist = JSON.parse(localStorage.getItem('sn_cglm_v1') || '{}').h || []; } catch (e) {}
+    if (!hist.length) return;
+    function fmt(n) { return (Math.round(n * 100) / 100).toString(); }
+    var body = document.getElementById('cm-history');
+    hist.slice().reverse().slice(0, 20).forEach(function (a) {
+        var tr = document.createElement('tr');
+        [a.date, a.name, a.right + ' / ' + a.wrong + ' / ' + a.left, fmt(a.score)].forEach(function (v) {
+            var td = document.createElement('td'); td.textContent = v; tr.appendChild(td);
+        });
+        body.appendChild(tr);
+    });
+    document.getElementById('cm-history-wrap').hidden = false;
+    document.querySelectorAll('.cm-card').forEach(function (card) {
+        var mine = hist.filter(function (a) { return a.slug === card.dataset.mock; });
+        if (!mine.length) return;
+        var best = Math.max.apply(null, mine.map(function (a) { return a.score; }));
+        var p = card.querySelector('.cm-last');
+        p.textContent = 'Attempts: ' + mine.length + ' · best ' + fmt(best) + ' / 200 · last ' + fmt(mine[mine.length - 1].score);
+        p.hidden = false;
+        card.querySelector('.cq-btn').textContent = 'Take it again';
+    });
+})();
+</script>
+{% endblock %}

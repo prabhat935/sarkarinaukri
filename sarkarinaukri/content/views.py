@@ -801,3 +801,46 @@ def cgl_daily(request, subject):
         'topics': data.TOPICS,
         'questions_json': _cgl_questions_json(data.TOPICS),
     })
+
+
+def _cgl_mock_summary(mock):
+    return {
+        'slug': mock['slug'], 'name': mock['name'],
+        'sections': [{'key': s['key'], 'name': s['name'], 'count': len(s['questions'])} for s in mock['sections']],
+        'total': sum(len(s['questions']) for s in mock['sections']),
+    }
+
+
+def cgl_mock_index(request):
+    """SSC CGL Tier-I full mock tests: the pattern, how to use a mock, and the list."""
+    from .cgl_quant import NOTICE
+    from . import cgl_mocks
+    return render(request, 'content/cgl_mock_index.html', {
+        'mocks': [_cgl_mock_summary(m) for m in cgl_mocks.MOCKS],
+        'notice': NOTICE,
+        'minutes': cgl_mocks.SECTION_MINUTES,
+        'mark_right': cgl_mocks.MARK_RIGHT,
+        'mark_wrong': cgl_mocks.MARK_WRONG,
+    })
+
+
+def cgl_mock_test(request, slug):
+    """One timed mock test. The exam runs in the browser; nothing is sent to the server."""
+    import json
+    from django.http import Http404
+    from . import cgl_mocks
+    mock = cgl_mocks.MOCKS_BY_SLUG.get(slug)
+    if mock is None:
+        raise Http404('No such mock test')
+    data = {
+        'slug': mock['slug'], 'name': mock['name'],
+        'minutes': cgl_mocks.SECTION_MINUTES, 'right': cgl_mocks.MARK_RIGHT, 'wrong': cgl_mocks.MARK_WRONG,
+        'sections': [{'key': s['key'], 'name': s['name'], 'questions': s['questions']} for s in mock['sections']],
+    }
+    return render(request, 'content/cgl_mock_test.html', {
+        'mock': _cgl_mock_summary(mock),
+        'mock_json': json.dumps(data, ensure_ascii=False).replace('<', '\\u003c'),
+        'minutes': cgl_mocks.SECTION_MINUTES,
+        'mark_right': cgl_mocks.MARK_RIGHT,
+        'mark_wrong': cgl_mocks.MARK_WRONG,
+    })

@@ -28,6 +28,8 @@ urlpatterns = [
     path('preparation/ssc/cgl-reasoning/', views.cgl_index, {'subject': 'reasoning'}, name='cgl_reasoning_index'),
     path('preparation/ssc/cgl-reasoning/daily-quiz/', views.cgl_daily, {'subject': 'reasoning'}, name='cgl_reasoning_daily'),
     path('preparation/ssc/cgl-reasoning/<slug:topic>/', views.cgl_topic, {'subject': 'reasoning'}, name='cgl_reasoning_topic'),
+    path('preparation/ssc/cgl-mock/', views.cgl_mock_index, name='cgl_mock_index'),
+    path('preparation/ssc/cgl-mock/<slug:slug>/', views.cgl_mock_test, name='cgl_mock_test'),
     path('preparation/<slug:slug>/', views.preparation_hub, name='preparation_hub'),
     path('preparation/<slug:slug>/study-plan/', views.study_plan, name='study_plan'),
 ]
