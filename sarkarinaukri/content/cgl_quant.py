@@ -83,7 +83,8 @@ TOPICS = [
         'name': 'Percentage',
         'name_hi': 'प्रतिशत',
         'tutorial': 'percentages-government-exams-practice',
-        'title': 'SSC CGL Percentage Practice: Rules, Shortcuts, Traps and 13 Questions',
+        'h1': 'SSC CGL Percentage Practice: Rules, Shortcuts, Traps and 13 Questions',
+        'title': 'SSC CGL Percentage: Rules and 13 Practice Questions',
         'meta': 'SSC CGL percentage practice: must-know rules, fraction shortcuts, common traps and 13 exam-level '
                 'questions with instant answers and explanations.',
         'why': 'Percentage is named on its own in the SSC CGL syllabus, and it is also the working underneath '
@@ -191,7 +192,8 @@ TOPICS = [
         'name': 'Profit, Loss and Discount',
         'name_hi': 'लाभ, हानि और छूट',
         'tutorial': 'profit-loss-discount-government-exams-practice',
-        'title': 'SSC CGL Profit, Loss and Discount Practice: Rules, Traps and 12 Questions',
+        'h1': 'SSC CGL Profit, Loss and Discount Practice: Rules, Traps and 12 Questions',
+        'title': 'SSC CGL Profit and Loss: 12 Practice Questions',
         'meta': 'SSC CGL profit, loss and discount practice: CP, SP and MP rules, successive discounts, false weights '
                 'and 12 exam-level questions with explanations.',
         'why': 'Profit and loss and discount are both listed in the SSC CGL syllabus, and they are really '
@@ -290,7 +292,8 @@ TOPICS = [
         'name': 'Ratio, Proportion and Partnership',
         'name_hi': 'अनुपात, समानुपात और साझेदारी',
         'tutorial': 'ratio-proportion-government-exams-practice',
-        'title': 'SSC CGL Ratio and Proportion Practice: Rules, Partnership and 12 Questions',
+        'h1': 'SSC CGL Ratio and Proportion Practice: Rules, Partnership and 12 Questions',
+        'title': 'SSC CGL Ratio and Proportion: 12 Practice Questions',
         'meta': 'SSC CGL ratio, proportion and partnership practice: parts method, combining ratios, ages, coins '
                 'and 12 exam-level questions with explanations.',
         'why': 'Ratio and proportion and partnership business are both in the SSC CGL syllabus, and the same '
@@ -386,7 +389,8 @@ TOPICS = [
         'name': 'Averages',
         'name_hi': 'औसत',
         'tutorial': 'average-government-exams-practice',
-        'title': 'SSC CGL Averages Practice: Rules, Shortcuts, Traps and 12 Questions',
+        'h1': 'SSC CGL Averages Practice: Rules, Shortcuts, Traps and 12 Questions',
+        'title': 'SSC CGL Averages: Rules and 12 Practice Questions',
         'meta': 'SSC CGL averages practice: sum and count rules, replacement and new-member shortcuts, average speed '
                 'and 12 questions with explanations.',
         'why': 'Averages are named in the SSC CGL syllabus, and the same idea appears inside data interpretation, '
@@ -492,7 +496,8 @@ TOPICS = [
         'name': 'Simple and Compound Interest',
         'name_hi': 'साधारण और चक्रवृद्धि ब्याज',
         'tutorial': 'simple-compound-interest-government-exams',
-        'title': 'SSC CGL Simple and Compound Interest Practice: Formulas, Traps and 12 Questions',
+        'h1': 'SSC CGL Simple and Compound Interest Practice: Formulas, Traps and 12 Questions',
+        'title': 'SSC CGL Interest (SI and CI): 12 Practice Questions',
         'meta': 'SSC CGL simple and compound interest practice: formulas, CI minus SI shortcuts, half-yearly rates '
                 'and 12 questions with explanations.',
         'why': 'Interest (simple and compound) is in the SSC CGL syllabus. Compound interest is really successive '
@@ -587,7 +592,8 @@ TOPICS = [
         'name': 'Time and Work',
         'name_hi': 'समय और कार्य',
         'tutorial': 'time-and-work-government-exams-practice',
-        'title': 'SSC CGL Time and Work Practice: LCM Method, Pipes and 12 Questions',
+        'h1': 'SSC CGL Time and Work Practice: LCM Method, Pipes and 12 Questions',
+        'title': 'SSC CGL Time and Work: 12 Practice Questions',
         'meta': 'SSC CGL time and work practice: per-day rates, the LCM method, men-days-hours, pipes and leaks, '
                 'and 12 questions with explanations.',
         'why': 'Time and work is in the SSC CGL syllabus, and pipes-and-cisterns questions use exactly the same '

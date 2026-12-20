@@ -187,6 +187,9 @@ HI = {
     'Study Plan': 'अध्ययन योजना',
     # SSC CGL maths practice
     'CGL Maths': 'CGL गणित',
+    'CGL Reasoning': 'CGL रीज़निंग',
+    'Exam pattern': 'परीक्षा पैटर्न',
+    'More practice': 'और अभ्यास',
     'Daily Quiz': 'दैनिक क्विज़',
     'practice questions': 'अभ्यास प्रश्न',
     'Must-know rules': 'ज़रूरी नियम',

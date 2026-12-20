@@ -696,7 +696,46 @@ def study_plan(request, slug):
     })
 
 
-# ---- SSC CGL Quantitative Aptitude practice (pilot) ----
+# ---- SSC CGL practice by subject (maths and reasoning) ----
+
+CGL_SUBJECTS = {
+    'quant': {
+        'module': 'content.cgl_quant',
+        'index_url': 'cgl_quant_index', 'topic_url': 'cgl_quant_topic', 'daily_url': 'cgl_quant_daily',
+        'state_key': 's', 'icon': 'fa-calculator', 'crumb': 'CGL Maths', 'short': 'CGL Maths practice',
+        'lower': 'maths',
+        'page_title': 'SSC CGL Maths Syllabus and Topic-wise Practice',
+        'og_title': 'SSC CGL Maths Syllabus and Practice',
+        'meta': 'SSC CGL Quantitative Aptitude syllabus from the official 2026 notice, topic by topic, with '
+                'practice questions, a daily quiz and progress tracking.',
+        'h1': 'SSC CGL Maths: Syllabus and Practice, Topic by Topic',
+        'sub': 'Quantitative Aptitude (Tier-I) and Mathematical Abilities (Tier-II)',
+        'source_paras': 'para 13.10.3 for Tier-I and para 13.11.1 for Tier-II',
+        'daily_title': 'SSC CGL Daily Maths Quiz',
+    },
+    'reasoning': {
+        'module': 'content.cgl_reasoning',
+        'index_url': 'cgl_reasoning_index', 'topic_url': 'cgl_reasoning_topic', 'daily_url': 'cgl_reasoning_daily',
+        'state_key': 's_reasoning', 'icon': 'fa-brain', 'crumb': 'CGL Reasoning', 'short': 'CGL Reasoning practice',
+        'lower': 'reasoning',
+        'page_title': 'SSC CGL Reasoning Syllabus and Topic-wise Practice',
+        'og_title': 'SSC CGL Reasoning Syllabus and Practice',
+        'meta': 'SSC CGL General Intelligence and Reasoning syllabus from the official 2026 notice, with topic '
+                'practice, a daily quiz and progress tracking.',
+        'h1': 'SSC CGL Reasoning: Syllabus and Practice, Topic by Topic',
+        'sub': 'General Intelligence and Reasoning (Tier-I) and Reasoning (Tier-II)',
+        'source_paras': 'para 13.10.1 for Tier-I and para 13.11.2 for Tier-II',
+        'daily_title': 'SSC CGL Daily Reasoning Quiz',
+    },
+}
+
+
+def _cgl(subject):
+    import importlib
+    subj = CGL_SUBJECTS[subject]
+    other = next(v for k, v in CGL_SUBJECTS.items() if k != subject)
+    return subj, other, importlib.import_module(subj['module'])
+
 
 def _cgl_questions_json(topics):
     """Questions for the browser: id, topic, text, options, answer, explanation."""
@@ -708,38 +747,42 @@ def _cgl_questions_json(topics):
     ], ensure_ascii=False).replace('<', '\\u003c')
 
 
-def cgl_quant_index(request):
-    """SSC CGL Quant syllabus tree, from the official notice, with practice links."""
-    from .cgl_quant import SYLLABUS, TOPICS, PATTERN, NOTICE
-    tutorial_slugs = {item[2] for _, items in SYLLABUS for item in items if item[2]}
+def cgl_index(request, subject):
+    """Official syllabus for one CGL subject as a checklist, with practice links."""
+    subj, other, data = _cgl(subject)
+    from .cgl_quant import NOTICE
+    tutorial_slugs = {item[2] for _, items in data.SYLLABUS for item in items if item[2]}
     tutorials = {a.slug: a for a in _hub_articles(sorted(tutorial_slugs))}
     groups = []
-    for name, items in SYLLABUS:
+    for name, items in data.SYLLABUS:
         groups.append((name, [
             {'label': label, 'page': page, 'tutorial': tutorials.get(tut), 'note': note}
             for label, page, tut, note in items
         ]))
-    return render(request, 'content/cgl_quant_index.html', {
+    return render(request, 'content/cgl_index.html', {
+        'subj': subj, 'other': other,
         'groups': groups,
-        'topics': TOPICS,
-        'pattern': PATTERN,
+        'topics': data.TOPICS,
+        'pattern': data.PATTERN,
         'notice': NOTICE,
-        'question_count': sum(len(t['questions']) for t in TOPICS),
+        'question_count': sum(len(t['questions']) for t in data.TOPICS),
     })
 
 
-def cgl_quant_topic(request, topic):
+def cgl_topic(request, subject, topic):
     """One practice topic: rules, shortcuts, traps, worked examples and a question set."""
     from django.http import Http404
-    from .cgl_quant import TOPICS, TOPICS_BY_SLUG, NOTICE
-    t = TOPICS_BY_SLUG.get(topic)
+    from .cgl_quant import NOTICE
+    subj, other, data = _cgl(subject)
+    t = data.TOPICS_BY_SLUG.get(topic)
     if t is None:
         raise Http404('No such practice topic')
     tutorial = _hub_articles([t['tutorial']])
-    return render(request, 'content/cgl_quant_topic.html', {
+    return render(request, 'content/cgl_topic.html', {
+        'subj': subj, 'other': other,
         'topic': t,
         'tutorial': tutorial[0] if tutorial else None,
-        'other_topics': [o for o in TOPICS if o['slug'] != topic],
+        'other_topics': [o for o in data.TOPICS if o['slug'] != topic],
         'notice': NOTICE,
         'questions': [
             {**q, 'lettered': list(zip('ABCD', q['options'])), 'letter': 'ABCD'[q['ans']],
@@ -749,12 +792,12 @@ def cgl_quant_topic(request, topic):
     })
 
 
-def cgl_quant_daily(request):
+def cgl_daily(request, subject):
     """Daily 10-question quiz. The browser picks the questions for the day,
     mixing today's topic with questions due for revision."""
-    from .cgl_quant import TOPICS
-    return render(request, 'content/cgl_quant_daily.html', {
-        'topics': TOPICS,
-        'questions_json': _cgl_questions_json(TOPICS),
-        'question_count': sum(len(t['questions']) for t in TOPICS),
+    subj, other, data = _cgl(subject)
+    return render(request, 'content/cgl_daily.html', {
+        'subj': subj, 'other': other,
+        'topics': data.TOPICS,
+        'questions_json': _cgl_questions_json(data.TOPICS),
     })

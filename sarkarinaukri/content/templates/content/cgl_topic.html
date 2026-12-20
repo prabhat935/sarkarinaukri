@@ -7,13 +7,13 @@
 {% block og_description %}{{ topic.meta }}{% endblock %}
 {% block body_class %}page-prep{% endblock %}
 
-{% block extra_css %}{% include "content/includes/cgl_quant_assets.html" %}{% endblock %}
+{% block extra_css %}{% include "content/includes/cgl_assets.html" %}{% endblock %}
 
 {% block content %}
 <div class="page-wrapper cq">
     <div class="page-hero">
         <div class="container">
-            <div class="page-hero-icon"><i class="fas fa-percent"></i></div>
+            <div class="page-hero-icon"><i class="fas {{ subj.icon }}"></i></div>
             <div class="page-hero-body">
                 <nav class="page-hero-eyebrow">
                     <a href="/">{% t "Home" %}</a>
@@ -22,19 +22,19 @@
                     <span class="sep">&rsaquo;</span>
                     <a href="{% url 'preparation_hub' 'ssc' %}">SSC</a>
                     <span class="sep">&rsaquo;</span>
-                    <a href="{% url 'cgl_quant_index' %}">{% t "CGL Maths" %}</a>
+                    <a href="{% url subj.index_url %}">{% t subj.crumb %}</a>
                     <span class="sep">&rsaquo;</span>
                     <span class="current">{{ topic.name }}</span>
                 </nav>
-                <h1 class="page-hero-title">{{ topic.title }}</h1>
-                <p class="page-hero-sub">{{ topic.name_hi }} &middot; {{ topic.questions|length }} {% t "practice questions" %}</p>
+                <h1 class="page-hero-title">{{ topic.h1|default:topic.title }}</h1>
+                <p class="page-hero-sub">{{ topic.name_hi }} &middot; {{ questions|length }} {% t "practice questions" %}</p>
             </div>
         </div>
     </div>
 
     <section class="list-section">
         <div class="container">
-            <p class="cq-lead">{{ topic.why }} Read the rules below in two minutes, then answer the questions. Your answers are saved in this browser, so the <a href="{% url 'cgl_quant_index' %}">syllabus page</a> can show what you have covered and what is due for revision.</p>
+            <p class="cq-lead">{{ topic.why }} Read the rules below in two minutes, then answer the questions. Your answers are saved in this browser, so the <a href="{% url subj.index_url %}">syllabus page</a> can show what you have covered and what is due for revision.</p>
 
             <h2 class="cq-h2">{% t "Must-know rules" %}</h2>
             <div class="cq-box cq-rule"><ul>{% for r in topic.must_know %}<li>{{ r }}</li>{% endfor %}</ul></div>
@@ -75,13 +75,13 @@
             </div>
 
             <div class="cq-score" id="cq-score">
-                <span><strong id="cq-right">0</strong> right, <strong id="cq-wrong">0</strong> wrong of {{ topic.questions|length }}</span>
+                <span><strong id="cq-right">0</strong> right, <strong id="cq-wrong">0</strong> wrong of {{ questions|length }}</span>
                 <span>Tier-I marks: <strong id="cq-marks">0</strong></span>
                 <button type="button" id="cq-retry" class="cq-ghost" hidden>{% t "Retry the wrong ones" %}</button>
                 <span id="cq-revise" hidden></span>
             </div>
 
-            <a class="cq-cta" href="{% url 'cgl_quant_daily' %}">
+            <a class="cq-cta" href="{% url subj.daily_url %}">
                 <i class="fas fa-fire"></i>
                 <span><strong>{% t "Today's 10-question quiz" %}</strong>
                 <span>Questions from today's topic plus a few you got wrong before, so old topics stay fresh</span></span>
@@ -92,10 +92,11 @@
             <p class="cq-note">Need the full explanation from the basics? Read our tutorial: <a href="{% url 'article_detail' tutorial.slug %}">{{ tutorial.title }}</a>.</p>
             {% endif %}
 
-            <h2 class="cq-h2">{% t "More CGL maths practice" %}</h2>
+            <h2 class="cq-h2">{% t "More practice" %}</h2>
             <div class="cq-stats">
-                {% for o in other_topics %}<a class="cq-stat" href="{% url 'cgl_quant_topic' o.slug %}"><b style="font-size:17px">{{ o.name }}</b><span>{{ o.questions|length }} questions</span></a>{% endfor %}
-                <a class="cq-stat" href="{% url 'cgl_quant_index' %}"><b style="font-size:17px">{% t "Full syllabus" %}</b><span>All topics from the official notice</span></a>
+                {% for o in other_topics %}<a class="cq-stat" href="{% url subj.topic_url o.slug %}"><b style="font-size:17px">{{ o.name }}</b><span>{{ o.questions|length }} questions</span></a>{% endfor %}
+                <a class="cq-stat" href="{% url subj.index_url %}"><b style="font-size:17px">{% t "Full syllabus" %}</b><span>All topics from the official notice</span></a>
+                <a class="cq-stat" href="{% url other.index_url %}"><b style="font-size:17px">{{ other.short }}</b><span>{{ other.sub }}</span></a>
             </div>
             <p class="cq-note">Syllabus source: SSC, {{ notice.name }} ({{ notice.date }}). The questions, examples and explanations on this page are written by Sarkari Naukri Result for practice; they are not taken from SSC papers.</p>
         </div>

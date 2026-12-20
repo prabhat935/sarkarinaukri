@@ -1,13 +1,13 @@
 {% extends "base.html" %}
 {% load lang %}
 
-{% block title %}SSC CGL Maths Syllabus and Practice: Quantitative Aptitude Topic by Topic - Sarkari Naukri{% endblock %}
-{% block meta_description %}SSC CGL Quantitative Aptitude syllabus from the official 2026 notice, topic by topic, with practice questions, a daily quiz and progress tracking.{% endblock %}
-{% block og_title %}SSC CGL Maths Syllabus and Practice{% endblock %}
-{% block og_description %}The official SSC CGL Quant syllabus, topic by topic, with practice questions and a daily quiz.{% endblock %}
+{% block title %}{{ subj.page_title }} - Sarkari Naukri{% endblock %}
+{% block meta_description %}{{ subj.meta }}{% endblock %}
+{% block og_title %}{{ subj.og_title }}{% endblock %}
+{% block og_description %}{{ subj.meta }}{% endblock %}
 {% block body_class %}page-prep{% endblock %}
 
-{% block extra_css %}{% include "content/includes/cgl_quant_assets.html" %}
+{% block extra_css %}{% include "content/includes/cgl_assets.html" %}
 <style>
 .cq-tree { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
 .cq-group { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 12px 16px; }
@@ -29,7 +29,7 @@
 <div class="page-wrapper cq">
     <div class="page-hero">
         <div class="container">
-            <div class="page-hero-icon"><i class="fas fa-calculator"></i></div>
+            <div class="page-hero-icon"><i class="fas {{ subj.icon }}"></i></div>
             <div class="page-hero-body">
                 <nav class="page-hero-eyebrow">
                     <a href="/">{% t "Home" %}</a>
@@ -38,17 +38,17 @@
                     <span class="sep">&rsaquo;</span>
                     <a href="{% url 'preparation_hub' 'ssc' %}">SSC</a>
                     <span class="sep">&rsaquo;</span>
-                    <span class="current">{% t "CGL Maths" %}</span>
+                    <span class="current">{% t subj.crumb %}</span>
                 </nav>
-                <h1 class="page-hero-title">SSC CGL Maths: Syllabus and Practice, Topic by Topic</h1>
-                <p class="page-hero-sub">Quantitative Aptitude (Tier-I) and Mathematical Abilities (Tier-II)</p>
+                <h1 class="page-hero-title">{{ subj.h1 }}</h1>
+                <p class="page-hero-sub">{{ subj.sub }}</p>
             </div>
         </div>
     </div>
 
     <section class="list-section">
         <div class="container">
-            <p class="cq-lead">This page turns the official SSC CGL maths syllabus into a checklist you can work through. Topics with a <b>Practice</b> link have rules, shortcuts, traps, worked examples and exam-level questions that check your answer at once. As you practise, the dot next to each topic fills in, so you can see at a glance what is done, what is half done and what is due for revision. Your progress stays in this browser; you do not need an account.</p>
+            <p class="cq-lead">This page turns the official SSC CGL {{ subj.lower }} syllabus into a checklist you can work through. Topics with a <b>Practice</b> link have rules, shortcuts, traps, worked examples and exam-level questions that check your answer at once. As you practise, the dot next to each topic fills in, so you can see at a glance what is done, what is half done and what is due for revision. Your progress stays in this browser; you do not need an account.</p>
 
             <div class="cq-stats" id="cq-stats">
                 <div class="cq-stat"><b id="cq-streak">0</b><span>{% t "day streak (one rest day a week allowed)" %}</span></div>
@@ -56,7 +56,7 @@
                 <div class="cq-stat"><b id="cq-acc">&ndash;</b><span>{% t "answered correctly" %}</span></div>
             </div>
 
-            <a class="cq-cta" href="{% url 'cgl_quant_daily' %}">
+            <a class="cq-cta" href="{% url subj.daily_url %}">
                 <i class="fas fa-fire"></i>
                 <span><strong>{% t "Today's 10-question quiz" %}</strong>
                 <span>About 10 minutes. Today's topic plus questions you got wrong before.</span></span>
@@ -66,7 +66,7 @@
             <h2 class="cq-h2">{% t "Start with these topics" %}</h2>
             <div class="cq-stats">
                 {% for t in topics %}
-                <a class="cq-stat" href="{% url 'cgl_quant_topic' t.slug %}" data-topic="{{ t.slug }}" data-ids="{% for q in t.questions %}{{ q.id }}{% if not forloop.last %},{% endif %}{% endfor %}" style="text-decoration:none">
+                <a class="cq-stat" href="{% url subj.topic_url t.slug %}" data-topic="{{ t.slug }}" data-ids="{% for q in t.questions %}{{ q.id }}{% if not forloop.last %},{% endif %}{% endfor %}" style="text-decoration:none">
                     <b style="font-size:17px"><span class="cq-dot"></span>{{ t.name }}</b>
                     <span class="cq-topic-line">{{ t.questions|length }} questions &middot; {{ t.name_hi }}</span>
                     <span class="cq-due">{% t "Revise today" %}</span>
@@ -74,7 +74,7 @@
                 {% endfor %}
             </div>
 
-            <h2 class="cq-h2">{% t "Exam pattern for maths" %}</h2>
+            <h2 class="cq-h2">{% t "Exam pattern" %}: {{ subj.lower }}</h2>
             <div class="cq-wrap">
                 <table class="cq-table">
                     <thead><tr><th>Stage</th><th>Section</th><th>Questions and marks</th><th>Time</th><th>Negative marking</th><th>Level and language</th></tr></thead>
@@ -101,7 +101,7 @@
                             <span class="cq-dot"></span>
                             <span>{{ it.label }}{% if it.note %} <em class="cq-note">({{ it.note }})</em>{% endif %}
                                 {% if it.page or it.tutorial %}<span class="cq-extra">
-                                    {% if it.page %}<a class="cq-practice" href="{% url 'cgl_quant_topic' it.page %}">{% t "Practice" %}</a>{% endif %}
+                                    {% if it.page %}<a class="cq-practice" href="{% url subj.topic_url it.page %}">{% t "Practice" %}</a>{% endif %}
                                     {% if it.page and it.tutorial %} &middot; {% endif %}
                                     {% if it.tutorial %}<a href="{% url 'article_detail' it.tutorial.slug %}">{% t "Tutorial" %}</a>{% endif %}
                                 </span>{% endif %}
@@ -121,7 +121,14 @@
                 <li>Use the tutorial links for full explanations from the basics. Topics without a link are still in the syllabus, so cover them from your textbook until we add them here.</li>
             </ul></div>
 
-            <p class="cq-note">Source: Staff Selection Commission, {{ notice.name }}, uploaded on ssc.gov.in on {{ notice.date }} (para 13.10.3 for Tier-I and para 13.11.1 for Tier-II). Sarkari Naukri Result is an independent website, not connected with SSC.</p>
+            <a class="cq-cta" style="background:#0f766e" href="{% url other.index_url %}">
+                <i class="fas {{ other.icon }}"></i>
+                <span><strong>{{ other.h1 }}</strong>
+                <span>{{ other.sub }}</span></span>
+                <span class="cq-go">&rarr;</span>
+            </a>
+
+            <p class="cq-note">Source: Staff Selection Commission, {{ notice.name }}, uploaded on ssc.gov.in on {{ notice.date }} ({{ subj.source_paras }}). Sarkari Naukri Result is an independent website, not connected with SSC.</p>
         </div>
     </section>
 </div>
@@ -131,7 +138,9 @@
 <script>
 (function () {
   var d = CQ.load(), today = CQ.day(), all = 0, right = 0, byTopic = {};
-  Object.keys(d.a).forEach(function (k) { all++; if (d.a[k][0]) right++; });
+  var mine = {};
+  document.querySelectorAll('[data-topic]').forEach(function (card) { card.getAttribute('data-ids').split(',').forEach(function (id) { mine[id] = 1; }); });
+  Object.keys(d.a).forEach(function (k) { if (mine[k]) { all++; if (d.a[k][0]) right++; } });
   document.getElementById('cq-streak').textContent = CQ.streak();
   document.getElementById('cq-done').textContent = all;
   document.getElementById('cq-acc').textContent = all ? Math.round(right * 100 / all) + '%' : '–';

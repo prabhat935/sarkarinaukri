@@ -167,9 +167,11 @@ class PreparationSitemap(HttpsSitemap):
         from content.prep_hubs import HUBS
         from content.study_plans import PLANS
         from content.cgl_quant import TOPICS as CGL_QUANT
+        from content.cgl_reasoning import TOPICS as CGL_REASONING
         return ([''] + [h['slug'] for h in HUBS]
                 + ['plan:' + k for k in PLANS]
-                + ['cglq:'] + ['cglq:' + t['slug'] for t in CGL_QUANT])
+                + ['cglq:'] + ['cglq:' + t['slug'] for t in CGL_QUANT]
+                + ['cglr:'] + ['cglr:' + t['slug'] for t in CGL_REASONING])
 
     def location(self, slug):
         if not slug:
@@ -178,6 +180,10 @@ class PreparationSitemap(HttpsSitemap):
             return reverse('cgl_quant_index')
         if slug.startswith('cglq:'):
             return reverse('cgl_quant_topic', args=[slug[5:]])
+        if slug == 'cglr:':
+            return reverse('cgl_reasoning_index')
+        if slug.startswith('cglr:'):
+            return reverse('cgl_reasoning_topic', args=[slug[5:]])
         if slug.startswith('plan:'):
             return reverse('study_plan', args=[slug[5:]])
         return reverse('preparation_hub', args=[slug])
