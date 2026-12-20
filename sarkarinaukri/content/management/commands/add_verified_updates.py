@@ -404,17 +404,21 @@ RESULTS = [
         # Added 19.12.2026: TGT (Library)/Librarian KVS & NVS and TGT (Sanskrit) KVS panel, File No.
         # 11053/17/2026/KVS(HQ)/RPS dated 18.12.2026 (22 pages); KVS notification F.No. 11-E-II038/1/2026-Estt-II
         # dated 18.12.2026 on preferences via on-boarding.kvs.gov.in
+        # Added 20.12.2026: KVS File No. 11053/14/2026/KVS(HQ)/RPS dated 19.12.2026 for TGT (Special Educator) KVS & NVS
+        # (23 pages) and PRT (Special Educator) KVS (12 pages); NVS F.No. 2-5/2023-NVS (Estt.I)/Teaching dated 19.12.2026
+        # for TGT (Social Studies) /10931 (12 pages), TGT (Art Education/Art) /10930 (8 pages) and PGT (Computer
+        # Science) /10933 (8 pages), all KVS & NVS
         'slug': 'kvs-nvs-recruitment-01-2025-select-panels',
-        'exam_name': 'KVS and NVS Recruitment 01/2025 Final Result: Select Panels for Principal, PGT and Other Posts',
+        'exam_name': 'KVS and NVS Recruitment 01/2025 Final Result: Select Panels for Principal, PGT, TGT and PRT Posts',
         'organization': 'kvs',
         'category': 'teaching',
         'exam_year': 2025,
-        'result_date': datetime.date(2026, 12, 18),
+        'result_date': datetime.date(2026, 12, 19),
         'total_posts': None,
         'result_pdf_link': 'https://kvsangathan.nic.in/en/recruitment/',
         'meta_description': (
-            'KVS NVS 01/2025 final select panels: Principal, PGT, TGT Librarian and Sanskrit (18 Dec). How KVS '
-            'selected candidates choose a school.'
+            'KVS NVS 01/2025 select panels: PGT Computer Science, TGT Social Studies, Art, Special Educator and PRT '
+            '(19 Dec). Full list.'
         ),
         'description': (
             'Kendriya Vidyalaya Sangathan (KVS) and Navodaya Vidyalaya Samiti (NVS) are publishing the final select '
@@ -424,6 +428,16 @@ RESULTS = [
             'NVS) and then by category (UR, OBC, EWS, SC, ST), with a column for horizontal reservation where it '
             'applies.\n\n'
             'Panels published in December 2026:\n'
+            'Post Graduate Teacher (Computer Science), KVS and NVS: NVS notice dated 19 December 2026, an 8-page '
+            'panel.\n'
+            'Trained Graduate Teacher (Social Studies), KVS and NVS: NVS notice dated 19 December 2026, a 12-page '
+            'panel.\n'
+            'Trained Graduate Teacher (Art Education / Art), KVS and NVS: NVS notice dated 19 December 2026, an '
+            '8-page panel.\n'
+            'Trained Graduate Teacher (Special Educator), KVS and NVS: KVS notice File No. 11053/14/2026/KVS(HQ)/RPS '
+            'dated 19 December 2026, a 23-page panel.\n'
+            'Primary Teacher (Special Educator), KVS only: KVS notice of the same file number and date, a 12-page '
+            'panel.\n'
             'Trained Graduate Teacher (Library) / Librarian, KVS and NVS, and TGT (Sanskrit), KVS: notice File No. '
             '11053/17/2026/KVS(HQ)/RPS dated 18 December 2026, a 22-page panel.\n'
             'Post Graduate Teacher (Physics, Chemistry, Biology), KVS and NVS: notice dated 11 December 2026, a '
@@ -436,8 +450,10 @@ RESULTS = [
             'Finance Officer, KVS: posted on 4 December 2026.\n\n'
             'What the notices say: selected candidates should check their email and the KVS, NVS and CBSE websites '
             'regularly for further updates. The selection is provisional and subject to the final outcome of any '
-            'court cases on the subject pending before any court in India. The notices are signed by the '
-            'Additional Commissioner (Administration), KVS headquarters, New Delhi.\n\n'
+            'court cases on the subject pending before any court in India. KVS notices are signed by the '
+            'Additional Commissioner (Administration), KVS headquarters, New Delhi, and NVS notices by the Assistant '
+            'Commissioner (Establishment-I), NVS headquarters, Noida; the NVS notices ask candidates to keep '
+            'checking their email and the NVS website.\n\n'
             'Choosing your school (KVS): a KVS notification of 18 December 2026 says that, as results are '
             'declared, candidates selected for KVS who had already given their preferred KVS Regions must now give '
             'their preferences for a Kendriya Vidyalaya or Regional Office inside those Regions. This is done only '
@@ -455,7 +471,8 @@ RESULTS = [
         'summary_hi': (
             'भर्ती: केंद्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय समिति (NVS), भर्ती अधिसूचना 01/2025\n'
             'परिणाम: पद-वार अंतिम चयन पैनल दिसंबर 2026 में जारी हो रहे हैं\n'
-            'नया पैनल: TGT (पुस्तकालय)/पुस्तकालयाध्यक्ष (KVS और NVS) तथा TGT (संस्कृत) (KVS), 18 दिसंबर 2026\n'
+            'नए पैनल (19 दिसंबर 2026): PGT (कंप्यूटर विज्ञान), TGT (सामाजिक अध्ययन), TGT (कला शिक्षा/कला), TGT (विशेष शिक्षक) - KVS और NVS; प्राथमिक शिक्षक (विशेष शिक्षक) - केवल KVS\n'
+            'पैनल (18 दिसंबर 2026): TGT (पुस्तकालय)/पुस्तकालयाध्यक्ष (KVS और NVS) तथा TGT (संस्कृत) (KVS)\n'
             'स्कूल की पसंद: KVS में चयनित उम्मीदवार on-boarding.kvs.gov.in पर विद्यालय/क्षेत्रीय कार्यालय की पसंद भरें; अंतिम तिथि पंजीकरण के बाद पोर्टल पर\n'
             'जारी पैनल: प्राचार्य और PGT (भौतिकी, रसायन, जीव विज्ञान) 11 दिसंबर; उप प्राचार्य 11 दिसंबर; सहायक आयुक्त 7 दिसंबर\n'
             'अन्य: PGT (बायोटेक्नोलॉजी) 5 दिसंबर, NVS PGT (क्षेत्रीय भाषाएँ) 5 दिसंबर, वित्त अधिकारी 4 दिसंबर\n'
@@ -1996,6 +2013,60 @@ RESULTS = [
             'अंक: परिणाम के लगभग 15 दिन के भीतर UPSC वेबसाइट पर'
         ),
     },
+    {
+        # Source: ossc.gov.in What's New, 14.12.2026 - Notification No.IIE-(Conf.)-13/2026-120(C)/OSSC dated 14.12.2026
+        # (Final_CGLRE-2025_Result.pdf, 98 pages): merit list of 1578 candidates (pages 1-94) and last selection marks
+        # of 51 posts (pages 94-97); Advt No.5751/OSSC dt 12.12.2025, Addendum & Corrigendum No.328/OSSC dt 29.01.2026
+        'slug': 'ossc-cgl-2025-final-result',
+        'exam_name': 'OSSC CGL 2025 Final Result: 1,578 Candidates Recommended, with Cut-off Marks',
+        'organization': 'ossc',
+        'category': 'state-psc',
+        'exam_year': 2025,
+        'result_date': datetime.date(2026, 12, 14),
+        'total_posts': 1578,
+        'result_pdf_link': 'https://www.ossc.gov.in/Pages/View_Content.aspx?id=8ucZZ0qxTEidPUFJsbJ1Eg==',
+        'meta_description': (
+            'OSSC Combined Graduate Level 2025 final result: 1,578 recommended for Group B and C posts. Cut-off marks '
+            'and next steps.'
+        ),
+        'description': (
+            'The Odisha Staff Selection Commission (OSSC) published the final result of the Combined Graduate Level '
+            'Recruitment Examination 2025 (CGLRE-2025) on 14 December 2026. Its notification No. '
+            'IIE-(Conf.)-13/2026-120(C)/OSSC recommends 1,578 candidates for Group B and Group C posts advertised '
+            'under Advertisement No. 5751/OSSC of 12 December 2025 (with the addendum and corrigendum No. 328/OSSC of '
+            '29 January 2026). To see it, open the Results page on ossc.gov.in and click "View Pdf" next to "List of '
+            '(1578 nos) Candidates Provisionally recommended". The PDF is a 98-page scan.\n\n'
+            'Who is on the list: candidates selected on their Main Written Examination marks who also qualified in '
+            'the Mathematics Test and the Computer Skill Test (for posts that need them) and were found suitable at '
+            'certificate verification. Each candidate is allotted a post and office by merit, by the preferences '
+            'given on the online portal, and by the vacancies in their category. The list, in order of merit, shows '
+            'roll number, name, category, gender, the category against which the candidate is recommended, the post, '
+            'and the office.\n\n'
+            'Posts include Assistant Commercial Tax and GST Officer, Sub-Divisional Financial Service and Savings '
+            'Officer, Inspector of Supplies, Inspector of Cooperative Societies, Gram Panchayat Development Officer, '
+            'Junior Correctional Officer, Estate Supervisor, Block Social Security Officer, Auditor of Cooperative '
+            'Societies, Common Cadre Auditor, Local Fund Auditor, Auditor (Board of Revenue), and Junior Clerk and '
+            'Junior Assistant posts in many departments.\n\n'
+            'Cut-off marks: the notice gives the last selection marks for 51 posts, category by category (UR, '
+            'SEBC, SC, ST, women, ex-servicemen, sportspersons and persons with disabilities). Some unreserved '
+            'cut-offs: Estate Supervisor 173.5, Assistant CT and GST Officer 168.75, Sub-Divisional Financial '
+            'Service and Savings Officer 167, Common Cadre Auditor 166.5, Local Fund Auditor 165, Inspector of '
+            'Cooperative Societies 164.75 and Inspector of Supplies 163.75.\n\n'
+            'What happens next: being on the list does not by itself give a right to a job. The appointing '
+            'authority of each department will issue the appointment letter after checking original certificates '
+            'of age, qualification, caste, category and special category. For SEBC candidates the SEBC certificate '
+            'is verified first, and for candidates with disabilities the disability is confirmed by the Appellate '
+            'Medical Board. The departments will collect the candidates\' bio-data and application forms from OSSC.'
+        ),
+        'summary_hi': (
+            'परिणाम: ओडिशा कर्मचारी चयन आयोग (OSSC) संयुक्त स्नातक स्तर भर्ती परीक्षा (CGLRE) 2025 का अंतिम परिणाम, 14 दिसंबर 2026\n'
+            'अनुशंसित उम्मीदवार: 1,578, ग्रुप B और C पदों के लिए (विज्ञापन संख्या 5751/OSSC, 12.12.2025)\n'
+            'कैसे देखें: ossc.gov.in के Results पेज पर "View Pdf" पर क्लिक करें\n'
+            'सूची में: रोल नंबर, नाम, श्रेणी, आवंटित पद और कार्यालय, मेरिट क्रम में\n'
+            'कट-ऑफ (UR): एस्टेट सुपरवाइज़र 173.5, सहायक CT और GST अधिकारी 168.75, कॉमन कैडर ऑडिटर 166.5\n'
+            'आगे: मूल प्रमाणपत्रों की जांच के बाद संबंधित विभाग नियुक्ति पत्र जारी करेगा'
+        ),
+    },
 ]
 
 
@@ -2891,7 +2962,8 @@ class Command(BaseCommand):
                                     ('bseh', 'Board of School Education Haryana (BSEH), Bhiwani', 'https://bseh.org.in'),
                                     ('seb-gujarat', 'State Examination Board (SEB), Gujarat', 'https://www.sebexam.org'),
                                     ('cisf', 'Central Industrial Security Force (CISF)', 'https://cisfrectt.cisf.gov.in'),
-                                    ('cwc', 'Central Warehousing Corporation (CWC)', 'https://cwceportal.com')]:
+                                    ('cwc', 'Central Warehousing Corporation (CWC)', 'https://cwceportal.com'),
+                                    ('ossc', 'Odisha Staff Selection Commission (OSSC)', 'https://www.ossc.gov.in')]:
             if not Organization.objects.filter(slug=slug).exists() and \
                     not Organization.objects.filter(name__iexact=name).exists():
                 Organization.objects.create(slug=slug, name=name, website=website)
