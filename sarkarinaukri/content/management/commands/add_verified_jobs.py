@@ -55,6 +55,8 @@ ORGANIZATIONS = [
     {'name': 'Bank of Maharashtra', 'slug': 'bank-of-maharashtra', 'website': 'https://bankofmaharashtra.bank.in'},
     {'name': 'Chhattisgarh Staff Selection Board (CGSSB, formerly CG Vyapam)', 'slug': 'cgssb', 'website': 'https://cgssb.cgstate.gov.in'},
     {'name': 'Rani Lakshmi Bai Central Agricultural University (RLBCAU), Jhansi', 'slug': 'rlbcau', 'website': 'https://rlbcau.ac.in'},
+    {'name': 'Tamil Nadu Public Service Commission (TNPSC)', 'slug': 'tnpsc', 'website': 'https://www.tnpsc.gov.in'},
+    {'name': 'India Post Payments Bank (IPPB)', 'slug': 'ippb', 'website': 'https://ippbonline.bank.in'},
 ]
 
 
@@ -5162,6 +5164,177 @@ VERIFIED_JOBS = [
             'How to apply: register on HPRCA\'s One Time Registration (OTR) portal, then fill the Online Recruitment '
             'Application at hprca.hp.gov.in from 22 December 2026 (10:00 am) to 18 January 2027 (11:59 pm). '
             'Reservation benefits apply only to bona fide residents of Himachal Pradesh.'
+        ),
+    },
+    {
+        'source': (
+            'TNPSC Notification No. 14/2026 (Advertisement No. 750) dated 04.12.2026, Combined Technical Services '
+            'Examination (Non-Interview Posts) - II, 77 pages, from the TNPSC Exam Dashboard on tnpsc.gov.in'
+        ),
+        'slug': 'tnpsc-cts-non-interview-ii-14-2026',
+        'watch_words': '14/2026\nNon - Interview Posts - II\nNon-Interview Posts - II',
+        'summary_hi': (
+            'भर्ती: TNPSC संयुक्त तकनीकी सेवा परीक्षा (नॉन-इंटरव्यू पद) - II, अधिसूचना संख्या 14/2026, कुल 1,166 पद\n'
+            'मुख्य पद: TNPDCL (बिजली वितरण निगम) में असिस्टेंट इंजीनियर इलेक्ट्रिकल 539, मैकेनिकल 206, सिविल 108 और टेस्टर केमिकल 92; ग्रेटर चेन्नई कॉर्पोरेशन में AE सिविल 96\n'
+            'योग्यता: संबंधित शाखा में B.E./B.Tech; टेस्टर के लिए B.Sc. रसायन; कुछ पदों के लिए CA/CMA, MBA/MSW या मत्स्य विज्ञान; कई पदों के लिए तमिल का पर्याप्त ज्ञान ज़रूरी\n'
+            'आयु (1 जुलाई 2026 को): न्यूनतम 21 वर्ष; TNPDCL के AE पदों पर सामान्य वर्ग के लिए अधिकतम 35 वर्ष (BC/MBC 37, SC/ST 40); बाकी पदों पर आरक्षित वर्गों के लिए कोई ऊपरी सीमा नहीं\n'
+            'परीक्षा: पेपर I (तमिल पात्रता परीक्षा, सामान्य अध्ययन, अभियोग्यता; OMR) और पेपर II (विषय पेपर, 300 अंक, CBT); मेरिट 450 अंकों पर; तिथि बाद में घोषित होगी\n'
+            'शुल्क: एकमुश्त पंजीकरण ₹150 और परीक्षा शुल्क ₹100 (हर अतिरिक्त विषय पेपर पर ₹100); कुछ वर्गों को छूट\n'
+            'आवेदन: 8 दिसंबर 2026 से 6 जनवरी 2027 रात 11:59 बजे तक (tnpscexams.in); सुधार 10–12 जनवरी 2027'
+        ),
+        'location': ('TNPSC Road, V.O.C. Nagar, Park Town', 'Chennai', 'Tamil Nadu', '600003'),
+        'qualification': 'graduate',
+        'state': 'Tamil Nadu',
+        'title': 'TNPSC Combined Technical Services (Non-Interview Posts) II Recruitment 2026 (1,166 Posts, Notification 14/2026)',
+        'organization': 'tnpsc',
+        'category': 'engineering',
+        'vacancies': 1166,
+        'application_start_date': datetime.date(2026, 12, 8),
+        'application_end_date': datetime.date(2027, 1, 6),
+        'exam_date': None,
+        'max_age': None,
+        'min_age': 21,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': Decimal('100'),
+        'application_link': 'https://www.tnpscexams.in',
+        'meta_description': (
+            'TNPSC CTS Non-Interview Posts II 2026: 1,166 posts, mostly Assistant Engineer in TNPDCL and Chennai '
+            'Corporation. Apply 8 Dec to 6 Jan 2027.'
+        ),
+        'eligibility': (
+            'Education, post by post: Assistant Engineer (Civil, Mechanical or Electrical) needs a degree (B.E./'
+            'B.Tech) in that branch; the Electrical post in the Small Industries Development Corporation also needs '
+            'the Electrical Inspectorate "C" certificate (or must get it before probation ends). Tester (Chemical) '
+            'needs a B.Sc. in Chemistry. Assistant Accounts Officer needs a degree and must have passed the final '
+            'CA or Cost Accountant (CMA) exam. Executive (P&A) needs an MSW, MBA, M.A. Sociology or a master\'s in '
+            'personnel management and industrial relations. Deputy Manager (Fisheries) needs a B.F.Sc. or an M.Sc. '
+            'in Zoology, Marine Biology, Coastal Aquaculture, Mariculture, Oceanography or a similar subject. For '
+            'the posts in the Tamil Nadu Power Distribution Corporation (TNPDCL) and for Assistant Accounts Officer '
+            'you must have adequate knowledge of Tamil when the notification was issued; for the TNPDCL engineer '
+            'posts, those who did apprenticeship training with the electricity board get preference when marks are '
+            'equal. Everyone also sits the Tamil Eligibility Test in Paper I.\n\n'
+            'Age, counted on 1 July 2026: at least 21. For the three TNPDCL Assistant Engineer posts (codes 3266, '
+            '3267 and 3268) the upper limit is 35 for "Others", 37 for BC, BCM, MBC and DC candidates and 40 for '
+            'SC, SC(A) and ST candidates, with further concessions for persons with benchmark disability and '
+            'ex-servicemen. For all the other posts, and for the reserved communities in most of them, there is no '
+            'maximum age, which TNPSC explains as not having completed 60 years. Check the age table in the '
+            'notification against your own post and community.'
+        ),
+        'description': (
+            'The Tamil Nadu Public Service Commission (TNPSC) has issued Notification No. 14/2026 (Advertisement '
+            'No. 750) dated 4 December 2026 for the Combined Technical Services Examination (Non-Interview Posts) - '
+            'II. It covers 1,166 vacancies in 16 posts across Tamil Nadu state corporations, boards and the Greater '
+            'Chennai Corporation. There is no interview: selection is by written exam and certificate verification.\n\n'
+            'Biggest openings: Tamil Nadu Power Distribution Corporation Limited (TNPDCL) has Assistant Engineer '
+            '(Electrical) 539, Assistant Engineer (Mechanical) 206 and Assistant Engineer (Civil) 108, all at Level '
+            '1 (Rs 39,800 to 1,26,500), plus Tester (Chemical) 92 at Level 5 (Rs 21,100 to 67,100) and Assistant '
+            'Accounts Officer 3 at Level 2 (Rs 56,300 to 1,78,000). The Greater Chennai Corporation has Assistant '
+            'Engineer (Civil) 96, (Electrical) 15 and (Mechanical) 11. The Tamil Nadu Water Supply and Drainage '
+            'Board has Assistant Engineer (Civil) 39, (Mechanical) 10 and Assistant Hydro Geologist 5.\n\n'
+            'Smaller posts: Assistant Engineer (Civil) 26 in the Adi Dravidar Housing and Development Corporation, '
+            'Deputy Manager (Fisheries) 11 in the Fisheries Development Corporation, Technical Executive '
+            '(Mechanical) 3 and Executive (P&A) 1 in Tamil Nadu Cements Corporation, and Assistant Engineer '
+            '(Electrical) 1 in the Small Industries Development Corporation. The vacancy numbers are tentative, and '
+            'TNPSC will announce the community-wise break-up later.\n\n'
+            'Exam: Paper I (OMR, 3 hours) has Part A, the Tamil Eligibility Test (SSLC standard, 100 questions, 150 '
+            'marks, qualifying only with a minimum of 60), and Parts B and C, General Studies (degree standard, 75 '
+            'questions) and Aptitude and Mental Ability (SSLC standard, 25 questions), together 150 marks. Paper II '
+            'is the subject paper (degree or PG standard, 200 questions, 300 marks, 3 hours, computer based) in '
+            'Chemistry, Civil, Electrical and Electronics or Mechanical Engineering, Financial and Cost Accountancy, '
+            'Fisheries Science and Zoology, Geology, or Personnel Management and Social Work, depending on the post. '
+            'Ranking is on the 450 marks of Parts B and C plus Paper II; the minimum total is 135 for the reserved '
+            'communities and 180 for "Others", and you must sit both papers. The exam dates will be announced on '
+            'tnpsc.gov.in.\n\n'
+            'After the exam: TNPSC calls candidates for onscreen certificate verification (1:3 for general and 1:2 '
+            'for reserved categories), then physical certificate verification and counselling where it applies. '
+            'Ties are broken by higher qualification, then age, then the earlier application.\n\n'
+            'Fee: a one-time registration (OTR) fee of Rs 150 if you are not registered yet, and an exam fee of Rs '
+            '100 plus Rs 100 for each extra subject paper. Some categories get free chances or full exemption '
+            '(Annexure II of the notification).\n\n'
+            'How to apply: register on the OTR platform and apply at tnpscexams.in from 8 December 2026 to 6 '
+            'January 2027 (11:59 pm), choosing only the subject papers you are qualified for. You can edit the '
+            'application from 10 to 12 January 2027. Helpline: toll-free 1800 419 0958 on working days.'
+        ),
+    },
+    {
+        'source': (
+            'IPPB Advertisement No. IPPB/CO/HR/RECT/2026-27/03 dated 15.12.2026 (30 pages, with Annexure-I list of '
+            'Banking Outlets and Annexure-II equivalency certificate), from ippbonline.bank.in > Careers > Current '
+            'Openings'
+        ),
+        'slug': 'ippb-am-ja-deputation-285-posts-2026-27-03',
+        'watch_words': '2026-27/03\nDeputation/Foreign Service',
+        'summary_hi': (
+            'भर्ती: इंडिया पोस्ट पेमेंट्स बैंक (IPPB), विज्ञापन संख्या IPPB/CO/HR/RECT/2026-27/03 (15 दिसंबर 2026), कुल 285 पद – असिस्टेंट मैनेजर (स्केल-I) 109, जूनियर एसोसिएट 176\n'
+            'कौन आवेदन कर सकता है: केवल केंद्र/राज्य सरकार, PSU और स्वायत्त निकायों के नियमित कर्मचारी, प्रतिनियुक्ति (डेप्युटेशन) पर; नए उम्मीदवार पात्र नहीं\n'
+            'योग्यता: किसी भी विषय में स्नातक; जूनियर एसोसिएट के लिए पे लेवल 4, 5 या 6; असिस्टेंट मैनेजर के लिए लेवल 7 (5 वर्ष अनुभव) या लेवल 8 (3 वर्ष)\n'
+            'आयु (1 अक्टूबर 2026 को): जूनियर एसोसिएट 20–32 वर्ष, असिस्टेंट मैनेजर 20–35 वर्ष\n'
+            'अवधि: 3 वर्ष, अधिकतम 5 वर्ष तक; IPPB में स्थायी समायोजन नहीं\n'
+            'चयन: आवेदनों की छंटनी और 100 अंकों का साक्षात्कार; हर बैंकिंग आउटलेट के लिए अलग मेरिट\n'
+            'शुल्क: ₹750; आवेदन: 21 दिसंबर 2026 से 10 जनवरी 2027 तक ippbonline.bank.in पर'
+        ),
+        'location': ('Speed Post Center, Bhai Vir Singh Marg, Gole Market', 'New Delhi', 'Delhi', '110001'),
+        'qualification': 'graduate',
+        'title': 'IPPB Assistant Manager and Junior Associate Recruitment 2026 on Deputation (285 Posts)',
+        'organization': 'ippb',
+        'category': 'bank',
+        'vacancies': 285,
+        'application_start_date': datetime.date(2026, 12, 21),
+        'application_end_date': datetime.date(2027, 1, 10),
+        'exam_date': None,
+        'max_age': 35,
+        'min_age': 20,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': Decimal('750'),
+        'application_link': 'https://ippbonline.bank.in/web/ippb/current-openings',
+        'meta_description': (
+            'IPPB 2026: 109 Assistant Manager and 176 Junior Associate posts on deputation for serving government '
+            'and PSU staff. Apply 21 Dec to 10 Jan 2027.'
+        ),
+        'eligibility': (
+            'Who can apply: only regular employees of the Central or State Government, central or state public '
+            'sector undertakings and autonomous bodies, who would join IPPB on deputation (foreign service). '
+            'Freshers and private-sector candidates cannot apply. The cut-off date for age, education and '
+            'experience is 1 October 2026.\n\n'
+            'Junior Associate (176 posts): a graduate degree in any discipline, age 20 to 32, and currently in pay '
+            'Level 4, 5 or 6 (CDA scale) or W-4, W-5 or W-6 (IDA scale, workmen category). Department of Posts '
+            'employees in CDA Level 4 may apply for this post only.\n\n'
+            'Assistant Manager, Scale I (109 posts): a graduate degree in any discipline, age 20 to 35, and '
+            'currently in Level 7 with 5 years of experience or Level 8 with 3 years (CDA), or E-0 or E-1 with 3 '
+            'years (IDA). Department of Posts employees cannot apply for this post.\n\n'
+            'If your organisation uses a different pay scale, you must attach the equivalency certificate in '
+            'Annexure-II, signed by the competent authority. Give your marks percentage exactly as on the mark '
+            'sheet, without rounding off.'
+        ),
+        'description': (
+            'India Post Payments Bank (IPPB), the bank owned by the Department of Posts, has issued Advertisement '
+            'No. IPPB/CO/HR/RECT/2026-27/03 dated 15 December 2026 for 285 posts on deputation: 109 Assistant '
+            'Managers (Scale I) and 176 Junior Associates (no scale). These are sales and business-development '
+            'jobs at IPPB Banking Outlets across the country, filled from serving government and PSU staff.\n\n'
+            'The work: Junior Associates sell the bank\'s products, sign up and activate business correspondents, '
+            'organise financial literacy camps and melas, and work with head, sub and branch post offices to bring '
+            'in accounts and leads, against monthly targets. Assistant Managers manage MIS for their area, visit '
+            'post offices and access points, train postal staff, help end users with devices and onboarding, do '
+            'pre-audits and handle customer complaints.\n\n'
+            'Posting: the vacancies are spread over the Banking Outlets listed in Annexure-I. You choose one '
+            'Banking Outlet in the application and are judged only for that one; if you qualify but miss the merit '
+            'list there, IPPB may offer another outlet in the same circle. No transfer is allowed during the '
+            'deputation.\n\n'
+            'Pay and tenure: you may take either the pay of the IPPB post or your parent-cadre basic pay plus '
+            'deputation allowance, and must choose within a month of joining. Deputation is for 3 years, '
+            'extendable year by year up to 5 years, with a yearly performance review; there is no permanent '
+            'absorption in IPPB, and a 2-year cooling-off period applies afterwards. Leave, pension and gratuity '
+            'stay as per your parent organisation.\n\n'
+            'Selection: a screening committee shortlists applications on qualification, experience and profile, '
+            'and shortlisted candidates face a 100-mark interview (online or offline). For each Banking Outlet the '
+            'top scorer is selected and the second is kept on the waiting list; equal marks are settled by age, '
+            'older first. Bring a No Objection Certificate from your employer to the interview; IPPB will also ask '
+            'for a vigilance clearance and a statement of penalties for the last five years.\n\n'
+            'Fee and how to apply: Rs 750 (non-refundable), paid online. Apply only online through the Current '
+            'Openings page of ippbonline.bank.in from 21 December 2026 to 10 January 2027. Only one application '
+            'per candidate is allowed.'
         ),
     },
 ]
