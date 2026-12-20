@@ -1,0 +1,152 @@
+{% extends "base.html" %}
+{% load lang %}
+
+{% block title %}SSC CGL Maths Syllabus and Practice: Quantitative Aptitude Topic by Topic - Sarkari Naukri{% endblock %}
+{% block meta_description %}SSC CGL Quantitative Aptitude syllabus from the official 2026 notice, topic by topic, with practice questions, a daily quiz and progress tracking.{% endblock %}
+{% block og_title %}SSC CGL Maths Syllabus and Practice{% endblock %}
+{% block og_description %}The official SSC CGL Quant syllabus, topic by topic, with practice questions and a daily quiz.{% endblock %}
+{% block body_class %}page-prep{% endblock %}
+
+{% block extra_css %}{% include "content/includes/cgl_quant_assets.html" %}
+<style>
+.cq-tree { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
+.cq-group { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 12px 16px; }
+.cq-group h3 { font-size: 16px; margin: 0 0 8px; color: #0f172a; }
+.cq-group ul { list-style: none; margin: 0; padding: 0; }
+.cq-group li { display: flex; align-items: baseline; padding: 6px 0; border-top: 1px solid #f1f5f9; font-size: 14px; line-height: 1.45; color: #1e293b; }
+.cq-group li:first-child { border-top: 0; }
+.cq-group li .cq-dot { margin-top: 3px; align-self: flex-start; }
+.cq-group li a.cq-practice { font-weight: 700; color: var(--cq); text-decoration: none; }
+.cq-group li a.cq-practice:hover { text-decoration: underline; }
+.cq-group li .cq-extra { display: block; font-size: 12px; color: #64748b; }
+.cq-group li .cq-extra a { color: #475569; }
+.cq-legend { display: flex; flex-wrap: wrap; gap: 16px; font-size: 13px; color: #475569; margin: 6px 0 12px; }
+.cq-legend span { display: inline-flex; align-items: center; }
+</style>
+{% endblock %}
+
+{% block content %}
+<div class="page-wrapper cq">
+    <div class="page-hero">
+        <div class="container">
+            <div class="page-hero-icon"><i class="fas fa-calculator"></i></div>
+            <div class="page-hero-body">
+                <nav class="page-hero-eyebrow">
+                    <a href="/">{% t "Home" %}</a>
+                    <span class="sep">&rsaquo;</span>
+                    <a href="{% url 'preparation_index' %}">{% t "Preparation" %}</a>
+                    <span class="sep">&rsaquo;</span>
+                    <a href="{% url 'preparation_hub' 'ssc' %}">SSC</a>
+                    <span class="sep">&rsaquo;</span>
+                    <span class="current">{% t "CGL Maths" %}</span>
+                </nav>
+                <h1 class="page-hero-title">SSC CGL Maths: Syllabus and Practice, Topic by Topic</h1>
+                <p class="page-hero-sub">Quantitative Aptitude (Tier-I) and Mathematical Abilities (Tier-II)</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="list-section">
+        <div class="container">
+            <p class="cq-lead">This page turns the official SSC CGL maths syllabus into a checklist you can work through. Topics with a <b>Practice</b> link have rules, shortcuts, traps, worked examples and exam-level questions that check your answer at once. As you practise, the dot next to each topic fills in, so you can see at a glance what is done, what is half done and what is due for revision. Your progress stays in this browser; you do not need an account.</p>
+
+            <div class="cq-stats" id="cq-stats">
+                <div class="cq-stat"><b id="cq-streak">0</b><span>{% t "day streak (one rest day a week allowed)" %}</span></div>
+                <div class="cq-stat"><b id="cq-done">0</b><span>of {{ question_count }} {% t "practice questions answered" %}</span></div>
+                <div class="cq-stat"><b id="cq-acc">&ndash;</b><span>{% t "answered correctly" %}</span></div>
+            </div>
+
+            <a class="cq-cta" href="{% url 'cgl_quant_daily' %}">
+                <i class="fas fa-fire"></i>
+                <span><strong>{% t "Today's 10-question quiz" %}</strong>
+                <span>About 10 minutes. Today's topic plus questions you got wrong before.</span></span>
+                <span class="cq-go">&rarr;</span>
+            </a>
+
+            <h2 class="cq-h2">{% t "Start with these topics" %}</h2>
+            <div class="cq-stats">
+                {% for t in topics %}
+                <a class="cq-stat" href="{% url 'cgl_quant_topic' t.slug %}" data-topic="{{ t.slug }}" data-ids="{% for q in t.questions %}{{ q.id }}{% if not forloop.last %},{% endif %}{% endfor %}" style="text-decoration:none">
+                    <b style="font-size:17px"><span class="cq-dot"></span>{{ t.name }}</b>
+                    <span class="cq-topic-line">{{ t.questions|length }} questions &middot; {{ t.name_hi }}</span>
+                    <span class="cq-due">{% t "Revise today" %}</span>
+                </a>
+                {% endfor %}
+            </div>
+
+            <h2 class="cq-h2">{% t "Exam pattern for maths" %}</h2>
+            <div class="cq-wrap">
+                <table class="cq-table">
+                    <thead><tr><th>Stage</th><th>Section</th><th>Questions and marks</th><th>Time</th><th>Negative marking</th><th>Level and language</th></tr></thead>
+                    <tbody>
+                        {% for row in pattern %}<tr>{% for cell in row %}<td>{{ cell }}</td>{% endfor %}</tr>{% endfor %}
+                    </tbody>
+                </table>
+            </div>
+            <p class="cq-note">Tier-I is used for shortlisting. Tier-II Paper-I is common to all posts; its maths and reasoning together make up Section-I. Check the notice for the exam you are taking, because SSC can change the pattern from one year to the next.</p>
+
+            <h2 class="cq-h2">{% t "Official syllabus, topic by topic" %}</h2>
+            <div class="cq-legend">
+                <span><span class="cq-dot"></span>{% t "Not started" %}</span>
+                <span><span class="cq-dot part"></span>{% t "Started" %}</span>
+                <span><span class="cq-dot done"></span>{% t "Most answers right" %}</span>
+            </div>
+            <div class="cq-tree">
+                {% for name, items in groups %}
+                <div class="cq-group">
+                    <h3>{{ name }}</h3>
+                    <ul>
+                        {% for it in items %}
+                        <li {% if it.page %}data-topic-ref="{{ it.page }}"{% endif %}>
+                            <span class="cq-dot"></span>
+                            <span>{{ it.label }}{% if it.note %} <em class="cq-note">({{ it.note }})</em>{% endif %}
+                                {% if it.page or it.tutorial %}<span class="cq-extra">
+                                    {% if it.page %}<a class="cq-practice" href="{% url 'cgl_quant_topic' it.page %}">{% t "Practice" %}</a>{% endif %}
+                                    {% if it.page and it.tutorial %} &middot; {% endif %}
+                                    {% if it.tutorial %}<a href="{% url 'article_detail' it.tutorial.slug %}">{% t "Tutorial" %}</a>{% endif %}
+                                </span>{% endif %}
+                            </span>
+                        </li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                {% endfor %}
+            </div>
+
+            <h2 class="cq-h2">{% t "How to use this page" %}</h2>
+            <div class="cq-box"><ul>
+                <li>Do one topic at a time: read its rules once, then answer every question before looking at the next topic.</li>
+                <li>When a topic is finished, the page asks you to come back in three days. Revising a little later, rather than straight away, is what makes a method stick until exam day.</li>
+                <li>Take the daily quiz even on busy days. It mixes today's topic with questions you got wrong before, and takes about ten minutes.</li>
+                <li>Use the tutorial links for full explanations from the basics. Topics without a link are still in the syllabus, so cover them from your textbook until we add them here.</li>
+            </ul></div>
+
+            <p class="cq-note">Source: Staff Selection Commission, {{ notice.name }}, uploaded on ssc.gov.in on {{ notice.date }} (para 13.10.3 for Tier-I and para 13.11.1 for Tier-II). Sarkari Naukri Result is an independent website, not connected with SSC.</p>
+        </div>
+    </section>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+(function () {
+  var d = CQ.load(), today = CQ.day(), all = 0, right = 0, byTopic = {};
+  Object.keys(d.a).forEach(function (k) { all++; if (d.a[k][0]) right++; });
+  document.getElementById('cq-streak').textContent = CQ.streak();
+  document.getElementById('cq-done').textContent = all;
+  document.getElementById('cq-acc').textContent = all ? Math.round(right * 100 / all) + '%' : '–';
+  document.querySelectorAll('[data-topic]').forEach(function (card) {
+    var slug = card.getAttribute('data-topic'), st = CQ.topicStats(card.getAttribute('data-ids').split(','));
+    var cls = st.seen === 0 ? '' : (st.seen === st.total && st.right / st.total >= 0.8 ? 'done' : 'part');
+    byTopic[slug] = cls;
+    var dot = card.querySelector('.cq-dot'); if (cls) dot.classList.add(cls);
+    if (st.seen) card.querySelector('.cq-topic-line').textContent = st.right + ' of ' + st.total + ' right';
+    if (d.r[slug] && d.r[slug] <= today) card.querySelector('.cq-due').classList.add('show');
+  });
+  document.querySelectorAll('[data-topic-ref]').forEach(function (li) {
+    var cls = byTopic[li.getAttribute('data-topic-ref')];
+    if (cls) li.querySelector('.cq-dot').classList.add(cls);
+  });
+})();
+</script>
+{% endblock %}

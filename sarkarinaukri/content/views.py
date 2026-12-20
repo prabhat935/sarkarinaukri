@@ -694,3 +694,67 @@ def study_plan(request, slug):
         'rhythm': WEEK_RHYTHM,
         'other_plans': [HUBS_BY_SLUG[k] for k in PLANS if k != slug],
     })
+
+
+# ---- SSC CGL Quantitative Aptitude practice (pilot) ----
+
+def _cgl_questions_json(topics):
+    """Questions for the browser: id, topic, text, options, answer, explanation."""
+    import json
+    return json.dumps([
+        {'id': q['id'], 'topic': t['slug'], 'topicName': t['name'], 'q': q['q'], 'options': q['options'],
+         'ans': q['ans'], 'why': q['why']}
+        for t in topics for q in t['questions']
+    ], ensure_ascii=False).replace('<', '\\u003c')
+
+
+def cgl_quant_index(request):
+    """SSC CGL Quant syllabus tree, from the official notice, with practice links."""
+    from .cgl_quant import SYLLABUS, TOPICS, PATTERN, NOTICE
+    tutorial_slugs = {item[2] for _, items in SYLLABUS for item in items if item[2]}
+    tutorials = {a.slug: a for a in _hub_articles(sorted(tutorial_slugs))}
+    groups = []
+    for name, items in SYLLABUS:
+        groups.append((name, [
+            {'label': label, 'page': page, 'tutorial': tutorials.get(tut), 'note': note}
+            for label, page, tut, note in items
+        ]))
+    return render(request, 'content/cgl_quant_index.html', {
+        'groups': groups,
+        'topics': TOPICS,
+        'pattern': PATTERN,
+        'notice': NOTICE,
+        'question_count': sum(len(t['questions']) for t in TOPICS),
+    })
+
+
+def cgl_quant_topic(request, topic):
+    """One practice topic: rules, shortcuts, traps, worked examples and a question set."""
+    from django.http import Http404
+    from .cgl_quant import TOPICS, TOPICS_BY_SLUG, NOTICE
+    t = TOPICS_BY_SLUG.get(topic)
+    if t is None:
+        raise Http404('No such practice topic')
+    tutorial = _hub_articles([t['tutorial']])
+    return render(request, 'content/cgl_quant_topic.html', {
+        'topic': t,
+        'tutorial': tutorial[0] if tutorial else None,
+        'other_topics': [o for o in TOPICS if o['slug'] != topic],
+        'notice': NOTICE,
+        'questions': [
+            {**q, 'lettered': list(zip('ABCD', q['options'])), 'letter': 'ABCD'[q['ans']],
+             'answer': q['options'][q['ans']]}
+            for q in t['questions']
+        ],
+    })
+
+
+def cgl_quant_daily(request):
+    """Daily 10-question quiz. The browser picks the questions for the day,
+    mixing today's topic with questions due for revision."""
+    from .cgl_quant import TOPICS
+    return render(request, 'content/cgl_quant_daily.html', {
+        'topics': TOPICS,
+        'questions_json': _cgl_questions_json(TOPICS),
+        'question_count': sum(len(t['questions']) for t in TOPICS),
+    })

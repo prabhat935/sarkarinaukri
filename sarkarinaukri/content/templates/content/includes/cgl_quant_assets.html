@@ -1,0 +1,138 @@
+<style>
+.cq { --cq: #1d4ed8; --ok: #15803d; --bad: #b91c1c; }
+.cq-h2 { font-size: 20px; font-weight: 700; color: #0f172a; margin: 30px 0 12px; display: flex; align-items: center; gap: 10px; }
+.cq-h2::before { content: ""; width: 6px; height: 22px; border-radius: 3px; background: var(--cq); }
+.cq-lead { color: #334155; line-height: 1.7; max-width: 900px; }
+.cq-box { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 18px; }
+.cq-box ul { margin: 0; padding-left: 20px; line-height: 1.7; color: #1e293b; }
+.cq-box li + li { margin-top: 4px; }
+.cq-box.cq-trap { border-left: 4px solid #f59e0b; }
+.cq-box.cq-tip { border-left: 4px solid var(--ok); }
+.cq-box.cq-rule { border-left: 4px solid var(--cq); }
+.cq-hi { background: #f8fafc; border: 1px dashed #cbd5e1; border-radius: 12px; padding: 12px 18px; margin-top: 16px; }
+.cq-hi h3 { font-size: 16px; margin: 0 0 6px; }
+.cq-ex { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 18px; margin-bottom: 12px; }
+.cq-ex p { margin: 0 0 8px; font-weight: 600; color: #0f172a; }
+.cq-ex ol { margin: 0; padding-left: 20px; color: #334155; line-height: 1.65; }
+/* Questions */
+.cq-q { background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 14px 18px; margin-bottom: 12px; }
+.cq-q-text { font-weight: 600; color: #0f172a; margin: 0 0 10px; line-height: 1.55; }
+.cq-q-num { color: var(--cq); margin-right: 4px; }
+.cq-q-topic { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: #64748b; margin-bottom: 4px; }
+.cq-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+@media (max-width: 600px) { .cq-opts { grid-template-columns: 1fr; } }
+.cq-opt { text-align: left; border: 1px solid #cbd5e1; background: #f8fafc; border-radius: 10px; padding: 10px 12px; font-size: 15px; color: #1e293b; cursor: pointer; min-height: 44px; }
+.cq-opt:hover:not([disabled]) { border-color: var(--cq); background: #eff6ff; }
+.cq-opt[disabled] { cursor: default; }
+.cq-opt.is-right { border-color: var(--ok); background: #dcfce7; color: #14532d; font-weight: 600; }
+.cq-opt.is-wrong { border-color: var(--bad); background: #fee2e2; color: #7f1d1d; }
+.cq-opt b { margin-right: 6px; }
+.cq-ans { margin-top: 10px; font-size: 14px; color: #334155; }
+.cq-ans summary { cursor: pointer; color: var(--cq); font-weight: 600; }
+.cq-ans p { margin: 6px 0 0; line-height: 1.6; }
+.cq-verdict { font-weight: 700; margin-right: 6px; }
+.cq-verdict.ok { color: var(--ok); }
+.cq-verdict.bad { color: var(--bad); }
+/* Score bar and stats */
+.cq-score { position: sticky; bottom: 0; z-index: 5; background: #0f172a; color: #fff; border-radius: 12px 12px 0 0; padding: 10px 16px; display: flex; flex-wrap: wrap; gap: 8px 18px; align-items: center; font-size: 14px; margin-top: 16px; }
+.cq-score strong { font-size: 16px; }
+.cq-score button, .cq-btn { border: 0; border-radius: 999px; padding: 8px 16px; font-weight: 600; cursor: pointer; background: var(--cq); color: #fff; font-size: 14px; text-decoration: none; display: inline-block; }
+.cq-score button.cq-ghost, .cq-btn.cq-ghost { background: transparent; border: 1px solid #94a3b8; color: inherit; }
+.cq-stats { display: flex; flex-wrap: wrap; gap: 12px; margin: 16px 0; }
+.cq-stat { flex: 1 1 150px; background: #fff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 12px 16px; }
+.cq-stat b { display: block; font-size: 24px; color: #0f172a; }
+.cq-stat span { font-size: 13px; color: #64748b; }
+.cq-cta { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border-radius: 12px; background: var(--cq); color: #fff; text-decoration: none; margin: 16px 0; }
+.cq-cta:hover { color: #fff; filter: brightness(1.08); }
+.cq-cta i { font-size: 26px; }
+.cq-cta strong { display: block; font-size: 17px; }
+.cq-cta span span { font-size: 14px; opacity: .92; }
+.cq-cta .cq-go { margin-left: auto; font-size: 22px; }
+.cq-table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid #e2e8f0; font-size: 14px; }
+.cq-table th, .cq-table td { padding: 9px 12px; border-bottom: 1px solid #f1f5f9; text-align: left; vertical-align: top; }
+.cq-table th { background: #f8fafc; }
+.cq-wrap { overflow-x: auto; }
+.cq-dot { display: inline-block; width: 12px; height: 12px; border-radius: 50%; background: #cbd5e1; margin-right: 8px; vertical-align: middle; flex: none; }
+.cq-dot.part { background: #f59e0b; }
+.cq-dot.done { background: var(--ok); }
+.cq-due { display: none; font-size: 11px; font-weight: 700; color: #92400e; background: #fef3c7; border-radius: 999px; padding: 1px 8px; margin-left: 6px; }
+.cq-due.show { display: inline-block; }
+.cq-note { font-size: 14px; color: #64748b; }
+</style>
+<script>
+/* Practice progress lives only in this browser (localStorage): no login, nothing sent to the server. */
+window.CQ = (function () {
+  var KEY = 'sn_cglq_v1';
+  function load() {
+    try { var d = JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { d = {}; }
+    d.a = d.a || {}; d.d = d.d || []; d.r = d.r || {}; d.s = d.s || {};
+    return d;
+  }
+  function save(d) { try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {} }
+  function day(offset) {
+    var t = new Date(); t.setDate(t.getDate() + (offset || 0));
+    return t.getFullYear() + '-' + ('0' + (t.getMonth() + 1)).slice(-2) + '-' + ('0' + t.getDate()).slice(-2);
+  }
+  function record(id, ok) { var d = load(); d.a[id] = [ok ? 1 : 0, day()]; save(d); }
+  function topicStats(ids) {
+    var d = load(), seen = 0, right = 0;
+    ids.forEach(function (id) { if (d.a[id]) { seen++; if (d.a[id][0]) right++; } });
+    return { seen: seen, right: right, total: ids.length };
+  }
+  /* Streak: days on which the daily quiz was finished. One missed day in any
+     seven is forgiven (a rest day), so a single busy day does not reset it. */
+  function streak() {
+    var d = load(), done = {}, n = 0, i = d.d.indexOf(day()) >= 0 ? 0 : -1, lastRest = null;
+    d.d.forEach(function (x) { done[x] = 1; });
+    for (var k = 0; k < 400; k++, i--) {
+      var key = day(i);
+      if (done[key]) { n++; continue; }
+      if (n > 0 && (lastRest === null || lastRest - i >= 7)) { lastRest = i; continue; }
+      break;
+    }
+    return n;
+  }
+  /* Build interactive questions inside a container from server-rendered markup. */
+  function wire(root, onAnswer) {
+    root.querySelectorAll('.cq-q').forEach(function (box) {
+      var ans = parseInt(box.getAttribute('data-ans'), 10), id = box.getAttribute('data-id');
+      var opts = box.querySelectorAll('.cq-opt');
+      opts.forEach(function (btn, idx) {
+        btn.addEventListener('click', function () {
+          if (box.classList.contains('answered')) return;
+          box.classList.add('answered');
+          var ok = idx === ans;
+          opts.forEach(function (b, j) { b.disabled = true; if (j === ans) b.classList.add('is-right'); });
+          if (!ok) btn.classList.add('is-wrong');
+          var det = box.querySelector('.cq-ans');
+          if (det) {
+            det.open = true;
+            var v = det.querySelector('.cq-verdict');
+            if (v) { v.textContent = ok ? 'Correct.' : 'Not quite.'; v.className = 'cq-verdict ' + (ok ? 'ok' : 'bad'); }
+          }
+          record(id, ok);
+          if (onAnswer) onAnswer(id, ok);
+        });
+      });
+    });
+  }
+  function reset(box) {
+    box.classList.remove('answered');
+    box.querySelectorAll('.cq-opt').forEach(function (b) { b.disabled = false; b.classList.remove('is-right', 'is-wrong'); });
+    var det = box.querySelector('.cq-ans'); if (det) det.open = false;
+    var v = box.querySelector('.cq-verdict'); if (v) v.textContent = '';
+  }
+  function esc(s) { var e = document.createElement('div'); e.textContent = s; return e.innerHTML; }
+  function questionHtml(q, n, showTopic) {
+    var L = ['A', 'B', 'C', 'D'], h = '<div class="cq-q" data-id="' + q.id + '" data-ans="' + q.ans + '">';
+    if (showTopic) h += '<span class="cq-q-topic">' + esc(q.topicName) + '</span>';
+    h += '<p class="cq-q-text"><span class="cq-q-num">Q' + n + '.</span>' + esc(q.q) + '</p><div class="cq-opts">';
+    q.options.forEach(function (o, i) { h += '<button type="button" class="cq-opt"><b>' + L[i] + '</b>' + esc(o) + '</button>'; });
+    h += '</div><details class="cq-ans"><summary>Show answer</summary><p><span class="cq-verdict"></span>Answer: <b>' +
+         L[q.ans] + '. ' + esc(q.options[q.ans]) + '</b>. ' + esc(q.why) + '</p></details></div>';
+    return h;
+  }
+  return { load: load, save: save, day: day, record: record, topicStats: topicStats, streak: streak,
+           wire: wire, reset: reset, questionHtml: questionHtml };
+})();
+</script>

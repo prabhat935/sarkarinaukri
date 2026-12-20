@@ -1,0 +1,141 @@
+{% extends "base.html" %}
+{% load lang %}
+
+{% block title %}{{ topic.title }} - Sarkari Naukri{% endblock %}
+{% block meta_description %}{{ topic.meta }}{% endblock %}
+{% block og_title %}{{ topic.title }}{% endblock %}
+{% block og_description %}{{ topic.meta }}{% endblock %}
+{% block body_class %}page-prep{% endblock %}
+
+{% block extra_css %}{% include "content/includes/cgl_quant_assets.html" %}{% endblock %}
+
+{% block content %}
+<div class="page-wrapper cq">
+    <div class="page-hero">
+        <div class="container">
+            <div class="page-hero-icon"><i class="fas fa-percent"></i></div>
+            <div class="page-hero-body">
+                <nav class="page-hero-eyebrow">
+                    <a href="/">{% t "Home" %}</a>
+                    <span class="sep">&rsaquo;</span>
+                    <a href="{% url 'preparation_index' %}">{% t "Preparation" %}</a>
+                    <span class="sep">&rsaquo;</span>
+                    <a href="{% url 'preparation_hub' 'ssc' %}">SSC</a>
+                    <span class="sep">&rsaquo;</span>
+                    <a href="{% url 'cgl_quant_index' %}">{% t "CGL Maths" %}</a>
+                    <span class="sep">&rsaquo;</span>
+                    <span class="current">{{ topic.name }}</span>
+                </nav>
+                <h1 class="page-hero-title">{{ topic.title }}</h1>
+                <p class="page-hero-sub">{{ topic.name_hi }} &middot; {{ topic.questions|length }} {% t "practice questions" %}</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="list-section">
+        <div class="container">
+            <p class="cq-lead">{{ topic.why }} Read the rules below in two minutes, then answer the questions. Your answers are saved in this browser, so the <a href="{% url 'cgl_quant_index' %}">syllabus page</a> can show what you have covered and what is due for revision.</p>
+
+            <h2 class="cq-h2">{% t "Must-know rules" %}</h2>
+            <div class="cq-box cq-rule"><ul>{% for r in topic.must_know %}<li>{{ r }}</li>{% endfor %}</ul></div>
+
+            <h2 class="cq-h2">{% t "Time-saving shortcuts" %}</h2>
+            <div class="cq-box cq-tip"><ul>{% for r in topic.shortcuts %}<li>{{ r }}</li>{% endfor %}</ul></div>
+
+            <h2 class="cq-h2">{% t "Traps examiners set" %}</h2>
+            <div class="cq-box cq-trap"><ul>{% for r in topic.traps %}<li>{{ r }}</li>{% endfor %}</ul></div>
+
+            <div class="cq-hi" lang="hi">
+                <h3>हिंदी में सार: {{ topic.name_hi }}</h3>
+                <ul>{% for line in topic.summary_hi %}<li>{{ line }}</li>{% endfor %}</ul>
+            </div>
+
+            <h2 class="cq-h2">{% t "Worked examples" %}</h2>
+            {% for q, steps in topic.examples %}
+            <div class="cq-ex">
+                <p>Example {{ forloop.counter }}: {{ q }}</p>
+                <ol>{% for s in steps %}<li>{{ s }}</li>{% endfor %}</ol>
+            </div>
+            {% endfor %}
+
+            <h2 class="cq-h2" id="practice">{% t "Practice questions" %}</h2>
+            <p class="cq-note">Tap an option to check it at once. In the real Tier-I paper each right answer earns 2 marks and each wrong one costs 0.50, so practise leaving a question when you cannot narrow it to two options.</p>
+            <div id="cq-questions">
+                {% for q in questions %}
+                <div class="cq-q" data-id="{{ q.id }}" data-ans="{{ q.ans }}">
+                    <p class="cq-q-text"><span class="cq-q-num">Q{{ forloop.counter }}.</span>{{ q.q }}</p>
+                    <div class="cq-opts">
+                        {% for letter, o in q.lettered %}<button type="button" class="cq-opt"><b>{{ letter }}</b>{{ o }}</button>{% endfor %}
+                    </div>
+                    <details class="cq-ans"><summary>{% t "Show answer" %}</summary>
+                        <p><span class="cq-verdict"></span>Answer: <b>{{ q.letter }}. {{ q.answer }}</b>. {{ q.why }}</p>
+                    </details>
+                </div>
+                {% endfor %}
+            </div>
+
+            <div class="cq-score" id="cq-score">
+                <span><strong id="cq-right">0</strong> right, <strong id="cq-wrong">0</strong> wrong of {{ topic.questions|length }}</span>
+                <span>Tier-I marks: <strong id="cq-marks">0</strong></span>
+                <button type="button" id="cq-retry" class="cq-ghost" hidden>{% t "Retry the wrong ones" %}</button>
+                <span id="cq-revise" hidden></span>
+            </div>
+
+            <a class="cq-cta" href="{% url 'cgl_quant_daily' %}">
+                <i class="fas fa-fire"></i>
+                <span><strong>{% t "Today's 10-question quiz" %}</strong>
+                <span>Questions from today's topic plus a few you got wrong before, so old topics stay fresh</span></span>
+                <span class="cq-go">&rarr;</span>
+            </a>
+
+            {% if tutorial %}
+            <p class="cq-note">Need the full explanation from the basics? Read our tutorial: <a href="{% url 'article_detail' tutorial.slug %}">{{ tutorial.title }}</a>.</p>
+            {% endif %}
+
+            <h2 class="cq-h2">{% t "More CGL maths practice" %}</h2>
+            <div class="cq-stats">
+                {% for o in other_topics %}<a class="cq-stat" href="{% url 'cgl_quant_topic' o.slug %}"><b style="font-size:17px">{{ o.name }}</b><span>{{ o.questions|length }} questions</span></a>{% endfor %}
+                <a class="cq-stat" href="{% url 'cgl_quant_index' %}"><b style="font-size:17px">{% t "Full syllabus" %}</b><span>All topics from the official notice</span></a>
+            </div>
+            <p class="cq-note">Syllabus source: SSC, {{ notice.name }} ({{ notice.date }}). The questions, examples and explanations on this page are written by Sarkari Naukri Result for practice; they are not taken from SSC papers.</p>
+        </div>
+    </section>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+(function () {
+  var root = document.getElementById('cq-questions');
+  var slug = '{{ topic.slug }}';
+  var boxes = root.querySelectorAll('.cq-q');
+  var ids = Array.prototype.map.call(boxes, function (b) { return b.getAttribute('data-id'); });
+  var right = {}, wrong = {};
+  function paint() {
+    var r = Object.keys(right).length, w = Object.keys(wrong).length;
+    document.getElementById('cq-right').textContent = r;
+    document.getElementById('cq-wrong').textContent = w;
+    document.getElementById('cq-marks').textContent = (r * 2 - w * 0.5).toString();
+    document.getElementById('cq-retry').hidden = !w;
+    if (r + w === ids.length) {
+      var d = CQ.load(), due = new Date(); due.setDate(due.getDate() + 3);
+      var key = due.getFullYear() + '-' + ('0' + (due.getMonth() + 1)).slice(-2) + '-' + ('0' + due.getDate()).slice(-2);
+      d.r[slug] = key; CQ.save(d);
+      var el = document.getElementById('cq-revise');
+      el.hidden = false;
+      el.textContent = 'Done. Come back for a quick revision on ' + due.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' }) + '.';
+    }
+  }
+  CQ.wire(root, function (id, ok) { delete right[id]; delete wrong[id]; (ok ? right : wrong)[id] = 1; paint(); });
+  document.getElementById('cq-retry').addEventListener('click', function () {
+    var first = null;
+    boxes.forEach(function (b) {
+      var id = b.getAttribute('data-id');
+      if (wrong[id]) { delete wrong[id]; CQ.reset(b); if (!first) first = b; }
+    });
+    paint();
+    if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  });
+})();
+</script>
+{% endblock %}

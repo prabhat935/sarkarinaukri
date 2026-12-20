@@ -22,6 +22,9 @@ urlpatterns = [
     path('guides/<slug:slug>/', views.ArticleDetailView.as_view(), name='article_detail'),
     path('faq/', views.faq_list, name='faq'),
     path('preparation/', views.preparation_index, name='preparation_index'),
+    path('preparation/ssc/cgl-quant/', views.cgl_quant_index, name='cgl_quant_index'),
+    path('preparation/ssc/cgl-quant/daily-quiz/', views.cgl_quant_daily, name='cgl_quant_daily'),
+    path('preparation/ssc/cgl-quant/<slug:topic>/', views.cgl_quant_topic, name='cgl_quant_topic'),
     path('preparation/<slug:slug>/', views.preparation_hub, name='preparation_hub'),
     path('preparation/<slug:slug>/study-plan/', views.study_plan, name='study_plan'),
 ]
