@@ -57,6 +57,7 @@ ORGANIZATIONS = [
     {'name': 'Rani Lakshmi Bai Central Agricultural University (RLBCAU), Jhansi', 'slug': 'rlbcau', 'website': 'https://rlbcau.ac.in'},
     {'name': 'Tamil Nadu Public Service Commission (TNPSC)', 'slug': 'tnpsc', 'website': 'https://www.tnpsc.gov.in'},
     {'name': 'India Post Payments Bank (IPPB)', 'slug': 'ippb', 'website': 'https://ippbonline.bank.in'},
+    {'name': 'Kerala Public Service Commission (Kerala PSC)', 'slug': 'kerala-psc', 'website': 'https://keralapsc.gov.in'},
 ]
 
 
@@ -5335,6 +5336,94 @@ VERIFIED_JOBS = [
             'Fee and how to apply: Rs 750 (non-refundable), paid online. Apply only online through the Current '
             'Openings page of ippbonline.bank.in from 21 December 2026 to 10 January 2027. Only one application '
             'per candidate is allowed.'
+        ),
+    },
+    {
+        'source': (
+            'Kerala PSC Extraordinary Gazette dated 16.12.2026 (Category Nos. 221/2026 to 253/2026), notification '
+            'for Category No. 227/2026 (11 pages), from keralapsc.gov.in > Notifications'
+        ),
+        'slug': 'kerala-psc-police-constable-apb-227-2026',
+        'watch_words': '227/2026\nArmed Police Battalion',
+        'summary_hi': (
+            'पद: पुलिस कांस्टेबल (ट्रेनी), आर्म्ड पुलिस बटालियन, केरल पुलिस; केरल PSC कैटेगरी नंबर 227/2026 (16 दिसंबर 2026 का गज़ट)\n'
+            'रिक्तियाँ: संभावित (anticipated); 7 बटालियनों (SAP, KAP I–V, MSP) के लिए अलग-अलग रैंक सूची\n'
+            'कौन आवेदन कर सकता है: केवल पुरुष; महिलाएं और दिव्यांग पात्र नहीं; केवल एक बटालियन के लिए आवेदन\n'
+            'योग्यता: 12वीं (प्लस टू) पास; ऊंचाई कम से कम 168 सेमी, सीना 81 सेमी (5 सेमी फुलाव); SC/ST के लिए 160 और 76 सेमी\n'
+            'आयु: 18–30 वर्ष (जन्म 02.01.1996 से 01.01.2008 के बीच); OBC 33, SC/ST 35, पूर्व सैनिक 45 वर्ष तक\n'
+            'वेतन: ₹31,100–66,800\n'
+            'शारीरिक परीक्षा: 8 में से कोई 5 इवेंट पास करने होंगे (जैसे 100 मीटर 14 सेकंड, 1500 मीटर 5 मिनट 44 सेकंड)\n'
+            'शुल्क: नहीं; आवेदन: keralapsc.gov.in पर वन टाइम रजिस्ट्रेशन से, अंतिम तिथि 20 जनवरी 2027 रात 12 बजे तक'
+        ),
+        'location': ('Pattom Palace P.O.', 'Thiruvananthapuram', 'Kerala', '695004'),
+        'qualification': '12th',
+        'state': 'Kerala',
+        'title': 'Kerala PSC Police Constable (Armed Police Battalion) Recruitment 2026, Category 227/2026',
+        'organization': 'kerala-psc',
+        'category': 'police',
+        'vacancies': 0,
+        'application_start_date': datetime.date(2026, 12, 16),
+        'application_end_date': datetime.date(2027, 1, 20),
+        'exam_date': None,
+        'max_age': 30,
+        'min_age': 18,
+        'salary_min': Decimal('31100'),
+        'salary_max': Decimal('66800'),
+        'application_fee': Decimal('0'),
+        'application_link': 'https://thulasi.psc.kerala.gov.in/thulasi/',
+        'meta_description': (
+            'Kerala PSC Police Constable (Armed Police Battalion) Cat 227/2026: 12th pass men, age 18-30, no fee. '
+            'Apply by 20 Jan 2027.'
+        ),
+        'eligibility': (
+            'Who can apply: men only. Women and differently abled candidates are not eligible for this post.\n\n'
+            'Education: a pass in HSE (Plus Two) or an equivalent. Higher qualifications and qualifications the '
+            'government has declared equivalent are accepted. Scheduled Caste and Scheduled Tribe candidates who '
+            'failed Plus Two may be considered if not enough qualified SC/ST candidates are available for their '
+            'quota.\n\n'
+            'Age: 18 to 30, that is, born between 2 January 1996 and 1 January 2008 (both dates included). The '
+            'upper limit goes up to 33 for OBC, 35 for SC/ST and 45 for ex-servicemen; no other age relaxation in '
+            'the General Conditions applies to this post.\n\n'
+            'Physical standards: height at least 168 cm and chest at least 81 cm with 5 cm expansion (160 cm and 76 '
+            'cm for SC/ST candidates, with the same 5 cm expansion). Eyesight without glasses must be 6/6 distant '
+            'and 0.5 near vision in each eye, with a full field of vision; colour blindness, squint, knock-knee, '
+            'flat foot, varicose veins, bow legs and defective speech or hearing disqualify. You will need a '
+            'medical certificate in the set form from a government doctor not below Assistant Surgeon rank.'
+        ),
+        'description': (
+            'The Kerala Public Service Commission has notified Police Constable (Trainee) in the Armed Police '
+            'Battalions of the Kerala Police under Category No. 227/2026, in its Extraordinary Gazette of 16 '
+            'December 2026. The vacancies are "anticipated", so no number is given: the ranked lists will be used '
+            'for vacancies reported while they are in force, for one year from finalisation.\n\n'
+            'Battalion-wise selection: you may apply for only one of the seven battalions, and each has its own '
+            'ranked list. SAP covers Thiruvananthapuram; KAP III Kollam, Alappuzha and Pathanamthitta; KAP V '
+            'Kottayam and Idukki; KAP I Ernakulam; KAP II Thrissur and Palakkad; MSP Malappuram and Kozhikode; and '
+            'KAP IV Kannur, Wayanad and Kasaragod. Once appointed, you can be transferred only to the District Armed '
+            'Reserve linked to your battalion.\n\n'
+            'Pay: Rs 31,100 to 66,800.\n\n'
+            'Physical efficiency test: you must pass any five of eight National Physical Efficiency (One Star) '
+            'events: 100 m run in 14 seconds, high jump 132.20 cm, long jump 457.20 cm, shot put (7.264 kg) 609.60 '
+            'cm, cricket ball throw 6,096 cm, rope climbing with hands only 365.80 cm, 8 pull-ups, and 1,500 m in 5 '
+            'minutes 44 seconds. Height and chest are measured first, and those who fall short are not allowed into '
+            'the test. If you are injured during the test, you get no second chance.\n\n'
+            'Extra marks: NCC A, B and C certificate holders get weightage of 2%, 3% and 5%, Student Police Cadet '
+            '(SPC) certificate holders also get weightage, and meritorious sports persons get extra marks under the '
+            'General Conditions.\n\n'
+            'Written test: if the Commission holds a written, OMR or online test, you must submit a confirmation '
+            'from your One Time Registration profile within the period shown in the exam calendar. Only those who '
+            'confirm can download the admission ticket, in the last 15 days before the test, and applications '
+            'without confirmation are rejected.\n\n'
+            'How to apply: register under One Time Registration on keralapsc.gov.in (Thulasi profile), then click '
+            '"Apply Now" against Category 227/2026. There is no application fee. A new profile needs a photo taken '
+            'within six months with your name and the date printed below it. Apply by Wednesday 20 January 2027, 12 '
+            'midnight. Your application cannot be changed after submission, so check your profile first.\n\n'
+            'Other posts in the same gazette (Category 221 to 253/2026, same last date): Junior Chemist in the '
+            'Ground Water Department, Junior Overseer (Civil) in the Kerala Livestock Development Board (4 posts, '
+            'civil diploma), Woman Police Constable (Women Police Battalion, a special recruitment for SCCC '
+            'candidates), Assistant Professor posts in Collegiate and Medical Education, and posts in co-operative '
+            'federations such as RUBBERMARK, MILMA, MATSYAFED, MARKETFED and HANTEX. Most of these are special '
+            'recruitments for particular communities (NCA), so read the notification for your category on '
+            'keralapsc.gov.in before applying.'
         ),
     },
 ]
