@@ -1551,7 +1551,7 @@ RESULTS = [
         # Corrigendum and Annexure I updated vacancies as on 29.09.2026 (state totals summed by us: 11,663,
         # Union Bank of India not reported)
         'slug': 'ibps-clerk-csa-xvi-prelims-result-2026',
-        'exam_name': 'IBPS Clerk (CRP CSA-XVI) Prelims Result 2026: Status Out, Mains Next',
+        'exam_name': 'IBPS Clerk (CRP CSA-XVI) Prelims Result 2026 and Mains Call Letter',
         'organization': 'ibps',
         'category': 'bank',
         'exam_year': 2026,
@@ -1559,8 +1559,8 @@ RESULTS = [
         'total_posts': 11663,
         'result_pdf_link': 'https://www.ibps.in/index.php/clerical-cadre-xvi/',
         'meta_description': (
-            'IBPS Clerk CSA-XVI prelims result out on 17 Dec 2026. How to check, Mains pattern (160 questions, '
-            '200 marks) and 11,663 vacancies by state.'
+            'IBPS Clerk CSA-XVI: prelims result 17 Dec, Mains call letter 19 Dec 2026. Mains pattern (160 '
+            'questions, 200 marks), languages and 11,663 vacancies.'
         ),
         'description': (
             'The Institute of Banking Personnel Selection (IBPS) published the result of the online preliminary '
@@ -1569,9 +1569,16 @@ RESULTS = [
             'result status: log in through the link "Result Status of Online Preliminary Examination for '
             'CRP-CSA-XVI" on the CRP CSA-XVI page of ibps.in with your registration details, and the page tells '
             'you whether you are shortlisted for the Main examination.\n\n'
-            'Main examination: the notification of 1 August 2026 gives December 2026 for the online Main '
-            'examination. Shortlisted candidates should watch the same IBPS page for the Main call letter and the '
-            'information handout. Provisional allotment to banks is planned for March 2027.\n\n'
+            'Update, 19 December 2026: IBPS has released the Online Main Exam Call Letter for CRP CSA-XVI, with the '
+            'Information Handout for the Main exam in English and Hindi, on the same CRP CSA-XVI page. If you were '
+            'shortlisted, log in there to download the call letter; your Main exam date, time and venue are printed '
+            'on it. The notification of 1 August 2026 had given December 2026 for the Main exam, and provisional '
+            'allotment to banks is planned for March 2027.\n\n'
+            'Question languages: according to the handout, General English is in English only, and the other three '
+            'tests are in English plus the languages listed for the state or UT you applied for. For example, Bihar, '
+            'Delhi, Haryana, Madhya Pradesh, Rajasthan and Uttarakhand get English and Hindi; Uttar Pradesh gets '
+            'English, Hindi and Urdu; Maharashtra English, Hindi, Marathi and Konkani; West Bengal English, Hindi '
+            'and Bengali. If the English and translated versions differ, the English version counts.\n\n'
             'Main exam pattern (160 questions, 200 marks, 2 hours 5 minutes, each test separately timed): '
             'General/Financial Awareness 40 questions, 50 marks, 20 minutes; General English 40 questions, 40 '
             'marks, 35 minutes; Reasoning Ability 40 questions, 60 marks, 35 minutes; Quantitative Aptitude 40 '
@@ -1595,7 +1602,8 @@ RESULTS = [
             'परीक्षा: IBPS क्लर्क (CRP CSA-XVI), सार्वजनिक क्षेत्र के बैंकों में ग्राहक सेवा सहयोगी, रिक्ति वर्ष 2027-28\n'
             'परिणाम: प्रारंभिक परीक्षा का रिजल्ट स्टेटस 17 दिसंबर 2026 को जारी\n'
             'कैसे देखें: ibps.in पर CRP CSA-XVI पेज के "Result Status" लिंक से अपने रजिस्ट्रेशन विवरण डालकर\n'
-            'मुख्य परीक्षा: दिसंबर 2026 (अधिसूचना के अनुसार); कॉल लेटर इसी पेज पर\n'
+            'मुख्य परीक्षा कॉल लेटर: 19 दिसंबर 2026 को जारी; परीक्षा की तिथि, समय और केंद्र कॉल लेटर पर छपे हैं\n'
+            'भाषा: सामान्य अंग्रेज़ी केवल अंग्रेज़ी में; बाकी परीक्षण अंग्रेज़ी और राज्य की भाषा में (जैसे बिहार, राजस्थान: अंग्रेज़ी और हिंदी)\n'
             'मुख्य परीक्षा पैटर्न: 160 प्रश्न, 200 अंक, 2 घंटे 5 मिनट; गलत उत्तर पर 1/4 अंक कटेंगे\n'
             'मेरिट: केवल मुख्य परीक्षा के अंकों से; प्रारंभिक परीक्षा केवल क्वालिफाइंग\n'
             'रिक्तियाँ: लगभग 11,663 (29 सितंबर की सूची, हमारी गिनती); उत्तर प्रदेश 1,752, बिहार 491, राजस्थान 410, मध्य प्रदेश 576'
@@ -1826,6 +1834,67 @@ RESULTS = [
             'आपत्ति: लिंक खुलने से 5 दिन के भीतर mppsc.mp.gov.in पर ऑनलाइन, निर्धारित शुल्क के साथ\n'
             'प्रमाण: संदर्भ ग्रंथ का नाम, लेखक, पृष्ठ, प्रकाशन वर्ष, संस्करण और दस्तावेज़ लगाना जरूरी; पत्र से आपत्ति मान्य नहीं\n'
             'आगे: आपत्तियों के बाद अंतिम उत्तर कुंजी और परिणाम आयोग की वेबसाइट पर'
+        ),
+    },
+    {
+        # Source: cisfrectt.cisf.gov.in - "Announcement of CBE Date" (DIG Rectt, 04.12.2026: CBE tentatively 26.12.2026),
+        # "Information for City of Examination, Date & Shift Timing" (AIG Rectt, 15.12.2026), syllabus notice dated
+        # 04.11.2026, and the Notice for Recruitment of Para Medical Staff in CISF - 2026 (online 08.06.2026 to
+        # 07.07.2026; vacancies para 3, age para 5.1, qualifications para 5.2, physical standards para 5.3, fee para 9,
+        # admit card para 10, written exam para 11, final list para 14)
+        'slug': 'cisf-paramedical-staff-2026-cbe-date-exam-city',
+        'exam_name': 'CISF Paramedical Staff 2026 Exam Date: CBE on 26 December, Exam City Slip Out',
+        'organization': 'cisf',
+        'category': 'police',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 15),
+        'total_posts': 24,
+        'result_pdf_link': 'https://cisfrectt.cisf.gov.in/',
+        'meta_description': (
+            'CISF ASI Pharmacist, Lab and X-Ray Technician 2026: CBE on 26 Dec. How to see your exam city, and the '
+            '100-mark pattern.'
+        ),
+        'description': (
+            'The Central Industrial Security Force (CISF) will hold the Computer Based Examination (CBE) for its '
+            'Recruitment of Paramedical Staff 2026 on 26 December 2026, across the country. CISF announced this date '
+            'as tentative in a notice of 4 December 2026, so keep checking cisfrectt.cisf.gov.in for any change.\n\n'
+            'Exam city out (15 December 2026): a new tab, "City Details for Computer Based Examination (CBE) for '
+            'Recruitment of Paramedical Staff in CISF", is now on the CISF recruitment website. After logging in, '
+            'click "Allocated Test City" to see your exam city, date and shift. This is not the admit card.\n\n'
+            'First login: use your Registration ID, and your date of birth written as DDMMYYYY as the password (for '
+            'a birth date of 15 April 1991 that is 15041991). You must then create a new password and log in again '
+            'with it. Keep this new password safe, because CISF says you will need it to download the admit card '
+            'and to see the answer key.\n\n'
+            'Posts: 24 posts of Assistant Sub-Inspector (ASI), in Pay Level 5 (Rs 29,200 to 92,300): ASI '
+            '(Pharmacist) 18, ASI (Lab Technician) 5 and ASI (X-Ray Technician) 1. Of these, 2 are for '
+            'ex-servicemen. Applications ran from 8 June to 7 July 2026, and the age limit was 18 to 28 years on 7 '
+            'July 2026, with the usual relaxation for reserved categories.\n\n'
+            'Exam pattern: one objective paper of 100 marks in two hours, in Hindi and English, with no negative '
+            'marking. For every post it has General Intelligence and Reasoning 10 marks, General Awareness 10, '
+            'English Comprehension 10 and the trade subject 70. Trade topics: Pharmacist - pharmacology and '
+            'toxicology, pharmaceutics, pharmacognosy, pharmaceutical chemistry, biochemistry and clinical '
+            'pathology, community pharmacy, anatomy and physiology, pharmaceutical jurisprudence, drug store '
+            'management and hospital pharmacy. Lab Technician - anatomy and physiology, lab instruments, clinical '
+            'haematology, biochemistry and microbiology, and examination of body fluids. X-Ray Technician - anatomy '
+            'and physiology, computers in radiography, medical ethics, radiation physics, X-ray machines, image '
+            'processing, positioning, modern imaging, contrast procedures, quality control and radiation safety. If '
+            'the exam runs in more than one shift, marks are normalised.\n\n'
+            'After the exam: CISF will put tentative answer keys on its website, and you can object online within '
+            'the time given. About five times as many candidates as vacancies will be called for the Physical '
+            'Standard Test, documents, Basic Vocational Aptitude Test (BVAT) and medical examination. Minimum height '
+            'is 170 cm for men and 157 cm for women (162.5 cm and 154 cm for Scheduled Tribe candidates, with other '
+            'relaxations listed in the notice), and men need a chest of 80 to 85 cm. The final list is drawn '
+            'category-wise on the written exam marks alone.'
+        ),
+        'summary_hi': (
+            'भर्ती: CISF पैरामेडिकल स्टाफ भर्ती 2026, कुल 24 पद (ASI फार्मासिस्ट 18, लैब टेक्नीशियन 5, एक्स-रे टेक्नीशियन 1)\n'
+            'वेतन: लेवल 5 (29,200 से 92,300 रुपये)\n'
+            'कंप्यूटर आधारित परीक्षा: 26 दिसंबर 2026 (संभावित)\n'
+            'परीक्षा शहर: 15 दिसंबर 2026 से cisfrectt.cisf.gov.in पर लॉगिन करके "Allocated Test City" में देखें\n'
+            'पहला लॉगिन: रजिस्ट्रेशन आईडी और जन्मतिथि (DDMMYYYY) से, फिर नया पासवर्ड बनाएं; यही पासवर्ड एडमिट कार्ड के लिए चाहिए\n'
+            'परीक्षा पैटर्न: 100 अंक, 2 घंटे, हिंदी और अंग्रेज़ी में; कोई नकारात्मक अंकन नहीं\n'
+            'विषय: तर्कशक्ति 10, सामान्य जागरूकता 10, अंग्रेज़ी 10, ट्रेड विषय 70 अंक\n'
+            'आगे: पदों के लगभग पांच गुना अभ्यर्थी शारीरिक मानक, दस्तावेज़, BVAT और मेडिकल के लिए बुलाए जाएंगे'
         ),
     },
 ]
@@ -2721,7 +2790,8 @@ class Command(BaseCommand):
                                     ('iit-madras', 'Indian Institute of Technology Madras', 'https://www.iitm.ac.in'),
                                     ('isro', 'Indian Space Research Organisation (ISRO)', 'https://www.isro.gov.in'),
                                     ('bseh', 'Board of School Education Haryana (BSEH), Bhiwani', 'https://bseh.org.in'),
-                                    ('seb-gujarat', 'State Examination Board (SEB), Gujarat', 'https://www.sebexam.org')]:
+                                    ('seb-gujarat', 'State Examination Board (SEB), Gujarat', 'https://www.sebexam.org'),
+                                    ('cisf', 'Central Industrial Security Force (CISF)', 'https://cisfrectt.cisf.gov.in')]:
             if not Organization.objects.filter(slug=slug).exists() and \
                     not Organization.objects.filter(name__iexact=name).exists():
                 Organization.objects.create(slug=slug, name=name, website=website)
