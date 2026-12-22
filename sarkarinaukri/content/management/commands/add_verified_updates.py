@@ -2074,7 +2074,7 @@ RESULTS = [
         # 12 "Recommended for appointment"; max marks 265 = prelims 100 + scooty road test 75 + motorcycle road test
         # 75 + interview 15; note 1 on 'Pass' candidates. Category split not given here (scan, OCR unreliable).
         'slug': 'delhi-hc-despatch-rider-process-server-result',
-        'exam_name': 'Delhi High Court Despatch Rider-cum-Process Server Final Result 2025 Exam (17 Dec 2026)',
+        'exam_name': 'Delhi High Court Despatch Rider-cum-Process Server Result 2025 (17 Dec 2026)',
         'organization': 'delhi-high-court',
         'category': 'state-psc',
         'exam_year': 2025,

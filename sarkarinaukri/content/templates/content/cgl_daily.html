@@ -2,10 +2,10 @@
 {% load lang %}
 
 {% block title %}{{ subj.daily_title }} - Sarkari Naukri{% endblock %}
-{% block meta_description %}A free daily SSC CGL {{ subj.lower }} quiz: 10 questions from today's topic plus revision of ones you got wrong, with instant answers and a streak.{% endblock %}
+{% block meta_description %}A free daily {{ subj.exam }} {{ subj.lower }} quiz: 10 questions from today's topic plus revision of ones you got wrong, with instant answers and a streak.{% endblock %}
 {% block robots %}noindex, follow{% endblock %}
 {% block og_title %}{{ subj.daily_title }}{% endblock %}
-{% block og_description %}10 SSC CGL {{ subj.lower }} questions a day, with instant answers. Can you beat my score?{% endblock %}
+{% block og_description %}10 {{ subj.exam }} {{ subj.lower }} questions a day, with instant answers. Can you beat my score?{% endblock %}
 {% block body_class %}page-prep{% endblock %}
 
 {% block extra_css %}{% include "content/includes/cgl_assets.html" %}
@@ -66,7 +66,8 @@
                     <a class="cq-btn cq-wa" id="cq-wa" href="#" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> {% t "Challenge a friend" %}</a>
                     <button type="button" class="cq-btn" id="cq-share" hidden>{% t "Share" %}</button>
                     <a class="cq-btn cq-ghost" style="color:#1e293b" href="{% url subj.index_url %}">{% t "See your syllabus progress" %}</a>
-                    <a class="cq-btn cq-ghost" style="color:#1e293b" href="{% url other.daily_url %}">{{ other.daily_title }}</a>
+                    {% if other %}<a class="cq-btn cq-ghost" style="color:#1e293b" href="{% url other.daily_url %}">{{ other.daily_title }}</a>{% endif %}
+                    {% if subj.parent_url %}<a class="cq-btn cq-ghost" style="color:#1e293b" href="{% url subj.parent_url %}">{{ subj.parent_crumb }}: {% t "all subjects" %}</a>{% endif %}
                 </div>
             </div>
 

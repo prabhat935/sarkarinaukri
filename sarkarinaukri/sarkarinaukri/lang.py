@@ -273,6 +273,8 @@ HI = {
     'All exam preparation': 'सभी परीक्षाओं की तैयारी',
     'Syllabus and study plans': 'सिलेबस और पढ़ाई की योजना',
     'Daily quiz': 'दैनिक क्विज़',
+    'all subjects': 'सभी विषय',
+    'CHSL Computer': 'CHSL कंप्यूटर',
     'original questions with explanations; your progress stays in this browser.': 'व्याख्या सहित मौलिक प्रश्न; आपकी प्रगति इसी ब्राउज़र में रहती है।',
 }
 

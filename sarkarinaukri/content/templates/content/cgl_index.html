@@ -38,7 +38,9 @@
                     <span class="sep">&rsaquo;</span>
                     <a href="{% url 'preparation_hub' 'ssc' %}">SSC</a>
                     <span class="sep">&rsaquo;</span>
-                    <span class="current">{% t subj.crumb %}</span>
+                    {% if subj.parent_url %}<a href="{% url subj.parent_url %}">{{ subj.parent_crumb }}</a>
+                    <span class="sep">&rsaquo;</span>
+                    {% endif %}                    <span class="current">{% t subj.crumb %}</span>
                 </nav>
                 <h1 class="page-hero-title">{{ subj.h1 }}</h1>
                 <p class="page-hero-sub">{{ subj.sub }}</p>
@@ -48,7 +50,7 @@
 
     <section class="list-section">
         <div class="container">
-            <p class="cq-lead">This page turns the official SSC CGL {{ subj.lower }} syllabus into a checklist you can work through. Topics with a <b>Practice</b> link have rules, shortcuts, traps, worked examples and exam-level questions that check your answer at once. As you practise, the dot next to each topic fills in, so you can see at a glance what is done, what is half done and what is due for revision. Your progress stays in this browser; you do not need an account.</p>
+            <p class="cq-lead">This page turns the official {{ subj.exam }} {{ subj.lower }} syllabus into a checklist you can work through. Topics with a <b>Practice</b> link have rules, shortcuts, traps, worked examples and exam-level questions that check your answer at once. As you practise, the dot next to each topic fills in, so you can see at a glance what is done, what is half done and what is due for revision. Your progress stays in this browser; you do not need an account.</p>
 
             <div class="cq-stats" id="cq-stats">
                 <div class="cq-stat"><b id="cq-streak">0</b><span>{% t "day streak (one rest day a week allowed)" %}</span></div>
@@ -121,18 +123,30 @@
                 <li>Use the tutorial links for full explanations from the basics. Topics without a link are still in the syllabus, so cover them from your textbook until we add them here.</li>
             </ul></div>
 
+            {% if subj.family == 'cgl' %}
             <a class="cq-cta" style="background:#7c3aed" href="{% url 'cgl_mock_index' %}">
                 <i class="fas fa-stopwatch"></i>
                 <span><strong>{% t "Ready for a full test?" %} SSC CGL Tier-I mock</strong>
                 <span>100 questions in four timed sections, with negative marking and explanations</span></span>
                 <span class="cq-go">&rarr;</span>
             </a>
+            {% endif %}
+            {% if subj.parent_url %}
+            <a class="cq-cta" style="background:#7c3aed" href="{% url subj.parent_url %}">
+                <i class="fas fa-layer-group"></i>
+                <span><strong>{{ subj.parent_crumb }}: {% t "all subjects" %}</strong>
+                <span>Exam pattern, syllabus and practice for every part of the exam</span></span>
+                <span class="cq-go">&rarr;</span>
+            </a>
+            {% endif %}
+            {% if other %}
             <a class="cq-cta" style="background:#0f766e" href="{% url other.index_url %}">
                 <i class="fas {{ other.icon }}"></i>
                 <span><strong>{{ other.h1 }}</strong>
                 <span>{{ other.sub }}</span></span>
                 <span class="cq-go">&rarr;</span>
             </a>
+            {% endif %}
 
             <p class="cq-note">Source: Staff Selection Commission, {{ notice.name }}, uploaded on ssc.gov.in on {{ notice.date }} ({{ subj.source_paras }}). Sarkari Naukri Result is an independent website, not connected with SSC.</p>
         </div>

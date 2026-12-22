@@ -170,12 +170,14 @@ class PreparationSitemap(HttpsSitemap):
         from content.cgl_reasoning import TOPICS as CGL_REASONING
         from content.cgl_ga import TOPICS as CGL_GA
         from content.cgl_english import TOPICS as CGL_ENGLISH
+        from content.chsl_computer import TOPICS as CHSL_COMPUTER
         return ([''] + [h['slug'] for h in HUBS]
                 + ['plan:' + k for k in PLANS]
                 + ['cglq:'] + ['cglq:' + t['slug'] for t in CGL_QUANT]
                 + ['cglr:'] + ['cglr:' + t['slug'] for t in CGL_REASONING] + ['cglm:']
                 + ['cglg:'] + ['cglg:' + t['slug'] for t in CGL_GA]
-                + ['cgle:'] + ['cgle:' + t['slug'] for t in CGL_ENGLISH])
+                + ['cgle:'] + ['cgle:' + t['slug'] for t in CGL_ENGLISH]
+                + ['chsl:', 'chslc:'] + ['chslc:' + t['slug'] for t in CHSL_COMPUTER])
 
     def location(self, slug):
         if not slug:
@@ -192,6 +194,12 @@ class PreparationSitemap(HttpsSitemap):
             return reverse('cgl_english_index')
         if slug.startswith('cgle:'):
             return reverse('cgl_english_topic', args=[slug[5:]])
+        if slug == 'chsl:':
+            return reverse('chsl_hub')
+        if slug == 'chslc:':
+            return reverse('chsl_computer_index')
+        if slug.startswith('chslc:'):
+            return reverse('chsl_computer_topic', args=[slug[6:]])
         if slug == 'cglm:':
             return reverse('cgl_mock_index')
         if slug == 'cglr:':

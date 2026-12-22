@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% load lang %}
+
+{% block title %}SSC CHSL 2026 Pattern, Syllabus and Practice - Sarkari Naukri{% endblock %}
+{% block meta_description %}SSC CHSL 2026 preparation from the official notice: Tier-I and Tier-II pattern, syllabus, free topic practice, computer knowledge and typing tests.{% endblock %}
+{% block og_title %}SSC CHSL 2026 Preparation: Pattern, Syllabus and Practice{% endblock %}
+{% block og_description %}Tier-I and Tier-II pattern from the official CHSL 2026 notice, with free practice for every part.{% endblock %}
+{% block body_class %}page-prep{% endblock %}
+
+{% block extra_css %}{% include "content/includes/cgl_assets.html" %}{% endblock %}
+
+{% block content %}
+<div class="page-wrapper cq">
+    <div class="page-hero">
+        <div class="container">
+            <div class="page-hero-icon"><i class="fas fa-layer-group"></i></div>
+            <div class="page-hero-body">
+                <nav class="page-hero-eyebrow">
+                    <a href="/">{% t "Home" %}</a>
+                    <span class="sep">&rsaquo;</span>
+                    <a href="{% url 'preparation_index' %}">{% t "Preparation" %}</a>
+                    <span class="sep">&rsaquo;</span>
+                    <a href="{% url 'preparation_hub' 'ssc' %}">SSC</a>
+                    <span class="sep">&rsaquo;</span>
+                    <span class="current">SSC CHSL</span>
+                </nav>
+                <h1 class="page-hero-title">SSC CHSL 2026 Preparation: Pattern, Syllabus and Free Practice</h1>
+                <p class="page-hero-sub">Combined Higher Secondary (10+2) Level Examination &middot; LDC/JSA and Data Entry Operator posts</p>
+            </div>
+        </div>
+    </div>
+
+    <section class="list-section">
+        <div class="container">
+            <p class="cq-lead">CHSL is the SSC's main exam for 12th-pass candidates. This page sets out how the 2026 exam works, from the official notice, and sends you to free practice for every part. The four Tier-I subjects share their topic list with SSC CGL, so the practice pages below are the same ones CGL candidates use; CHSL questions are set at 10+2 level, so if you can solve these, you are ready for CHSL. The Computer Knowledge Test and the typing test are only in CHSL Tier-II, and have their own practice here.</p>
+
+            <div class="cq-box"><ul>
+                <li><strong>Tier-I:</strong> computer-based exam from 3 to 31 December 2026.{% if admit %} Your admission certificate comes out two or three days before your own exam date: see our <a href="{% url 'admit_card_detail' admit.pk %}">CHSL 2026 Tier-I admit card page</a>.{% endif %}</li>
+                <li><strong>Tier-II:</strong> date to be announced by the SSC. Start the computer and typing practice now; typing speed takes weeks to build.</li>
+            </ul></div>
+
+            <h2 class="cq-h2">{% t "Exam pattern" %}: Tier-I</h2>
+            <div class="cq-wrap">
+                <table class="cq-table">
+                    <thead><tr><th>Part</th><th>Questions and marks</th><th>Practice</th></tr></thead>
+                    <tbody>
+                        <tr><td>English Language (Basic Knowledge)</td><td>25 questions, 50 marks</td><td><a href="{% url 'cgl_english_index' %}">English practice</a></td></tr>
+                        <tr><td>General Intelligence</td><td>25 questions, 50 marks</td><td><a href="{% url 'cgl_reasoning_index' %}">Reasoning practice</a></td></tr>
+                        <tr><td>Quantitative Aptitude (Basic Arithmetic Skill)</td><td>25 questions, 50 marks</td><td><a href="{% url 'cgl_quant_index' %}">Maths practice</a></td></tr>
+                        <tr><td>General Awareness</td><td>25 questions, 50 marks</td><td><a href="{% url 'cgl_ga_index' %}">GK practice</a></td></tr>
+                        <tr><td><strong>Total</strong></td><td><strong>100 questions, 200 marks</strong></td><td></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="cq-note">60 minutes in all, with a 15-minute timer for each part (80 minutes, 20 per part, for candidates eligible for a scribe). Each right answer earns 2 marks and 0.50 is cut for each wrong one. Tier-I is used to shortlist candidates for Tier-II.</p>
+
+            <h2 class="cq-h2">{% t "Exam pattern" %}: Tier-II</h2>
+            <div class="cq-wrap">
+                <table class="cq-table">
+                    <thead><tr><th>Section</th><th>Questions</th><th>Marks</th><th>Time</th><th>Practice</th></tr></thead>
+                    <tbody>
+                        <tr><td>Section I: Mathematical Abilities + Reasoning and General Intelligence</td><td>30 + 30</td><td>180</td><td>1 hour (30 minutes each)</td><td><a href="{% url 'cgl_quant_index' %}">Maths</a> &middot; <a href="{% url 'cgl_reasoning_index' %}">Reasoning</a></td></tr>
+                        <tr><td>Section II: English Language and Comprehension + General Awareness</td><td>40 + 20</td><td>180</td><td>1 hour (40 + 20 minutes)</td><td><a href="{% url 'cgl_english_index' %}">English</a> &middot; <a href="{% url 'cgl_ga_index' %}">GK</a></td></tr>
+                        <tr><td>Section III: Computer Knowledge Test</td><td>15</td><td>45 (qualifying)</td><td>15 minutes</td><td><a href="{% url 'chsl_computer_index' %}">Computer practice</a></td></tr>
+                        <tr><td>Section IV: Skill Test / Typing Test</td><td>-</td><td>Qualifying</td><td>15 minutes (DEO) / 10 minutes (LDC/JSA)</td><td><a href="/tools/ssc-typing-test/">English</a> &middot; <a href="/tools/hindi-typing-test/">Hindi</a></td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="cq-note">Each question in Sections I to III carries 3 marks and 1 mark is cut for each wrong answer, so guess less than in Tier-I. Sections I, II and III are Session I; the skill or typing test is Session II. You must qualify in every section: the minimum is 30% for unreserved, 25% for OBC and EWS, and 20% for all other categories.</p>
+
+            <h2 class="cq-h2">Computer Knowledge Test practice</h2>
+            <div class="cq-stats">
+                {% for t in computer_topics %}
+                <a class="cq-stat" href="{% url 'chsl_computer_topic' t.slug %}" style="text-decoration:none">
+                    <b style="font-size:17px">{{ t.name }}</b>
+                    <span>{{ t.questions|length }} questions &middot; {{ t.name_hi }}</span>
+                </a>
+                {% endfor %}
+            </div>
+            <a class="cq-cta" href="{% url 'chsl_computer_daily' %}">
+                <i class="fas fa-fire"></i>
+                <span><strong>{{ computer.daily_title }}</strong>
+                <span>10 questions a day from the {{ computer_count }} computer questions, with the ones you got wrong coming back</span></span>
+                <span class="cq-go">&rarr;</span>
+            </a>
+
+            <h2 class="cq-h2">How CHSL differs from CGL</h2>
+            <div class="cq-box"><ul>
+                <li><strong>Same Tier-I shape:</strong> four parts of 25 questions, 2 marks each, 0.50 cut for a wrong answer and a 15-minute timer per part. So our <a href="{% url 'cgl_mock_index' %}">SSC CGL Tier-I mock tests</a> work as full-length timed practice for CHSL Tier-I. They are set at graduation level, a little harder than CHSL, which makes them a safe test of speed.</li>
+                <li><strong>Level:</strong> CHSL maths is "basic arithmetic skill" at 10+2 level. Focus on percentages, ratio, averages, interest, profit and loss, time and work, and time and distance before the harder geometry and trigonometry.</li>
+                <li><strong>Tier-II extras:</strong> CHSL Tier-II has a qualifying Computer Knowledge Test and a typing or skill test. Failing either ends your chance, however high your other marks.</li>
+            </ul></div>
+
+            <div class="cq-hi" lang="hi">
+                <h3>हिंदी में सार: SSC CHSL 2026</h3>
+                <ul>
+                    <li>टियर-I: 4 भाग × 25 प्रश्न, कुल 100 प्रश्न, 200 अंक, 60 मिनट (हर भाग 15 मिनट); गलत उत्तर पर 0.50 अंक कटते हैं।</li>
+                    <li>टियर-II: गणित + रीज़निंग (60 प्रश्न), अंग्रेज़ी + सामान्य जागरूकता (60 प्रश्न), कंप्यूटर ज्ञान (15 प्रश्न, क्वालिफाइंग) और टाइपिंग/स्किल टेस्ट; हर प्रश्न 3 अंक, गलत पर 1 अंक कटता है।</li>
+                    <li>न्यूनतम अंक: अनारक्षित 30%, OBC और EWS 25%, अन्य 20%।</li>
+                    <li>टियर-I की परीक्षा 3 से 31 दिसंबर 2026 तक; टाइपिंग की तैयारी अभी से शुरू करें।</li>
+                </ul>
+            </div>
+
+            <h2 class="cq-h2">{% t "More practice" %}</h2>
+            <div class="cq-stats">
+                <a class="cq-stat" href="{% url 'study_plan' 'ssc' %}" style="text-decoration:none"><b style="font-size:17px">12-week study plan</b><span>Week-by-week topics for CGL and CHSL Tier-I</span></a>
+                {% if guide %}<a class="cq-stat" href="{% url 'article_detail' guide.slug %}" style="text-decoration:none"><b style="font-size:17px">Full CHSL 2026 guide</b><span>Posts, pay, eligibility, typing rules and syllabus</span></a>{% endif %}
+                <a class="cq-stat" href="/tools/exam-score-calculator/" style="text-decoration:none"><b style="font-size:17px">Score calculator</b><span>Work out your marks from the answer key</span></a>
+            </div>
+
+            <p class="cq-note">Source: Staff Selection Commission, {{ notice.name }}, published on ssc.gov.in on {{ notice.date }}, and the SSC notice of 23 November 2026 on the Tier-I schedule. If the SSC issues a corrigendum, the latest notice prevails. Sarkari Naukri Result is an independent website, not connected with SSC. The practice questions are written by us; they are not taken from SSC papers.</p>
+        </div>
+    </section>
+</div>
+{% endblock %}

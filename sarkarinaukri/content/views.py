@@ -762,14 +762,47 @@ CGL_SUBJECTS = {
         'pattern_note': 'Tier-I is used for shortlisting. In Tier-II Paper-I, English has the most questions of any '
                         'part (45 of 70 in Section-II), so it carries a lot of weight.',
     },
+    'chsl_computer': {
+        'module': 'content.chsl_computer', 'family': 'chsl', 'exam': 'SSC CHSL',
+        'index_url': 'chsl_computer_index', 'topic_url': 'chsl_computer_topic', 'daily_url': 'chsl_computer_daily',
+        'state_key': 's_chsl_computer', 'icon': 'fa-laptop', 'crumb': 'CHSL Computer',
+        'short': 'CHSL Computer practice', 'lower': 'computer knowledge',
+        'parent_url': 'chsl_hub', 'parent_crumb': 'SSC CHSL',
+        'mark_right': 3, 'mark_wrong': 1, 'marks_label': 'Tier-II marks',
+        'practice_note': 'Tap an option to check it at once. In the Tier-II Computer Knowledge Test each right '
+                         'answer earns 3 marks and each wrong one costs 1, so answer only when you are fairly sure.',
+        'page_title': 'SSC CHSL Computer Knowledge Syllabus and Practice',
+        'og_title': 'SSC CHSL Computer Knowledge Practice',
+        'meta': 'SSC CHSL Tier-II Computer Knowledge Test syllabus from the official 2026 notice, with topic practice, '
+                'a daily quiz and progress tracking.',
+        'h1': 'SSC CHSL Computer Knowledge: Syllabus and Practice',
+        'sub': 'Computer Knowledge Test (Tier-II, Session-I, Section-III)',
+        'source_paras': 'Tier-II scheme and syllabus',
+        'daily_title': 'SSC CHSL Daily Computer Quiz',
+        'pattern_note': 'The Computer Knowledge Test is qualifying: you must reach the minimum marks (30% for '
+                        'unreserved, 25% for OBC and EWS, 20% for others), or you are out. For an unreserved '
+                        'candidate that is 13.5 of 45 marks, which five right answers and no wrong ones cover.',
+    },
+}
+
+# Values every practice subject has unless its entry says otherwise (the CGL subjects use these).
+SUBJECT_DEFAULTS = {
+    'family': 'cgl', 'exam': 'SSC CGL', 'parent_url': None, 'parent_crumb': None,
+    'mark_right': 2, 'mark_wrong': 0.5, 'marks_label': 'Tier-I marks',
+    'practice_note': 'Tap an option to check it at once. In the real Tier-I paper each right answer earns 2 marks '
+                     'and each wrong one costs 0.50, so practise leaving a question when you cannot narrow it to '
+                     'two options.',
 }
 
 
 def _cgl(subject):
     import importlib
-    subj = CGL_SUBJECTS[subject]
-    keys = list(CGL_SUBJECTS)
-    other = CGL_SUBJECTS[keys[(keys.index(subject) + 1) % len(keys)]]  # next subject, in a loop
+    def full(key):
+        return {**SUBJECT_DEFAULTS, **CGL_SUBJECTS[key]}
+    subj = full(subject)
+    keys = [k for k in CGL_SUBJECTS if full(k)['family'] == subj['family']]
+    # next subject of the same exam, in a loop; None when the exam has only this one
+    other = full(keys[(keys.index(subject) + 1) % len(keys)]) if len(keys) > 1 else None
     return subj, other, importlib.import_module(subj['module'])
 
 
@@ -786,7 +819,7 @@ def _cgl_questions_json(topics):
 def cgl_index(request, subject):
     """Official syllabus for one CGL subject as a checklist, with practice links."""
     subj, other, data = _cgl(subject)
-    from .cgl_quant import NOTICE
+    NOTICE = data.NOTICE
     tutorial_slugs = {item[2] for _, items in data.SYLLABUS for item in items if item[2]}
     tutorials = {a.slug: a for a in _hub_articles(sorted(tutorial_slugs))}
     groups = []
@@ -808,8 +841,8 @@ def cgl_index(request, subject):
 def cgl_topic(request, subject, topic):
     """One practice topic: rules, shortcuts, traps, worked examples and a question set."""
     from django.http import Http404
-    from .cgl_quant import NOTICE
     subj, other, data = _cgl(subject)
+    NOTICE = data.NOTICE
     t = data.TOPICS_BY_SLUG.get(topic)
     if t is None:
         raise Http404('No such practice topic')
@@ -836,6 +869,23 @@ def cgl_daily(request, subject):
         'subj': subj, 'other': other,
         'topics': data.TOPICS,
         'questions_json': _cgl_questions_json(data.TOPICS),
+    })
+
+
+def chsl_hub(request):
+    """SSC CHSL: the pattern from the 2026 notice and where to practise each part."""
+    from . import chsl_computer
+    guide = _hub_articles(['ssc-chsl-2026-exam-pattern-syllabus'])
+    admit = AdmitCard.objects.filter(slug='ssc-chsl-2026-tier-1-admit-card').first()
+    subjects = [{**SUBJECT_DEFAULTS, **CGL_SUBJECTS[k]} for k in ('quant', 'reasoning', 'english', 'ga')]
+    return render(request, 'content/chsl_hub.html', {
+        'notice': chsl_computer.NOTICE,
+        'guide': guide[0] if guide else None,
+        'admit': admit,
+        'subjects': subjects,
+        'computer': {**SUBJECT_DEFAULTS, **CGL_SUBJECTS['chsl_computer']},
+        'computer_topics': chsl_computer.TOPICS,
+        'computer_count': sum(len(t['questions']) for t in chsl_computer.TOPICS),
     })
 
 

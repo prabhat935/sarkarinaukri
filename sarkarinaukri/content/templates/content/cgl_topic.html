@@ -22,7 +22,9 @@
                     <span class="sep">&rsaquo;</span>
                     <a href="{% url 'preparation_hub' 'ssc' %}">SSC</a>
                     <span class="sep">&rsaquo;</span>
-                    <a href="{% url subj.index_url %}">{% t subj.crumb %}</a>
+                    {% if subj.parent_url %}<a href="{% url subj.parent_url %}">{{ subj.parent_crumb }}</a>
+                    <span class="sep">&rsaquo;</span>
+                    {% endif %}                    <a href="{% url subj.index_url %}">{% t subj.crumb %}</a>
                     <span class="sep">&rsaquo;</span>
                     <span class="current">{{ topic.name }}</span>
                 </nav>
@@ -59,7 +61,7 @@
             {% endfor %}
 
             <h2 class="cq-h2" id="practice">{% t "Practice questions" %}</h2>
-            <p class="cq-note">Tap an option to check it at once. In the real Tier-I paper each right answer earns 2 marks and each wrong one costs 0.50, so practise leaving a question when you cannot narrow it to two options.</p>
+            <p class="cq-note">{{ subj.practice_note }}</p>
             <div id="cq-questions">
                 {% for q in questions %}
                 <div class="cq-q" data-id="{{ q.id }}" data-ans="{{ q.ans }}">
@@ -76,7 +78,7 @@
 
             <div class="cq-score" id="cq-score">
                 <span><strong id="cq-right">0</strong> right, <strong id="cq-wrong">0</strong> wrong of {{ questions|length }}</span>
-                <span>Tier-I marks: <strong id="cq-marks">0</strong></span>
+                <span>{{ subj.marks_label }}: <strong id="cq-marks">0</strong></span>
                 <button type="button" id="cq-retry" class="cq-ghost" hidden>{% t "Retry the wrong ones" %}</button>
                 <span id="cq-revise" hidden></span>
             </div>
@@ -96,7 +98,8 @@
             <div class="cq-stats">
                 {% for o in other_topics %}<a class="cq-stat" href="{% url subj.topic_url o.slug %}"><b style="font-size:17px">{{ o.name }}</b><span>{{ o.questions|length }} questions</span></a>{% endfor %}
                 <a class="cq-stat" href="{% url subj.index_url %}"><b style="font-size:17px">{% t "Full syllabus" %}</b><span>All topics from the official notice</span></a>
-                <a class="cq-stat" href="{% url other.index_url %}"><b style="font-size:17px">{{ other.short }}</b><span>{{ other.sub }}</span></a>
+                {% if other %}<a class="cq-stat" href="{% url other.index_url %}"><b style="font-size:17px">{{ other.short }}</b><span>{{ other.sub }}</span></a>{% endif %}
+                {% if subj.parent_url %}<a class="cq-stat" href="{% url subj.parent_url %}"><b style="font-size:17px">{{ subj.parent_crumb }}</b><span>All subjects and the exam pattern</span></a>{% endif %}
             </div>
             <p class="cq-note">Syllabus source: SSC, {{ notice.name }} ({{ notice.date }}). The questions, examples and explanations on this page are written by Sarkari Naukri Result for practice; they are not taken from SSC papers.</p>
         </div>
@@ -116,7 +119,7 @@
     var r = Object.keys(right).length, w = Object.keys(wrong).length;
     document.getElementById('cq-right').textContent = r;
     document.getElementById('cq-wrong').textContent = w;
-    document.getElementById('cq-marks').textContent = (r * 2 - w * 0.5).toString();
+    document.getElementById('cq-marks').textContent = (r * {{ subj.mark_right }} - w * {{ subj.mark_wrong }}).toString();
     document.getElementById('cq-retry').hidden = !w;
     if (r + w === ids.length) {
       var d = CQ.load(), due = new Date(); due.setDate(due.getDate() + 3);
