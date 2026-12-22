@@ -408,17 +408,21 @@ RESULTS = [
         # (23 pages) and PRT (Special Educator) KVS (12 pages); NVS F.No. 2-5/2023-NVS (Estt.I)/Teaching dated 19.12.2026
         # for TGT (Social Studies) /10931 (12 pages), TGT (Art Education/Art) /10930 (8 pages) and PGT (Computer
         # Science) /10933 (8 pages), all KVS & NVS
+        # Added 22.12.2026: KVS File No. 11053/12/2026/KVS(HQ)/RPS dated 21.12.2026 for Primary Teacher, KVS (63 pages);
+        # 11053/15/2026/KVS(HQ)/RPS dated 21.12.2026 for Primary Teacher (Music), KVS (6 pages); 11054/06/2026/KVS(HQ)/RPS
+        # dated 21.12.2026 for Assistant Section Officer, KVS (4 pages, posted 22.12.2026). All signed by Additional
+        # Commissioner (Administration).
         'slug': 'kvs-nvs-recruitment-01-2025-select-panels',
         'exam_name': 'KVS and NVS Recruitment 01/2025 Final Result: Select Panels for Principal, PGT, TGT and PRT Posts',
         'organization': 'kvs',
         'category': 'teaching',
         'exam_year': 2025,
-        'result_date': datetime.date(2026, 12, 19),
+        'result_date': datetime.date(2026, 12, 21),
         'total_posts': None,
         'result_pdf_link': 'https://kvsangathan.nic.in/en/recruitment/',
         'meta_description': (
-            'KVS NVS 01/2025 select panels: PGT Computer Science, TGT Social Studies, Art, Special Educator and PRT '
-            '(19 Dec). Full list.'
+            'KVS NVS 01/2025 select panels: Primary Teacher, PRT Music and ASO (21 Dec), PGT Computer Science, TGT '
+            'and more. Full list.'
         ),
         'description': (
             'Kendriya Vidyalaya Sangathan (KVS) and Navodaya Vidyalaya Samiti (NVS) are publishing the final select '
@@ -428,6 +432,12 @@ RESULTS = [
             'NVS) and then by category (UR, OBC, EWS, SC, ST), with a column for horizontal reservation where it '
             'applies.\n\n'
             'Panels published in December 2026:\n'
+            'Primary Teacher, KVS: KVS notice File No. 11053/12/2026/KVS(HQ)/RPS dated 21 December 2026, a 63-page '
+            'panel.\n'
+            'Primary Teacher (Music), KVS: KVS notice File No. 11053/15/2026/KVS(HQ)/RPS dated 21 December 2026, a '
+            '6-page panel.\n'
+            'Assistant Section Officer, KVS: KVS notice File No. 11054/06/2026/KVS(HQ)/RPS dated 21 December 2026, a '
+            '4-page panel, posted on 22 December 2026.\n'
             'Post Graduate Teacher (Computer Science), KVS and NVS: NVS notice dated 19 December 2026, an 8-page '
             'panel.\n'
             'Trained Graduate Teacher (Social Studies), KVS and NVS: NVS notice dated 19 December 2026, a 12-page '
@@ -2253,6 +2263,107 @@ RESULTS = [
             'अनुशंसित: कुल 532 (UR 228, SC 82, ST 38, OBC 137, EWS 47)\\n'
             'दिव्यांग: OH 3, HH 2, VH 5, अन्य 2\\n'
             'प्रक्रिया: पहला आवंटन 5 नवंबर, पहचान सत्यापन 18 नवंबर 2026 (FIX 274, FLOAT 228, नया आवंटन 30)'
+        ),
+    },
+    {
+        # Source: rpsc.rajasthan.gov.in News and Events - "Result Preamble and Cutoff Marks (Qualified for Mains) for
+        # Raj. State And Sub. Services Comb. Comp Exam - 2026", notice dated 21-12-2026 signed by the Secretary,
+        # 30 pages (/Static/Result/A17B4A5C196C4398B7AF55B72032616D.pdf): pre held 06-12-2026 for Personnel (Ka-4/2)
+        # Dept, non-scheduled and scheduled area; TOTAL CANDIDATES 12744 declared purely provisionally successful
+        # for Mains; cut-offs on pp. 29-30; notes: 3 results withheld (administrative), 8 in sealed cover (court
+        # petitions), 849 disqualified under point 5 of the special instructions in the advertisement of
+        # 27-05-2026 (no option filled in more than 10% of questions). 22-12-2026: Final Answer Key and "Marks for
+        # ... (Pre) 2026" posted on the same page.
+        'slug': 'rpsc-ras-pre-2026-result',
+        'exam_name': 'RPSC RAS Pre Result 2026 and Cut-off Marks (21 Dec 2026)',
+        'organization': 'rpsc',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 21),
+        'total_posts': None,
+        'result_pdf_link': 'https://rpsc.rajasthan.gov.in/Static/Result/A17B4A5C196C4398B7AF55B72032616D.pdf',
+        'meta_description': (
+            'RPSC RAS Pre 2026 result of 21 Dec: 12,744 qualify for Mains. Cut-offs (UR 70.69, SC 60.85, ST 63.53), '
+            'final key, marks and 849 disqualified.'
+        ),
+        'description': (
+            'The Rajasthan Public Service Commission (RPSC) has declared the result of the Rajasthan State and '
+            'Subordinate Services Combined Competitive (Preliminary) Examination 2026, the RAS/RTS prelims held on '
+            '6 December 2026. The result notice is dated 21 December 2026 and is signed by the Secretary of the '
+            'Commission.\n\n'
+            'Who qualified: 12,744 candidates have been declared successful for the Main Examination, purely '
+            'provisionally. The 30-page notice lists their roll numbers; search it for yours (Ctrl+F on a computer, '
+            'or "Find in page" on a phone). A roll number marked *P* is provisional. The Commission can cancel the '
+            'candidature of anyone who does not meet the eligibility conditions of the advertisement and rules, at '
+            'any stage.\n\n'
+            'Cut-off marks in the general (GEN.) column, non-scheduled area: 70.69 for General (UR), OBC, MBC and '
+            'EWS; 60.85 for SC; 63.53 for ST. Scheduled area (SA): 63.09 for General (UR), 65.77 for SC and 46.98 for '
+            'ST. The notice gives separate cut-offs for posts reserved for women, widows, divorcees, ex-servicemen, '
+            'candidates with disabilities and sports persons, and for some individual subordinate services, so check '
+            'the table on pages 29 and 30 for your own category.\n\n'
+            '849 candidates disqualified: under point 5 of the special instructions in the detailed advertisement of '
+            '27 May 2026, candidates who did not fill any of the five options for more than 10 percent of the '
+            'questions on the OMR sheet have been declared disqualified. RPSC has published their roll numbers in a '
+            'separate list on its website. The results of 3 candidates are withheld for administrative reasons, and '
+            'those of 8 candidates are kept in a sealed cover because of petitions pending in court.\n\n'
+            'Final answer key and marks: on 22 December 2026 RPSC also posted the final answer key of the prelims '
+            'and the candidates\' marks on its website (News and Events). Compare the final key with your response '
+            'to see how your score changed after the objections.\n\n'
+            'What next: RPSC will announce the Mains schedule and the online application for Mains on its website. '
+            'Keep your documents for the eligibility conditions ready.'
+        ),
+        'summary_hi': (
+            'परीक्षा: राजस्थान राज्य एवं अधीनस्थ सेवाएं संयुक्त प्रतियोगी (प्रारंभिक) परीक्षा 2026, 6 दिसंबर 2026\n'
+            'परिणाम: 21 दिसंबर 2026; 12,744 अभ्यर्थी मुख्य परीक्षा के लिए पूर्णतः अस्थाई रूप से सफल\n'
+            'कट-ऑफ (सामान्य कॉलम, गैर-अनुसूचित क्षेत्र): सामान्य, OBC, MBC, EWS 70.69; SC 60.85; ST 63.53\n'
+            '849 अभ्यर्थी अयोग्य: 10% से अधिक प्रश्नों में कोई विकल्प नहीं भरा\n'
+            '22 दिसंबर को अंतिम उत्तर कुंजी और अंक भी RPSC वेबसाइट पर'
+        ),
+    },
+    {
+        # Source: Delhi High Court, Examination Branch (Non-Judicial), Notice No. 112/Exams-NJ/DHC dated 22.12.2026
+        # signed by the Registrar (delhihighcourt.nic.in/files/2026-12/recuritment/112-exams-nj.pdf): result of
+        # Stage-II Main (Descriptive) of Junior Judicial Assistant/Restorer (Open) Exam 2026, held 04.10.2026;
+        # 1999 appeared; shortlisted for Stage-III English Typing Test as per Vacancy Notice 30.01.2026: UR 391
+        # (78.50), EWS 72 (66.50), OBC-NCL 268 (57.50), SC 122 (59.00), ST 84 (60.00), PH A 24 (48.00), B 8 (45.00),
+        # C 6 (57.00), D and E 7 (46.00); total 982; ties at cut-off included. Result link on cdn.digialm.com.
+        'slug': 'delhi-hc-jja-restorer-2026-mains-result',
+        'exam_name': 'Delhi High Court JJA 2026 Mains Result and Cut-off (22 Dec 2026)',
+        'organization': 'delhi-high-court',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 22),
+        'total_posts': None,
+        'result_pdf_link': 'https://delhihighcourt.nic.in/files/2026-12/recuritment/112-exams-nj.pdf',
+        'meta_description': (
+            'Delhi High Court Junior Judicial Assistant/Restorer 2026 Mains result (22 Dec): 982 of 1,999 '
+            'shortlisted for the typing test. Category cut-offs.'
+        ),
+        'description': (
+            'The Delhi High Court has declared the result of Stage-II, the Main (Descriptive) Examination, of the '
+            'Junior Judicial Assistant / Restorer (Open) Examination 2026. The Main exam was held on 4 October 2026. '
+            'The notice (No. 112/Exams-NJ/DHC) is dated 22 December 2026 and signed by the Registrar of the '
+            'Examination Branch (Non-Judicial); it gives a link to view the result on the exam agency\'s website.\n\n'
+            '1,999 candidates appeared in Stage-II, and 982 have been shortlisted for Stage-III, the English Typing '
+            'Test, on the basis of the vacancy notice of 30 January 2026. Candidates with the same marks as the '
+            'cut-off in their category are included.\n\n'
+            'Cut-off marks and candidates shortlisted, by category:\n'
+            'UR: 78.50 (391 candidates)\n'
+            'EWS: 66.50 (72)\n'
+            'OBC-NCL: 57.50 (268)\n'
+            'SC: 59.00 (122)\n'
+            'ST: 60.00 (84)\n'
+            'PwBD Category A: 48.00 (24); Category B: 45.00 (8); Category C: 57.00 (6); Category D and E: 46.00 (7)\n\n'
+            'What next: if you are shortlisted, practise English typing now and watch the Delhi High Court website '
+            '(Recruitment > Results, and the Examination Branch notices) for the typing test date and admit card. '
+            'Our free English typing test on this site shows your words per minute and accuracy.'
+        ),
+        'summary_hi': (
+            'परीक्षा: दिल्ली हाईकोर्ट जूनियर ज्यूडिशियल असिस्टेंट/रेस्टोरर (ओपन) परीक्षा 2026\n'
+            'स्टेज-II (मुख्य, वर्णनात्मक) परीक्षा 4 अक्टूबर 2026; परिणाम 22 दिसंबर 2026\n'
+            '1,999 उपस्थित; 982 अभ्यर्थी स्टेज-III अंग्रेज़ी टाइपिंग टेस्ट के लिए शॉर्टलिस्ट\n'
+            'कट-ऑफ: UR 78.50, EWS 66.50, OBC 57.50, SC 59.00, ST 60.00\n'
+            'टाइपिंग टेस्ट की तारीख हाईकोर्ट वेबसाइट पर आएगी; अभी से अभ्यास करें'
         ),
     },
 ]
