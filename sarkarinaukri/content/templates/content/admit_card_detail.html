@@ -30,7 +30,11 @@
                             <div class="detail-meta-top">
                                 <span class="detail-org">{{ admit_card.organization }}</span>
                                 {% now "Y-m-d" as today %}
-                                {% if admit_card.admit_card_date|date:"Y-m-d" > today %}
+                                {% if admit_card.exam_held %}
+                                <span class="status-badge badge-closed">Exam held</span>
+                                {% elif admit_card.exam_in_progress %}
+                                <span class="status-badge badge-pending">Exam in progress</span>
+                                {% elif admit_card.admit_card_date|date:"Y-m-d" > today %}
                                 <span class="status-badge badge-awaited">Admit Card Expected {{ admit_card.admit_card_date|date:"d M" }}</span>
                                 {% else %}
                                 <span class="status-badge badge-active">Admit Card Available</span>
@@ -52,8 +56,8 @@
                                 </div>
                                 {% endif %}
                                 <div class="info-item">
-                                    <span class="info-label"><i class="fas fa-calendar-alt"></i> Exam Date</span>
-                                    <span class="info-value">{{ admit_card.exam_date|date:"d M Y" }}</span>
+                                    <span class="info-label"><i class="fas fa-calendar-alt"></i> {% if admit_card.last_exam_date != admit_card.exam_date %}Exam Dates{% else %}Exam Date{% endif %}</span>
+                                    <span class="info-value">{% if admit_card.last_exam_date != admit_card.exam_date %}{{ admit_card.exam_date|date:"d M" }} to {{ admit_card.last_exam_date|date:"d M Y" }}{% else %}{{ admit_card.exam_date|date:"d M Y" }}{% endif %}</span>
                                 </div>
                                 <div class="info-item">
                                     <span class="info-label"><i class="fas fa-download"></i> {% if admit_card.admit_card_date|date:"Y-m-d" > today %}Card Expected (tentative){% else %}Card Released{% endif %}</span>
@@ -78,6 +82,25 @@
                                 </div>
                                 {% endif %}
                             </div>
+
+                            {% if admit_card.exam_held or admit_card.exam_in_progress %}
+                            <div class="detail-content-block" style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:14px 16px;">
+                                {% if admit_card.exam_held %}
+                                <h3><i class="fas fa-circle-check"></i> This exam is over</h3>
+                                <p>The exam was held {% if admit_card.last_exam_date != admit_card.exam_date %}from {{ admit_card.exam_date|date:"d M" }} to {{ admit_card.last_exam_date|date:"d M Y" }}{% else %}on {{ admit_card.exam_date|date:"d M Y" }}{% endif %}. The admit card details below are kept for reference. The next notice for candidates is usually the answer key, then the result.</p>
+                                {% else %}
+                                <h3><i class="fas fa-hourglass-half"></i> Exam in progress</h3>
+                                <p>The exam runs from {{ admit_card.exam_date|date:"d M" }} to {{ admit_card.last_exam_date|date:"d M Y" }}. If your shift is still to come, download the admit card from the official link below.</p>
+                                {% endif %}
+                                {% if after_exam %}
+                                <p style="margin-bottom:4px"><strong>Posted since the exam:</strong></p>
+                                <ul style="margin:0 0 8px 18px">
+                                    {% for r in after_exam %}<li><a href="{% url 'result_detail' r.pk %}">{{ r.display_name }}</a>{% if r.result_date %} ({{ r.result_date|date:"d M Y" }}){% endif %}</li>{% endfor %}
+                                </ul>
+                                {% endif %}
+                                <p style="margin:0"><a href="{% url 'result_list' %}">All results and answer keys</a></p>
+                            </div>
+                            {% endif %}
 
                             {% if admit_card.description %}
                             <div class="detail-content-block">

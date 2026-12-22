@@ -89,18 +89,18 @@ def notice_board(admit_cards, results, answer_keys, today=None):
 
     # Upcoming exams first (soonest first), then exams already held (latest first),
     # so the column never leads with an exam that is over.
-    upcoming = sorted((c for c in admit_cards if c.exam_date and c.exam_date >= today), key=lambda c: c.exam_date)
-    held = sorted((c for c in admit_cards if not (c.exam_date and c.exam_date >= today)),
-                  key=lambda c: c.exam_date or c.created_at.date(), reverse=True)
+    # A multi-day exam counts as upcoming until its last day.
+    upcoming = sorted((c for c in admit_cards if not c.exam_held), key=lambda c: c.exam_date)
+    held = sorted((c for c in admit_cards if c.exam_held),
+                  key=lambda c: c.last_exam_date or c.created_at.date(), reverse=True)
     cards = (upcoming + held)[:BOARD_SIZE]
     for c in cards:
         c.board_name = board_title(c.exam_name)
         c.is_new = (today - c.created_at.date()).days <= 7
-        c.exam_held = bool(c.exam_date and c.exam_date < today)
         c.is_new = c.is_new and not c.exam_held
 
     res = [{'title': board_title(r.display_name), 'url': reverse('result_detail', args=[r.pk]),
-            'kind': ('Answer Key' if 'Answer Key' in r.exam_name else 'Exam Date') if r.is_notice else 'Result',
+            'kind': r.kind,
             'date': r.result_date or r.created_at.date(), 'created': r.created_at,
              'has_hi': bool(r.summary_hi)} for r in results]
     res += [{'title': f'{a.exam_name} Answer Key', 'url': reverse('answer_key_list'), 'kind': 'Answer Key',

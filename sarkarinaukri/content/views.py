@@ -1,6 +1,6 @@
 # content/views.py
 
-from django.shortcuts import render, get_object_or_404
+from django.shortcuts import render, get_object_or_404, redirect
 from django.views.generic import ListView, DetailView
 from django.db.models import Q
 from django_filters import FilterSet, CharFilter, ChoiceFilter, DateFromToRangeFilter
@@ -11,6 +11,27 @@ from .models import (
     BoardExamResult, Scholarship, ImportantNotification, OnlineForm, Article, FAQ,
     written_up_jobs,
 )
+
+
+_GENERIC_WORDS = {
+    'admit', 'card', 'exam', 'exams', 'examination', 'result', 'results', 'answer', 'key', 'date', 'dates',
+    'final', 'mains', 'main', 'pre', 'prelims', 'preliminary', 'stage', 'tier', 'paper', 'and', 'for', 'the',
+    'of', 'to', 'out', 'test', 'cbt', 'city', 'slip', 'district', 'recruitment', 'posts', 'post', 'list',
+    'dec', 'december', 'jan', 'january', 'advt', 'no', 'cum', 'phase', 'round', 'merit', 'cut', 'offs', 'off',
+}
+
+
+def _exam_words(name, org_words=()):
+    import re
+    words = {w for w in re.findall(r'[a-z]+', name.lower()) if len(w) > 2}
+    return words - _GENERIC_WORDS - set(org_words)
+
+
+def same_exam(card_name, result_name):
+    """Admit card and result name the same exam: they share a word beyond the
+    commission's name and generic words like 'exam' or 'result'."""
+    first = card_name.split()[0].lower() if card_name.split() else ''
+    return bool(_exam_words(card_name, [first]) & _exam_words(result_name, [first]))
 
 
 class GoneIfThinMixin:
@@ -195,6 +216,9 @@ class ResultListView(ListView):
         if search:
             queryset = queryset.filter(exam_name__icontains=search)
 
+        # Exam schedule notices have their own box above the list
+        queryset = queryset.exclude(Q(exam_name__contains='Exam Date') & ~Q(exam_name__contains='Answer Key'))
+
         # Only results with a real write-up; title-and-link entries stay hidden
         return ExamResult.listed(queryset)
 
@@ -211,6 +235,13 @@ class ResultListView(ListView):
         context['selected_year'] = self.request.GET.get('year', '2026')
         context['search_query'] = self.request.GET.get('search')
 
+        if not self.request.GET.get('page') or self.request.GET.get('page') == '1':
+            dates = ExamResult.listed(ExamResult.objects.select_related('organization')
+                                      .filter(exam_name__contains='Exam Date')
+                                      .exclude(exam_name__contains='Answer Key')
+                                      .order_by('-result_date'))
+            context['exam_dates'] = [r for r in dates if not r.is_out_of_date][:10]
+
         return context
 
 
@@ -220,6 +251,18 @@ class ResultDetailView(GoneIfThinMixin, DetailView):
     template_name = 'content/result_detail.html'
     context_object_name = 'result'
     slug_field = 'slug'
+
+    def get(self, request, *args, **kwargs):
+        obj = self.get_object()
+        # One page per exam: an older stage (e.g. the answer key) sends visitors
+        # and search engines on to the newer page that now covers it.
+        newer, seen = obj.superseded_by, {obj.pk}
+        while newer is not None and newer.superseded_by_id and newer.superseded_by_id not in seen:
+            seen.add(newer.pk)
+            newer = newer.superseded_by
+        if newer is not None and newer.pk != obj.pk:
+            return redirect('result_detail', pk=newer.pk, permanent=True)
+        return super().get(request, *args, **kwargs)
 
     def get_context_data(self, **kwargs):
         context = super().get_context_data(**kwargs)
@@ -269,6 +312,14 @@ class AdmitCardDetailView(GoneIfThinMixin, DetailView):
         context = super().get_context_data(**kwargs)
         from .related import related_guides
         context['related_guides'] = related_guides(self.object.exam_name, self.object.description, self.object.instructions)
+        card = self.object
+        if card.exam_held or card.exam_in_progress:
+            # Answer keys and results this body has posted since the exam began
+            later = ExamResult.listed(ExamResult.objects.select_related('organization')
+                                      .filter(organization=card.organization,
+                                              created_at__date__gte=card.exam_date)
+                                      .order_by('-result_date', '-created_at'))
+            context['after_exam'] = [r for r in later if not r.is_exam_date and same_exam(card.exam_name, r.exam_name)][:4]
         return context
 
 

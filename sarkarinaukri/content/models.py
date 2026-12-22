@@ -86,6 +86,7 @@ MIN_INDEXABLE_WORDS = 150
 # Dated pages stay on the site but leave search results once they are out of date,
 # the same way closed jobs do (noindex and out of the sitemap):
 ADMIT_CARD_INDEX_DAYS = 30    # days after the exam date
+NOTICE_INDEX_WORDS = 200      # answer key / exam date notices shorter than this are noindex
 ANSWER_KEY_INDEX_DAYS = 90    # days after an answer key page's date
 RESULT_INDEX_DAYS = 183       # days after a result or exam-date page's date
 
@@ -129,6 +130,33 @@ def short_title(name, limit=60):
     if len(name) > limit:
         name = re.sub(r'\s*\([^)]*\)', '', name).strip()
     return name
+
+
+def fit_title(title, limit=60):
+    """Shorten a long title by whole parts: keep the text before the colon and
+    then as many comma- or 'and'-separated parts of the rest as fit, so
+    'SSC CGL 2026: Pattern, Syllabus, Cut-offs and Strategy' becomes
+    'SSC CGL 2026: Pattern, Syllabus and Cut-offs' rather than 'SSC CGL 2026'."""
+    title = title.strip()
+    if len(title) <= limit:
+        return title
+    head, sep, tail = title.partition(':')
+    if not sep:
+        return title
+    head = head.strip()
+    tail = re.sub(r'\s*\([^)]*\)', '', tail)
+    parts = [x.strip() for x in re.split(r',\s*|\s+and\s+|\s*&\s*', tail) if x.strip()]
+    for n in range(len(parts), 0, -1):
+        chosen = parts[:n]
+        # the last part may also lose a trailing 'from ...' or 'with ...' phrase
+        lasts = [chosen[-1]] + [chosen[-1].split(w)[0] for w in (' from ', ' with ', ' for ') if w in chosen[-1]]
+        for last in lasts:
+            items = chosen[:-1] + [last.strip()]
+            rest = items[0] if n == 1 else ', '.join(items[:-1]) + ' and ' + items[-1]
+            cand = f'{head}: {rest}'
+            if len(cand) <= limit:
+                return cand
+    return head
 
 
 def hindi_lines(text):
@@ -358,6 +386,9 @@ class ExamResult(models.Model):
     updated_at = models.DateTimeField(auto_now=True)
     
     meta_description = models.CharField(max_length=160, blank=True)
+    superseded_by = models.ForeignKey(
+        'self', on_delete=models.SET_NULL, null=True, blank=True, related_name='earlier_pages',
+        help_text="Newer page for the same exam (e.g. the result after the answer key); this page then redirects there")
 
     class Meta:
         ordering = ['-exam_year', '-result_date']
@@ -392,8 +423,25 @@ class ExamResult(models.Model):
         return 'Answer Key' in self.exam_name or 'Exam Date' in self.exam_name
 
     @property
+    def is_exam_date(self):
+        """Exam schedule notice: listed under Exam Dates, not Results."""
+        return 'Exam Date' in self.exam_name and 'Answer Key' not in self.exam_name
+
+    @property
+    def kind(self):
+        if self.is_exam_date:
+            return 'Exam Date'
+        return 'Answer Key' if 'Answer Key' in self.exam_name else 'Result'
+
+    @property
     def has_writeup(self):
         return word_count(self.description) >= MIN_INDEXABLE_WORDS
+
+    @property
+    def is_short_notice(self):
+        """Answer key or exam date notice without much more than the dates: kept
+        for visitors but not offered to search engines."""
+        return self.is_notice and word_count(self.description) < NOTICE_INDEX_WORDS
 
     @property
     def is_out_of_date(self):
@@ -404,13 +452,15 @@ class ExamResult(models.Model):
 
     @property
     def is_indexable(self):
-        """In search results: a real write-up that is not out of date."""
-        return self.has_writeup and not self.is_out_of_date
+        """In search results: a real write-up that is not out of date, not a
+        short notice and not replaced by a newer page."""
+        return (self.has_writeup and not self.is_out_of_date and not self.is_short_notice
+                and not self.superseded_by_id)
 
     @classmethod
     def listed(cls, queryset=None):
         qs = queryset if queryset is not None else cls.objects.select_related('organization')
-        return substantive(qs, 'description')
+        return substantive(qs.filter(superseded_by__isnull=True), 'description')
 
 
 class AdmitCard(models.Model):
@@ -425,6 +475,7 @@ class AdmitCard(models.Model):
     state = models.ForeignKey(State, on_delete=models.SET_NULL, null=True, blank=True)
     
     exam_date = models.DateField(db_index=True)
+    exam_end_date = models.DateField(null=True, blank=True, help_text="Last exam day when the exam runs over several days")
     admit_card_date = models.DateField()
     download_link = models.URLField()
     exam_time = models.TimeField(null=True, blank=True)
@@ -451,9 +502,24 @@ class AdmitCard(models.Model):
         return word_count(self.description, self.instructions) >= MIN_INDEXABLE_WORDS
 
     @property
+    def last_exam_date(self):
+        if self.exam_end_date and self.exam_date and self.exam_end_date > self.exam_date:
+            return self.exam_end_date
+        return self.exam_date
+
+    @property
+    def exam_held(self):
+        """Every exam day is over."""
+        return bool(self.last_exam_date and self.last_exam_date < timezone.localdate())
+
+    @property
+    def exam_in_progress(self):
+        today = timezone.localdate()
+        return bool(self.exam_date and self.exam_date <= today <= self.last_exam_date)
+
+    @property
     def is_out_of_date(self):
-        from datetime import date
-        return (date.today() - self.exam_date).days > ADMIT_CARD_INDEX_DAYS
+        return (timezone.localdate() - self.last_exam_date).days > ADMIT_CARD_INDEX_DAYS
 
     @property
     def is_indexable(self):
@@ -825,9 +891,7 @@ class Article(models.Model):
     def seo_title(self):
         """Title for the browser tab and Google: the part before the colon when
         the full title is too long to show in search results."""
-        if len(self.title) > 60 and ':' in self.title:
-            return self.title.split(':')[0].strip()
-        return self.title
+        return fit_title(self.title)
 
     def __str__(self):
         return self.title

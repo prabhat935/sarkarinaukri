@@ -1681,6 +1681,7 @@ RESULTS = [
         # 07-12-2026 to 09-12-2026 midnight on the Recruitment Portal via SSO, Rs 100 per question plus service
         # charge, with proof from standard books, only once; helpline recruitmenthelpdesk@rajasthan.gov.in
         'slug': 'rpsc-ras-pre-2026-answer-key',
+        'superseded_by': 'rpsc-ras-pre-2026-result',
         'exam_name': 'RPSC RAS Pre 2026 Answer Key: Objection Window Closed',
         'organization': 'rpsc',
         'category': 'state-psc',
@@ -2306,7 +2307,11 @@ RESULTS = [
             'questions on the OMR sheet have been declared disqualified. RPSC has published their roll numbers in a '
             'separate list on its website. The results of 3 candidates are withheld for administrative reasons, and '
             'those of 8 candidates are kept in a sealed cover because of petitions pending in court.\n\n'
-            'Final answer key and marks: on 22 December 2026 RPSC also posted the final answer key of the prelims '
+            'Answer key history: RPSC put the model answer key of the General Knowledge and General Science paper on '
+            'its website on 6 December 2026, the day of the exam, together with the question paper. Objections ran '
+            'online from 7 December to midnight on 9 December 2026 through the SSO portal\'s Recruitment Portal, at '
+            'Rs 100 per question plus service charge, and each objection needed proof from a standard book. '
+            'Final answer key and marks: on 22 December 2026 RPSC posted the final answer key of the prelims '
             'and the candidates\' marks on its website (News and Events). Compare the final key with your response '
             'to see how your score changed after the objections.\n\n'
             'What next: RPSC will announce the Mains schedule and the online application for Mains on its website. '
@@ -2317,6 +2322,7 @@ RESULTS = [
             'परिणाम: 21 दिसंबर 2026; 12,744 अभ्यर्थी मुख्य परीक्षा के लिए पूर्णतः अस्थाई रूप से सफल\n'
             'कट-ऑफ (सामान्य कॉलम, गैर-अनुसूचित क्षेत्र): सामान्य, OBC, MBC, EWS 70.69; SC 60.85; ST 63.53\n'
             '849 अभ्यर्थी अयोग्य: 10% से अधिक प्रश्नों में कोई विकल्प नहीं भरा\n'
+            'उत्तर कुंजी: मॉडल कुंजी 6 दिसंबर को; आपत्तियाँ 7 से 9 दिसंबर तक (₹100 प्रति प्रश्न)\n'
             '22 दिसंबर को अंतिम उत्तर कुंजी और अंक भी RPSC वेबसाइट पर'
         ),
     },
@@ -2417,6 +2423,7 @@ ADMIT_CARDS = [
         'organization': 'rssb',
         'category': 'state-psc',
         'exam_date': datetime.date(2026, 12, 21),
+        'exam_end_date': datetime.date(2026, 12, 29),
         'admit_card_date': datetime.date(2026, 12, 14),
         'download_link': 'https://recruitment.rajasthan.gov.in/rectlogingetadmitcard',
         'exam_duration': '40 minutes',
@@ -2466,6 +2473,7 @@ ADMIT_CARDS = [
         'organization': 'upsssc',
         'category': 'state-psc',
         'exam_date': datetime.date(2026, 12, 20),
+        'exam_end_date': datetime.date(2026, 12, 22),
         'admit_card_date': datetime.date(2026, 12, 11),
         'download_link': 'https://upsssc.gov.in/upssscadvdistinti/AdmitCard_wc.aspx?ID=MAIN&L=ac',
         'exam_duration': '2 hours',
@@ -2563,6 +2571,7 @@ ADMIT_CARDS = [
         'organization': 'upessc',
         'category': 'teaching',
         'exam_date': datetime.date(2026, 12, 15),
+        'exam_end_date': datetime.date(2026, 12, 16),
         'admit_card_date': datetime.date(2026, 12, 12),
         'download_link': 'https://upessc.up.gov.in/',
         'exam_duration': '2 hours',
@@ -2608,6 +2617,7 @@ ADMIT_CARDS = [
         'organization': 'uppsc',
         'category': 'state-psc',
         'exam_date': datetime.date(2026, 12, 16),
+        'exam_end_date': datetime.date(2026, 12, 20),
         'admit_card_date': datetime.date(2026, 12, 13),
         'download_link': 'https://uppsc.up.nic.in/',
         'exam_duration': '2 hours',
@@ -2657,6 +2667,7 @@ ADMIT_CARDS = [
         'organization': 'nta',
         'category': 'teaching',
         'exam_date': datetime.date(2026, 12, 14),
+        'exam_end_date': datetime.date(2026, 12, 21),
         'admit_card_date': datetime.date(2026, 12, 8),
         'download_link': 'https://ugcnet.nta.nic.in/',
         'exam_duration': '3 hours',
@@ -2713,6 +2724,7 @@ ADMIT_CARDS = [
         'organization': 'nta',
         'category': 'teaching',
         'exam_date': datetime.date(2026, 12, 19),
+        'exam_end_date': datetime.date(2026, 12, 27),
         'admit_card_date': datetime.date(2026, 12, 11),
         'download_link': 'https://csirnet.nta.nic.in/',
         'exam_duration': '3 hours',
@@ -2752,6 +2764,7 @@ ADMIT_CARDS = [
         'organization': 'cbse',
         'category': 'teaching',
         'exam_date': datetime.date(2026, 12, 12),
+        'exam_end_date': datetime.date(2026, 12, 13),
         'admit_card_date': datetime.date(2026, 12, 10),
         'download_link': 'https://ctet.nic.in/',
         'exam_duration': '',
@@ -2943,6 +2956,7 @@ ADMIT_CARDS = [
         'organization': 'ssc',
         'category': 'ssc-central',
         'exam_date': datetime.date(2026, 12, 3),
+        'exam_end_date': datetime.date(2026, 12, 31),
         # Tentative: "two/three days" before each candidate's exam, and the first exams are on 3 Dec
         'admit_card_date': datetime.date(2026, 11, 30),
         'download_link': 'https://ssc.gov.in',
@@ -3179,6 +3193,7 @@ ADMIT_CARDS = [
         'organization': 'bseh',
         'category': 'teaching',
         'exam_date': datetime.date(2026, 12, 26),
+        'exam_end_date': datetime.date(2026, 12, 27),
         'admit_card_date': datetime.date(2026, 12, 19),
         'download_link': 'https://bseh.org.in/home',
         'exam_duration': '',
@@ -3296,6 +3311,11 @@ class Command(BaseCommand):
             if created:
                 new_urls.append(f'{SITE_URL}/content/result/{obj.pk}/')
 
+        # One page per exam: an older stage points at the newer page, which then covers its history
+        for data in RESULTS:
+            newer = ExamResult.objects.filter(slug=data['superseded_by']).first() if data.get('superseded_by') else None
+            ExamResult.objects.filter(slug=data['slug']).exclude(superseded_by=newer).update(superseded_by=newer)
+
         for data in ADMIT_CARDS:
             if self.too_long(AdmitCard, data):
                 continue
@@ -3310,6 +3330,7 @@ class Command(BaseCommand):
                     'organization': org,
                     'exam_category': ExamCategory.objects.filter(slug=data['category']).first(),
                     'exam_date': data['exam_date'],
+                    'exam_end_date': data.get('exam_end_date'),
                     'admit_card_date': data['admit_card_date'],
                     'download_link': data['download_link'],
                     'exam_duration': data['exam_duration'],

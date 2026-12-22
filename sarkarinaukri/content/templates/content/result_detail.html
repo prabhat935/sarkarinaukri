@@ -13,7 +13,7 @@
     <div class="breadcrumb-nav">
         <div class="container">
             <a href="/">{% t "Home" %}</a> <span>&rsaquo;</span>
-            <a href="{% url 'result_list' %}">{% t "Exam Results" %}</a> <span>&rsaquo;</span>
+            {% if result.is_exam_date %}<a href="{% url 'result_list' %}#exam-dates">{% t "Exam Dates" %}</a>{% else %}<a href="{% url 'result_list' %}">{% t "Exam Results" %}</a>{% endif %} <span>&rsaquo;</span>
             <span>{{ result.exam_name }}</span>
         </div>
     </div>
@@ -25,12 +25,12 @@
                     <div class="detail-card">
                         <div class="detail-card-header">
                             <div class="detail-icon">
-                                <i class="fas fa-chart-bar"></i>
+                                <i class="fas {% if result.is_exam_date %}fa-calendar-days{% else %}fa-chart-bar{% endif %}"></i>
                             </div>
                             <div class="detail-meta-top">
                                 <span class="detail-org">{{ result.organization }}</span>
                                 {% if result.is_official %}<span class="status-badge badge-official">{% t "Official" %}</span>{% endif %}
-                                {% if result.result_date and not result.is_notice %}<span class="status-badge badge-declared">{% t "Result Declared" %}</span>{% endif %}
+                                {% if result.result_date and not result.is_notice %}<span class="status-badge badge-declared">{% t "Result Declared" %}</span>{% elif result.is_exam_date %}<span class="status-badge badge-pending">{% t "Exam Dates" %}</span>{% elif result.is_notice %}<span class="status-badge badge-pending">{% t "Answer Key" %}</span>{% endif %}
                             </div>
                         </div>
                         <div class="detail-card-body">

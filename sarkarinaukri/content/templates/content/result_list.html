@@ -72,6 +72,16 @@
                 <a href="/content/guides/document-verification-government-exams-checklist/">document verification checklist</a>.</p>
             </div>
 
+            {% if exam_dates %}
+            <div id="exam-dates" style="background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:14px 16px;margin:0 0 16px;">
+                <h3 style="font-size:17px;margin:0 0 6px"><i class="fas fa-calendar-days"></i> Exam Dates</h3>
+                <p style="margin:0 0 8px;color:#475569;font-size:14.5px">Exam schedules announced by the conducting bodies, with admit card and exam-day details. These are not results.</p>
+                <ul style="margin:0 0 0 18px;line-height:1.8">
+                    {% for r in exam_dates %}<li><a href="{% url 'result_detail' r.pk %}">{{ r.display_name }}</a> <small style="color:#64748b">({{ r.organization }})</small></li>{% endfor %}
+                </ul>
+            </div>
+            {% endif %}
+
             {% if results %}
             <div class="post-list">
                 {% for result in results %}
