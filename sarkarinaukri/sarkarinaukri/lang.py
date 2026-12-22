@@ -275,6 +275,10 @@ HI = {
     'Daily quiz': 'दैनिक क्विज़',
     'all subjects': 'सभी विषय',
     'CHSL Computer': 'CHSL कंप्यूटर',
+    'CHSL Mock Test': 'CHSL मॉक टेस्ट',
+    'CHSL Practice': 'CHSL अभ्यास',
+    'Maths practice': 'गणित अभ्यास',
+    'English practice': 'अंग्रेज़ी अभ्यास',
     'original questions with explanations; your progress stays in this browser.': 'व्याख्या सहित मौलिक प्रश्न; आपकी प्रगति इसी ब्राउज़र में रहती है।',
 }
 

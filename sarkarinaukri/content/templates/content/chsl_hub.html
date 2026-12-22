@@ -68,6 +68,13 @@
             </div>
             <p class="cq-note">Each question in Sections I to III carries 3 marks and 1 mark is cut for each wrong answer, so guess less than in Tier-I. Sections I, II and III are Session I; the skill or typing test is Session II. You must qualify in every section: the minimum is 30% for unreserved, 25% for OBC and EWS, and 20% for all other categories.</p>
 
+            <a class="cq-cta" href="{% url 'chsl_mock_index' %}">
+                <i class="fas fa-stopwatch"></i>
+                <span><strong>SSC CHSL Tier-I Mock Test</strong>
+                <span>A full 100-question paper at 10+2 level: four 15-minute parts in the CHSL order, +2 / &minus;0.50 marking and a score card with explanations</span></span>
+                <span class="cq-go">&rarr;</span>
+            </a>
+
             <h2 class="cq-h2">Computer Knowledge Test practice</h2>
             <div class="cq-stats">
                 {% for t in computer_topics %}
@@ -86,7 +93,7 @@
 
             <h2 class="cq-h2">How CHSL differs from CGL</h2>
             <div class="cq-box"><ul>
-                <li><strong>Same Tier-I shape:</strong> four parts of 25 questions, 2 marks each, 0.50 cut for a wrong answer and a 15-minute timer per part. So our <a href="{% url 'cgl_mock_index' %}">SSC CGL Tier-I mock tests</a> work as full-length timed practice for CHSL Tier-I. They are set at graduation level, a little harder than CHSL, which makes them a safe test of speed.</li>
+                <li><strong>Same Tier-I shape:</strong> four parts of 25 questions, 2 marks each, 0.50 cut for a wrong answer and a 15-minute timer per part. Start with our <a href="{% url 'chsl_mock_index' %}">CHSL Tier-I mock test</a>, which follows the CHSL order of parts. The <a href="{% url 'cgl_mock_index' %}">SSC CGL Tier-I mock tests</a> make good extra practice: they are set at graduation level, a little harder than CHSL, which makes them a safe test of speed.</li>
                 <li><strong>Level:</strong> CHSL maths is "basic arithmetic skill" at 10+2 level. Focus on percentages, ratio, averages, interest, profit and loss, time and work, and time and distance before the harder geometry and trigonometry.</li>
                 <li><strong>Tier-II extras:</strong> CHSL Tier-II has a qualifying Computer Knowledge Test and a typing or skill test. Failing either ends your chance, however high your other marks.</li>
             </ul></div>

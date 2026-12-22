@@ -2,7 +2,7 @@
 {% load lang %}
 
 {% block title %}{{ mock.name }} - Sarkari Naukri{% endblock %}
-{% block meta_description %}A free, timed SSC CGL Tier-I mock test: {{ mock.total }} questions in four 15-minute sections with negative marking and a full score card.{% endblock %}
+{% block meta_description %}A free, timed {{ exam.name }} Tier-I mock test: {{ mock.total }} questions in four 15-minute sections with negative marking and a full score card.{% endblock %}
 {% block robots %}noindex, follow{% endblock %}
 {% block og_title %}{{ mock.name }} (free, timed){% endblock %}
 {% block og_description %}100 questions, four 15-minute sections, negative marking. How much can you score?{% endblock %}
@@ -67,7 +67,9 @@
                     <span class="sep">&rsaquo;</span>
                     <a href="{% url 'preparation_index' %}">{% t "Preparation" %}</a>
                     <span class="sep">&rsaquo;</span>
-                    <a href="{% url 'cgl_mock_index' %}">{% t "CGL Mock Test" %}</a>
+                    {% if exam.name == 'SSC CHSL' %}<a href="{% url 'chsl_hub' %}">SSC CHSL</a>
+                    <span class="sep">&rsaquo;</span>{% endif %}
+                    <a href="{% url exam.index %}">{% t exam.crumb %}</a>
                     <span class="sep">&rsaquo;</span>
                     <span class="current">{{ mock.name }}</span>
                 </nav>
@@ -81,7 +83,7 @@
         <div class="container">
             <noscript><p class="cq-box">The mock test needs JavaScript, because it runs the timers and marks your answers in
             your browser. You can practise the same topics, with answers shown on the page, on the
-            <a href="{% url 'cgl_quant_index' %}">maths</a> and <a href="{% url 'cgl_reasoning_index' %}">reasoning</a> pages.</p></noscript>
+            {% for u, label in exam.links %}<a href="{% url u %}">{{ label }}</a>{% if not forloop.last %}, {% endif %}{% endfor %} pages.</p></noscript>
 
             <!-- Start screen -->
             <div class="cm-screen" id="cm-start">
@@ -160,10 +162,10 @@
                 <p class="cq-note">This is a raw score. SSC normalises scores across shifts, so compare your mocks with each other
                 rather than with last year's cut-off. Saved only in this browser.</p>
                 <div class="cm-actions">
-                    <a class="cq-btn" href="{% url 'cgl_mock_index' %}">{% t "All mock tests" %}</a>
+                    <a class="cq-btn" href="{% url exam.index %}">{% t "All mock tests" %}</a>
                     <button type="button" class="cq-btn cq-ghost" id="cm-again" style="color:#0f172a">{% t "Take it again" %}</button>
-                    <a class="cq-btn cq-ghost" style="color:#0f172a" href="{% url 'cgl_quant_index' %}">{% t "CGL Maths" %}</a>
-                    <a class="cq-btn cq-ghost" style="color:#0f172a" href="{% url 'cgl_reasoning_index' %}">{% t "CGL Reasoning" %}</a>
+                    {% for u, label in exam.links %}<a class="cq-btn cq-ghost" style="color:#0f172a" href="{% url u %}">{% t label %}</a>
+                    {% endfor %}
                 </div>
 
                 <h2 class="cq-h2">{% t "Answers and explanations" %}</h2>
@@ -184,7 +186,7 @@
 <script>
 (function () {
     var MOCK = {{ mock_json|safe }};
-    var KEY = 'sn_cglm_v1';
+    var KEY = '{{ exam.key }}';
     var SEC_MS = MOCK.minutes * 60 * 1000;
     var $ = function (id) { return document.getElementById(id); };
 

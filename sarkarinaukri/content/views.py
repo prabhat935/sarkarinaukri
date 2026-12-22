@@ -948,24 +948,46 @@ def _cgl_mock_summary(mock):
     }
 
 
-def cgl_mock_index(request):
-    """SSC CGL Tier-I full mock tests: the pattern, how to use a mock, and the list."""
+# Full mock tests per exam: the data module, page names and the browser storage key
+MOCK_EXAMS = {
+    'cgl': {'module': 'cgl_mocks', 'name': 'SSC CGL', 'crumb': 'CGL Mock Test', 'index': 'cgl_mock_index',
+            'test': 'cgl_mock_test', 'key': 'sn_cglm_v1', 'template': 'content/cgl_mock_index.html',
+            'links': [('cgl_quant_index', 'CGL Maths'), ('cgl_reasoning_index', 'CGL Reasoning')]},
+    'chsl': {'module': 'chsl_mocks', 'name': 'SSC CHSL', 'crumb': 'CHSL Mock Test', 'index': 'chsl_mock_index',
+             'test': 'chsl_mock_test', 'key': 'sn_chslm_v1', 'template': 'content/chsl_mock_index.html',
+             'links': [('chsl_hub', 'CHSL Practice'), ('cgl_quant_index', 'Maths practice'),
+                       ('cgl_english_index', 'English practice')]},
+}
+
+
+def _mock_exam(exam):
+    import importlib
+    conf = MOCK_EXAMS[exam]
+    module = importlib.import_module(f'.{conf["module"]}', __package__)
+    return conf, module
+
+
+def cgl_mock_index(request, exam='cgl'):
+    """Tier-I full mock tests for one exam: the pattern, how to use a mock, and the list."""
     from .cgl_quant import NOTICE
-    from . import cgl_mocks
-    return render(request, 'content/cgl_mock_index.html', {
-        'mocks': [_cgl_mock_summary(m) for m in cgl_mocks.MOCKS],
+    conf, mocks = _mock_exam(exam)
+    if exam == 'chsl':
+        from .chsl_computer import NOTICE
+    return render(request, conf['template'], {
+        'exam': conf,
+        'mocks': [_cgl_mock_summary(m) for m in mocks.MOCKS],
         'notice': NOTICE,
-        'minutes': cgl_mocks.SECTION_MINUTES,
-        'mark_right': cgl_mocks.MARK_RIGHT,
-        'mark_wrong': cgl_mocks.MARK_WRONG,
+        'minutes': mocks.SECTION_MINUTES,
+        'mark_right': mocks.MARK_RIGHT,
+        'mark_wrong': mocks.MARK_WRONG,
     })
 
 
-def cgl_mock_test(request, slug):
+def cgl_mock_test(request, slug, exam='cgl'):
     """One timed mock test. The exam runs in the browser; nothing is sent to the server."""
     import json
     from django.http import Http404
-    from . import cgl_mocks
+    conf, cgl_mocks = _mock_exam(exam)
     mock = cgl_mocks.MOCKS_BY_SLUG.get(slug)
     if mock is None:
         raise Http404('No such mock test')
@@ -975,6 +997,7 @@ def cgl_mock_test(request, slug):
         'sections': [{'key': s['key'], 'name': s['name'], 'questions': s['questions']} for s in mock['sections']],
     }
     return render(request, 'content/cgl_mock_test.html', {
+        'exam': conf,
         'mock': _cgl_mock_summary(mock),
         'mock_json': json.dumps(data, ensure_ascii=False).replace('<', '\\u003c'),
         'minutes': cgl_mocks.SECTION_MINUTES,
