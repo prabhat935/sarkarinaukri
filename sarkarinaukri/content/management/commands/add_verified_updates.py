@@ -412,6 +412,11 @@ RESULTS = [
         # 11053/15/2026/KVS(HQ)/RPS dated 21.12.2026 for Primary Teacher (Music), KVS (6 pages); 11054/06/2026/KVS(HQ)/RPS
         # dated 21.12.2026 for Assistant Section Officer, KVS (4 pages, posted 22.12.2026). All signed by Additional
         # Commissioner (Administration).
+        # Added 23.12.2026: KVS File No. 11054/02/2026/KVS(HQ)/RPS dated 21.12.2026, Stenographer Grade-II, KVS (54
+        # names: UR 19, EWS 3, OBC 20, SC 9, ST 3; posted 22.12.2026); NVS F.No. 2-5/2023-NVS (Estt.I)/Teaching (TGT PHE &
+        # PE)/10946 dated 21.12.2026: TGT (Physical and Health Education) KVS (167: UR 69, EWS 16, OBC 45, SC 25, ST 12),
+        # TGT (PE-Male) NVS (123: UR 52, EWS 12, OBC 32, SC 18, ST 9), TGT (PE-Female) NVS (128: UR 54, EWS 12, OBC 34,
+        # SC 19, ST 9), 11 pages; counts from the last serial number in each list.
         'slug': 'kvs-nvs-recruitment-01-2025-select-panels',
         'exam_name': 'KVS and NVS Recruitment 01/2025 Final Result: Select Panels for Principal, PGT, TGT and PRT Posts',
         'organization': 'kvs',
@@ -421,8 +426,8 @@ RESULTS = [
         'total_posts': None,
         'result_pdf_link': 'https://kvsangathan.nic.in/en/recruitment/',
         'meta_description': (
-            'KVS NVS 01/2025 select panels: Primary Teacher, PRT Music and ASO (21 Dec), PGT Computer Science, TGT '
-            'and more. Full list.'
+            'KVS NVS 01/2025 select panels: TGT Physical Education, Stenographer, Primary Teacher, PRT Music, ASO '
+            '(21 Dec) and more.'
         ),
         'description': (
             'Kendriya Vidyalaya Sangathan (KVS) and Navodaya Vidyalaya Samiti (NVS) are publishing the final select '
@@ -432,6 +437,11 @@ RESULTS = [
             'NVS) and then by category (UR, OBC, EWS, SC, ST), with a column for horizontal reservation where it '
             'applies.\n\n'
             'Panels published in December 2026:\n'
+            'Trained Graduate Teacher (Physical and Health Education), KVS, and TGT (Physical Education, Male and '
+            'Female), NVS: NVS notice dated 21 December 2026, an 11-page panel. It lists 167 names for KVS TGT (PHE) '
+            '(UR 69, EWS 16, OBC 45, SC 25, ST 12), 123 for NVS TGT (PE-Male) and 128 for NVS TGT (PE-Female).\n'
+            'Stenographer Grade-II, KVS: KVS notice File No. 11054/02/2026/KVS(HQ)/RPS dated 21 December 2026, posted '
+            'on 22 December. The panel has 54 names: UR 19, EWS 3, OBC 20, SC 9 and ST 3.\n'
             'Primary Teacher, KVS: KVS notice File No. 11053/12/2026/KVS(HQ)/RPS dated 21 December 2026, a 63-page '
             'panel.\n'
             'Primary Teacher (Music), KVS: KVS notice File No. 11053/15/2026/KVS(HQ)/RPS dated 21 December 2026, a '
@@ -481,7 +491,8 @@ RESULTS = [
         'summary_hi': (
             'भर्ती: केंद्रीय विद्यालय संगठन (KVS) और नवोदय विद्यालय समिति (NVS), भर्ती अधिसूचना 01/2025\n'
             'परिणाम: पद-वार अंतिम चयन पैनल दिसंबर 2026 में जारी हो रहे हैं\n'
-            'नए पैनल (19 दिसंबर 2026): PGT (कंप्यूटर विज्ञान), TGT (सामाजिक अध्ययन), TGT (कला शिक्षा/कला), TGT (विशेष शिक्षक) - KVS और NVS; प्राथमिक शिक्षक (विशेष शिक्षक) - केवल KVS\n'
+            'नए पैनल (21 दिसंबर 2026): TGT (शारीरिक एवं स्वास्थ्य शिक्षा) KVS - 167 नाम; NVS TGT (शारीरिक शिक्षा पुरुष 123, महिला 128); आशुलिपिक ग्रेड-II KVS - 54 नाम; प्राथमिक शिक्षक, PRT (संगीत), ASO - KVS\n'
+            'पैनल (19 दिसंबर 2026): PGT (कंप्यूटर विज्ञान), TGT (सामाजिक अध्ययन), TGT (कला शिक्षा/कला), TGT (विशेष शिक्षक) - KVS और NVS; प्राथमिक शिक्षक (विशेष शिक्षक) - केवल KVS\n'
             'पैनल (18 दिसंबर 2026): TGT (पुस्तकालय)/पुस्तकालयाध्यक्ष (KVS और NVS) तथा TGT (संस्कृत) (KVS)\n'
             'स्कूल की पसंद: KVS में चयनित उम्मीदवार on-boarding.kvs.gov.in पर विद्यालय/क्षेत्रीय कार्यालय की पसंद भरें; अंतिम तिथि पंजीकरण के बाद पोर्टल पर\n'
             'जारी पैनल: प्राचार्य और PGT (भौतिकी, रसायन, जीव विज्ञान) 11 दिसंबर; उप प्राचार्य 11 दिसंबर; सहायक आयुक्त 7 दिसंबर\n'
@@ -2370,6 +2381,53 @@ RESULTS = [
             '1,999 उपस्थित; 982 अभ्यर्थी स्टेज-III अंग्रेज़ी टाइपिंग टेस्ट के लिए शॉर्टलिस्ट\n'
             'कट-ऑफ: UR 78.50, EWS 66.50, OBC 57.50, SC 59.00, ST 60.00\n'
             'टाइपिंग टेस्ट की तारीख हाईकोर्ट वेबसाइट पर आएगी; अभी से अभ्यास करें'
+        ),
+    },
+    {
+        # Source: UKSSSC notice dated 22.12.2026 (Vigyapti / Uttar-kunji, signed by the Secretary; sssc.uk.gov.in, in
+        # Hindi) and the attached "Provisional Answer Keys for All Set", Post Code 133/134/78/2026, exam 20-12-2026,
+        # 11:00 AM to 01:30 PM, 140 questions, sets A-D, signed by the Exam Controller 22.12.2026. Advt
+        # 78/UKSSSC/2026 dated 15.06.2026: Junior Assistant and Stenographer Grade-01 / Personal Assistant, subordinate
+        # courts (civil and family courts) under the High Court of Uttarakhand. Objections online only, 23.12.2026 to
+        # 27.12.2026, Rs 50 per question, with supporting proof uploaded; nothing by post, email or other means; none
+        # considered after 5:00 pm on 27.12.2026.
+        'slug': 'uksssc-hc-ja-steno-2026-answer-key',
+        'exam_name': 'UKSSSC High Court Junior Assistant and Stenographer Answer Key 2026 (Advt 78)',
+        'organization': 'uksssc',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 22),
+        'total_posts': None,
+        'result_pdf_link': 'https://sssc.uk.gov.in',
+        'meta_description': (
+            'UKSSSC Advt 78 High Court Junior Assistant and Stenographer answer key (exam 20 Dec): objections 23 to '
+            '27 Dec, Rs 50 per question.'
+        ),
+        'description': (
+            'The Uttarakhand Subordinate Service Selection Commission (UKSSSC) has published the provisional answer '
+            'key of the written exam for Advertisement No. 78/UKSSSC/2026 of 15 June 2026. The advertisement covers '
+            'Junior Assistant and Stenographer Grade-01 / Personal Assistant posts in the subordinate courts, that is '
+            'the civil courts and family courts, under the High Court of Uttarakhand. The written exam was held on '
+            '20 December 2026 from 11:00 am to 1:30 pm, and the Commission\'s notice about the key is dated 22 '
+            'December 2026.\n\n'
+            'What the key covers: one table gives the answers to all 140 questions for each of the four question '
+            'booklet sets, A, B, C and D (post codes 133/134/78/2026). Find the set printed on your question booklet '
+            'or OMR sheet and read only that column, because the same question number has a different answer in '
+            'each set. Mark your answers against the key to work out a rough score.\n\n'
+            'Objections: if you think an answer in the key is wrong, you can object online from 23 December to 27 '
+            'December 2026 through the link on the Commission\'s website, sssc.uk.gov.in. The fee is Rs 50 for each '
+            'question you challenge, paid online. You must upload proper supporting evidence or a source with each '
+            'objection, and objections without it may not be considered. Objections sent by post, email or in any '
+            'other way are not accepted, and nothing received after 5:00 pm on 27 December 2026 will be looked at.\n\n'
+            'What next: after the objections are decided, UKSSSC normally publishes the final answer key and then '
+            'the result. Keep your admit card, and watch sssc.uk.gov.in for both.'
+        ),
+        'summary_hi': (
+            'भर्ती: उत्तराखण्ड अधीनस्थ सेवा चयन आयोग, विज्ञापन 78/2026 (15 जून 2026) - उच्च न्यायालय के अधीन सिविल एवं कुटुंब न्यायालयों में कनिष्ठ सहायक, आशुलिपिक ग्रेड-01/वैयक्तिक सहायक\n'
+            'परीक्षा: 20 दिसंबर 2026, सुबह 11:00 से दोपहर 1:30\n'
+            'उत्तर-कुंजी: 22 दिसंबर 2026 को, चारों सेट (A, B, C, D) के 140 प्रश्नों की औपबंधिक कुंजी\n'
+            'आपत्ति: 23 से 27 दिसंबर 2026 तक केवल ऑनलाइन, ₹50 प्रति प्रश्न; प्रमाण/स्रोत अपलोड करना जरूरी\n'
+            'ध्यान दें: डाक, ई-मेल या अन्य माध्यम से आपत्ति मान्य नहीं; 27 दिसंबर शाम 5 बजे के बाद कोई विचार नहीं'
         ),
     },
 ]
