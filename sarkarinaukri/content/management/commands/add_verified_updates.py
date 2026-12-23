@@ -2493,6 +2493,84 @@ RESULTS = [
 
 ADMIT_CARDS = [
     {
+        # Source: rpsc.rajasthan.gov.in - Important Links "Admit Card for Asst. Prosecution Officer (Main) Exam - 2026"
+        # (admitcardnew?Pie=APO_MAIN_2026, live 24.12.2026) and Press Note dated 16-12-2026 on exam district
+        # information and admit card (Paper I Law 27-12-2026 10 am-1 pm, Paper II Language 3:30-5:30 pm; district on
+        # SSO from 20-12-2026; admit card 24-12-2026; entry closes 60 minutes before each session)
+        'slug': 'rpsc-apo-mains-2026-admit-card',
+        'exam_name': 'RPSC Assistant Prosecution Officer (APO) Mains 2026',
+        'organization': 'rpsc',
+        'category': 'state-psc',
+        'exam_date': datetime.date(2026, 12, 27),
+        'admit_card_date': datetime.date(2026, 12, 24),
+        'download_link': 'https://rpsc.rajasthan.gov.in/admitcardnew?Pie=APO_MAIN_2026',
+        'exam_duration': '3 hours + 2 hours',
+        'description': (
+            'The Rajasthan Public Service Commission (RPSC), Ajmer, has put the admit cards for the Assistant '
+            'Prosecution Officer Competitive (Main) Examination 2026 (Home Department, Prosecution) on its website. '
+            'The link "Admit Card for Asst. Prosecution Officer (Main) Exam - 2026" went live on 24 December 2026, '
+            'the date RPSC had given in its press note of 16 December. Admit cards are also available through the '
+            'SSO portal.\n\n'
+            'Exam day: Sunday 27 December 2026. Paper I (Law) runs from 10:00 am to 1:00 pm and Paper II (Language) '
+            'from 3:30 pm to 5:30 pm, at the same centre. Your exam district has been visible on the SSO portal since '
+            '20 December; the admit card gives the exact centre and address.\n\n'
+            'How to download: open rpsc.rajasthan.gov.in, click the APO (Main) admit card link under Important Links, '
+            'and log in with your application details. You can also log in to sso.rajasthan.gov.in, open the '
+            'Recruitment Portal and find the admit card under your application. Print it clearly on A4 paper, and '
+            'check your name, photo, roll number, centre and the reporting time before exam day. If anything is '
+            'wrong, contact RPSC at once rather than on the morning of the exam.'
+        ),
+        'instructions': (
+            'Entry to the centre closes 60 minutes before each session: be inside by 9:00 am for Paper I and by 2:30 '
+            'pm for Paper II. Late candidates are not allowed in.\n\n'
+            'Carry the printed admit card and an original photo identity card (such as Aadhaar, voter ID or a '
+            'driving licence), with a recent colour photograph if the admit card asks for one.\n\n'
+            'Keep the admit card with you for both papers, as you need it for the afternoon session too. Plan the '
+            'gap between papers: you may not be able to leave and re-enter the centre freely.\n\n'
+            'Read every instruction printed on the admit card, including what you may not bring into the hall, such '
+            'as mobile phones, smart watches and other electronic devices.'
+        ),
+    },
+    {
+        # Source: cisfrectt.cisf.gov.in - "Recruitment of Paramedical Staff in CISF - 2026: Release of E-Admit Card for
+        # Computer Based Examination" (Dy. Inspector General/Rectt., 23.12.2026): CBE on 26.12.2026; download with
+        # Registration ID and password; not sent by post. Mock tests released 22.12.2026 for ASI X-Ray Tech, Pharmacist
+        # and Lab Tech. Posts and pattern as in the Notice for Recruitment of Para Medical Staff in CISF - 2026.
+        'slug': 'cisf-paramedical-staff-2026-admit-card',
+        'exam_name': 'CISF Paramedical Staff (ASI Pharmacist, Lab and X-Ray Technician) 2026 CBE',
+        'organization': 'cisf',
+        'category': 'police',
+        'exam_date': datetime.date(2026, 12, 26),
+        'admit_card_date': datetime.date(2026, 12, 23),
+        'download_link': 'https://cisfrectt.cisf.gov.in/',
+        'exam_duration': '2 hours',
+        'description': (
+            'The Central Industrial Security Force (CISF) has released the e-admit cards for the Computer Based '
+            'Examination (CBE) of its Recruitment of Paramedical Staff 2026, in a notice of 23 December 2026 signed '
+            'by the Deputy Inspector General (Recruitment). The CBE is on 26 December 2026. It is for 24 posts of '
+            'Assistant Sub-Inspector in Pay Level 5: ASI (Pharmacist) 18, ASI (Lab Technician) 5 and ASI (X-Ray '
+            'Technician) 1.\n\n'
+            'How to download: go to cisfrectt.cisf.gov.in and use the "E-Admit Card for CBE of Paramedical Staff-2026" '
+            'link, then log in with your Registration ID and password. This is the new password you set when you '
+            'first logged in to see your exam city in mid-December. CISF will not send admit cards by post, so every '
+            'candidate must download their own. Read the instructions printed on the admit card and follow them.\n\n'
+            'Mock tests: on 22 December CISF also put online mock tests for each post (ASI X-Ray Technician, ASI '
+            'Pharmacist and ASI Lab Technician) on the same website. Take the one for your post to get used to the '
+            'screen and the way answers are marked and reviewed before the real exam.\n\n'
+            'The paper: one objective test of 100 marks in two hours, in Hindi and English, with no negative marking: '
+            'General Intelligence and Reasoning 10 marks, General Awareness 10, English Comprehension 10 and your '
+            'trade subject 70. After the exam CISF will publish tentative answer keys and take objections online.'
+        ),
+        'instructions': (
+            'Check the reporting time and centre on your admit card, and reach early: biometric checks and frisking '
+            'take time at computer-based test centres.\n\n'
+            'Carry the printed e-admit card and an original photo identity card, as the admit card instructs.\n\n'
+            'Do not take a mobile phone, smart watch, calculator or any other electronic device into the exam hall.\n\n'
+            'Keep your Registration ID and password safe: you will need them again to see the answer key and to '
+            'follow the next stages, the physical and medical tests.'
+        ),
+    },
+    {
         # Source: hssc.gov.in - "Notice to the candidates for Physical Measurement Test (PMT) for various posts
         # against Advertisement No. 01/2026, Category No. 01, 02 and 03 of Police Department, Haryana" dated
         # 15.12.2026 (170 pages): reserved-category candidates scoring above the General cut-off called
