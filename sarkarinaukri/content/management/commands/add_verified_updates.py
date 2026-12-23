@@ -2430,6 +2430,64 @@ RESULTS = [
             'ध्यान दें: डाक, ई-मेल या अन्य माध्यम से आपत्ति मान्य नहीं; 27 दिसंबर शाम 5 बजे के बाद कोई विचार नहीं'
         ),
     },
+    {
+        # Source: SSC notice No. HQ-C-3020/1/2026-C-3 dated 21.12.2026 (Under Secretary), "Constable (Executive) Male
+        # and Female in Delhi Police Examination, 2025 - Declaration of Final Result" (ssc.gov.in, CEDP2025_writeup_
+        # 21122026.pdf, 4 pages). CBE result 19.06.2026: 66,076 shortlisted for PE&MT/DV, plus 423 (CAT interim order
+        # 20.08.2026, OA 2671/2026) and 1 (CAT 21.08.2026). PE&MT: 66,500 shortlisted (F 22,254, M 44,246), 25,257
+        # absent, 41,152 present; eligible incl. TU 25,399. Vacancies 7,201; List-1 selected 6,907 (Male 4,189, Male
+        # ExSM 223, ExSM Commando 139, Female 2,356); 20 female vacancies unfilled for temporarily unfit. Last selected
+        # marks: Male UR 87.61788, OBC 79.60194, EWS 78.63303, SC 70.65167, ST 68.85587; Female UR 71.41803, EWS
+        # 68.78350, OBC 68.45926, SC 63.24835, ST 60.11983. 15% reserve panel to Delhi Police; 231 withheld (List-2);
+        # 45 in sealed cover; DME by Delhi Police; representations within one month; marks later.
+        'slug': 'ssc-delhi-police-constable-2025-final-result',
+        'exam_name': 'SSC Delhi Police Constable (Executive) 2025 Final Result and Cut-off Marks',
+        'organization': 'ssc',
+        'category': 'police',
+        'exam_year': 2025,
+        'result_date': datetime.date(2026, 12, 21),
+        'total_posts': 7201,
+        'selected_candidates': 6907,
+        'result_pdf_link': 'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CEDP2025_writeup_21122026.pdf',
+        'meta_description': (
+            'SSC Delhi Police Constable 2025 final result (21 Dec): 6,907 selected for 7,201 posts. Last selected marks: '
+            'male UR 87.62, female UR 71.42. Medical next.'
+        ),
+        'description': (
+            'The Staff Selection Commission (SSC) has declared the final result of the Constable (Executive) Male and '
+            'Female in Delhi Police Examination, 2025. The notice is dated 21 December 2026. A total of 6,907 '
+            'candidates have been provisionally selected (List-1) against 7,201 vacancies.\n\n'
+            'How the selection went: SSC declared the computer based exam result on 19 June 2026 and shortlisted '
+            '66,076 candidates for the Physical Endurance and Measurement Test (PE&MT) and document verification; on '
+            'orders of the Central Administrative Tribunal, 424 more were allowed to take the PE&MT provisionally. Of '
+            'the 66,500 called (44,246 men and 22,254 women), 25,257 did not turn up and 41,152 appeared. 25,399 were '
+            'found eligible for the final selection, including 91 women declared temporarily unfit. The final merit '
+            'is on normalised exam marks plus bonus marks for NCC certificates (5, 3 or 2 percent of the maximum '
+            'marks for C, B or A certificates) and for Rashtriya Raksha University degrees or diplomas.\n\n'
+            'Selected by group: Male 4,189 (all vacancies filled), male ex-servicemen 223 of 271 vacancies, male '
+            'ex-servicemen (commando) 139 of 365, and female 2,356 of 2,376. Twenty women\'s vacancies are being '
+            'held for the temporarily unfit candidates, and other posts are unfilled where no suitable candidate was '
+            'available.\n\n'
+            'Marks of the last selected candidate: men: UR 87.61788, OBC 79.60194, EWS 78.63303, SC 70.65167 and ST '
+            '68.85587. Women: UR 71.41803, EWS 68.78350, OBC 68.45926, SC 63.24835 and ST 60.11983. Ties were broken '
+            'by Part-A (general knowledge) marks, then Part-B (reasoning) marks, then the older candidate first.\n\n'
+            'Withheld and reserve list: the results of 231 candidates are withheld (their roll numbers are in List-2) '
+            'and 45 more are in a sealed cover because of court cases or investigations. SSC has also given Delhi '
+            'Police a reserve panel of 15 percent of candidates, which Delhi Police will operate.\n\n'
+            'What next: Delhi Police will hold the detailed medical examination of the selected candidates; watch '
+            'delhipolice.gov.in for the schedule. If you think there is a mistake in your selection or non-selection, '
+            'write to SSC within one month. SSC will put the marks of all candidates on its website later.'
+        ),
+        'summary_hi': (
+            'परीक्षा: दिल्ली पुलिस कांस्टेबल (एग्जीक्यूटिव) पुरुष एवं महिला परीक्षा 2025, SSC\n'
+            'अंतिम परिणाम: 21 दिसंबर 2026; 7,201 पदों पर 6,907 अभ्यर्थी अनंतिम रूप से चयनित\n'
+            'चयनित: पुरुष 4,189, पूर्व सैनिक 223, पूर्व सैनिक (कमांडो) 139, महिला 2,356\n'
+            'अंतिम चयनित के अंक (पुरुष): UR 87.62, OBC 79.60, EWS 78.63, SC 70.65, ST 68.86\n'
+            'अंतिम चयनित के अंक (महिला): UR 71.42, EWS 68.78, OBC 68.46, SC 63.25, ST 60.12\n'
+            'रोके गए: 231 परिणाम रोके गए, 45 सीलबंद लिफाफे में; 15% आरक्षित पैनल दिल्ली पुलिस को\n'
+            'आगे: चिकित्सा जाँच दिल्ली पुलिस करेगी; आपत्ति एक महीने के भीतर SSC को'
+        ),
+    },
 ]
 
 
@@ -2441,11 +2499,15 @@ ADMIT_CARDS = [
         # provisionally under the High Court order of 04.05.2026 in CWP 12488 of 2026 (Koshal Kumar vs State of
         # Haryana); PMT from 18.12.2026, first 7 days male candidates, 4 batches a day; admit card on
         # adv012026.hryssc.com
+        # Added 23.12.2026: HSSC public notice dated 22.12.2026 (Deputy Secretary), male Constable (GD) and male GRP
+        # Constable, Categories 01 and 03: next 7 PMT days 25, 26, 28, 29, 30, 31 December 2026 and 1 January 2027,
+        # 4 batches (8, 10, 12, 2), entry closes 30 minutes after; ranges by registration number.
         'slug': 'hssc-police-constable-advt-01-2026-pmt-admit-card',
         'exam_name': 'HSSC Police Constable PMT 2026 (Advt 01/2026): Extra Reserved-Category Candidates from 18 December',
         'organization': 'hssc',
         'category': 'police',
         'exam_date': datetime.date(2026, 12, 18),
+        'exam_end_date': datetime.date(2027, 1, 1),
         'admit_card_date': datetime.date(2026, 12, 15),
         'download_link': 'https://adv012026.hryssc.com/',
         'exam_duration': 'One batch',
@@ -2462,12 +2524,21 @@ ADMIT_CARDS = [
             'PMT schedule: the PMT starts on 18 December 2026. The notice gives the schedule of male candidates for '
             'the first seven days, in four batches a day at 8:00 am, 10:00 am, 12:00 noon and 2:00 pm, with no entry '
             'more than 30 minutes after the batch time. Find your batch by your registration number in Annexure A '
-            'of the notice. The schedule for the remaining candidates, including women, will be published later.\n\n'
+            'of the notice.\n\n'
+            'Next dates (notice of 22 December 2026): HSSC has published the schedule of the next seven PMT days for '
+            'male candidates of Category 01, Constable (General Duty), and Category 03, Constable (Government Railway '
+            'Police): 25 and 26 December, then 28, 29, 30 and 31 December 2026 and 1 January 2027 (there is no PMT on '
+            '27 December). Each day again has four batches, at 8:00 am, 10:00 am, 12:00 noon and 2:00 pm, with no '
+            'entry more than 30 minutes after the batch time, and each batch covers a range of registration numbers. '
+            'For example, the first day, 25 December, covers registration numbers 670867 to 809459. Look up your own '
+            'number in the table of the 22 December notice on hssc.gov.in. The schedule for women candidates will be '
+            'published separately.\n\n'
             'Admit card: download the provisional admit card from the link for Advertisement 01/2026, '
             'adv012026.hryssc.com, and carry it with a photo ID to the PMT.'
         ),
         'instructions': (
-            'Check your batch date and time in Annexure A of the HSSC notice before you travel.\n'
+            'Check your batch date and time in Annexure A of the 15 December notice, or in the table of the 22 '
+            'December notice for 25 December to 1 January, before you travel.\n'
             'Reach well before your batch time: entry closes 30 minutes after it.\n'
             'Carry the provisional admit card and an original photo identity card.'
         ),

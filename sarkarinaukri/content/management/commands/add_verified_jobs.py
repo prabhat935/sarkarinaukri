@@ -64,6 +64,84 @@ ORGANIZATIONS = [
 VERIFIED_JOBS = [
     {
         'source': (
+            'SBI Advertisement No. CRPD/SCO/2026-27/37, Engagement of Specialist Cadre Officer on Fixed Term '
+            'Employment Basis, online 22.12.2026 to 11.01.2027, official PDF on sbi.bank.in'
+        ),
+        'slug': 'sbi-sco-fte-crpd-sco-2026-27-37',
+        'watch_words': 'CRPD/SCO/2026-27/37',
+        'summary_hi': (
+            'पद: मार्केट रिसर्च एनालिस्ट 2 और प्रोसेस एनालिस्ट 2 (दोनों UR, हर पद में 1 कम दृष्टि वाले दिव्यांग के लिए), संविदा पर (विज्ञापन CRPD/SCO/2026-27/37)\n'
+            'योग्यता: MBA/PGDM या संबंधित विषय में स्नातकोत्तर, कम से कम 60% अंक; 3 वर्ष का संबंधित अनुभव\n'
+            'आयु (30 नवंबर 2026 को): 27–35 वर्ष\n'
+            'वेतन: वार्षिक CTC ₹25 लाख तक, बातचीत से तय (80% निश्चित, 20% परिवर्तनीय)\n'
+            'अवधि: 3 वर्ष, फिर 2 वर्ष तक बढ़ सकती है (कुल अधिकतम 5 वर्ष); तैनाती मुंबई या बैंक जहाँ तय करे\n'
+            'चयन: शॉर्टलिस्टिंग, 100 अंकों का साक्षात्कार, फिर CTC पर बातचीत\n'
+            'शुल्क: सामान्य, EWS, OBC ₹750; SC, ST, दिव्यांग निःशुल्क\n'
+            'अंतिम तिथि: 11 जनवरी 2027 (sbi.bank.in)'
+        ),
+        'location': ('Central Recruitment & Promotion Department, Corporate Centre', 'Mumbai', 'Maharashtra', '400021'),
+        'qualification': 'pg',
+        'title': 'SBI Specialist Cadre Officer Recruitment 2026 (Market Research and Process Analyst, Advt CRPD/SCO/2026-27/37)',
+        'organization': 'sbi',
+        'category': 'bank',
+        'vacancies': 4,
+        'application_start_date': datetime.date(2026, 12, 22),
+        'application_end_date': datetime.date(2027, 1, 11),
+        'exam_date': None,
+        'max_age': 35,
+        'min_age': 27,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': Decimal('750'),
+        'application_link': 'https://sbi.bank.in/web/careers/current-openings',
+        'meta_description': (
+            'SBI SCO 2026 (CRPD/SCO/2026-27/37): 4 contract posts, Market Research Analyst and Process Analyst in '
+            'Mumbai. Age 27-35, CTC up to Rs 25 lakh. Apply by 11 Jan.'
+        ),
+        'eligibility': (
+            'Market Research Analyst: an MBA, PGDM or PGDBM (or equivalent) in marketing, finance, business analytics '
+            'or a related field, or a postgraduate degree in economics, statistics, psychology or a related subject, '
+            'with at least 60 percent marks; and at least 3 years of experience after qualifying in customer research, '
+            'customer experience, market intelligence, service quality or product benchmarking, in a bank, financial '
+            'services or fintech company, consulting firm, market research agency or a large customer-facing '
+            'organisation. A certification in market research, customer experience or analytics is preferred.\n\n'
+            'Process Analyst: an MBA or PGDM (or equivalent), or a postgraduate degree in any subject, with at least '
+            '60 percent marks; and at least 3 years of full-time experience in business analysis, operations, quality '
+            'assurance or a similar analytical role in the same kinds of organisations. Lean Six Sigma (Green or '
+            'Black Belt) or IIBA business analysis certifications (ECBA, CCBA or CBAP) are preferred.\n\n'
+            'For both posts, experience in banking, financial services and insurance is preferred, and teaching or '
+            'training experience does not count. Age on 30 November 2026: 27 to 35 years, with upper age relaxation '
+            'for candidates with disabilities under Government of India rules. Qualifications and certificates are '
+            'counted as on 30 November 2026.'
+        ),
+        'description': (
+            'State Bank of India has advertised 4 Specialist Cadre Officer posts on a fixed-term contract under '
+            'Advertisement No. CRPD/SCO/2026-27/37: 2 posts of Market Research Analyst and 2 of Process Analyst. All '
+            'four are unreserved, and in each post one vacancy is reserved horizontally for a candidate with low '
+            'vision. The suggested place of posting is Mumbai, but SBI can post the officers anywhere in India.\n\n'
+            'The work: a Market Research Analyst tracks competitors, market share and customer feedback, does field '
+            'research, assesses how the bank\'s products are doing and writes market intelligence reports to support '
+            'decisions. A Process Analyst finds delays, rework and complaint patterns in the bank\'s processes, '
+            'redesigns and automates them (straight-through processing, APIs, robotic process automation), writes '
+            'business requirements and SOP changes, analyses turnaround times and supports testing and rollout.\n\n'
+            'Pay and term: the annual cost to company is up to Rs 25 lakh and is negotiated, based on your experience, '
+            'current pay and place of posting; 80 percent is fixed and 20 percent is variable pay linked to '
+            'performance, and the yearly increase from the second year can be up to 10 percent. The contract is for 3 '
+            'years and can be renewed for 2 more, up to 5 years in all, and either side can end it with three months\' '
+            'notice.\n\n'
+            'Selection: SBI shortlists applications on parameters set by its committee (meeting the minimum '
+            'qualification does not guarantee a call), then holds an interview of 100 marks, followed by negotiation '
+            'of the pay offered. Candidates are taken in order of merit, and anyone who does not accept the pay '
+            'offered drops out. Ties are broken by age, older first.\n\n'
+            'How to apply: register and pay online at sbi.bank.in (Careers, Current Openings) from 22 December 2026 to '
+            '11 January 2027. Upload your resume, ID and age proof, certificates and experience proof, or the '
+            'application will not be considered. The fee is Rs 750 for General, EWS and OBC candidates and nil for SC, '
+            'ST and PwBD candidates, and is not refunded. Employees of government bodies or public sector '
+            'organisations need a no-objection certificate at the interview.'
+        ),
+    },
+    {
+        'source': (
             'IOCL Panipat Refinery & Petrochemical Complex Advertisement No. PR/P/Apprentice/61(2026-27) dated '
             '04.12.2026 (Engagement of Apprentices, Cycle II), from iocl.com/apprenticeships'
         ),
