@@ -9,6 +9,14 @@
 <style>
 .prep-hub-exams { list-style: none; padding: 0; margin: 6px 0 8px; font-size: 13px; color: #475569; line-height: 1.5; }
 .prep-hub-exams strong { color: #0f172a; font-weight: 600; }
+.prep-book-card { display: flex; margin: 8px 0 4px; border-radius: 6px 14px 14px 6px; overflow: hidden; background: linear-gradient(135deg, #1e3a5f, #2b5480); color: #fff; text-decoration: none; box-shadow: 0 8px 22px rgba(15,23,42,.2); }
+.prep-book-card:hover { color: #fff; filter: brightness(1.06); }
+.prep-book-spine { width: 18px; flex: none; background: linear-gradient(90deg, #0f2440, #24476f); }
+.prep-book-body { padding: 20px 22px; display: block; }
+.prep-book-kicker { display: block; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: #f5d89a; }
+.prep-book-title { display: block; margin: 4px 0 6px; font-family: Georgia, "Times New Roman", serif; font-size: 26px; line-height: 1.25; }
+.prep-book-sub { display: block; color: #dbe4ef; font-size: 15px; line-height: 1.6; }
+.prep-book-go { display: inline-block; margin-top: 10px; font-weight: 700; color: #f5d89a; }
 .prep-hub-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; margin: 24px 0 8px; }
 .prep-hub-card { display: flex; gap: 16px; align-items: flex-start; background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; padding: 20px; text-decoration: none; color: inherit; box-shadow: 0 2px 8px rgba(15, 23, 42, .06); transition: box-shadow .2s, transform .2s; }
 .prep-hub-card:hover { box-shadow: 0 8px 24px rgba(15, 23, 42, .12); transform: translateY(-2px); }
@@ -49,6 +57,16 @@
             <div class="prep-intro">
                 <p>Pick the exam you are preparing for. Each page brings together our guide to that exam, the subject tutorials it needs in the order we suggest studying them, the free tools that help, and the jobs open right now. Everything is written by our editorial team; exam patterns and eligibility come from the official notices.</p>
             </div>
+
+            <a class="prep-book-card" href="{% url 'prep_book' %}">
+                <span class="prep-book-spine"></span>
+                <span class="prep-book-body">
+                    <span class="prep-book-kicker">New &middot; read it like a book</span>
+                    <strong class="prep-book-title">SSC Exam Preparation Book</strong>
+                    <span class="prep-book-sub">Five parts and 21 chapters: maths, reasoning, English, general awareness and computers. Each chapter has the rules, shortcuts, traps, worked examples and practice questions, with a contents page that ticks off what you have read.</span>
+                    <span class="prep-book-go">Open the book &rarr;</span>
+                </span>
+            </a>
 
             <div class="prep-hub-grid">
                 {% for hub in hubs %}

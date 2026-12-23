@@ -1,0 +1,158 @@
+{% extends "base.html" %}
+{% load lang %}
+
+{% block title %}SSC Exam Preparation Book: CGL and CHSL, Chapter by Chapter - Sarkari Naukri{% endblock %}
+{% block meta_description %}A free SSC CGL and CHSL preparation book online: {{ chapter_count }} chapters in 5 parts, with rules, shortcuts, traps, worked examples and {{ question_count }} practice questions.{% endblock %}
+{% block og_title %}SSC Exam Preparation Book (CGL and CHSL){% endblock %}
+{% block og_description %}{{ chapter_count }} chapters, {{ question_count }} practice questions with explanations. Read in order, track what you have finished.{% endblock %}
+{% block body_class %}page-prep{% endblock %}
+
+{% block extra_css %}{% include "content/includes/cgl_assets.html" %}{% include "content/includes/book_assets.html" %}{% endblock %}
+
+{% block content %}
+<div class="page-wrapper cq bk">
+    <div class="breadcrumb-nav">
+        <div class="container">
+            <a href="/">{% t "Home" %}</a> <span>&rsaquo;</span>
+            <a href="{% url 'preparation_index' %}">{% t "Preparation" %}</a> <span>&rsaquo;</span>
+            <span>{% t "SSC Preparation Book" %}</span>
+        </div>
+    </div>
+
+    <section class="list-section">
+        <div class="container bk-page">
+
+            <div class="bk-cover">
+                <div class="bk-spine" aria-hidden="true"></div>
+                <div class="bk-cover-body">
+                    <p class="bk-cover-kicker">{{ book.edition }}</p>
+                    <h1 class="bk-cover-title">{{ book.title }}</h1>
+                    <p class="bk-cover-hi" lang="hi">{{ book.title_hi }}</p>
+                    <p class="bk-cover-sub">{{ book.subtitle }}</p>
+                    <p class="bk-cover-facts">{{ parts|length }} {% t "parts" %} &middot; {{ chapter_count }} {% t "chapters" %} &middot; {{ question_count }} {% t "practice questions" %}</p>
+                    <div class="bk-cover-actions">
+                        <a class="cq-btn" id="bk-continue" href="{% url first.topic_url first.slug %}">{% t "Start reading" %}: {% t "Chapter" %} 1</a>
+                        <a class="cq-btn cq-ghost" href="#contents" style="color:#fff;border-color:rgba(255,255,255,.6)">{% t "Contents" %}</a>
+                    </div>
+                    <p class="bk-cover-progress" id="bk-progress" hidden></p>
+                </div>
+            </div>
+
+            <h2 class="bk-h2" id="preface">{% t "Preface" %}: how to use this book</h2>
+            <div class="bk-prose">
+                <p>This book collects our SSC practice pages into one course, in the order a teacher would take a class
+                through them. Every chapter has the same five sections: the rules you must know, shortcuts that save
+                time, the traps examiners set, worked examples solved step by step, and a set of practice questions that
+                you answer on the page and check at once. Each chapter ends with a short summary in Hindi.</p>
+                <p>Read one chapter a day. Go through the rules and examples first, then attempt every question before
+                opening the answer. When you finish a chapter, tick it as read; the contents below will show your
+                progress the next time you visit. Your progress stays only in this browser: there is no sign-up and
+                nothing is sent to us.</p>
+                <p>The chapters follow the syllabus printed in the official SSC notices: the {{ cgl_notice.name }}
+                ({{ cgl_notice.date }}) and the {{ chsl_notice.name }} ({{ chsl_notice.date }}). The explanations and
+                questions are written by Sarkari Naukri Result for practice and are not taken from SSC papers.</p>
+            </div>
+
+            <h2 class="bk-h2" id="pattern">Before you begin: the Tier-I paper</h2>
+            <div class="bk-prose">
+                <p>Both CGL and CHSL begin with a Tier-I computer test that has the same shape: four sections of 25
+                questions, 2 marks for a right answer, 0.50 marks cut for a wrong one, and 15 minutes for each section.
+                What differs is the level (graduate for CGL, 10+2 for CHSL) and the order of the sections.</p>
+            </div>
+            <div class="cq-wrap">
+                <table class="cq-table">
+                    <thead><tr><th>Section</th><th>Questions</th><th>Marks</th><th>In this book</th></tr></thead>
+                    <tbody>
+                        {% for p in parts %}{% if p.subject != 'chsl_computer' %}
+                        <tr><td>{{ p.title }}</td><td>25</td><td>50</td><td><a href="#part-{{ p.numeral }}">Part {{ p.numeral }}</a>, {{ p.chapters|length }} chapters</td></tr>
+                        {% endif %}{% endfor %}
+                        <tr><th>Total</th><th>100</th><th>200</th><th>60 minutes</th></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="cq-note">Computer Knowledge (Part V) is tested in Tier-II. For the full pattern and the order of sections in each exam, see the <a href="{% url 'cgl_mock_index' %}">CGL mock test page</a> and the <a href="{% url 'chsl_hub' %}">CHSL pattern page</a>.</p>
+
+            <h2 class="bk-h2" id="contents">{% t "Contents" %}</h2>
+            <div class="bk-toc">
+                {% for p in parts %}
+                <div class="bk-part" id="part-{{ p.numeral }}">
+                    <div class="bk-part-head">
+                        <span class="bk-part-no">Part {{ p.numeral }}</span>
+                        <h3 class="bk-part-title">{{ p.title }} <span lang="hi">({{ p.title_hi }})</span></h3>
+                        <span class="bk-part-count" data-part="{{ p.subject }}" data-total="{{ p.chapters|length }}">{{ p.chapters|length }} chapters</span>
+                    </div>
+                    <p class="bk-part-intro">{{ p.intro }}</p>
+                    <ol class="bk-chapters">
+                        {% for c in p.chapters %}
+                        <li data-ch="{{ c.subject }}:{{ c.slug }}">
+                            <a href="{% url c.topic_url c.slug %}">
+                                <span class="bk-ch-no">{{ c.number }}</span>
+                                <span class="bk-ch-name">{{ c.name }}{% if c.name_hi %} <small lang="hi">{{ c.name_hi }}</small>{% endif %}</span>
+                                <span class="bk-dots" aria-hidden="true"></span>
+                                <span class="bk-ch-meta">{{ c.questions }} Q</span>
+                                <span class="bk-tick" aria-label="read" hidden>&#10003;</span>
+                            </a>
+                        </li>
+                        {% endfor %}
+                    </ol>
+                    <p class="bk-part-links"><a href="{% url p.index_url %}">Full syllabus for this part</a> &middot; <a href="{% url p.daily_url %}">Daily quiz for this part</a></p>
+                </div>
+                {% endfor %}
+
+                <div class="bk-part" id="tests">
+                    <div class="bk-part-head">
+                        <span class="bk-part-no">Tests</span>
+                        <h3 class="bk-part-title">Full-length practice tests</h3>
+                    </div>
+                    <p class="bk-part-intro">When you have read the four Tier-I parts, take a full timed paper. Read the explanations of every wrong answer, then go back to that chapter.</p>
+                    <ol class="bk-chapters bk-plain">
+                        {% for url, label, n in mocks %}
+                        <li><a href="{% url url %}"><span class="bk-ch-no"><i class="fas fa-stopwatch"></i></span><span class="bk-ch-name">{{ label }}</span><span class="bk-dots" aria-hidden="true"></span><span class="bk-ch-meta">{{ n }} test{{ n|pluralize }}</span></a></li>
+                        {% endfor %}
+                        <li><a href="{% url 'study_plan' 'ssc' %}"><span class="bk-ch-no"><i class="fas fa-calendar-alt"></i></span><span class="bk-ch-name">Week-by-week SSC study plan</span><span class="bk-dots" aria-hidden="true"></span><span class="bk-ch-meta">plan</span></a></li>
+                    </ol>
+                </div>
+            </div>
+
+            <div class="cq-hi" lang="hi">
+                <h3>हिंदी में: इस पुस्तक का उपयोग कैसे करें</h3>
+                <ul>
+                    <li>पुस्तक में {{ parts|length }} भाग और {{ chapter_count }} अध्याय हैं: गणित, तर्कशक्ति, अंग्रेज़ी, सामान्य जागरूकता और कंप्यूटर।</li>
+                    <li>हर अध्याय में ज़रूरी नियम, शॉर्टकट, परीक्षा के जाल, हल किए गए उदाहरण और अभ्यास प्रश्न हैं।</li>
+                    <li>रोज़ एक अध्याय पढ़ें, सभी प्रश्न हल करें और अध्याय को "पढ़ लिया" चिह्नित करें।</li>
+                    <li>आपकी प्रगति केवल इसी ब्राउज़र में सहेजी जाती है; कोई पंजीकरण नहीं।</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+</div>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+(function () {
+    var read = {};
+    try { read = JSON.parse(localStorage.getItem('sn_book_v1') || '{}').read || {}; } catch (e) {}
+    var items = document.querySelectorAll('.bk-chapters li[data-ch]');
+    var done = 0, next = null;
+    items.forEach(function (li) {
+        if (read[li.getAttribute('data-ch')]) { li.classList.add('is-read'); li.querySelector('.bk-tick').hidden = false; done++; }
+        else if (!next) next = li;
+    });
+    document.querySelectorAll('.bk-part-count').forEach(function (el) {
+        var part = el.getAttribute('data-part'), n = 0;
+        items.forEach(function (li) { if (li.getAttribute('data-ch').indexOf(part + ':') === 0 && li.classList.contains('is-read')) n++; });
+        if (n) el.textContent = n + ' of ' + el.getAttribute('data-total') + ' read';
+    });
+    if (!done) return;
+    var p = document.getElementById('bk-progress');
+    p.textContent = 'You have read ' + done + ' of ' + items.length + ' chapters.';
+    p.hidden = false;
+    if (next) {
+        var a = next.querySelector('a'), btn = document.getElementById('bk-continue');
+        btn.href = a.getAttribute('href');
+        btn.textContent = 'Continue: Chapter ' + next.querySelector('.bk-ch-no').textContent;
+    }
+})();
+</script>
+{% endblock %}

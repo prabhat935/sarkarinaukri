@@ -7,10 +7,10 @@
 {% block og_description %}{{ topic.meta }}{% endblock %}
 {% block body_class %}page-prep{% endblock %}
 
-{% block extra_css %}{% include "content/includes/cgl_assets.html" %}{% endblock %}
+{% block extra_css %}{% include "content/includes/cgl_assets.html" %}{% if chapter %}{% include "content/includes/book_assets.html" %}{% endif %}{% endblock %}
 
 {% block content %}
-<div class="page-wrapper cq">
+<div class="page-wrapper cq{% if chapter %} bk{% endif %}">
     <div class="page-hero">
         <div class="container">
             <div class="page-hero-icon"><i class="fas {{ subj.icon }}"></i></div>
@@ -36,15 +36,25 @@
 
     <section class="list-section">
         <div class="container">
+            {% if chapter %}
+            <div class="bk-opener">
+                <span class="bk-opener-no">{{ chapter.number }}</span>
+                <p class="bk-opener-part"><a href="{% url 'prep_book' %}">{{ book.title }}</a> &middot; Part {{ chapter.part.numeral }}: {{ chapter.part.title }} &middot; Chapter {{ chapter.in_part }} of {{ chapter.part_size }}</p>
+                <p class="bk-ch-title">Chapter {{ chapter.number }}: {{ topic.name }}</p>
+                <nav class="bk-opener-toc" aria-label="In this chapter"><strong>In this chapter:</strong>
+                    <a href="#rules">{{ chapter.number }}.1 Rules</a><a href="#shortcuts">{{ chapter.number }}.2 Shortcuts</a><a href="#traps">{{ chapter.number }}.3 Traps</a><a href="#examples">{{ chapter.number }}.4 Worked examples</a><a href="#practice">{{ chapter.number }}.5 Practice ({{ questions|length }})</a>
+                </nav>
+            </div>
+            {% endif %}
             <p class="cq-lead">{{ topic.why }} Read the rules below in two minutes, then answer the questions. Your answers are saved in this browser, so the <a href="{% url subj.index_url %}">syllabus page</a> can show what you have covered and what is due for revision.</p>
 
-            <h2 class="cq-h2">{% t "Must-know rules" %}</h2>
+            <h2 class="cq-h2" id="rules">{% if chapter %}<span class="bk-secno">{{ chapter.number }}.1</span> {% endif %}{% t "Must-know rules" %}</h2>
             <div class="cq-box cq-rule"><ul>{% for r in topic.must_know %}<li>{{ r }}</li>{% endfor %}</ul></div>
 
-            <h2 class="cq-h2">{% t "Time-saving shortcuts" %}</h2>
+            <h2 class="cq-h2" id="shortcuts">{% if chapter %}<span class="bk-secno">{{ chapter.number }}.2</span> {% endif %}{% t "Time-saving shortcuts" %}</h2>
             <div class="cq-box cq-tip"><ul>{% for r in topic.shortcuts %}<li>{{ r }}</li>{% endfor %}</ul></div>
 
-            <h2 class="cq-h2">{% t "Traps examiners set" %}</h2>
+            <h2 class="cq-h2" id="traps">{% if chapter %}<span class="bk-secno">{{ chapter.number }}.3</span> {% endif %}{% t "Traps examiners set" %}</h2>
             <div class="cq-box cq-trap"><ul>{% for r in topic.traps %}<li>{{ r }}</li>{% endfor %}</ul></div>
 
             <div class="cq-hi" lang="hi">
@@ -52,7 +62,7 @@
                 <ul>{% for line in topic.summary_hi %}<li>{{ line }}</li>{% endfor %}</ul>
             </div>
 
-            <h2 class="cq-h2">{% t "Worked examples" %}</h2>
+            <h2 class="cq-h2" id="examples">{% if chapter %}<span class="bk-secno">{{ chapter.number }}.4</span> {% endif %}{% t "Worked examples" %}</h2>
             {% for q, steps in topic.examples %}
             <div class="cq-ex">
                 <p>Example {{ forloop.counter }}: {{ q }}</p>
@@ -60,7 +70,7 @@
             </div>
             {% endfor %}
 
-            <h2 class="cq-h2" id="practice">{% t "Practice questions" %}</h2>
+            <h2 class="cq-h2" id="practice">{% if chapter %}<span class="bk-secno">{{ chapter.number }}.5</span> {% endif %}{% t "Practice questions" %}</h2>
             <p class="cq-note">{{ subj.practice_note }}</p>
             <div id="cq-questions">
                 {% for q in questions %}
@@ -90,6 +100,17 @@
                 <span class="cq-go">&rarr;</span>
             </a>
 
+            {% if chapter %}
+            <div class="bk-readbar">
+                <button type="button" id="bk-read" data-ch="{{ chapter.subject }}:{{ topic.slug }}">&#10003; {% t "Mark chapter as read" %}</button>
+                <span id="bk-readnote">Chapter {{ chapter.number }} of {{ chapter.total }}. Ticked chapters show on the <a href="{% url 'prep_book' %}#contents">contents page</a>.</span>
+            </div>
+            <nav class="bk-turn" aria-label="Chapters">
+                {% if chapter.prev %}<a class="bk-prev" href="{% url chapter.prev.topic_url chapter.prev.slug %}"><small>&larr; Chapter {{ chapter.prev.number }}</small><b>{{ chapter.prev.name }}</b></a>{% else %}<a class="bk-prev" href="{% url 'prep_book' %}#preface"><small>&larr; Preface</small><b>How to use this book</b></a>{% endif %}
+                {% if chapter.next %}<a class="bk-next" href="{% url chapter.next.topic_url chapter.next.slug %}"><small>Chapter {{ chapter.next.number }}{% if chapter.next.part_title != chapter.part.title %} &middot; {{ chapter.next.part_title }}{% endif %} &rarr;</small><b>{{ chapter.next.name }}</b></a>{% else %}<a class="bk-next" href="{% url 'prep_book' %}#tests"><small>End of the book &rarr;</small><b>Full-length practice tests</b></a>{% endif %}
+            </nav>
+            {% endif %}
+
             {% if tutorial %}
             <p class="cq-note">Need the full explanation from the basics? Read our tutorial: <a href="{% url 'article_detail' tutorial.slug %}">{{ tutorial.title }}</a>.</p>
             {% endif %}
@@ -108,6 +129,24 @@
 {% endblock %}
 
 {% block extra_js %}
+{% if chapter %}
+<script>
+window.BK = (function () {
+  var KEY = 'sn_book_v1', btn = document.getElementById('bk-read'), id = btn.getAttribute('data-ch');
+  function load() { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { return {}; } }
+  function paint(on) { btn.classList.toggle('on', on); btn.innerHTML = on ? '&#10003; Read' : '&#10003; Mark chapter as read'; }
+  function mark(on) {
+    var d = load(); d.read = d.read || {};
+    if (on) d.read[id] = new Date().toISOString().slice(0, 10); else delete d.read[id];
+    try { localStorage.setItem(KEY, JSON.stringify(d)); } catch (e) {}
+    paint(on);
+  }
+  paint(!!(load().read || {})[id]);
+  btn.addEventListener('click', function () { mark(!btn.classList.contains('on')); });
+  return { mark: mark };
+})();
+</script>
+{% endif %}
 <script>
 (function () {
   var root = document.getElementById('cq-questions');
@@ -125,6 +164,7 @@
       var d = CQ.load(), due = new Date(); due.setDate(due.getDate() + 3);
       var key = due.getFullYear() + '-' + ('0' + (due.getMonth() + 1)).slice(-2) + '-' + ('0' + due.getDate()).slice(-2);
       d.r[slug] = key; CQ.save(d);
+      if (window.BK) BK.mark(true);
       var el = document.getElementById('cq-revise');
       el.hidden = false;
       el.textContent = 'Done. Come back for a quick revision on ' + due.toLocaleDateString('en-IN', { day: 'numeric', month: 'short' }) + '.';

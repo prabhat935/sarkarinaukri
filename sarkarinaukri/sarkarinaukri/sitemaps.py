@@ -177,7 +177,7 @@ class PreparationSitemap(HttpsSitemap):
                 + ['cglr:'] + ['cglr:' + t['slug'] for t in CGL_REASONING] + ['cglm:']
                 + ['cglg:'] + ['cglg:' + t['slug'] for t in CGL_GA]
                 + ['cgle:'] + ['cgle:' + t['slug'] for t in CGL_ENGLISH]
-                + ['chsl:', 'chslc:', 'chslm:'] + ['chslc:' + t['slug'] for t in CHSL_COMPUTER])
+                + ['chsl:', 'chslc:', 'chslm:', 'book:'] + ['chslc:' + t['slug'] for t in CHSL_COMPUTER])
 
     def location(self, slug):
         if not slug:
@@ -200,6 +200,8 @@ class PreparationSitemap(HttpsSitemap):
             return reverse('chsl_computer_index')
         if slug == 'chslm:':
             return reverse('chsl_mock_index')
+        if slug == 'book:':
+            return reverse('prep_book')
         if slug.startswith('chslc:'):
             return reverse('chsl_computer_topic', args=[slug[6:]])
         if slug == 'cglm:':

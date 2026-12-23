@@ -898,8 +898,10 @@ def cgl_topic(request, subject, topic):
     if t is None:
         raise Http404('No such practice topic')
     tutorial = _hub_articles([t['tutorial']])
+    from .book import locate, BOOK
     return render(request, 'content/cgl_topic.html', {
         'subj': subj, 'other': other,
+        'book': BOOK, 'chapter': locate(_book_subjects(), subject, topic),
         'topic': t,
         'tutorial': tutorial[0] if tutorial else None,
         'other_topics': [o for o in data.TOPICS if o['slug'] != topic],
@@ -909,6 +911,28 @@ def cgl_topic(request, subject, topic):
              'answer': q['options'][q['ans']]}
             for q in t['questions']
         ],
+    })
+
+
+def _book_subjects():
+    return {k: {**SUBJECT_DEFAULTS, **v} for k, v in CGL_SUBJECTS.items()}
+
+
+def prep_book(request):
+    """The SSC preparation book: front matter, contents by part and chapter, and the practice tests."""
+    from .book import BOOK, contents
+    from .cgl_quant import NOTICE as CGL_NOTICE
+    from .chsl_computer import NOTICE as CHSL_NOTICE
+    from . import cgl_mocks, chsl_mocks
+    parts = contents(_book_subjects())
+    return render(request, 'content/prep_book.html', {
+        'book': BOOK, 'parts': parts,
+        'chapter_count': sum(len(p['chapters']) for p in parts),
+        'question_count': sum(p['question_count'] for p in parts),
+        'first': parts[0]['chapters'][0],
+        'cgl_notice': CGL_NOTICE, 'chsl_notice': CHSL_NOTICE,
+        'mocks': [('cgl_mock_index', 'SSC CGL Tier-I mock tests', len(cgl_mocks.MOCKS)),
+                  ('chsl_mock_index', 'SSC CHSL Tier-I mock test', len(chsl_mocks.MOCKS))],
     })
 
 
