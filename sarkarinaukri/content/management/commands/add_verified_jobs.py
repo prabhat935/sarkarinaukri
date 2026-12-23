@@ -64,6 +64,261 @@ ORGANIZATIONS = [
 VERIFIED_JOBS = [
     {
         'source': (
+            'PSPCL CRA 319/2026, Recruitment of 450 vacancies of Clerk (30-page advertisement dated 23.12.2026), '
+            'from pspcl.in'
+        ),
+        'slug': 'pspcl-clerk-cra-319-2026',
+        'watch_words': 'CRA 319/2026\nCRA 319/26\nCRA-319-2026',
+        'summary_hi': (
+            'पद: क्लर्क, कुल 450 (CRA 319/2026), जिनमें 159 महिलाओं के लिए आरक्षित\n'
+            'वर्गवार: सामान्य 171, EWS 44, BC 45, SC (मज़हबी/बाल्मीकि) 39, SC (अन्य) 42, पूर्व सैनिक 31, बाकी उप-वर्गों में\n'
+            'योग्यता: स्नातक; 120 घंटे का कंप्यूटर कोर्स या DOEACC \'O\' लेवल के बराबर (कंप्यूटर/IT में डिग्री वालों को छूट); मैट्रिक स्तर तक पंजाबी पास\n'
+            'आयु (1 जनवरी 2026 को): 18 से 37 वर्ष; पंजाब के SC/BC को 5 वर्ष, दिव्यांग को 10 वर्ष की छूट\n'
+            'वेतन: परिवीक्षा (3 वर्ष) में न्यूनतम वेतन ₹19,900 प्रति माह\n'
+            'चयन: ऑनलाइन परीक्षा – भाग I पंजाबी (50 प्रश्न, कम से कम 50% ज़रूरी), भाग II 100 प्रश्न, 3 घंटे, गलत उत्तर पर 1/4 अंक कटेगा; फिर दस्तावेज़ जाँच\n'
+            'शुल्क: ₹1,416 (GST सहित); SC व दिव्यांग ₹885\n'
+            'तिथियाँ: आवेदन 29 दिसंबर 2026 से 18 जनवरी 2027 तक, शुल्क 23 जनवरी 2027 तक (pspcl.in)'
+        ),
+        'location': ('PSEB Head Office, The Mall', 'Patiala', 'Punjab', '147001'),
+        'qualification': 'graduate',
+        'state': 'Punjab',
+        'title': 'PSPCL Clerk Recruitment 2026 (450 Posts, CRA 319/2026)',
+        'organization': 'pspcl',
+        'category': 'state-psc',
+        'vacancies': 450,
+        'application_start_date': datetime.date(2026, 12, 29),
+        'application_end_date': datetime.date(2027, 1, 18),
+        'exam_date': None,
+        'max_age': 37,
+        'min_age': 18,
+        'salary_min': Decimal('19900'),
+        'salary_max': None,
+        'application_fee': Decimal('1416'),
+        'application_link': 'https://www.pspcl.in/otherlinks/CRA-319-2026.aspx',
+        'meta_description': (
+            'PSPCL Clerk 2026 (CRA 319/2026): 450 posts for graduates with Punjabi up to matric and a computer course. '
+            'Age 18-37. Apply 29 Dec to 18 Jan 2027.'
+        ),
+        'eligibility': (
+            'Education: a bachelor\'s degree from a recognised university or institution, and a computer course of '
+            'at least 120 hours with hands-on use of office or desktop publishing software from a government-'
+            'recognised or ISO 9001 certified institution, or a course equal to the DOEACC \'O\' level certificate. '
+            'You do not need the computer certificate if your degree or postgraduate degree is in computers or IT, or '
+            'if you studied a computer subject in one of your semesters.\n\n'
+            'Punjabi: you must have passed Punjabi at least up to matriculation (Class 10) level. After joining, you '
+            'must also pass English and Punjabi typing tests at 30 words per minute within the probation period, with '
+            'relaxation for candidates with disabilities under Punjab government rules.\n\n'
+            'The qualifications must be held by the last date of the month in which applications are taken.\n\n'
+            'Age on 1 January 2026: 18 to 37 years. Relaxation in the upper age limit follows Punjab government rules: '
+            '5 years for SC and Backward Class candidates, 10 years for candidates with disabilities, a special rule '
+            'for ex-servicemen based on their armed forces service, and an upper limit of 40 years for some groups '
+            'such as Punjab government and PSPCL employees and certain widows. Reservation for women, EWS, ex-servicemen '
+            'and the other reserved groups is for candidates of Punjab domicile.'
+        ),
+        'description': (
+            'Punjab State Power Corporation Limited (PSPCL), the power generation and distribution company of the '
+            'Punjab government, will recruit 450 Clerks by direct recruitment under CRA 319/2026. Of these, 439 are '
+            'new vacancies and 11 are carried over from earlier recruitments, and 159 of the 450 are reserved for '
+            'women.\n\n'
+            'Category-wise posts: General 171, EWS 44, Backward Class 45 (plus 12 for BC ex-servicemen), SC (Mazhabi '
+            'and Balmiki) 39 (plus 14 for ex-servicemen and 2 for sportspersons), SC (others) 42 (plus 9 for '
+            'ex-servicemen and 3 for sportspersons), ex-servicemen 31, sportspersons (general) 9, freedom fighters\' '
+            'dependants 4, and 25 for candidates with disabilities (5 for low vision, 7 for hearing, 4 for orthopedic '
+            'and 9 for intellectual or multiple disabilities). If no eligible woman is found for a vacancy reserved '
+            'for women, it goes to other eligible candidates of the same category. Choose your category and '
+            'sub-category carefully: PSPCL will not change it later and rejects applications made under the wrong '
+            'category.\n\n'
+            'Pay: during probation, which is 3 years, a newly appointed Clerk gets only the minimum pay of the post, '
+            'Rs 19,900 a month, without grade pay, dearness allowance or increments, as per the Punjab finance '
+            'department letter of 17 July 2020. Travelling allowance and medical reimbursement are still paid.\n\n'
+            'Exam pattern: a computer-based test in two parts.\n'
+            '- Part I, Punjabi language (qualifying): 50 multiple-choice questions of 1 mark each with no negative '
+            'marking. You must score at least 25 out of 50, or you are out of the merit list whatever your Part II '
+            'score. This follows the Punjab rule that every Group C recruit must pass a matric-level Punjabi test.\n'
+            '- Part II: 100 questions of 1 mark each in English or Punjabi, in 3 hours: logical reasoning 20, Punjabi '
+            'language 20, basic computer knowledge 20, general knowledge 20, general English 10 and quantitative '
+            'aptitude 10. A quarter of a mark is cut for each wrong answer.\n'
+            'The test is held at centres in Punjab and Chandigarh. Admit cards without the centre come 1 to 2 weeks '
+            'before the exam, and the final admit card with the centre at least 3 days before it. PSPCL publishes the '
+            'question paper with the answer key on pspcl.in after the exam. Shortlisted candidates are called for '
+            'document checking in order of merit.\n\n'
+            'Fee: Rs 1,200 plus 18 percent GST, Rs 1,416 in all, for every category except SC and candidates with '
+            'disabilities, who pay Rs 750 plus GST, Rs 885. Bank charges are extra, and the fee is paid online only '
+            'and is not refunded. An application is complete only once the fee is paid.\n\n'
+            'How to apply: online at pspcl.in from 29 December 2026 to 18 January 2027; the fee can be paid until 23 '
+            'January 2027, but PSPCL asks candidates to pay at the same time as applying and not to wait for the '
+            'last day.'
+        ),
+    },
+    {
+        'source': (
+            'RCF Ltd Advertisement No. 10122026, Operator (Chemical) Trainee in the unionised category (detailed '
+            'advertisement dated 18.12.2026, from rcfltd.com/hrrecruitment/recruitment-1); online registration '
+            'through ibpsreg.ibps.in/rcflocedec26'
+        ),
+        'slug': 'rcf-operator-chemical-trainee-10122026',
+        'watch_words': '10122026\nOPERATOR (CHEMICAL) TRAINEE\nOperator (Chemical) Trainee',
+        'summary_hi': (
+            'पद: ऑपरेटर (केमिकल) ट्रेनी, कुल 50 (21 बैकलॉग सहित) – UR 15, SC 3, ST 10, OBC 7, EWS 15 (विज्ञापन 10122026)\n'
+            'योग्यता (1 दिसंबर 2026 को): भौतिकी के साथ B.Sc. (रसायन) और उसके बाद NCVT से अटेंडेंट ऑपरेटर (केमिकल प्लांट) ट्रेड; या केमिकल इंजीनियरिंग में डिप्लोमा और उसके बाद 1 वर्ष की BOAT अप्रेंटिसशिप; या सैंडविच पैटर्न डिप्लोमा – कम से कम 55% अंक (SC/ST 50%)\n'
+            'अधिकतम आयु: UR/EWS 30, OBC 33, SC/ST 35 वर्ष\n'
+            'वेतन: 6 महीने प्रशिक्षण में ₹22,000 स्टाइपेंड, फिर ग्रेड A6 (₹22,000–60,000), कुल लगभग ₹49,000 प्रति माह\n'
+            'चयन: ऑनलाइन टेस्ट (100 प्रश्न, 200 अंक, 90 मिनट, नेगेटिव मार्किंग) और क्वालिफाइंग स्किल टेस्ट\n'
+            'शुल्क: ₹700 + GST; SC, ST, महिलाएँ, पूर्व सैनिक, दिव्यांग निःशुल्क\n'
+            'अंतिम तिथि: 6 जनवरी 2027, शाम 5 बजे (rcfltd.com)'
+        ),
+        'location': ('Administrative Building, Chembur', 'Mumbai', 'Maharashtra', '400074'),
+        'qualification': 'graduate',
+        'title': 'RCF Operator Chemical Trainee Recruitment 2026 (50 Posts, Advt 10122026)',
+        'organization': 'rcf',
+        'category': 'engineering',
+        'vacancies': 50,
+        'application_start_date': datetime.date(2026, 12, 23),
+        'application_end_date': datetime.date(2027, 1, 6),
+        'exam_date': None,
+        'max_age': 30,
+        'min_age': None,
+        'salary_min': Decimal('22000'),
+        'salary_max': Decimal('60000'),
+        'application_fee': Decimal('700'),
+        'application_link': 'https://www.rcfltd.com/hrrecruitment/recruitment-1',
+        'meta_description': (
+            'RCF Operator (Chemical) Trainee 2026: 50 posts for B.Sc. Chemistry with NCVT AO(CP) or chemical '
+            'engineering diploma holders. Apply by 6 Jan 2027.'
+        ),
+        'eligibility': (
+            'One of these three routes, with the qualification held on the cut-off date of 1 December 2026:\n'
+            '1. A full-time, regular B.Sc. in Chemistry with Physics as a subject in any of the three years, and then '
+            'the NCVT examination in the Attendant Operator (Chemical Plant) trade. The NCVT trade must be completed '
+            'after the B.Sc.\n'
+            '2. A full-time, regular three-year diploma in chemical engineering or technology (or Class 12 science '
+            'with direct admission to the second year of that diploma), and then one year of apprenticeship training '
+            '(BOAT) under the Apprentices Act, completed after the diploma.\n'
+            '3. A full-time, regular diploma in chemical engineering or technology of 4 years or 3.5 years under the '
+            'sandwich pattern, which includes industrial training (or Class 12 science with direct admission to its '
+            'second year).\n\n'
+            'Marks: at least 55 percent in the final year, or the average of the last two semesters, of the B.Sc. or '
+            'diploma (50 percent for SC and ST). Only theory and in-plant training marks are counted. Allied branches '
+            'count only if the certificate names chemical engineering first, for example Chemical and Petrochemical '
+            'Engineering.\n\n'
+            'Upper age limit on 1 December 2026: 30 years for unreserved and EWS, 33 for OBC (non-creamy layer) and 35 '
+            'for SC and ST, with 5 more years for ex-servicemen and for children and family members of victims of the '
+            '1984 riots.'
+        ),
+        'description': (
+            'Rashtriya Chemicals and Fertilizers Limited (RCF), a Navratna central public sector company with fertiliser '
+            'and chemical plants at Trombay (Chembur, Mumbai) and Thal (Raigad district) in Maharashtra, will recruit '
+            '50 Operator (Chemical) Trainees in its unionised category under Advertisement No. 10122026. The 50 posts '
+            'include 21 backlog vacancies: unreserved 15, SC 3, ST 10 (8 of them backlog), OBC (non-creamy layer) 7 and '
+            'EWS 15 (13 of them backlog). RCF may also keep a panel of candidates for vacancies that arise within a '
+            'year.\n\n'
+            'The job: operators work in rotating shifts, including night shifts, in any plant or department at Trombay '
+            'or Thal, whatever their gender. RCF says the work is physically heavy, such as lifting equipment and '
+            'operating valves, and selected candidates must meet its medical and physical fitness standards.\n\n'
+            'Pay: six months of on-the-job training on a consolidated stipend of Rs 22,000 a month, with free shared '
+            'hostel or quarters, medical care for yourself at the RCF hospital and use of the sports complex. After '
+            'training you are absorbed as Operator (Chemical) Grade II in grade A6 (Rs 22,000 to 60,000). RCF puts the '
+            'gross monthly salary at the start of this scale at about Rs 49,000, including basic pay, variable '
+            'dearness allowance, perks and HRA at the rate for class A cities, plus performance pay, free medical '
+            'care for the family, gratuity, provident fund and insurance.\n\n'
+            'Selection: an online test and a skill test, with no interview.\n'
+            '- Online test: 100 questions of 2 marks each (200 marks) in 90 minutes, 80 from the subjects of your '
+            'qualifying degree or diploma and 20 from general English, quantitative aptitude, reasoning and general '
+            'awareness, with negative marking for wrong answers. Centres are in Mumbai and Nagpur, and outstation '
+            'candidates get their train fare refunded. Candidates with nil or negative marks are out.\n'
+            '- Skill test: about 7 candidates per post, chosen on the online test, after document checking. It has '
+            '80 marks for practical job knowledge and handling of technical equipment and 20 for safety awareness and '
+            'computer knowledge. You must score 60 out of 100 (55 for SC and ST). The skill test only decides whether '
+            'you qualify: the final merit list is based entirely on the online test marks.\n\n'
+            'Fee: Rs 700 plus bank charges and GST for general, EWS and OBC candidates, paid online and not refunded. '
+            'SC, ST, women, ex-servicemen and candidates with disabilities do not pay.\n\n'
+            'How to apply: online through the IBPS portal linked from rcfltd.com (HR, Recruitment) from 8 am on 23 '
+            'December 2026 to 5 pm on 6 January 2027, uploading the documents listed in the advertisement\'s Annexure '
+            'IV. The application can be printed until 21 January 2027. Maharashtra reserved-category candidates '
+            'without a caste validity certificate can upload the self-declaration in Annexure V instead.'
+        ),
+    },
+    {
+        'source': (
+            'RCF Ltd Advertisement No. 05122026, various posts in the unionised category through a direct skill test '
+            '(detailed advertisement dated 14.12.2026, from rcfltd.com/hrrecruitment/recruitment-1); online '
+            'registration through ibpsreg.ibps.in/rcflvapdec26'
+        ),
+        'slug': 'rcf-various-posts-05122026',
+        'watch_words': '05122026\nVARIOUS POSTS UNDER UNIONISED CATEGORY',
+        'summary_hi': (
+            'पद: कुल 7 (विज्ञापन 05122026) – इक्विपमेंट अटेंडेंट (ऑटो वर्कशॉप – क्रेन ऑपरेटर) ग्रेड II 3, नर्स ग्रेड II 1, एक्स-रे टेक्नीशियन ग्रेड II 1, बॉयलर ऑपरेटर ग्रेड III 2\n'
+            'योग्यता: क्रेन ऑपरेटर – 10वीं, भारी वाहन और मोबाइल क्रेन लाइसेंस, 2 वर्ष अनुभव; नर्स – GNM या B.Sc. नर्सिंग (55%), पंजीकरण, 2 वर्ष अनुभव; एक्स-रे – 12वीं + 2 वर्ष डिप्लोमा या B.Sc. रेडियोग्राफी (55%), 2 वर्ष अनुभव; बॉयलर ऑपरेटर – 10वीं और द्वितीय श्रेणी बॉयलर अटेंडेंट प्रमाणपत्र, 2 वर्ष अनुभव\n'
+            'अधिकतम आयु (1 दिसंबर 2026 को): क्रेन ऑपरेटर व बॉयलर ऑपरेटर 30, नर्स व एक्स-रे टेक्नीशियन 31 वर्ष (अनारक्षित)\n'
+            'वेतन: ग्रेड A3 से A6, शुरुआती कुल वेतन लगभग ₹40,100 से ₹49,000 प्रति माह\n'
+            'चयन: केवल स्किल टेस्ट\n'
+            'शुल्क: ₹700 + GST; SC, ST, महिलाएँ, पूर्व सैनिक, दिव्यांग निःशुल्क\n'
+            'अंतिम तिथि: 2 जनवरी 2027, शाम 5 बजे (rcfltd.com)'
+        ),
+        'location': ('Administrative Building, Chembur', 'Mumbai', 'Maharashtra', '400074'),
+        'qualification': '10th',
+        'title': 'RCF Nurse, X-Ray, Crane and Boiler Operator Recruitment 2026 (7 Posts, Advt 05122026)',
+        'organization': 'rcf',
+        'category': 'engineering',
+        'vacancies': 7,
+        'application_start_date': datetime.date(2026, 12, 19),
+        'application_end_date': datetime.date(2027, 1, 2),
+        'exam_date': None,
+        'max_age': 31,
+        'min_age': None,
+        'salary_min': Decimal('18000'),
+        'salary_max': Decimal('60000'),
+        'application_fee': Decimal('700'),
+        'application_link': 'https://www.rcfltd.com/hrrecruitment/recruitment-1',
+        'meta_description': (
+            'RCF 2026 (Advt 05122026): 7 posts - crane operator, nurse, X-ray technician, boiler operator. 2 years\' '
+            'experience needed; skill test only. Apply by 2 Jan.'
+        ),
+        'eligibility': (
+            'Equipment Attendant (Auto Workshop - Crane Operator) Grade II: Class 10 (SSC) pass with a valid heavy '
+            'motor vehicle driving licence and a mobile crane driving and operating licence (a learner\'s licence does '
+            'not count), and 2 years\' experience after getting them of driving heavy vehicles or operating a '
+            'hydraulic telescopic boom mobile crane of at least 30 tonnes. Upper age limit 30 years.\n\n'
+            'Nurse Grade II: Class 12 and a 3-year full-time General Nursing and Midwifery course, or a B.Sc. Nursing, '
+            'with at least 55 percent in the final year or last two semesters; registration with a central or state '
+            'nursing council; and 2 years\' experience after that in a hospital of at least 20 beds with an operation '
+            'theatre. Upper age limit 31 years.\n\n'
+            'X-Ray Technician Grade II: Class 12 and a 2-year diploma in X-ray or radiography (medical), or a 3-year '
+            'B.Sc. in radiography or X-ray technology, with at least 55 percent, and 2 years\' relevant experience '
+            'after it. Upper age limit 31 years.\n\n'
+            'Boiler Operator Grade III: Class 10 pass and a second-class Boiler Attendant certificate of competency '
+            'from the state Director of Steam Boilers, or an NCVT certificate in the Boiler Attendant trade endorsed '
+            'by that Director as equal to it, and 2 years\' experience as a boiler attendant or operator. Upper age '
+            'limit 30 years for unreserved and EWS.\n\n'
+            'Qualifications, experience and age are counted on 1 December 2026. Training or apprenticeship does not '
+            'count as experience. Ex-servicemen and children and family members of victims of the 1984 riots get 5 '
+            'more years of age.'
+        ),
+        'description': (
+            'Rashtriya Chemicals and Fertilizers Limited (RCF), a Navratna central public sector fertiliser and '
+            'chemicals company, will fill 7 posts in its unionised category under Advertisement No. 05122026, through '
+            'a skill test only. Postings can be at its Trombay (Mumbai) or Thal (Raigad) units or any project site.\n\n'
+            'Posts: Equipment Attendant (Auto Workshop - Crane Operator) Grade II, 3 posts, all unreserved, grade A3 '
+            '(Rs 18,000 to 42,000); Nurse Grade II, 1 unreserved post, which is reserved for a candidate with a '
+            'hearing disability, grade A6 (Rs 22,000 to 60,000); X-Ray Technician Grade II, 1 unreserved post, grade A6; '
+            'and Boiler Operator Grade III, 2 posts (1 unreserved and 1 EWS), grade A5 (Rs 20,000 to 55,000). One post '
+            'across all of these is for an ex-serviceman. RCF puts the gross monthly salary at the start of each scale '
+            'at about Rs 40,100 for A3, Rs 44,600 for A5 and Rs 49,000 for A6, including dearness allowance, perks and '
+            'HRA at the class A city rate.\n\n'
+            'Selection: there is no written test or interview. RCF checks the documents you upload with the '
+            'application, and eligible candidates are called for a skill test of 100 marks, which tests practical job '
+            'knowledge and handling of equipment (for the nurse and X-ray technician, patient preparation and '
+            'related tasks), with marks for safety awareness and computer knowledge. Upload every document asked for '
+            'in the advertisement: an application with missing documents is not processed. All messages come to your '
+            'registered email.\n\n'
+            'Fee: Rs 700 plus bank charges and GST for general, EWS and OBC candidates, paid online and not refunded. '
+            'SC, ST, women, candidates with disabilities and ex-servicemen do not pay.\n\n'
+            'How to apply: online through the IBPS portal linked from rcfltd.com (HR, Recruitment) from 8 am on 19 '
+            'December 2026 to 5 pm on 2 January 2027. The application can be printed until 17 January 2027.'
+        ),
+    },
+    {
+        'source': (
             'SBI Advertisement No. CRPD/SCO/2026-27/37, Engagement of Specialist Cadre Officer on Fixed Term '
             'Employment Basis, online 22.12.2026 to 11.01.2027, official PDF on sbi.bank.in'
         ),
@@ -2438,7 +2693,7 @@ VERIFIED_JOBS = [
             'वेतन: लेवल-10 (₹77,840–1,36,520)\n'
             'चयन: प्रारंभिक परीक्षा (गलत उत्तर पर 1/3 अंक कटेगा), मुख्य परीक्षा और साक्षात्कार\n'
             'शुल्क: अनारक्षित, EWS, OBC व अन्य राज्य ₹125; उ.प्र. के SC, ST ₹65; उ.प्र. के दिव्यांग ₹25\n'
-            'अंतिम तिथि: 21 दिसम्बर 2026 (संशोधन 28 दिसम्बर 2026 तक)\n'
+            'अंतिम तिथि: 2 जनवरी 2027 तक बढ़ी (पहले 21 दिसम्बर 2026); सुधार व शुल्क समाधान 8 जनवरी 2027 तक\n'
             'आवेदन: पहले otr.pariksha.nic.in पर OTR, फिर uppsc.up.nic.in पर ऑनलाइन आवेदन; आरक्षण का लाभ '
             'केवल उ.प्र. के स्थायी निवासियों को'
         ),
@@ -2450,7 +2705,7 @@ VERIFIED_JOBS = [
         'state': 'Uttar Pradesh',
         'vacancies': 365,
         'application_start_date': datetime.date(2026, 11, 20),
-        'application_end_date': datetime.date(2026, 12, 21),
+        'application_end_date': datetime.date(2027, 1, 2),
         'exam_date': None,
         'max_age': 35,
         'min_age': 22,
@@ -2460,7 +2715,7 @@ VERIFIED_JOBS = [
         'application_link': 'https://uppsc.up.nic.in',
         'meta_description': (
             'UPPSC Civil Judge (Junior Division) 2026: 365 posts. LL.B., advocate enrolment and 1 year of practice '
-            'now required. Apply by 21 Dec 2026.'
+            'now required. Last date extended to 2 Jan 2027.'
         ),
         'eligibility': (
             'Under the transitional arrangement following the Supreme Court judgment of 21 August 2026 (Bhumika '
@@ -2507,7 +2762,15 @@ VERIFIED_JOBS = [
             'print the application and payment slip. Your category, domicile, date of birth and other details '
             'come from your OTR, so check them first. Date of birth is taken from the High School certificate.\n\n'
             'Important dates: online application from 20 November 2026; last date for fee payment and submission '
-            '21 December 2026; last date for correction and fee reconciliation 28 December 2026.'
+            '2 January 2027 (extended from 21 December 2026); last date for correction and fee reconciliation 8 '
+            'January 2027 (earlier 28 December 2026).'
+        ),
+        'update_date': datetime.date(2026, 12, 23),
+        'update_note': (
+            'UPPSC extended the dates by a notice of 23 December 2026, because its server was busy and the website '
+            'was not working smoothly: you can now pay the fee and submit the online application until 2 January '
+            '2027 (earlier 21 December 2026), and correct a submitted application and reconcile the fee until 8 '
+            'January 2027.'
         ),
     },
     {

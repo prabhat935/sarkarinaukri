@@ -2488,6 +2488,46 @@ RESULTS = [
             'आगे: चिकित्सा जाँच दिल्ली पुलिस करेगी; आपत्ति एक महीने के भीतर SSC को'
         ),
     },
+    {
+        # Source: upsssc.gov.in notice board, notice dated 23.12.2026 signed by the Controller of Examinations
+        # (scanned 1-page PDF): written (main) exam of Advt 26-Exam/2026, Combined Junior Subordinate Services
+        # (Intermediate level) Main Exam (PET-2025)/25, on Sunday 07.03.2027, 10:00 am to 12:00 noon
+        'slug': 'upsssc-advt-26-2026-intermediate-mains-exam-date',
+        'exam_name': 'UPSSSC Intermediate Level Mains (Advt 26-Exam/2026) Exam Date: 7 March 2027',
+        'organization': 'upsssc',
+        'category': 'state-psc',
+        'exam_year': 2027,
+        'result_date': datetime.date(2026, 12, 23),
+        'total_posts': None,
+        'result_pdf_link': 'https://upsssc.gov.in/News.aspx?id=1',
+        'meta_description': (
+            'UPSSSC Advt 26-Exam/2026, Combined Junior Subordinate Services (Intermediate level) Mains for PET-2025 '
+            'candidates: written exam on 7 March 2027, 10 am to noon.'
+        ),
+        'description': (
+            'The Uttar Pradesh Subordinate Services Selection Commission (UPSSSC), Lucknow, will hold the written '
+            '(main) examination for Advertisement No. 26-Exam/2026, the Combined Junior Subordinate Services '
+            '(Intermediate level) Main Examination, on Sunday 7 March 2027 from 10:00 am to 12:00 noon. The '
+            'Commission\'s notice of 23 December 2026, signed by its Controller of Examinations, announces the '
+            'date.\n\n'
+            'Who sits it: this main exam is part of the PET-2025 cycle (the notice lists it as PET-2025/25). UPSSSC '
+            'shortlists candidates for its main examinations from the scores of its Preliminary Eligibility Test '
+            '(PET), so only those who took PET 2025 and applied under Advertisement 26-Exam/2026 can appear.\n\n'
+            'What came before for other PET-2025 main exams: for the main exams held from 20 to 22 December 2026, '
+            'the Commission first asked shortlisted candidates to pay a main examination fee, then released an '
+            'advance intimation of the exam district (not the admit card) about nine days before the exam, and the '
+            'admit card after that, all on upsssc.gov.in. The Commission has not yet announced these steps for this '
+            'exam, so follow its notices for Advertisement 26-Exam/2026 and keep your registration number and date '
+            'of birth ready.'
+        ),
+        'summary_hi': (
+            'परीक्षा: UPSSSC विज्ञापन संख्या 26-परीक्षा/2026, संयुक्त अवर अधीनस्थ सेवा (इण्टरमीडिएट स्तरीय) मुख्य परीक्षा (PET-2025)/25\n'
+            'तिथि: 7 मार्च 2027 (रविवार)\n'
+            'समय: सुबह 10 से दोपहर 12 बजे\n'
+            'सूचना: 23 दिसंबर 2026, परीक्षा नियंत्रक, upsssc.gov.in\n'
+            'प्रवेश-पत्र: परीक्षा से पहले upsssc.gov.in पर'
+        ),
+    },
 ]
 
 

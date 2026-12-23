@@ -1,7 +1,7 @@
 {% extends "base.html" %}
 {% load lang %}
 
-{% block title %}SSC Exam Preparation Book: CGL and CHSL, Chapter by Chapter - Sarkari Naukri{% endblock %}
+{% block title %}SSC Preparation Book: CGL and CHSL by Chapter - Sarkari Naukri{% endblock %}
 {% block meta_description %}A free SSC CGL and CHSL preparation book online: {{ chapter_count }} chapters in 5 parts, with rules, shortcuts, traps, worked examples and {{ question_count }} practice questions.{% endblock %}
 {% block og_title %}SSC Exam Preparation Book (CGL and CHSL){% endblock %}
 {% block og_description %}{{ chapter_count }} chapters, {{ question_count }} practice questions with explanations. Read in order, track what you have finished.{% endblock %}
@@ -70,7 +70,7 @@
                     </tbody>
                 </table>
             </div>
-            <p class="cq-note">Computer Knowledge (Part V) is tested in Tier-II. For the full pattern and the order of sections in each exam, see the <a href="{% url 'cgl_mock_index' %}">CGL mock test page</a> and the <a href="{% url 'chsl_hub' %}">CHSL pattern page</a>.</p>
+            <p class="cq-note">Computer Knowledge (Part V) is tested in Tier-II. For the full pattern and the order of sections in each exam, see the <a href="{% url 'cgl_mock_index' %}">CGL mock tests</a> and the <a href="{% url 'chsl_hub' %}">CHSL pattern page</a>.</p>
 
             <h2 class="bk-h2" id="contents">{% t "Contents" %}</h2>
             <div class="bk-toc">
