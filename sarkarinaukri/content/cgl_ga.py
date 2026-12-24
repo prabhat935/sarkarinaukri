@@ -31,8 +31,8 @@ SYLLABUS = [
         ('Modern India and the freedom struggle', 'history', 'modern-india-freedom-struggle-gk-practice', ''),
     ]),
     ('Culture', [
-        ('Dance, music, festivals and monuments', None, None, ''),
-        ('Books and authors', None, None, ''),
+        ('Dance, music, festivals and monuments', 'art-culture', None, ''),
+        ('Books and authors', 'art-culture', None, ''),
     ]),
     ('Geography', [
         ('Physical geography of India', 'geography', 'indian-geography-gk-practice', ''),
@@ -501,6 +501,104 @@ TOPICS = [
             'बजट = वार्षिक वित्तीय विवरण (अनुच्छेद 112); राजकोषीय घाटा = कुल व्यय − उधार छोड़कर कुल प्राप्तियाँ।',
             'GST 1 जुलाई 2017 से; GST परिषद (अनुच्छेद 279A) के अध्यक्ष केंद्रीय वित्त मंत्री।',
             'आयकर प्रत्यक्ष कर; GST और सीमा शुल्क अप्रत्यक्ष कर।',
+        ],
+    },
+    {
+        'slug': 'art-culture',
+        'name': 'Art and Culture',
+        'name_hi': 'कला और संस्कृति',
+        'tutorial': '',
+        'title': 'SSC CGL Art and Culture: 12 Practice Questions',
+        'h1': 'SSC CGL Art and Culture: Dances, Festivals, Monuments, Books and Authors',
+        'meta': 'SSC CGL art and culture practice: classical and folk dances by state, festivals, monuments and '
+                'their builders, books and authors, with 12 questions.',
+        'why': 'The notice places India\'s culture and heritage under General Awareness, and almost every shift has '
+               'a question on a dance, a festival, a monument or a book. These are matching questions, so learn '
+               'each item with its state, builder or author.',
+        'must_know': [
+            'The eight classical dances recognised by the Sangeet Natak Akademi: Bharatanatyam (Tamil Nadu), Kathak '
+            '(North India), Kathakali and Mohiniyattam (Kerala), Kuchipudi (Andhra Pradesh), Odissi (Odisha), '
+            'Manipuri (Manipur) and Sattriya (Assam).',
+            'Folk dances: Bihu (Assam), Garba (Gujarat), Bhangra (Punjab), Ghoomar (Rajasthan), Lavani '
+            '(Maharashtra), Chhau (Odisha, Jharkhand and West Bengal).',
+            'Festivals: Pongal (Tamil Nadu), Onam (Kerala), Bihu (Assam), Chhath (Bihar), Hornbill Festival '
+            '(Nagaland), Losar (Ladakh, Sikkim and Arunachal Pradesh).',
+            'Monuments and builders: Red Fort, Delhi (Shah Jahan); Qutub Minar (begun by Qutb-ud-din Aibak, '
+            'completed by Iltutmish); Charminar, Hyderabad (Muhammad Quli Qutb Shah); Brihadeeswara Temple, '
+            'Thanjavur (Rajaraja I, Chola); Sanchi Stupa (first built under Ashoka); Konark Sun Temple, Odisha '
+            '(Narasimhadeva I, Eastern Ganga dynasty).',
+            'Books and authors: Gitanjali (Rabindranath Tagore, Nobel Prize 1913), Arthashastra (Kautilya), '
+            'Abhijnanashakuntalam (Kalidasa), Anandamath (Bankim Chandra Chattopadhyay, source of "Vande '
+            'Mataram"), Godan (Premchand), The Discovery of India (Jawaharlal Nehru), Akbarnama (Abul Fazl), Indica '
+            '(Megasthenes), Wings of Fire (A.P.J. Abdul Kalam).',
+            'Musicians and instruments: Bismillah Khan (shehnai), Ravi Shankar (sitar), Zakir Hussain (tabla), '
+            'Shivkumar Sharma (santoor), Hariprasad Chaurasia (flute).',
+        ],
+        'shortcuts': [
+            'Kerala has two classical dances (Kathakali and Mohiniyattam); every other state on the list has one.',
+            'Learn monuments in dynasty groups: Chola temples in Tamil Nadu, Mughal forts in Delhi and Agra, Qutb '
+            'Shahi buildings in Hyderabad.',
+            'For books, link the author to their period: Kautilya and Megasthenes to the Mauryas, Abul Fazl to '
+            'Akbar, Kalidasa to the Guptas.',
+        ],
+        'traps': [
+            'Bihu is both a festival and a folk dance of Assam; it is not a classical dance.',
+            'There are two famous Sun Temples: Konark in Odisha and Modhera in Gujarat.',
+            'Anandamath (Bankim Chandra) gave "Vande Mataram"; "Jana Gana Mana" was written by Tagore.',
+        ],
+        'examples': [
+            ('Which state does the classical dance Sattriya come from, and who started it?',
+             ['Sattriya comes from Assam.',
+              'It grew in the Vaishnava monasteries (sattras) founded by the saint Srimanta Sankardev.']),
+            ('Who began and who completed the Qutub Minar?',
+             ['Qutb-ud-din Aibak began it, around the end of the 12th century.',
+              'His successor Iltutmish completed the upper storeys.']),
+        ],
+        'questions': [
+            _q('gc01', 'Kuchipudi is a classical dance of which state?',
+               ['Andhra Pradesh', 'Kerala', 'Odisha', 'Tamil Nadu'],
+               'Kuchipudi is named after a village in Andhra Pradesh.'),
+            _q('gc02', 'Sattriya is a classical dance of:',
+               ['Assam', 'Manipur', 'West Bengal', 'Odisha'],
+               'Sattriya comes from the sattras (monasteries) of Assam.', fixed=True, ans=0),
+            _q('gc03', 'Bihu is a festival and folk dance of:',
+               ['Assam', 'Punjab', 'Gujarat', 'Kerala'],
+               'Bihu marks the Assamese new year and harvest seasons.', fixed=True, ans=0),
+            _q('gc04', 'Onam is mainly celebrated in:',
+               ['Tamil Nadu', 'Karnataka', 'Kerala', 'Goa'],
+               'Onam is the harvest festival of Kerala.', fixed=True, ans=2),
+            _q('gc05', 'The Hornbill Festival is held in:',
+               ['Nagaland', 'Meghalaya', 'Mizoram', 'Sikkim'],
+               'Nagaland holds the Hornbill Festival every December.'),
+            _q('gc06', 'Who built the Red Fort in Delhi?',
+               ['Shah Jahan', 'Akbar', 'Humayun', 'Aurangzeb'],
+               'Shah Jahan built the Red Fort when he moved the capital to Shahjahanabad (Delhi).'),
+            _q('gc07', 'The Konark Sun Temple is in which state?',
+               ['Odisha', 'Gujarat', 'Madhya Pradesh', 'Tamil Nadu'],
+               'Konark is in Odisha. Gujarat has a different Sun Temple, at Modhera.'),
+            _q('gc08', 'The Brihadeeswara Temple at Thanjavur was built by:',
+               ['Rajaraja I', 'Krishnadeva Raya', 'Narasimhavarman I', 'Pulakeshin II'],
+               'The Chola king Rajaraja I built it in the early 11th century.'),
+            _q('gc09', 'Who wrote "Gitanjali"?',
+               ['Rabindranath Tagore', 'Bankim Chandra Chattopadhyay', 'Sarojini Naidu', 'Premchand'],
+               'Tagore won the Nobel Prize in Literature in 1913, largely for Gitanjali.'),
+            _q('gc10', '"Arthashastra" was written by:',
+               ['Kautilya', 'Kalidasa', 'Banabhatta', 'Megasthenes'],
+               'Kautilya (Chanakya), adviser to Chandragupta Maurya, wrote the Arthashastra on statecraft.'),
+            _q('gc11', '"Wings of Fire" is the autobiography of:',
+               ['A.P.J. Abdul Kalam', 'Jawaharlal Nehru', 'Mahatma Gandhi', 'Rajendra Prasad'],
+               'Abdul Kalam wrote it with Arun Tiwari. Gandhi\'s autobiography is "The Story of My Experiments '
+               'with Truth".'),
+            _q('gc12', 'Ustad Bismillah Khan is famous for playing the:',
+               ['Shehnai', 'Sitar', 'Tabla', 'Santoor'],
+               'Bismillah Khan made the shehnai a concert instrument; the sitar is linked with Ravi Shankar.'),
+        ],
+        'summary_hi': [
+            'शास्त्रीय नृत्य: भरतनाट्यम (तमिलनाडु), कथक (उत्तर भारत), कथकली और मोहिनीअट्टम (केरल), कुचिपुड़ी (आंध्र प्रदेश), ओडिसी (ओडिशा), मणिपुरी (मणिपुर), सत्रिया (असम)।',
+            'लोक नृत्य: बिहू (असम), गरबा (गुजरात), भांगड़ा (पंजाब), घूमर (राजस्थान), लावणी (महाराष्ट्र)।',
+            'त्योहार: पोंगल (तमिलनाडु), ओणम (केरल), छठ (बिहार), हॉर्नबिल (नागालैंड)।',
+            'लाल किला शाहजहाँ ने बनवाया; कोणार्क सूर्य मंदिर ओडिशा में; बृहदेश्वर मंदिर राजराज प्रथम ने बनवाया।',
+            'गीतांजलि टैगोर, अर्थशास्त्र कौटिल्य, आनंदमठ बंकिमचंद्र, विंग्स ऑफ़ फ़ायर अब्दुल कलाम।',
         ],
     },
 ]
