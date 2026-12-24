@@ -14,6 +14,8 @@ from content.search_ping import notify_jobs
 
 
 ORGANIZATIONS = [
+    {'name': 'UPSRTC', 'slug': 'upsrtc', 'website': 'https://upsrtc.up.gov.in'},
+    {'name': 'United India Insurance Company (UIIC)', 'slug': 'uiic', 'website': 'https://uiic.co.in'},
     {'name': 'NLC India Limited', 'slug': 'nlc-india', 'website': 'https://www.nlcindia.in'},
     {'name': 'SIDBI', 'slug': 'sidbi', 'website': 'https://www.sidbi.in'},
     {'name': 'ASRB (ICAR)', 'slug': 'asrb', 'website': 'https://www.asrb.gov.in'},
@@ -62,6 +64,151 @@ ORGANIZATIONS = [
 
 
 VERIFIED_JOBS = [
+    {
+        'source': (
+            'UPSRTC Parivahan Nigam Mukhyalaya, Lucknow, notice No. 6270 CNT/26-810 Nigam/Bharti-Bahali/2010 dated '
+            '24.12.2026, region-wise contract bus conductors (1-page notice, from sugamyatra.up.in/recruitment.html)'
+        ),
+        'slug': 'upsrtc-contract-conductor-2026-4087-posts',
+        'watch_words': '6270\nसंविदा परिचालक\nContract Conductor',
+        'summary_hi': (
+            'पद: संविदा बस परिचालक (कंडक्टर), कुल 4087 – सामान्य 1635, OBC 1103, SC 858, ST 82, EWS 409; सीधे अनुबंध पर, स्थायी पद नहीं\n'
+            'क्षेत्रवार: गाजियाबाद 654, वाराणसी 424, मेरठ 405, सहारनपुर 355, गोरखपुर 340, मुरादाबाद 305, अयोध्या 251, देवीपाटन 250 आदि (18 क्षेत्र)\n'
+            'योग्यता: इंटरमीडिएट पास और मान्यता प्राप्त संस्था से CCC प्रमाण पत्र; सेवायोजन पोर्टल पर पंजीकरण ज़रूरी\n'
+            'आयु: 18 से 40 वर्ष; OBC/SC/ST को नियमानुसार छूट\n'
+            'मानदेय: ₹2.16 प्रति संचालित किलोमीटर\n'
+            'शुल्क: सामान्य व OBC ₹200; SC/ST ₹100\n'
+            'तिथियाँ: ऑनलाइन आवेदन 25 दिसंबर 2026 सुबह 10 बजे से 8 जनवरी 2027 शाम 5 बजे तक (sugamyatra.up.in)\n'
+            'ध्यान दें: भर्ती इलाहाबाद हाईकोर्ट की रिट याचिका 16112/2026 के अंतिम निर्णय के अधीन है'
+        ),
+        'location': ('Parivahan Nigam Mukhyalaya, Tehri Kothi, MG Marg', 'Lucknow', 'Uttar Pradesh', '226001'),
+        'qualification': '12th',
+        'state': 'Uttar Pradesh',
+        'title': 'UPSRTC Contract Conductor Recruitment 2026 (4087 Posts)',
+        'organization': 'upsrtc',
+        'category': 'state-psc',
+        'vacancies': 4087,
+        'application_start_date': datetime.date(2026, 12, 25),
+        'application_end_date': datetime.date(2027, 1, 8),
+        'exam_date': None,
+        'max_age': 40,
+        'min_age': 18,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': Decimal('200'),
+        'application_link': 'https://sugamyatra.up.in/recruitment.html',
+        'meta_description': (
+            'UPSRTC contract conductor 2026: 4087 posts in 18 regions for 12th pass with CCC, age 18-40, paid Rs '
+            '2.16 per km. Apply 25 Dec 2026 to 8 Jan 2027.'
+        ),
+        'eligibility': (
+            'Qualification: Intermediate (class 12) pass, and a CCC computer certificate from an institution '
+            'recognised by the central or state government. You must also be registered on the UP Sewayojan '
+            '(employment) portal.\n\n'
+            'Age: 18 to 40 years, with relaxation for OBC, SC and ST candidates as per rules.\n\n'
+            'This is a contract engagement: conductors are taken on directly by UPSRTC on contract (samvida), not '
+            'appointed to permanent posts.'
+        ),
+        'description': (
+            'Uttar Pradesh State Road Transport Corporation (UPSRTC) will engage 4,087 bus conductors on direct '
+            'contract for its bus fleet in 18 regions, under a notice from the Parivahan Nigam headquarters in '
+            'Lucknow dated 24 December 2026.\n\n'
+            'Posts by category: general 1,635, OBC 1,103, SC 858, ST 82 and EWS 409.\n\n'
+            'Posts by region: Ghaziabad 654, Varanasi 424, Meerut 405, Saharanpur 355, Gorakhpur 340, Moradabad '
+            '305, Ayodhya 251, Devipatan 250, Hardoi 222, Aligarh 202, Kanpur 161, Etawah 123, Bareilly 115, '
+            'Azamgarh 107, Agra 67, Jhansi 62, Chitrakootdham-Banda 27 and Noida 17. Each region\'s split by '
+            'category is in the table in the notice.\n\n'
+            'Pay: contract conductors are paid by the distance their bus runs, at Rs 2.16 per kilometre operated. '
+            'There is no fixed monthly salary.\n\n'
+            'Court case: the notice says this recruitment is subject to the final decision of the Allahabad High '
+            'Court in Writ Petition (A) No. 16112/2026, Akash Kumar and 5 others versus Parivahan Nigam.\n\n'
+            'Fee: Rs 200 for general and OBC candidates, Rs 100 for SC and ST.\n\n'
+            'How to apply: online from 10 am on 25 December 2026 to 5 pm on 8 January 2027 at '
+            'sugamyatra.up.in/recruitment.html. Detailed instructions are on that page and on upsrtc.up.gov.in. '
+            'UPSRTC says all its appointments are made only through these two websites, so do not pay anyone who '
+            'offers a conductor job another way.'
+        ),
+    },
+    {
+        'source': (
+            'UIIC notification Ref HO:HRM:REC:ASST:1:2026 dated 24.12.2026, Recruitment of 400 Assistants '
+            '(17-page notification, from uiic.co.in/web/recruitment/details/1624)'
+        ),
+        'slug': 'uiic-assistant-2026-400-posts',
+        'watch_words': 'HO:HRM:REC:ASST:1:2026\nUIIC Assistant\nRecruitment of 400 Assistants',
+        'summary_hi': (
+            'पद: असिस्टेंट, कुल 400 (अस्थायी संख्या) – UR 188, SC 49, ST 22, OBC 101, EWS 40; भर्ती राज्यवार (सबसे अधिक तमिलनाडु 83, केरल 58, राजस्थान 51)\n'
+            'योग्यता: किसी भी विषय में स्नातक (30 नवंबर 2026 तक) और जिस राज्य के लिए आवेदन करें उसकी क्षेत्रीय भाषा पढ़ना, लिखना, बोलना\n'
+            'आयु (30 नवंबर 2026 को): 21 से 30 वर्ष; SC/ST 5, OBC 3, दिव्यांग 10 वर्ष की छूट\n'
+            'वेतन: ₹36,290–1,00,865; महानगर में शुरुआती कुल वेतन लगभग ₹50,000 प्रति माह\n'
+            'चयन: टियर I प्रारंभिक (100 प्रश्न, 60 मिनट), टियर II मुख्य (200 प्रश्न, 250 अंक, 120 मिनट), फिर क्षेत्रीय भाषा टेस्ट; गलत उत्तर पर 1/4 अंक कटेगा\n'
+            'शुल्क: ₹1,000 + GST; SC/ST/दिव्यांग ₹250 + GST\n'
+            'तिथियाँ: आवेदन 26 दिसंबर 2026 से 14 जनवरी 2027 तक; टियर I परीक्षा 20 फरवरी 2027 (uiic.co.in)'
+        ),
+        'location': ('Head Office, 24 Whites Road', 'Chennai', 'Tamil Nadu', '600014'),
+        'qualification': 'graduate',
+        'title': 'UIIC Assistant Recruitment 2026 (400 Posts)',
+        'organization': 'uiic',
+        'category': 'bank',
+        'vacancies': 400,
+        'application_start_date': datetime.date(2026, 12, 26),
+        'application_end_date': datetime.date(2027, 1, 14),
+        'exam_date': datetime.date(2027, 2, 20),
+        'max_age': 30,
+        'min_age': 21,
+        'salary_min': Decimal('36290'),
+        'salary_max': Decimal('100865'),
+        'application_fee': Decimal('1000'),
+        'application_link': 'https://uiic.co.in/web/recruitment/details/1624',
+        'meta_description': (
+            'UIIC Assistant 2026: 400 posts for graduates aged 21-30, filled state-wise with a regional language '
+            'test. Apply 26 Dec 2026 to 14 Jan 2027.'
+        ),
+        'eligibility': (
+            'Qualification: a degree in any discipline (engineering, arts, science, commerce, agriculture and so '
+            'on) from a recognised university, completed on or before 30 November 2026. You must have the '
+            'certificate or mark sheet to prove it.\n\n'
+            'Language: you must be able to read, write and speak the regional language of the state or union '
+            'territory you apply for. Shortlisted candidates take a regional language test conducted by UIIC, '
+            'and failing it means you are not selected. You can apply for vacancies in one state or UT only.\n\n'
+            'Age on 30 November 2026: 21 to 30 years, that is, born between 30 November 1996 and 30 November '
+            '2005. Upper age relaxation: 5 years for SC and ST, 3 years for OBC (non-creamy layer), 10 years for '
+            'persons with benchmark disabilities, 5 years for widows and divorced women not remarried, 5 years '
+            'for UIIC employees, and for ex-servicemen as per government rules up to a maximum age of 45.'
+        ),
+        'description': (
+            'United India Insurance Company (UIIC), a public sector general insurance company wholly owned by the '
+            'Government of India, will recruit 400 Assistants (a clerical post) under notification Ref '
+            'HO:HRM:REC:ASST:1:2026 dated 24 December 2026. The number is provisional.\n\n'
+            'Posts by category: unreserved 188, SC 49, ST 22, OBC 101 and EWS 40. Of these, 18 are for persons '
+            'with benchmark disabilities, 50 for ex-servicemen and 24 for disabled ex-servicemen.\n\n'
+            'Posts by state: recruitment is state-wise. The largest numbers are Tamil Nadu 83, Kerala 58, '
+            'Rajasthan 51, Karnataka 30, Maharashtra 25, Telangana 16, Haryana 15, Punjab 15, West Bengal 14, '
+            'Assam 12, Andhra Pradesh 11, Chhattisgarh 11 and Uttar Pradesh 10. Smaller numbers are in Gujarat, '
+            'Delhi, Madhya Pradesh, Odisha, Uttarakhand, Jammu and Kashmir, Puducherry, Goa, Bihar, Chandigarh, '
+            'Himachal Pradesh, Ladakh, Meghalaya and Sikkim. Check the state table in the notification before '
+            'you choose your state.\n\n'
+            'Pay: Rs 36,290 to 1,00,865. UIIC puts the total monthly pay at the start at about Rs 50,000 in a '
+            'metro city, with allowances.\n\n'
+            'Selection:\n'
+            '- Tier I (preliminary): 100 questions, 100 marks, 60 minutes, in three timed sections of 20 minutes '
+            'each: English 30 questions, Reasoning 35 and Numerical Ability 35.\n'
+            '- Tier II (main): 200 questions, 250 marks, 120 minutes: English, Reasoning and Numerical Ability '
+            '(40 questions, 50 marks, 30 minutes each), General Awareness with a focus on the financial sector '
+            '(40 questions, 50 marks, 15 minutes) and Computer Knowledge (40 questions, 50 marks, 15 minutes).\n'
+            '- A quarter of the marks for a question is deducted for each wrong answer.\n'
+            '- Regional language test for those shortlisted after Tier II.\n'
+            'The final merit list is drawn up state-wise and category-wise on the Tier II score, for those who '
+            'pass the regional language test. Tier I marks are not counted in the final merit.\n\n'
+            'Service: selected candidates join on probation for at least six months. The posts are permanent; '
+            'you must serve at least five years at the place of posting before asking for a transfer.\n\n'
+            'Fee: Rs 1,000 plus GST, or Rs 250 plus GST for SC, ST, PwBD and permanent UIIC employees, paid online.\n\n'
+            'Dates: online registration and fee payment from 26 December 2026 to 14 January 2027. Tier I is '
+            'scheduled for 20 February 2027; the Tier II date will be announced later. Call letters are released '
+            'about 7 days before each exam.\n\n'
+            'How to apply: online through the link on the UIIC recruitment page (uiic.co.in, Recruitment).'
+        ),
+    },
     {
         'source': (
             'RCF Ltd Advertisement No. 10112026, Officer (Finance) E1 Grade for Trombay, Thal and area offices '
