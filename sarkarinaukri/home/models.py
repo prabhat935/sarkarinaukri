@@ -55,10 +55,32 @@ class HomePage(Page):
         top = list(context['latest_jobs'][:9])
         context['highlight_lines'] = [top[i:i + 3] for i in range(0, len(top), 3)]
 
+        context['jobs_by_state'] = jobs_by_state()
+        context['book_totals'] = book_totals()
+
         context.update(job_highlights())
         context.update(notice_board(listed_admit_cards, listed_results, context['recent_answer_keys']))
 
         return context
+
+
+def jobs_by_state():
+    """Open, written-up jobs counted by state, most first, for the homepage "Jobs by State" row.
+    Only states that have at least one open job are listed, so no link leads to an empty page."""
+    from collections import Counter
+    jobs = written_up_jobs(JobPosting.open_jobs().select_related('state'))
+    counts = Counter(j.state for j in jobs if j.state_id)
+    return [{'name': s.name, 'code': s.code, 'count': n}
+            for s, n in sorted(counts.items(), key=lambda x: (-x[1], x[0].name))]
+
+
+def book_totals():
+    """Chapter and question counts of the SSC preparation book, for the homepage card."""
+    from content.book import contents
+    from content.views import _book_subjects
+    parts = contents(_book_subjects())
+    return {'chapters': sum(len(p['chapters']) for p in parts),
+            'questions': sum(p['question_count'] for p in parts)}
 
 
 def board_title(name):

@@ -153,6 +153,19 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
 .quick-item small { font-weight:600; color:#64748b; font-size:.72rem; }
 .quick-item:hover { border-color:#1d4ed8; background:#eff6ff; }
 .quick-qual { grid-template-columns:repeat(5, minmax(0,1fr)); }
+.state-chips { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:14px; }
+.state-chip { display:inline-flex; align-items:center; gap:6px; padding:6px 12px; border:1px solid #cbd5e1; border-radius:999px; background:#fff; color:#0f172a; font-weight:600; font-size:.85rem; text-decoration:none; }
+.state-chip b { background:#0b2e6b; color:#fff; border-radius:999px; padding:0 7px; font-size:.75rem; }
+.state-chip:hover { border-color:#1d4ed8; background:#eff6ff; }
+.state-chip-all { border-color:#1d4ed8; color:#1d4ed8; }
+.book-card { display:flex; align-items:center; gap:14px; padding:14px 16px; margin-bottom:12px; border:1px solid #c7d2fe; border-left:5px solid #3730a3; border-radius:8px; background:#f5f7ff; color:#0f172a; text-decoration:none; }
+.book-card:hover { background:#eef2ff; }
+.book-card-icon { font-size:1.6rem; color:#3730a3; }
+.book-card-text { flex:1; display:flex; flex-direction:column; gap:2px; }
+.book-card-text b { font-size:1rem; color:#1e1b4b; }
+.book-card-text small { color:#475569; font-size:.82rem; line-height:1.5; }
+.book-card-go { font-weight:700; color:#3730a3; font-size:.9rem; white-space:nowrap; }
+@media (max-width: 575px) { .book-card { flex-wrap:wrap; } .book-card-go { width:100%; } }
 .quick-note { font-size:.85rem; color:#475569; margin:0 0 10px; line-height:1.7; }
 .quick-note a { color:#1d4ed8; font-weight:700; }
 .hp-about { background:#f8fafc; border:1px solid #e2e8f0; border-radius:8px; padding:12px 16px; margin:14px 0; }
@@ -233,7 +246,7 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
             <ul class="board-list">
                 {% for card in board_admit_cards %}
                 <li><a href="{% url 'admit_card_detail' card.pk %}">{{ card.board_name }}</a>
-                    {% if card.exam_date %}<span class="board-date">{% if card.exam_held %}{% t "Exam held" %} {% else %}{% t "Exam" %} {% endif %}{{ card.exam_date|date:"d M" }}</span>{% endif %}</li>
+                    {% if card.exam_date %}<span class="board-date">{% if card.exam_held %}{% t "Exam held" %} {% else %}{% t "Exam" %} {% endif %}{{ card.exam_date|date:"d M" }}{% if card.last_exam_date != card.exam_date %} &ndash; {{ card.last_exam_date|date:"d M" }}{% endif %}</span>{% endif %}</li>
                 {% empty %}
                 <li><span>{% t "Admit cards appear here when recruiters release them." %}</span></li>
                 {% endfor %}
@@ -284,7 +297,20 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
 <!-- Free exam practice: below the board so jobs stay first on phones -->
 <section class="quick" id="practice">
     <div class="container">
+        {% if jobs_by_state %}
+        <h2 class="quick-title" id="jobs-by-state"><i class="fas fa-map-marker-alt"></i> {% t "Open Jobs by State" %}</h2>
+        <div class="state-chips">
+            {% for s in jobs_by_state %}<a class="state-chip" href="{% url 'job_list' %}?region={{ s.code }}">{{ s.name }} <b>{{ s.count }}</b></a>{% endfor %}
+            <a class="state-chip state-chip-all" href="{% url 'eligibility_finder' %}">{% t "Find jobs I can apply for" %} &rarr;</a>
+        </div>
+        {% endif %}
         <h2 class="quick-title"><i class="fas fa-pen-to-square"></i> {% t "Free SSC CGL practice" %}</h2>
+        <a class="book-card" href="{% url 'prep_book' %}">
+            <span class="book-card-icon"><i class="fas fa-book"></i></span>
+            <span class="book-card-text"><b>{% t "SSC Preparation Book" %}</b>
+                <small>{% if hindi %}{{ book_totals.chapters }} अध्याय · {{ book_totals.questions }} प्रश्न हल सहित · CGL और CHSL के लिए अध्याय-दर-अध्याय{% else %}{{ book_totals.chapters }} chapters · {{ book_totals.questions }} questions with worked answers · chapter by chapter for CGL and CHSL{% endif %}</small></span>
+            <span class="book-card-go">{% t "Start reading" %} &rarr;</span>
+        </a>
         <div class="quick-grid">
             <a class="quick-item" href="{% url 'cgl_quant_index' %}"><i class="fas fa-calculator"></i>{% t "Maths" %}<small>{% t "Topic-wise questions" %}</small></a>
             <a class="quick-item" href="{% url 'cgl_reasoning_index' %}"><i class="fas fa-puzzle-piece"></i>{% t "Reasoning" %}<small>{% t "Topic-wise questions" %}</small></a>

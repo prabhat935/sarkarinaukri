@@ -123,9 +123,15 @@ class JobListView(ListView):
         elif qualification:
             queryset = queryset.filter(qualification_level__level=qualification)
 
+        # "Jobs by state" links on the homepage: ?region=<state code>, for any state
+        region = self.request.GET.get('region')
+        if region:
+            queryset = queryset.filter(state__code__iexact=region)
+
         # Apply filters
         params = self.request.GET.copy()
         params.pop('status', None)  # handled above
+        params.pop('region', None)
         filterset = JobPostingFilter(params, queryset=queryset)
         # Only posts with a real write-up; old placeholders are not listed
         return written_up_jobs(filterset.qs)
@@ -138,6 +144,8 @@ class JobListView(ListView):
         from home.models import QUALIFICATION_BUCKETS
         labels = {key: label for key, label, _ in QUALIFICATION_BUCKETS}
         context['qualification_label'] = labels.get(self.request.GET.get('qualification'))
+        region = self.request.GET.get('region')
+        context['region_state'] = State.objects.filter(code__iexact=region).first() if region else None
         return context
 
 

@@ -62,7 +62,7 @@
         <div class="container">
             {% include "includes/eligibility_box.html" %}
             <div class="list-header">
-                <h2 class="list-title"><i class="fas fa-briefcase"></i> {% if qualification_label %}Government Jobs for {{ qualification_label }}{% else %}Latest Government Jobs{% endif %}</h2>
+                <h2 class="list-title"><i class="fas fa-briefcase"></i> {% if region_state %}Government Jobs in {{ region_state.name }}{% elif qualification_label %}Government Jobs for {{ qualification_label }}{% else %}Latest Government Jobs{% endif %}</h2>
                 <span class="list-count">{{ paginator.count }} Jobs Found</span>
             </div>
 
