@@ -45,8 +45,8 @@ SYLLABUS = [
         ('Government schemes and policies', None, None, ''),
     ]),
     ('Economic scene', [
-        ('Banking, the RBI and budget basics', None, None, ''),
-        ('Taxes, GST and economic terms', None, None, ''),
+        ('Banking, the RBI and budget basics', 'economy', None, ''),
+        ('Taxes, GST and economic terms', 'economy', None, ''),
     ]),
     ('Science and scientific research', [
         ('Physics in everyday life', 'science', 'general-science-physics-gk-practice', ''),
@@ -399,6 +399,108 @@ TOPICS = [
             'पीछे देखने के लिए उत्तल दर्पण; बेकिंग सोडा = सोडियम हाइड्रोजन कार्बोनेट।',
             'विटामिन की कमी: A रतौंधी, B1 बेरी-बेरी, C स्कर्वी, D रिकेट्स।',
             'वयस्क में 206 हड्डियां; इंसुलिन अग्न्याशय बनाता है; O निगेटिव सर्वदाता।',
+        ],
+    },
+    {
+        'slug': 'economy',
+        'name': 'Indian Economy',
+        'name_hi': 'भारतीय अर्थव्यवस्था',
+        'tutorial': '',
+        'title': 'SSC CGL Indian Economy: RBI, GST and 12 Questions',
+        'h1': 'SSC CGL Indian Economy Practice: RBI, Banking, Budget, GST and Taxes',
+        'meta': 'SSC CGL economy practice: the RBI and its tools, banking ratios, the budget, deficits, GST and '
+                'direct and indirect taxes, with 12 questions.',
+        'why': 'The notice lists "economic scene" under General Awareness. Static questions come back every year: '
+               'the RBI and its rates, the budget and deficits, GST, and which taxes are direct or indirect. '
+               'Learn the definitions exactly, because the options are usually close.',
+        'must_know': [
+            'The Reserve Bank of India was set up on 1 April 1935 and nationalised on 1 January 1949. Its head '
+            'office is in Mumbai. It issues all currency notes except the ₹1 note, which the Government of India '
+            '(Ministry of Finance) issues.',
+            'Repo rate: the rate at which the RBI lends short-term money to banks. Reverse repo: the rate at which '
+            'it takes money from banks. A higher repo rate makes loans dearer and is used to control inflation.',
+            'Cash Reserve Ratio (CRR): the share of deposits a bank must keep with the RBI as cash. Statutory '
+            'Liquidity Ratio (SLR): the share a bank must keep itself in cash, gold or approved government '
+            'securities.',
+            'Union Budget: called the "Annual Financial Statement" in Article 112 of the Constitution. The '
+            'financial year runs from 1 April to 31 March. Fiscal deficit = total expenditure − total receipts '
+            'other than borrowings; primary deficit = fiscal deficit − interest payments.',
+            'GST came into force on 1 July 2017 through the 101st Constitutional Amendment Act, 2016. The GST '
+            'Council (Article 279A) is chaired by the Union Finance Minister. GST is a destination-based '
+            'indirect tax that replaced taxes such as central excise, service tax and state VAT.',
+            'Direct taxes are paid by the person they fall on (income tax, corporation tax). Indirect taxes are '
+            'passed on to the buyer (GST, customs duty).',
+            'Regulators: SEBI for the securities market, IRDAI for insurance, PFRDA for pensions, RBI for banks. '
+            'NITI Aayog replaced the Planning Commission on 1 January 2015 and is chaired by the Prime Minister.',
+        ],
+        'shortcuts': [
+            '"Repo" = RBI lends; "reverse repo" = RBI borrows. Remember it from the RBI\'s side.',
+            'CRR is kept with the RBI; SLR is kept by the bank itself. C for "central bank", S for "self".',
+            'If the tax burden can be shifted to someone else, it is indirect.',
+        ],
+        'traps': [
+            'Saying the RBI issues the ₹1 note; it is issued by the Ministry of Finance.',
+            'Confusing the Finance Commission (Article 280) with the GST Council (Article 279A).',
+            'Mixing up fiscal and primary deficit: primary deficit leaves out interest payments.',
+        ],
+        'examples': [
+            ('The RBI raises the repo rate. What happens to bank loans, and why does the RBI do it?',
+             ['Banks now pay more to borrow from the RBI, so they charge more on their own loans.',
+              'Dearer loans reduce borrowing and spending, which helps bring inflation down.']),
+            ('A government spends ₹100 crore and earns ₹70 crore without borrowing; interest payments are ₹20 '
+             'crore. Find the fiscal and primary deficits.',
+             ['Fiscal deficit = 100 − 70 = ₹30 crore (this is what must be borrowed).',
+              'Primary deficit = 30 − 20 = ₹10 crore.']),
+        ],
+        'questions': [
+            _q('ge01', 'When was the Reserve Bank of India established?',
+               ['1 January 1949', '15 August 1947', '1 April 1951', '1 April 1935'],
+               'The RBI started on 1 April 1935 and was nationalised on 1 January 1949.', fixed=True, ans=3),
+            _q('ge02', 'The rate at which the RBI lends short-term money to commercial banks is called the:',
+               ['Repo rate', 'Reverse repo rate', 'Cash Reserve Ratio', 'Statutory Liquidity Ratio'],
+               'Repo is the RBI\'s lending rate to banks; reverse repo is the rate at which it takes money from them.'),
+            _q('ge03', 'The share of deposits that banks must keep with the RBI as cash is the:',
+               ['Cash Reserve Ratio', 'Statutory Liquidity Ratio', 'Repo rate', 'Bank rate'],
+               'CRR is held with the RBI; SLR is held by the bank itself in liquid assets.'),
+            _q('ge04', 'Which currency note is issued by the Government of India and not by the RBI?',
+               ['₹1 note', '₹2 note', '₹5 note', '₹10 note'],
+               'The ₹1 note is issued by the Ministry of Finance and carries the Finance Secretary\'s signature.'),
+            _q('ge05', 'GST came into force in India on:',
+               ['1 April 2017', '1 January 2016', '1 July 2017', '8 November 2016'],
+               'GST was launched on 1 July 2017 after the 101st Constitutional Amendment Act, 2016.', fixed=True, ans=2),
+            _q('ge06', 'Who chairs the GST Council?',
+               ['The Union Finance Minister', 'The Prime Minister', 'The RBI Governor', 'The President of India'],
+               'The Union Finance Minister chairs it; state finance ministers are members.'),
+            _q('ge07', 'Which Article of the Constitution provides for the GST Council?',
+               ['Article 279A', 'Article 280', 'Article 112', 'Article 360'],
+               'Article 279A. Article 280 is the Finance Commission, 112 the budget, 360 financial emergency.'),
+            _q('ge08', 'What does the Constitution call the Union Budget?',
+               ['Finance Bill', 'Economic Survey', 'Appropriation Account', 'Annual Financial Statement'],
+               'Article 112 calls it the Annual Financial Statement.', fixed=True, ans=3),
+            _q('ge09', 'Which of these is a direct tax?',
+               ['Income tax', 'GST', 'Customs duty', 'Central excise duty'],
+               'Income tax falls on the person who pays it and cannot be passed on; the others are indirect.'),
+            _q('ge10', 'In which year did NITI Aayog replace the Planning Commission?',
+               ['2015', '2014', '2017', '2010'],
+               'NITI Aayog was set up on 1 January 2015.'),
+            _q('ge11', 'Fiscal deficit is:',
+               ['Total expenditure minus total receipts other than borrowings',
+                'Revenue expenditure minus revenue receipts', 'Imports minus exports',
+                'Fiscal deficit minus interest payments'],
+               'Fiscal deficit shows how much the government must borrow. Revenue expenditure minus revenue '
+               'receipts is the revenue deficit, and fiscal deficit minus interest is the primary deficit.'),
+            _q('ge12', 'SEBI regulates:',
+               ['The securities (share) market', 'Banks', 'Insurance companies', 'Pension funds'],
+               'SEBI regulates the securities market; banks are regulated by the RBI, insurance by IRDAI and '
+               'pensions by PFRDA.'),
+        ],
+        'summary_hi': [
+            'RBI की स्थापना 1 अप्रैल 1935, राष्ट्रीयकरण 1 जनवरी 1949; ₹1 का नोट वित्त मंत्रालय जारी करता है।',
+            'रेपो दर: RBI बैंकों को उधार देता है; रिवर्स रेपो: RBI बैंकों से पैसा लेता है।',
+            'CRR: RBI के पास नकद; SLR: बैंक के पास नकद, सोना या सरकारी प्रतिभूतियाँ।',
+            'बजट = वार्षिक वित्तीय विवरण (अनुच्छेद 112); राजकोषीय घाटा = कुल व्यय − उधार छोड़कर कुल प्राप्तियाँ।',
+            'GST 1 जुलाई 2017 से; GST परिषद (अनुच्छेद 279A) के अध्यक्ष केंद्रीय वित्त मंत्री।',
+            'आयकर प्रत्यक्ष कर; GST और सीमा शुल्क अप्रत्यक्ष कर।',
         ],
     },
 ]

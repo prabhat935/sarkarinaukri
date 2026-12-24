@@ -40,8 +40,8 @@ SYLLABUS = [
         ('Direct and indirect narration', 'voice-narration', 'direct-indirect-speech-english-practice', ''),
     ]),
     ('Sentence order', [
-        ('Shuffling of sentence parts', None, None, ''),
-        ('Shuffling of sentences in a passage', None, None, ''),
+        ('Shuffling of sentence parts', 'sentence-rearrangement', None, ''),
+        ('Shuffling of sentences in a passage', 'sentence-rearrangement', None, ''),
     ]),
     ('Reading', [
         ('Cloze passage', None, None, ''),
@@ -388,6 +388,127 @@ TOPICS = [
             'आदेश का passive: Let + object + be + V3।',
             'Indirect में काल पीछे जाता है: is → was, will → would; today → that day, tomorrow → the next day।',
             'सार्वभौमिक सत्य का काल नहीं बदलता; प्रश्न में if/whether और सामान्य वाक्य क्रम।',
+        ],
+    },
+    {
+        'slug': 'sentence-rearrangement',
+        'name': 'Sentence Rearrangement',
+        'name_hi': 'वाक्य पुनर्व्यवस्था',
+        'tutorial': '',
+        'title': 'SSC CGL Sentence Rearrangement: 12 Questions',
+        'h1': 'SSC CGL Sentence Rearrangement: Para Jumbles and Sentence Parts with 12 Questions',
+        'meta': 'SSC CGL sentence rearrangement practice: find the opening sentence, use pronouns, linkers and '
+                'time order, and arrange sentence parts, with 12 questions.',
+        'why': 'The SSC CGL English syllabus lists shuffling of sentence parts and shuffling of sentences in a '
+               'passage. Both are solved the same way: find the one piece that must come first, then follow the '
+               'links between the others.',
+        'must_know': [
+            'The opening sentence names its subject and does not point back to anything. A sentence starting with '
+            'he, she, it, this, such, however, so or then cannot open the passage.',
+            '"A" or a full name introduces something; "the", "this" or a pronoun refers to something already '
+            'mentioned, so it comes later.',
+            'Linkers show the relation: however and but mark a contrast, so and therefore a result, also and '
+            'moreover an addition, first, next and finally a sequence.',
+            'Follow time order: dates, "last year", "then", "after that" and "today" usually run from past to '
+            'present.',
+            'A question comes before its answer, and a general statement before its example.',
+            'For sentence parts, find the subject first, then the verb, then the object and the phrases of time or '
+            'place.',
+        ],
+        'shortcuts': [
+            'Find the opening sentence first and strike out every option that starts differently.',
+            'Then find one pair that must sit together (a pronoun and the noun it refers to) and strike out options '
+            'that separate them.',
+            'Read the final order once from start to end; it should read like one paragraph.',
+        ],
+        'traps': [
+            'Choosing a sentence that starts with a pronoun or "however" as the first sentence.',
+            'Checking only the first two sentences and not reading the whole order.',
+            'Placing "also" before the point it adds to.',
+        ],
+        'examples': [
+            ('Arrange: P. It was built by Shah Jahan in memory of his wife Mumtaz Mahal. Q. The Taj Mahal stands '
+             'on the bank of the Yamuna in Agra. R. Today it draws millions of visitors every year. S. Its '
+             'construction took about twenty years.',
+             ['Q names the subject (the Taj Mahal); P, R and S all say "it" or "its", so Q opens.',
+              'P tells who built it, S how long it took, and R, with "today", brings it to the present.',
+              'Order: Q P S R.']),
+            ('Arrange the parts: P. were taken to the museum Q. The students R. by their teacher S. of class ten',
+             ['The subject is "The students" (Q), described by "of class ten" (S).',
+              'The verb phrase "were taken to the museum" (P) follows, then "by their teacher" (R).',
+              'Order: Q S P R.']),
+        ],
+        'questions': [
+            _q('so01', 'Arrange: P. Then he wrote down the answers neatly. Q. First, Rahul read every question '
+                       'carefully. R. Finally, he checked his work before handing it in. S. Next, he made a rough '
+                       'plan for each answer.',
+               ['QSPR', 'QPSR', 'SQPR', 'QSRP'],
+               'The sequence words decide it: First (Q), Next (S), Then (P), Finally (R).'),
+            _q('so02', 'Arrange: P. The fields stayed dry for weeks. Q. The government then announced relief for '
+                       'the affected villages. R. Last year the monsoon arrived very late. S. As a result, many '
+                       'farmers lost their crops.',
+               ['RPSQ', 'PRSQ', 'RSPQ', 'RPQS'],
+               'R gives the cause, P its effect on the fields, S ("as a result") the loss, and Q ("then") the '
+               'response.'),
+            _q('so03', 'Arrange: P. So doctors advise a short time in the morning sun. Q. However, too much '
+                       'sunlight can harm the skin. R. Sunlight helps the body make vitamin D. S. This vitamin '
+                       'keeps bones strong.',
+               ['RQSP', 'SRQP', 'RSQP', 'RSPQ'],
+               'R opens and introduces vitamin D, S refers to "this vitamin", Q gives the contrast and P the '
+               'advice that follows from both.', fixed=True, ans=2),
+            _q('so04', 'Arrange the parts to make a sentence: P. a letter Q. to her grandmother R. Priya wrote '
+                       'S. last Sunday',
+               ['RPQS', 'PRQS', 'QRPS', 'RQSP'],
+               'Subject and verb (Priya wrote), object (a letter), to whom (to her grandmother), when (last '
+               'Sunday).'),
+            _q('so05', 'Arrange: P. Water is then sent to homes through pipes. Q. Dirt and germs are removed at the '
+                       'treatment plant. R. Water is first collected from a river or a lake. S. After that, it is '
+                       'stored in large tanks.',
+               ['RQSP', 'QRSP', 'RSQP', 'RQPS'],
+               'The steps run: collected first (R), cleaned (Q), stored "after that" (S), then sent to homes (P).'),
+            _q('so06', 'Arrange the parts to make a sentence: P. has been closed Q. The old bridge R. for repairs '
+                       'S. since Monday',
+               ['PQRS', 'QRPS', 'QPRS', 'RQPS'],
+               'Subject (The old bridge), verb (has been closed), reason (for repairs), time (since Monday).', fixed=True, ans=2),
+            _q('so07', 'Arrange: P. The library therefore extended its hours. Q. Many students wanted a quiet '
+                       'place to study in the evening. R. The town library used to close at five o\'clock. S. They '
+                       'asked the librarian to keep it open longer.',
+               ['RQSP', 'QRSP', 'RSQP', 'QSRP'],
+               'R sets the scene, Q gives the need, S (They = the students) the request, and P ("therefore") the '
+               'result.'),
+            _q('so08', 'Arrange: P. The answer is simple: it saves time. Q. Why do so many people now pay bills '
+                       'online? R. There is no need to stand in a queue. S. Payments can also be made at any hour.',
+               ['QPRS', 'PQRS', 'QRPS', 'QPSR'],
+               'The question (Q) comes before its answer (P). R gives the first reason and S, with "also", adds a '
+               'second.'),
+            _q('so09', 'Arrange the parts to make a sentence: P. but he never gave up Q. Ramesh failed R. in his '
+                       'first attempt S. and cleared the exam the next year',
+               ['QRPS', 'QPRS', 'RQPS', 'QRSP'],
+               '"Ramesh failed in his first attempt but he never gave up and cleared the exam the next year."'),
+            _q('so10', 'Arrange: P. Instead, they communicate through dances. Q. Honeybees cannot speak. R. '
+                       'Scientists call one of them the "waggle dance". S. It tells other bees where food can be '
+                       'found.',
+               ['QPRS', 'QRPS', 'PQSR', 'QSPR'],
+               'Q opens, P ("instead") contrasts with it, R names one of the dances and S ("It") explains that '
+               'dance.'),
+            _q('so11', 'Which sentence can open a passage? P. However, the plan was dropped. Q. This made the '
+                       'villagers angry. R. A new road was planned through the village. S. It would have cut the '
+                       'market in two.',
+               ['R', 'P', 'Q', 'S'],
+               'Only R introduces its subject with "A new road"; the others start with however, this or it, which '
+               'point back to something earlier.'),
+            _q('so12', 'Arrange: P. She saved a little from her salary every month. Q. Meena wanted to buy a '
+                       'laptop. R. After a year she had enough money. S. It was too costly to buy at once.',
+               ['QSPR', 'QPSR', 'SQPR', 'QSRP'],
+               'Q names Meena and her wish, S (It = the laptop) the problem, P her plan, and R ("after a year") '
+               'the result.'),
+        ],
+        'summary_hi': [
+            'पहला वाक्य अपने विषय का नाम लेता है; he, it, this, however, so से शुरू होने वाला वाक्य पहले नहीं आता।',
+            '"a" या पूरा नाम परिचय देता है; "the", "this" या सर्वनाम पहले कही बात की ओर इशारा करते हैं।',
+            'however/but विरोध, so/therefore परिणाम, also अतिरिक्त बात, first/next/finally क्रम दिखाते हैं।',
+            'प्रश्न उत्तर से पहले, सामान्य बात उदाहरण से पहले आती है।',
+            'वाक्य के भाग: पहले कर्ता, फिर क्रिया, फिर कर्म और समय/स्थान।',
         ],
     },
 ]
