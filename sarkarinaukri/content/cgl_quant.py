@@ -32,9 +32,9 @@ PATTERN = [
 # Each item: (label, topic page slug or None, tutorial article slug or None, note)
 SYLLABUS = [
     ('Number systems', [
-        ('Computation of whole numbers, decimals and fractions', None,
+        ('Computation of whole numbers, decimals and fractions', 'number-system',
          'number-system-hcf-lcm-government-exams-practice', ''),
-        ('Relationship between numbers', None, 'number-system-hcf-lcm-government-exams-practice', ''),
+        ('Relationship between numbers', 'number-system', 'number-system-hcf-lcm-government-exams-practice', ''),
     ]),
     ('Arithmetic', [
         ('Percentage', 'percentage', 'percentages-government-exams-practice', ''),
@@ -50,7 +50,7 @@ SYLLABUS = [
         ('Time and work', 'time-work', 'time-and-work-government-exams-practice', ''),
     ]),
     ('Algebra', [
-        ('Basic algebraic identities of school algebra and elementary surds', None,
+        ('Basic algebraic identities of school algebra and elementary surds', 'algebra',
          'algebra-identities-government-exams-practice', ''),
         ('Graphs of linear equations', None, None, ''),
     ]),
@@ -78,6 +78,100 @@ SYLLABUS = [
 ]
 
 TOPICS = [
+    {
+        'slug': 'number-system',
+        'name': 'Number System',
+        'name_hi': 'संख्या पद्धति',
+        'tutorial': 'number-system-hcf-lcm-government-exams-practice',
+        'h1': 'SSC CGL Number System Practice: Divisibility, HCF, LCM, Remainders and 12 Questions',
+        'title': 'SSC CGL Number System: 12 Practice Questions',
+        'meta': 'SSC CGL number system practice: divisibility rules, HCF and LCM, remainders, unit digits and '
+                'number of factors, with 12 questions and explanations.',
+        'why': 'Number systems open the SSC CGL maths syllabus: computation with whole numbers, decimals and '
+               'fractions, and the relationship between numbers. These rules also speed up every other chapter, '
+               'so it is the right place to start.',
+        'must_know': [
+            'Divisibility: by 3 or 9 if the digit sum is divisible by 3 or 9; by 4 if the last two digits are; by '
+            '8 if the last three digits are; by 11 if the difference between the sums of alternate digits is 0 or '
+            'a multiple of 11.',
+            'HCF is the largest number that divides all the given numbers; LCM is the smallest number all of them '
+            'divide. For two numbers, HCF × LCM = the product of the numbers.',
+            'Unit digits repeat in cycles: 2, 3, 7 and 8 repeat every 4 powers; 4 and 9 every 2; 0, 1, 5 and 6 '
+            'never change. Divide the power by 4 and use the remainder (a remainder of 0 means the 4th term).',
+            'If N = p^a × q^b × r^c (p, q, r prime), N has (a + 1)(b + 1)(c + 1) factors.',
+            'Sum of the first n natural numbers = n(n + 1) ÷ 2.',
+        ],
+        'shortcuts': [
+            '"Largest number that divides x and y leaving remainder r" = HCF of (x − r) and (y − r).',
+            '"Smallest number that leaves remainder r when divided by a, b and c" = LCM(a, b, c) + r.',
+            'For remainders of powers, find the cycle of remainders: 2¹, 2², 2³ ÷ 7 leave 2, 4, 1 and then repeat.',
+        ],
+        'traps': [
+            'Mixing up HCF and LCM: "largest that divides" is HCF; "smallest that is divisible by" is LCM.',
+            'Using HCF × LCM = product for three numbers. It holds only for two.',
+            'Taking the remainder 0 in a unit-digit cycle as the first term instead of the last.',
+        ],
+        'examples': [
+            ('Three bells ring at intervals of 12, 15 and 20 minutes. They ring together at 9:00 am. When will '
+             'they next ring together?',
+             ['They ring together after a time that all three intervals divide, so find LCM(12, 15, 20).',
+              '12 = 2² × 3, 15 = 3 × 5, 20 = 2² × 5, so the LCM = 2² × 3 × 5 = 60 minutes.',
+              'They ring together again at 10:00 am.']),
+            ('What is the unit digit of 3⁵⁰?',
+             ['Powers of 3 end in 3, 9, 7, 1 and then repeat every 4.',
+              '50 ÷ 4 leaves remainder 2, so take the second term of the cycle.',
+              'The unit digit is 9.']),
+        ],
+        'questions': [
+            {'id': 'ns01', 'q': 'What is the HCF of 36 and 84?',
+             'options': ['12', '6', '18', '24'], 'ans': 0,
+             'why': '36 = 2² × 3² and 84 = 2² × 3 × 7. Common factors: 2² × 3 = 12.'},
+            {'id': 'ns02', 'q': 'What is the LCM of 12, 18 and 30?',
+             'options': ['90', '180', '360', '120'], 'ans': 1,
+             'why': '12 = 2² × 3, 18 = 2 × 3², 30 = 2 × 3 × 5. Take the highest powers: 2² × 3² × 5 = 180.'},
+            {'id': 'ns03', 'q': 'What is the unit digit of 7²³?',
+             'options': ['7', '9', '3', '1'], 'ans': 2,
+             'why': 'Powers of 7 end in 7, 9, 3, 1, repeating every 4. 23 ÷ 4 leaves 3, so the unit digit is the '
+                    'third term, 3.'},
+            {'id': 'ns04', 'q': 'Which of these numbers is divisible by 11?',
+             'options': ['3,452', '5,823', '4,107', '2,849'], 'ans': 3,
+             'why': 'For 2,849: (2 + 4) − (8 + 9) = 6 − 17 = −11, a multiple of 11. The others give 2, −4 and −4.'},
+            {'id': 'ns05', 'q': 'What is the remainder when 2¹⁰ is divided by 7?',
+             'options': ['2', '4', '1', '3'], 'ans': 0,
+             'why': '2¹, 2², 2³ leave 2, 4, 1 on division by 7, and the cycle repeats every 3. 10 ÷ 3 leaves 1, '
+                    'so the remainder is 2. Check: 1,024 = 7 × 146 + 2.'},
+            {'id': 'ns06', 'q': 'What is the smallest number that leaves a remainder of 3 when divided by 6, 8 or 12?',
+             'options': ['24', '27', '51', '30'], 'ans': 1,
+             'why': 'LCM(6, 8, 12) = 24, and adding the remainder gives 24 + 3 = 27.'},
+            {'id': 'ns07', 'q': 'How many factors does 72 have?',
+             'options': ['10', '8', '12', '6'], 'ans': 2,
+             'why': '72 = 2³ × 3², so it has (3 + 1)(2 + 1) = 12 factors.'},
+            {'id': 'ns08', 'q': 'The HCF of two numbers is 12 and their LCM is 144. If one number is 36, what is the '
+                                'other?',
+             'options': ['24', '72', '60', '48'], 'ans': 3,
+             'why': 'HCF × LCM = product: 12 × 144 = 1,728, and 1,728 ÷ 36 = 48.'},
+            {'id': 'ns09', 'q': 'What is the largest number that divides 245 and 1,029 leaving a remainder of 5 in '
+                                'each case?',
+             'options': ['16', '8', '32', '24'], 'ans': 0,
+             'why': 'Take away the remainder: 240 and 1,024. 240 = 2⁴ × 15 and 1,024 = 2¹⁰, so the HCF is 2⁴ = 16.'},
+            {'id': 'ns10', 'q': 'If the three-digit number 5x7 is divisible by 9, what is the digit x?',
+             'options': ['3', '6', '9', '0'], 'ans': 1,
+             'why': 'The digit sum 5 + x + 7 = 12 + x must be a multiple of 9. With x a single digit, x = 6.'},
+            {'id': 'ns11', 'q': 'What is the sum of the first 20 natural numbers?',
+             'options': ['200', '220', '210', '190'], 'ans': 2,
+             'why': 'n(n + 1) ÷ 2 = 20 × 21 ÷ 2 = 210.'},
+            {'id': 'ns12', 'q': 'What is the unit digit of 13⁴ × 18³?',
+             'options': ['4', '6', '8', '2'], 'ans': 3,
+             'why': 'Only unit digits matter. 3⁴ ends in 1 and 8³ = 512 ends in 2, so the product ends in 1 × 2 = 2.'},
+        ],
+        'summary_hi': [
+            'विभाज्यता: 3 या 9 – अंकों का योग; 4 – अंतिम दो अंक; 11 – एकांतर अंकों के योग का अंतर 0 या 11 का गुणज।',
+            'दो संख्याओं के लिए HCF × LCM = संख्याओं का गुणनफल।',
+            'इकाई अंक का चक्र: 2, 3, 7, 8 – हर 4 घात पर दोहराता है; घात को 4 से भाग दें।',
+            'N = p^a × q^b हो तो गुणनखंडों की संख्या (a + 1)(b + 1)।',
+            'शेष r छोड़ने वाली सबसे बड़ी संख्या = (x − r) और (y − r) का HCF; सबसे छोटी संख्या = LCM + r।',
+        ],
+    },
     {
         'slug': 'percentage',
         'name': 'Percentage',
@@ -889,6 +983,90 @@ TOPICS = [
             'वृत्त: क्षेत्रफल πr², परिधि 2πr (त्रिज्या 7 का गुणज हो तो π = 22/7)।',
             'बेलन πr²h, शंकु ⅓πr²h (वक्र पृष्ठ πrl, l = √(r² + h²)), गोला ⁴⁄₃πr³।',
             'भुजाएँ r% बढ़ें तो क्षेत्रफल 2r + r²/100 प्रतिशत बढ़ता है; 1 m³ = 1,000 लीटर।',
+        ],
+    },
+    {
+        'slug': 'algebra',
+        'name': 'Algebra',
+        'name_hi': 'बीजगणित',
+        'tutorial': 'algebra-identities-government-exams-practice',
+        'h1': 'SSC CGL Algebra Practice: Identities, x + 1/x Questions and 12 Problems',
+        'title': 'SSC CGL Algebra: 12 Practice Questions',
+        'meta': 'SSC CGL algebra practice: square and cube identities, x + 1/x questions, a + b + c = 0, '
+                'linear equations, with 12 questions and explanations.',
+        'why': 'Basic algebraic identities of school algebra are in the SSC CGL syllabus. A few identities, used '
+               'the right way round, turn long calculations into one line.',
+        'must_know': [
+            '(a + b)² = a² + 2ab + b² and (a − b)² = a² − 2ab + b². So a² + b² = (a + b)² − 2ab.',
+            'a² − b² = (a + b)(a − b). (a + b)² − (a − b)² = 4ab.',
+            '(a + b)³ = a³ + b³ + 3ab(a + b), so a³ + b³ = (a + b)³ − 3ab(a + b).',
+            'If x + 1/x = k, then x² + 1/x² = k² − 2 and x³ + 1/x³ = k³ − 3k. If x − 1/x = k, then x² + 1/x² = '
+            'k² + 2.',
+            'If a + b + c = 0, then a³ + b³ + c³ = 3abc.',
+        ],
+        'shortcuts': [
+            'Products near a round number: 102 × 98 = 100² − 2² = 9,996.',
+            'Squares near a round number: 999² = (1,000 − 1)² = 1,000,000 − 2,000 + 1 = 998,001.',
+            'In x + 1/x questions, square once for x² + 1/x², square again for x⁴ + 1/x⁴ (subtract 2 each time).',
+        ],
+        'traps': [
+            'Writing (a + b)² as a² + b²; the 2ab term is easy to drop.',
+            'Using +2 instead of −2 when going from x + 1/x to x² + 1/x² (and the other way for x − 1/x).',
+            'Cancelling terms in a fraction instead of factors: (x² − 9) ÷ (x − 3) is x + 3, not x − 3.',
+        ],
+        'examples': [
+            ('If x + 1/x = 4, find x² + 1/x² and x⁴ + 1/x⁴.',
+             ['Square both sides: x² + 2 + 1/x² = 16, so x² + 1/x² = 14.',
+              'Square again: x⁴ + 2 + 1/x⁴ = 196, so x⁴ + 1/x⁴ = 194.']),
+            ('Find 103 × 97 without long multiplication.',
+             ['Both are 3 away from 100, so use (a + b)(a − b) = a² − b².',
+              '100² − 3² = 10,000 − 9 = 9,991.']),
+        ],
+        'questions': [
+            {'id': 'al01', 'q': 'If a + b = 10 and ab = 21, what is a² + b²?',
+             'options': ['58', '79', '100', '42'], 'ans': 0,
+             'why': 'a² + b² = (a + b)² − 2ab = 100 − 42 = 58.'},
+            {'id': 'al02', 'q': 'If x + 1/x = 5, what is x² + 1/x²?',
+             'options': ['25', '23', '27', '21'], 'ans': 1,
+             'why': 'x² + 1/x² = 5² − 2 = 23.'},
+            {'id': 'al03', 'q': 'What is the value of (7 + 3)² − (7 − 3)²?',
+             'options': ['48', '64', '84', '96'], 'ans': 2,
+             'why': '(a + b)² − (a − b)² = 4ab = 4 × 7 × 3 = 84. Check: 100 − 16 = 84.'},
+            {'id': 'al04', 'q': 'If x − 1/x = 3, what is x² + 1/x²?',
+             'options': ['9', '7', '13', '11'], 'ans': 3,
+             'why': 'Squaring gives x² − 2 + 1/x² = 9, so x² + 1/x² = 9 + 2 = 11.'},
+            {'id': 'al05', 'q': 'If a + b = 5 and ab = 6, what is a³ + b³?',
+             'options': ['35', '125', '215', '65'], 'ans': 0,
+             'why': 'a³ + b³ = (a + b)³ − 3ab(a + b) = 125 − 90 = 35. (a and b are 2 and 3: 8 + 27 = 35.)'},
+            {'id': 'al06', 'q': 'What is 999²?',
+             'options': ['998,101', '998,001', '999,001', '997,001'], 'ans': 1,
+             'why': '(1,000 − 1)² = 1,000,000 − 2,000 + 1 = 998,001.'},
+            {'id': 'al07', 'q': 'Simplify (x² − 9) ÷ (x − 3), for x ≠ 3.',
+             'options': ['x − 3', 'x² + 3', 'x + 3', 'x − 9'], 'ans': 2,
+             'why': 'x² − 9 = (x + 3)(x − 3), and the (x − 3) cancels, leaving x + 3.'},
+            {'id': 'al08', 'q': 'If x + 1/x = 3, what is x³ + 1/x³?',
+             'options': ['27', '24', '9', '18'], 'ans': 3,
+             'why': 'x³ + 1/x³ = k³ − 3k = 27 − 9 = 18.'},
+            {'id': 'al09', 'q': 'If a + b + c = 0, what is a³ + b³ + c³ equal to?',
+             'options': ['3abc', '0', 'abc', 'a + b + c'], 'ans': 0,
+             'why': 'a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca), which is 0 when a + b + c = 0. '
+                    'So a³ + b³ + c³ = 3abc.'},
+            {'id': 'al10', 'q': 'Solve 3x − 7 = 2x + 5.',
+             'options': ['2', '12', '−2', '6'], 'ans': 1,
+             'why': 'Move x terms to one side and numbers to the other: 3x − 2x = 5 + 7, so x = 12.'},
+            {'id': 'al11', 'q': 'If 2x + 3y = 12 and x − y = 1, what is x?',
+             'options': ['2', '4', '3', '5'], 'ans': 2,
+             'why': 'From the second equation x = y + 1. Then 2(y + 1) + 3y = 12, so 5y = 10, y = 2 and x = 3.'},
+            {'id': 'al12', 'q': 'What is 102 × 98?',
+             'options': ['10,004', '9,994', '9,904', '9,996'], 'ans': 3,
+             'why': '(100 + 2)(100 − 2) = 100² − 2² = 10,000 − 4 = 9,996.'},
+        ],
+        'summary_hi': [
+            '(a + b)² = a² + 2ab + b²; a² + b² = (a + b)² − 2ab।',
+            'a² − b² = (a + b)(a − b); (a + b)² − (a − b)² = 4ab।',
+            'a³ + b³ = (a + b)³ − 3ab(a + b)।',
+            'x + 1/x = k हो तो x² + 1/x² = k² − 2 और x³ + 1/x³ = k³ − 3k; x − 1/x = k हो तो x² + 1/x² = k² + 2।',
+            'a + b + c = 0 हो तो a³ + b³ + c³ = 3abc।',
         ],
     },
 ]
