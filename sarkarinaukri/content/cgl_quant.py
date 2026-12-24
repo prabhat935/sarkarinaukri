@@ -790,7 +790,7 @@ TOPICS = [
         'name_hi': 'चाल, समय और दूरी',
         'tutorial': 'time-speed-distance-government-exams-practice',
         'h1': 'SSC CGL Speed, Time and Distance Practice: Trains, Boats and 12 Questions',
-        'title': 'SSC CGL Speed, Time and Distance: 12 Practice Questions',
+        'title': 'SSC CGL Speed, Time and Distance: 12 Questions',
         'meta': 'SSC CGL speed, time and distance practice: unit conversion, average speed, trains, boats and '
                 'streams, relative speed, and 12 questions with explanations.',
         'why': 'Time and distance is listed under Arithmetic in the SSC CGL syllabus, and trains and boats are '

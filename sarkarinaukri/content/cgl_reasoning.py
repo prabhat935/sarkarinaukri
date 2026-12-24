@@ -472,7 +472,7 @@ TOPICS = [
         'name': 'Blood Relations',
         'name_hi': 'रक्त संबंध',
         'tutorial': 'blood-relations-reasoning-practice',
-        'title': 'SSC CGL Blood Relations: Rules and 12 Practice Questions',
+        'title': 'SSC CGL Blood Relations: Rules and 12 Questions',
         'h1': 'SSC CGL Blood Relations Practice: Family Trees, Coded Relations and 12 Questions',
         'meta': 'SSC CGL blood relations practice: family tree method, "only son" clues, coded relations and '
                 'the gender trap, with 12 questions and explanations.',
@@ -577,7 +577,7 @@ TOPICS = [
         'name': 'Direction Sense',
         'name_hi': 'दिशा ज्ञान',
         'tutorial': 'direction-sense-reasoning-practice',
-        'title': 'SSC CGL Direction Sense: Rules and 12 Practice Questions',
+        'title': 'SSC CGL Direction Sense: Rules and 12 Questions',
         'h1': 'SSC CGL Direction Sense Practice: Turns, Distances, Shadows and 12 Questions',
         'meta': 'SSC CGL direction sense practice: left and right turns, the eight directions, shortest distance '
                 'by Pythagoras, shadows and the sun, with 12 questions.',
