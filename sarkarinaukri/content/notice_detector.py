@@ -114,6 +114,51 @@ SOURCES = [
     {'name': 'Delhi HC', 'kind': 'links', 'url': 'https://delhihighcourt.nic.in/web/recruitment-results-current'},
     {'name': 'Patna HC', 'kind': 'links', 'url': 'https://patnahighcourt.gov.in/notices/recruitments'},
     {'name': 'Rajasthan HC', 'kind': 'links', 'url': 'https://hcraj.nic.in/hcraj/recruitment.php'},
+    # Added 2026-12-25 at the user's request: state companies, health and medical bodies, the
+    # Punjab and Haryana High Court and district administrations in UP, Haryana and Punjab, which
+    # the big portals rarely cover. Each page was tested from India to load with a normal secure
+    # connection. Not added (checked by hand): NHM Haryana (certificate does not verify), Punjab
+    # Police (outdated TLS), HVPN, NHM Punjab and UP Metro (pages built by JavaScript), SGPGI (notices
+    # open inside the page, no links), UPRVUNL (career page lists no links).
+    {'name': 'UPPCL', 'kind': 'links', 'url': 'https://uppcl.org/uppcl/hi/page/vacancy-results'},
+    {'name': 'UP NHM', 'kind': 'links', 'url': 'https://upnrhm.gov.in/'},
+    {'name': 'UP Cooperative Bank', 'kind': 'links', 'url': 'https://upcbl.in/'},
+    {'name': 'KGMU Lucknow', 'kind': 'links', 'url': 'https://www.kgmu.org/job.php'},
+    {'name': 'AIIMS Gorakhpur', 'kind': 'links', 'url': 'https://aiimsgorakhpur.edu.in/current-notices'},
+    {'name': 'AIIMS Rae Bareli', 'kind': 'links', 'url': 'https://aiimsrbl.edu.in/recruitments'},
+    {'name': 'UHBVN Haryana', 'kind': 'links', 'url': 'https://www.uhbvn.org.in/career'},
+    {'name': 'DHBVN Haryana', 'kind': 'links', 'url': 'https://www.dhbvn.org.in/web/portal/career'},
+    {'name': 'Haryana Police', 'kind': 'links', 'url': 'https://haryanapolice.gov.in/'},
+    {'name': 'Punjab and Haryana HC', 'kind': 'links', 'url': 'https://highcourtchd.gov.in/?mod=archive_recruit'},
+    {'name': 'Punjab and Haryana HC', 'kind': 'links', 'url': 'https://highcourtchd.gov.in/?mod=archive_cra'},
+    {'name': 'Punjab and Haryana HC', 'kind': 'links',
+     'url': 'https://highcourtchd.gov.in/?mod=archive_recruit_judicial'},
+    {'name': 'PSTCL Punjab', 'kind': 'links', 'url': 'https://pstcl.org/recruitindex_rec.aspx'},
+    {'name': 'BFUHS Punjab', 'kind': 'links', 'url': 'https://bfuhs.ggsmch.org/university-recruitment/'},
+    # District administration recruitment pages (contract posts in district hospitals, offices and
+    # schemes). They share one layout: a table whose file links say only "View (… KB)", so the
+    # notice title is taken from the table row.
+    *[{'name': f'District {name}', 'kind': 'links', 'url': url} for name, url in [
+        ('Lucknow (UP)', 'https://lucknow.nic.in/notice_category/recruitments/'),
+        ('Varanasi (UP)', 'https://varanasi.nic.in/notice_category/recruitments/'),
+        ('Kanpur Nagar (UP)', 'https://kanpurnagar.nic.in/notice_category/recruitment/'),
+        ('Prayagraj (UP)', 'https://prayagraj.nic.in/notice_category/recruitment/'),
+        ('Agra (UP)', 'https://agra.nic.in/notice_category/recruitment/'),
+        ('Meerut (UP)', 'https://meerut.nic.in/notice_category/recruitment/'),
+        ('Ghaziabad (UP)', 'https://ghaziabad.nic.in/notice_category/recruitment/'),
+        ('Gorakhpur (UP)', 'https://gorakhpur.nic.in/notice_category/recruitment/'),
+        ('Bareilly (UP)', 'https://bareilly.nic.in/notice_category/recruitment/'),
+        ('Aligarh (UP)', 'https://aligarh.nic.in/notice_category/recruitment/'),
+        ('Hisar (Haryana)', 'https://hisar.gov.in/notice_category/recruitment/'),
+        ('Karnal (Haryana)', 'https://karnal.gov.in/notice_category/recruitment/'),
+        ('Rohtak (Haryana)', 'https://rohtak.gov.in/notice_category/recruitment/'),
+        ('Panipat (Haryana)', 'https://panipat.gov.in/notice_category/recruitment/'),
+        ('Ludhiana (Punjab)', 'https://ludhiana.nic.in/notice_category/recruitment/'),
+        ('Amritsar (Punjab)', 'https://amritsar.nic.in/notice_category/recruitment/'),
+        ('Patiala (Punjab)', 'https://patiala.nic.in/notice_category/recruitment/'),
+        ('Jalandhar (Punjab)', 'https://jalandhar.nic.in/notice_category/recruitment/'),
+        ('Bathinda (Punjab)', 'https://bathinda.nic.in/notice_category/recruitment/'),
+    ]],
 ]
 
 # Text that marks a link as a recruitment-related notice (English and Hindi)
@@ -122,15 +167,22 @@ WANTED = re.compile(
     r'interview|selection|merit list|syllabus|'
     r'भर्ती|विज्ञापन|परिणाम|प्रवेश पत्र|परीक्षा|सूचना|अधिसूचना|रिक्त',
     re.I)
+# Link texts that say nothing about the notice ("View (569 KB)", "Download", "Click here")
+UNINFORMATIVE = re.compile(r'\s*(view|download|click here|open|pdf|\(?\d+(\.\d+)?\s*[kmg]b)\b', re.I)
 UNWANTED = re.compile(r'tender|\brti\b|annual report|budget|e-?auction|quotation|right to information', re.I)
 
 
 class _Links(HTMLParser):
+    """Collects (href, link text). For each link it also keeps the text of its table
+    row before the link (in self.contexts), because district sites label every file
+    "View (569 KB)" and put the notice title in the row's other cells."""
     def __init__(self):
         super().__init__(convert_charrefs=True)
-        self.links, self._href, self._text = [], None, []
+        self.links, self.contexts, self._href, self._text, self._row = [], [], None, [], []
 
     def handle_starttag(self, tag, attrs):
+        if tag == 'tr':
+            self._row = []
         if tag == 'a':
             self._href = dict(attrs).get('href')
             self._text = []
@@ -138,10 +190,13 @@ class _Links(HTMLParser):
     def handle_data(self, data):
         if self._href is not None:
             self._text.append(data)
+        else:
+            self._row.append(data)
 
     def handle_endtag(self, tag):
         if tag == 'a' and self._href is not None:
             self.links.append((self._href, ' '.join(''.join(self._text).split())))
+            self.contexts.append(' '.join(' '.join(self._row).split())[:240])
             self._href = None
 
 
@@ -179,7 +234,7 @@ def _items_links(text, source):
     parser.feed(text)
     only = re.compile(source['only'], re.I) if source.get('only') else None
     items = []
-    for href, label in parser.links:
+    for (href, label), context in zip(parser.links, parser.contexts):
         if not href or href.startswith(('#', 'mailto:', 'tel:', 'javascript:')):
             continue
         url = urldefrag(urljoin(source['url'], href.strip()))[0]
@@ -191,7 +246,10 @@ def _items_links(text, source):
             continue
         if not (is_pdf or source.get('all') or WANTED.search(label)) or UNWANTED.search(hay):
             continue
-        title = label if len(label) >= 8 else _title_from_url(url)
+        if context and (len(label) < 8 or UNINFORMATIVE.match(label)):
+            title = context
+        else:
+            title = label if len(label) >= 8 else _title_from_url(url)
         items.append((url, title))
     return items
 
@@ -286,7 +344,7 @@ CEN_NO = re.compile(r'\bCEN\s*(?:No\.?)?\s*\d+\s*/\s*\d{4}', re.I)
 
 # Words in a source's name that say nothing about which body it is
 _GENERIC = {'new', 'cycle', 'indian', 'india', 'bihar', 'gujarat', 'haryana', 'odisha', 'police', 'board',
-            'the', 'and', 'of'}
+            'the', 'and', 'of', 'punjab', 'district', 'uttar', 'pradesh'}
 # Source names whose body appears under another name in the site's organisations
 SOURCE_ORG_KEYS = {
     'UP Police': ['upprb', 'uppbpb', 'police recruitment and promotion board'],
@@ -296,6 +354,11 @@ SOURCE_ORG_KEYS = {
     'Indian Navy': ['navy'],
     'CSBC Bihar': ['csbc', 'constables'],
     'OJAS Gujarat': ['gsssb', 'ojas', 'gujarat subordinate'],
+    'Punjab and Haryana HC': ['punjab and haryana high court', 'high court of punjab', 'highcourtchd'],
+    'UP NHM': ['national health mission', 'upnrhm', 'nhm'],
+    'UP Cooperative Bank': ['cooperative bank', 'upcbl'],
+    'KGMU Lucknow': ['kgmu', 'king george'],
+    'BFUHS Punjab': ['bfuhs', 'baba farid'],
 }
 
 
