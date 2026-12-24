@@ -50,12 +50,12 @@ SYLLABUS = [
         ('Critical thinking, judgment and decision making', None, None, ''),
     ]),
     ('Problem solving and relationships', [
-        ('Relationship concepts (such as family relations)', None, 'blood-relations-reasoning-practice', ''),
+        ('Relationship concepts (such as family relations)', 'blood-relations', 'blood-relations-reasoning-practice', ''),
         ('Arithmetical reasoning, problem solving and trends', None, None, ''),
         ('Seating and ordering puzzles', None, 'seating-arrangement-puzzles-reasoning-practice', ''),
     ]),
     ('Visual and spatial', [
-        ('Space orientation and space visualisation', None, 'direction-sense-reasoning-practice', ''),
+        ('Space orientation and space visualisation', 'direction-sense', 'direction-sense-reasoning-practice', ''),
         ('Punched hole, pattern folding and unfolding', None, None, ''),
         ('Figural pattern folding and completion', None, None, ''),
         ('Embedded figures', None, None, ''),
@@ -465,6 +465,210 @@ TOPICS = [
             '"कुछ A, B हैं" से "कुछ B, A हैं"; "कोई A, B नहीं" से "कोई B, A नहीं"।',
             'दो "कुछ" वाले कथनों से बाहरी समूहों के बीच कोई निश्चित निष्कर्ष नहीं निकलता।',
             'छोटा वेन आरेख बनाएं: अगर किसी सही आरेख में निष्कर्ष गलत हो सकता है, तो वह नहीं निकलता।',
+        ],
+    },
+    {
+        'slug': 'blood-relations',
+        'name': 'Blood Relations',
+        'name_hi': 'रक्त संबंध',
+        'tutorial': 'blood-relations-reasoning-practice',
+        'title': 'SSC CGL Blood Relations: Rules and 12 Practice Questions',
+        'h1': 'SSC CGL Blood Relations Practice: Family Trees, Coded Relations and 12 Questions',
+        'meta': 'SSC CGL blood relations practice: family tree method, "only son" clues, coded relations and '
+                'the gender trap, with 12 questions and explanations.',
+        'why': 'Relationship concepts are named in the SSC CGL reasoning syllabus, and they come as pointing '
+               'questions, chains of relations and coded relations. Drawing a small family tree turns each one '
+               'into a two-step problem.',
+        'must_know': [
+            'Draw a family tree: one row per generation, a vertical line from parent to child, a horizontal line '
+            'between brothers and sisters, and a double line between husband and wife.',
+            'Mark gender as you go (+ for male, − for female). Never guess a gender the question does not give.',
+            '"My father\'s only son" or "my mother\'s only son" is the speaker himself, if the speaker is male. '
+            '"My mother\'s only daughter" is the speaker herself, if she is female.',
+            'Read a long chain from the end nearest the speaker: in "my father\'s sister\'s son", start at '
+            '"my father", then his sister (my aunt), then her son (my cousin).',
+            'Common names: father\'s or mother\'s brother = uncle, their sister = aunt, their child = cousin; a '
+            'brother\'s or sister\'s son = nephew, daughter = niece.',
+        ],
+        'shortcuts': [
+            'In pointing questions, find the person in the speaker\'s own generation first, then move up or down.',
+            'For coded relations (A + B, A × B and so on), write each code as an arrow in the tree before reading '
+            'the question.',
+            'If the options contain an answer like "grandchild" or "cannot be determined" and the gender is not '
+            'given, that is usually the right one.',
+        ],
+        'traps': [
+            'Assuming a person is male or female from a letter or from the order of words. "D is the brother of '
+            'E" tells you D is male, not E.',
+            'Missing the word "only". "My mother\'s only son" is me; "my mother\'s son" could be my brother.',
+            'Reading the chain from the wrong end and landing one generation off.',
+        ],
+        'examples': [
+            ('Pointing to a boy, Priya says, "He is the son of the only brother of my mother." How is the boy '
+             'related to Priya?',
+             ['Start with "my mother". Her only brother is Priya\'s maternal uncle.',
+              'The boy is that uncle\'s son.',
+              'An uncle\'s son is a cousin, so the boy is Priya\'s cousin.']),
+            ('If A × B means A is the brother of B, and A + B means A is the father of B, what does P × Q + R '
+             'mean?',
+             ['P × Q: P is the brother of Q.',
+              'Q + R: Q is the father of R.',
+              'P is the brother of R\'s father, so P is R\'s uncle.']),
+        ],
+        'questions': [
+            {'id': 'br01', 'q': 'Pointing to a man, Ravi says, "He is the son of my father\'s only son." How is the man '
+                                'related to Ravi?',
+             'options': ['Son', 'Brother', 'Nephew', 'Cousin'], 'ans': 0,
+             'why': 'Ravi\'s father\'s only son is Ravi himself, so the man is Ravi\'s son.'},
+            {'id': 'br02', 'q': 'A is the brother of B. B is the daughter of C. C is the husband of D. How is D related '
+                                'to A?',
+             'options': ['Aunt', 'Mother', 'Sister', 'Grandmother'], 'ans': 1,
+             'why': 'A and B are children of C. D is C\'s wife, so D is A\'s mother.'},
+            {'id': 'br03', 'q': 'Introducing a woman, Amit says, "She is the wife of my mother\'s only son." How is the '
+                                'woman related to Amit?',
+             'options': ['Sister', 'Sister-in-law', 'Wife', 'Mother'], 'ans': 2,
+             'why': 'Amit\'s mother\'s only son is Amit, so the woman is Amit\'s wife.'},
+            {'id': 'br04', 'q': 'P is the father of Q. Q is the sister of R. S is the mother of R. How is S related to P?',
+             'options': ['Sister', 'Mother', 'Daughter', 'Wife'], 'ans': 3,
+             'why': 'Q and R are sister and brother, so they share parents: P is their father and S their mother. '
+                    'S is P\'s wife.'},
+            {'id': 'br05', 'q': 'Pointing to a man in a photograph, Neha says, "His mother is the only daughter of my '
+                                'mother." How is Neha related to the man?',
+             'options': ['Mother', 'Sister', 'Aunt', 'Grandmother'], 'ans': 0,
+             'why': 'The only daughter of Neha\'s mother is Neha herself. So the man\'s mother is Neha.'},
+            {'id': 'br06', 'q': 'X is the son of Y. Y is the sister of Z. Z is the son of W. How is X related to Z?',
+             'options': ['Son', 'Nephew', 'Brother', 'Cousin'], 'ans': 1,
+             'why': 'X is the son of Z\'s sister, so X is Z\'s nephew.'},
+            {'id': 'br07', 'q': 'How is Meena\'s father\'s sister\'s son related to Meena?',
+             'options': ['Nephew', 'Brother', 'Cousin', 'Uncle'], 'ans': 2,
+             'why': 'Meena\'s father\'s sister is her aunt, and her aunt\'s son is her cousin.'},
+            {'id': 'br08', 'q': 'If A + B means A is the father of B, and A − B means A is the wife of B, how is P '
+                                'related to R in P − Q + R?',
+             'options': ['Sister', 'Aunt', 'Daughter', 'Mother'], 'ans': 3,
+             'why': 'P − Q: P is Q\'s wife. Q + R: Q is R\'s father. So P is R\'s mother.'},
+            {'id': 'br09', 'q': 'Pointing to a girl, Sunil says, "She is the daughter of my grandfather\'s only son." How '
+                                'is the girl related to Sunil?',
+             'options': ['Sister', 'Cousin', 'Daughter', 'Niece'], 'ans': 0,
+             'why': 'Sunil\'s grandfather\'s only son is Sunil\'s father. His daughter is Sunil\'s sister.'},
+            {'id': 'br10', 'q': 'A\'s mother is the sister of B. B is the son of Mrs C. How is C related to A?',
+             'options': ['Mother', 'Grandmother', 'Aunt', 'Sister'], 'ans': 1,
+             'why': 'B is Mrs C\'s son, and A\'s mother is B\'s sister, so A\'s mother is also Mrs C\'s child. Mrs C is '
+                    'A\'s grandmother.'},
+            {'id': 'br11', 'q': 'Ankit is Rohit\'s son. Pooja is Ankit\'s sister, and Kiran is Pooja\'s mother. How is '
+                                'Kiran related to Rohit?',
+             'options': ['Sister', 'Mother', 'Wife', 'Daughter-in-law'], 'ans': 2,
+             'why': 'Ankit and Pooja are Rohit\'s children, and Kiran is their mother, so Kiran is Rohit\'s wife.'},
+            {'id': 'br12', 'q': 'D is the brother of E. F is the father of D. G is the father of F. How is E related to '
+                                'G?',
+             'options': ['Son', 'Nephew', 'Daughter', 'Grandchild'], 'ans': 3,
+             'why': 'E is F\'s child and F is G\'s son, so E is G\'s grandchild. E\'s gender is not given, so '
+                    '"grandson" or "granddaughter" cannot be chosen.'},
+        ],
+        'summary_hi': [
+            'परिवार वृक्ष बनाएं: हर पीढ़ी एक पंक्ति में; पुरुष (+) और महिला (−) का निशान लगाएं।',
+            '"मेरे पिता का इकलौता पुत्र" स्वयं बोलने वाला है (यदि वह पुरुष है)।',
+            'लंबी कड़ी को बोलने वाले के पास से पढ़ें: पिता की बहन = बुआ, उसका पुत्र = चचेरा/फुफेरा भाई (कज़िन)।',
+            'जिसका लिंग न दिया हो, उसका लिंग मानकर उत्तर न दें।',
+            'कोड वाले संबंधों (A + B आदि) को पहले वृक्ष में तीर बनाकर लिखें।',
+        ],
+    },
+    {
+        'slug': 'direction-sense',
+        'name': 'Direction Sense',
+        'name_hi': 'दिशा ज्ञान',
+        'tutorial': 'direction-sense-reasoning-practice',
+        'title': 'SSC CGL Direction Sense: Rules and 12 Practice Questions',
+        'h1': 'SSC CGL Direction Sense Practice: Turns, Distances, Shadows and 12 Questions',
+        'meta': 'SSC CGL direction sense practice: left and right turns, the eight directions, shortest distance '
+                'by Pythagoras, shadows and the sun, with 12 questions.',
+        'why': 'Space orientation is in the SSC CGL reasoning syllabus, and direction questions appear in most '
+               'shifts. Draw the path on rough paper and almost every question takes under a minute.',
+        'must_know': [
+            'The eight directions go clockwise: North, North-east, East, South-east, South, South-west, West, '
+            'North-west, each 45° from the next.',
+            'A right turn is 90° clockwise and a left turn is 90° anticlockwise, from the way you are facing at '
+            'that moment, not from North.',
+            'The shortest distance back to the start is the straight line, found with Pythagoras: √(east-west '
+            'distance² + north-south distance²).',
+            'The sun rises in the east, so in the morning shadows fall to the west; in the evening they fall to '
+            'the east.',
+            'On a clock face with 12 at North, 3 is East, 6 is South and 9 is West.',
+        ],
+        'shortcuts': [
+            'Keep two running totals: net east-west and net north-south. The answer comes straight from them.',
+            'Turning 180° from any direction gives the opposite one; turning 135° is three 45° steps.',
+            'For shadow questions, first fix where the shadow falls (west in the morning, east in the evening), '
+            'then work out which way the person faces.',
+        ],
+        'traps': [
+            'Turning right or left from North instead of from the current direction.',
+            'Adding up all the distances walked instead of finding the straight-line distance.',
+            'Giving only the distance when the question also asks for the direction, or the other way round.',
+        ],
+        'examples': [
+            ('A man walks 6 km north, turns right and walks 8 km. How far is he from the start, and in which '
+             'direction?',
+             ['Facing north, a right turn faces east. So he is 8 km east and 6 km north of the start.',
+              'Distance = √(8² + 6²) = √100 = 10 km.',
+              'He is north and east of the start, so 10 km to the north-east.']),
+            ('One morning Rina stands facing north. On which side of her does her shadow fall?',
+             ['In the morning the sun is in the east, so the shadow falls to the west.',
+              'Facing north, west is on her left.',
+              'Her shadow falls to her left.']),
+        ],
+        'questions': [
+            {'id': 'ds01', 'q': 'Ram walks 4 km north, turns right and walks 3 km. How far is he from his starting point?',
+             'options': ['5 km', '7 km', '6 km', '4 km'], 'ans': 0,
+             'why': 'He ends 4 km north and 3 km east of the start: √(4² + 3²) = 5 km.'},
+            {'id': 'ds02', 'q': 'A girl faces north. She turns 90° clockwise and then 180°. Which way is she facing now?',
+             'options': ['East', 'West', 'South', 'North'], 'ans': 1,
+             'why': '90° clockwise from north is east; a further 180° turns east into west.'},
+            {'id': 'ds03', 'q': 'Asha walks 10 m south, turns left and walks 6 m, then turns left again and walks 10 m. '
+                                'Where is she now from her starting point?',
+             'options': ['6 m west', '16 m east', '6 m east', '10 m north'], 'ans': 2,
+             'why': 'Facing south, a left turn faces east (6 m). Another left faces north, and 10 m north cancels '
+                    'the 10 m south. She is 6 m east of the start.'},
+            {'id': 'ds04', 'q': 'One morning Ravi\'s shadow falls to his right. Which direction is he facing?',
+             'options': ['North', 'East', 'West', 'South'], 'ans': 3,
+             'why': 'Morning shadows fall to the west. If west is on his right, he is facing south.'},
+            {'id': 'ds05', 'q': 'Town A is 5 km east of town B, and town C is 12 km north of town B. What is the '
+                                'straight-line distance from A to C?',
+             'options': ['13 km', '17 km', '12 km', '15 km'], 'ans': 0,
+             'why': 'A and C are at right angles from B: √(5² + 12²) = √169 = 13 km.'},
+            {'id': 'ds06', 'q': 'A man faces south-east and turns 135° anticlockwise. Which way does he face now?',
+             'options': ['East', 'North', 'West', 'North-east'], 'ans': 1,
+             'why': 'Anticlockwise in 45° steps from south-east: east, north-east, north. Three steps make 135°.'},
+            {'id': 'ds07', 'q': 'Mohan walks 3 km east, then 4 km north, then 3 km west. Where is he from the start?',
+             'options': ['4 km south', '10 km north', '4 km north', '7 km east'], 'ans': 2,
+             'why': 'The 3 km east and 3 km west cancel, leaving 4 km north.'},
+            {'id': 'ds08', 'q': 'One evening a boy stands with his shadow falling straight behind him. Which direction is '
+                                'he facing?',
+             'options': ['East', 'North', 'South', 'West'], 'ans': 3,
+             'why': 'In the evening the sun is in the west and shadows fall to the east. The shadow is behind him, '
+                    'so he faces west, towards the sun.'},
+            {'id': 'ds09', 'q': 'P is 6 m west of Q, and R is 6 m south of Q. In which direction is R from P?',
+             'options': ['South-east', 'South-west', 'North-east', 'South'], 'ans': 0,
+             'why': 'From P, R is 6 m east and 6 m south, which is south-east.'},
+            {'id': 'ds10', 'q': 'A woman faces west. She turns left, then left again, then right. Which way is she facing?',
+             'options': ['East', 'South', 'North', 'West'], 'ans': 1,
+             'why': 'West, left to south, left to east, right to south.'},
+            {'id': 'ds11', 'q': 'Kunal walks 20 m north, turns right and walks 10 m, turns right and walks 20 m, then '
+                                'turns left and walks 15 m. Where is he from the start?',
+             'options': ['25 m west', '15 m east', '25 m east', '35 m east'], 'ans': 2,
+             'why': 'North 20, east 10, south 20 (back level with the start), then facing south a left turn is '
+                    'east, 15 m more. He is 10 + 15 = 25 m east.'},
+            {'id': 'ds12', 'q': 'A clock is placed so that at 3 o\'clock the minute hand points north. In which direction '
+                                'does the hour hand point?',
+             'options': ['West', 'South', 'North', 'East'], 'ans': 3,
+             'why': 'At 3:00 the minute hand is at 12, which points north. The hour hand is at 3, a quarter turn '
+                    'clockwise from 12, so it points east.'},
+        ],
+        'summary_hi': [
+            'आठ दिशाएँ घड़ी की दिशा में: उत्तर, उत्तर-पूर्व, पूर्व, दक्षिण-पूर्व, दक्षिण, दक्षिण-पश्चिम, पश्चिम, उत्तर-पश्चिम (हर एक 45°)।',
+            'दाएँ मुड़ना = 90° घड़ी की दिशा में, बाएँ = 90° उल्टी दिशा में, उसी दिशा से जिधर आप मुँह किए हैं।',
+            'सीधी दूरी: √(पूर्व-पश्चिम² + उत्तर-दक्षिण²)।',
+            'सुबह परछाईं पश्चिम में, शाम को पूर्व में पड़ती है।',
+            'कुल पूर्व-पश्चिम और कुल उत्तर-दक्षिण दूरी अलग-अलग जोड़ते चलें।',
         ],
     },
 ]
