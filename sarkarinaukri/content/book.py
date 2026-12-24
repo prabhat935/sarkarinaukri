@@ -53,6 +53,7 @@ def contents(subjects):
                 'number': number, 'slug': t['slug'], 'name': t['name'], 'name_hi': t.get('name_hi', ''),
                 'subject': part['subject'], 'topic_url': subj['topic_url'],
                 'questions': len(t['questions']), 'examples': len(t.get('examples', [])),
+                'tutorial': t.get('tutorial', ''),
             })
         parts.append({**part, 'chapters': chapters, 'index_url': subj['index_url'],
                       'daily_url': subj['daily_url'],
@@ -74,4 +75,15 @@ def locate(subjects, subject, slug):
                 'prev': {**prev[1], 'part_title': prev[0]['title']} if prev else None,
                 'next': {**nxt[1], 'part_title': nxt[0]['title']} if nxt else None,
             }
+    return None
+
+
+def chapter_for_guide(subjects, guide_slug):
+    """The book chapter whose topic is taught by this guide, so the guide can send
+    readers on to the chapter's rules and practice questions. None if no chapter
+    uses the guide."""
+    for part in contents(subjects):
+        for ch in part['chapters']:
+            if ch['tutorial'] and ch['tutorial'] == guide_slug:
+                return {**ch, 'part': part}
     return None

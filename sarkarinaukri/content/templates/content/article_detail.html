@@ -105,6 +105,12 @@
     transition: box-shadow 0.2s;
 }
 .related-card:hover { box-shadow: 0 4px 12px rgba(0,0,0,0.12); }
+.guide-book-link { margin:28px 0 8px; padding:18px 20px; border:1px solid #c7d2fe; border-left:4px solid #3730a3; background:#f5f7ff; border-radius:8px; }
+.guide-book-link .gbl-kicker { font-size:12px; font-weight:700; letter-spacing:.03em; color:#3730a3; text-transform:uppercase; margin-bottom:6px; }
+.guide-book-link p { margin:0 0 12px; color:#334155; font-size:15px; line-height:1.6; }
+.guide-book-link .gbl-btn { display:inline-block; background:#3730a3; color:#fff; padding:9px 14px; border-radius:6px; font-weight:600; font-size:14px; text-decoration:none; margin:0 12px 6px 0; }
+.guide-book-link .gbl-btn:hover { background:#312e81; color:#fff; }
+.guide-book-link .gbl-alt { font-size:14px; color:#3730a3; }
 .related-card-title { font-size: 14px; font-weight: 600; color: #1e293b; line-height: 1.4; }
 .related-card-date { font-size: 12px; color: #94a3b8; margin-top: 6px; }
 .back-link { font-size: 14px; color: #3b82f6; text-decoration: none; }
@@ -200,6 +206,15 @@
                 <div class="article-body">
                     {{ content_html|safe }}
                 </div>
+
+                {% if book_chapter %}
+                <div class="guide-book-link">
+                    <div class="gbl-kicker"><i class="fas fa-book-open"></i> SSC Preparation Book &middot; Part {{ book_chapter.part.numeral }}, Chapter {{ book_chapter.number }}</div>
+                    <p>This guide explains the topic for all exams. The book chapter <b>{{ book_chapter.name }}</b> turns it into SSC CGL and CHSL practice: the rules to learn, shortcuts, common traps, worked examples and {{ book_chapter.questions }} questions with answers.</p>
+                    <a class="gbl-btn" href="{% url book_chapter.topic_url book_chapter.slug %}">Read Chapter {{ book_chapter.number }}: {{ book_chapter.name }} &rarr;</a>
+                    <a class="gbl-alt" href="{% url 'prep_book' %}">See all chapters</a>
+                </div>
+                {% endif %}
             </div>
 
             <div class="col-lg-4">

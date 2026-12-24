@@ -629,6 +629,8 @@ class ArticleDetailView(DetailView):
             category=self.object.category
         )[:3]
         context['content_html'] = unlink_unpublished_guides(self.object.content)
+        from .book import chapter_for_guide
+        context['book_chapter'] = chapter_for_guide(_book_subjects(), self.object.slug)
         return context
 
 
