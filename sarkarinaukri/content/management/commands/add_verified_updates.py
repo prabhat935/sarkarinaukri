@@ -1002,7 +1002,7 @@ RESULTS = [
         'category': 'bank',
         'exam_year': 2026,
         'result_date': datetime.date(2026, 12, 8),
-        'total_posts': 1035,
+        'total_posts': 1109,
         'result_pdf_link': 'https://www.ibps.in/index.php/specialist-officers-xvi/',
         'meta_description': (
             'IBPS SO mains result 2026 out (8 Dec): IT Officer, Agriculture Field Officer, Law, HR, Marketing, '
@@ -1040,6 +1040,10 @@ RESULTS = [
             '10. For example, Indian Bank has 180 Agricultural Field Officer posts and Bank of India 110 IT Officer '
             'posts. UCO Bank and Union Bank of India had not reported their numbers, so the final count can '
             'change.\n\n'
+            'Update, 24 December 2026: in a corrigendum IBPS raised the indicative vacancies to 1,109: Agricultural '
+            'Field Officer 436, IT Officer 376, Law Officer 125, Rajbhasha Adhikari 102 (including 8 from UCO Bank), '
+            'HR/Personnel Officer 60 and Marketing Officer 10. Union Bank of India has still not reported. '
+            'Provisional allotment will follow the actual vacancies the banks report.\n\n'
             'Before the interview, keep ready the documents the notification lists for your post and category. '
             'Age was counted on 1 July 2026 (20 to 30 years, with '
             'the usual relaxations), and certificates must match the details you filled in. Our document '
@@ -1133,7 +1137,7 @@ RESULTS = [
         'category': 'bank',
         'exam_year': 2026,
         'result_date': datetime.date(2026, 11, 20),
-        'total_posts': 7565,
+        'total_posts': 8302,
         'result_pdf_link': 'https://www.ibps.in/index.php/management-trainees-xvi/',
         'meta_description': (
             'IBPS PO/MT-XVI Mains result 2026 is out (20 Nov). How to check it, what the Personality Test and '
@@ -1147,6 +1151,12 @@ RESULTS = [
             'Maharashtra 1,100, Indian Bank 650, Indian Overseas Bank 550, Punjab National Bank 504, Bank of '
             'India 500, Central Bank of India 500, UCO Bank 200 and Punjab & Sind Bank 161. Union Bank of '
             'India had not reported its vacancies.\n\n'
+            'Update, 24 December 2026: in a corrigendum IBPS raised the indicative vacancies to 8,302: Bank of '
+            'Baroda 1,900, Canara Bank 1,500, Bank of Maharashtra 1,100, Punjab National Bank 1,046, Bank of India '
+            '695, Indian Bank 650, Indian Overseas Bank 550, Central Bank of India 500, UCO Bank 200 and Punjab & '
+            'Sind Bank 161 (SC 1,294, ST 645, OBC 2,295, EWS 827, unreserved 3,241). Union Bank of India has still '
+            'not reported. IBPS says these numbers are indicative and provisional allotment will follow the actual '
+            'vacancies the banks report; all other terms of the notification are unchanged.\n\n'
             'How to check: open the CRP PO/MTs-XVI page on ibps.in, click "Result Status of Online Main '
             'Examination for CRP-PO/MTs-XVI", and log in with your registration number or roll number and '
             'your password or date of birth. The page tells you whether you have been shortlisted. IBPS does '
@@ -1744,8 +1754,8 @@ RESULTS = [
         'total_posts': None,
         'result_pdf_link': 'https://bseh.org.in',
         'meta_description': (
-            'HTET 2026 is on 26-27 Dec. Duplicate applicants must reply by 18 Dec. Special HTET for in-service Haryana '
-            'govt teachers: 10 Jan 2027, apply 18-21 Dec.'
+            'HTET 2026 is on 26-27 Dec. Special HTET for in-service Haryana '
+            'govt teachers on 10 Jan 2027: applications reopened 25-26 Dec.'
         ),
         'description': (
             'The Board of School Education Haryana (BSEH), Bhiwani, conducts the Haryana Teacher Eligibility Test '
@@ -1762,6 +1772,9 @@ RESULTS = [
             'Education. The exam is on Sunday 10 January 2027. Apply online on bseh.org.in from 18 December to 21 '
             'December 2026 (11:59 pm). Details can be corrected online until 22 December 2026 (11:59 pm); no '
             'requests are accepted after that. Other candidates cannot apply for this special test.\n\n'
+            'Update, 24 December 2026 (circular 31): the Board has reopened applications for the Special HTET 2027. '
+            'Eligible teachers who missed the 21 December deadline can apply online from 25 December to 26 December '
+            '2026, until 11:59 pm. The exam date, Sunday 10 January 2027, is unchanged.\n\n'
             'What next: the Board will announce the admit cards for HTET 2026 on bseh.org.in before the exam. Check '
             'the information bulletin on the website for the levels, subjects and rules.'
         ),
@@ -1770,7 +1783,7 @@ RESULTS = [
             'तिथि: 26 दिसंबर (शनिवार) और 27 दिसंबर 2026 (रविवार)\n'
             'एक ही लेवल के लिए दो बार आवेदन करने वाले: सूची bseh.org.in पर; प्रोफार्मा 18 दिसंबर 2026 तक ई-मेल करें, नहीं तो दोनों आवेदन रद्द\n'
             'स्पेशल HTET 2027: केवल हरियाणा के सरकारी स्कूलों में कार्यरत शिक्षकों के लिए; परीक्षा 10 जनवरी 2027\n'
-            'स्पेशल HTET आवेदन: 18 से 21 दिसंबर 2026 (रात 11:59) तक; सुधार 22 दिसंबर 2026 तक\n'
+            'स्पेशल HTET आवेदन: फिर से खुले – 25 और 26 दिसंबर 2026 (रात 11:59 तक), सर्कुलर 31 दिनांक 24 दिसंबर 2026\n'
             'प्रवेश-पत्र: बोर्ड की वेबसाइट पर परीक्षा से पहले'
         ),
     },
@@ -2526,6 +2539,103 @@ RESULTS = [
             'समय: सुबह 10 से दोपहर 12 बजे\n'
             'सूचना: 23 दिसंबर 2026, परीक्षा नियंत्रक, upsssc.gov.in\n'
             'प्रवेश-पत्र: परीक्षा से पहले upsssc.gov.in पर'
+        ),
+    },
+    {
+        # Source: five UPSSSC notices dated 24.12.2026 on upsssc.gov.in (notice board), signed by the Controller of
+        # Examinations: provisional answer keys of the main exams of Advt 14 (20.12, Auditor/Asst Accountant), 09
+        # (20.12, Vidhan Bhawan Rakshak/Agnik), 17 (21.12, LEO), 18 (21.12, Vet Pharmacist), 20 (22.12, Computer
+        # Operator, Advocate General office) put up on 23.12.2026; objections online only, once, last date
+        # 30.12.2026; Advt 14 notice: Rs 100 per objection, PDF proof under 5 MB
+        'slug': 'upsssc-pet-2025-mains-answer-key-20-22-dec-2026',
+        'exam_name': 'UPSSSC Mains Answer Key 2026 (Auditor, LEO, Vet Pharmacist, Vidhan Bhawan Rakshak, Computer Operator)',
+        'organization': 'upsssc',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 24),
+        'total_posts': None,
+        'result_pdf_link': 'https://upsssc.gov.in/News.aspx?id=1',
+        'meta_description': (
+            'UPSSSC provisional answer keys for the 20-22 Dec main exams (Advt 09, 14, 17, 18, 20) are out. File '
+            'objections online by 30 Dec 2026.'
+        ),
+        'description': (
+            'The Uttar Pradesh Subordinate Services Selection Commission (UPSSSC), Lucknow, put up the provisional '
+            'answer keys of five main examinations of the PET-2025 cycle on its website on 23 December 2026, and '
+            'its notices of 24 December 2026 open the objection window. The exams covered:\n'
+            '- Auditor and Assistant Accountant, Advt 14-Exam/2026: held 20 December 2026, 10 am to 12 noon.\n'
+            '- Vidhan Bhawan Rakshak and Vidhan Bhawan Agnik / Agnirakshak, Advt 09-Exam/2026: held 20 December '
+            '2026.\n'
+            '- Livestock Extension Officer (Pashudhan Prasar Adhikari), Advt 17-Exam/2026: held 21 December 2026.\n'
+            '- Veterinary Pharmacist, Advt 18-Exam/2026: held 21 December 2026.\n'
+            '- Computer Operator, Office of the Advocate General, Advt 20-Exam/2026: held 22 December 2026.\n\n'
+            'How to object: each notice gives its own objection link. Log in with your registration number, roll '
+            'number, date of birth and the captcha, read the instructions, tick the box and continue. Pick the '
+            'question, choose the answer you think is right from the list, write your reason and upload one PDF '
+            'document as proof (under 5 MB). In the Auditor notice the fee is Rs 100 per objection, paid online, and '
+            'objections are saved only after "Final Submission"; you can then view and print an acknowledgement. '
+            'Nothing can be changed after payment.\n\n'
+            'Rules: objections are judged against the master set of questions, so the question numbers follow the '
+            'provisional key on the website. You can object only once, only online and only through the link given; '
+            'objections sent by post or any other way are not considered. The last date is 30 December 2026, after '
+            'which the facility closes on its own.\n\n'
+            'What next: the Commission reviews the objections, then publishes the final answer key and the result '
+            'on upsssc.gov.in.'
+        ),
+        'summary_hi': (
+            'उत्तर कुंजी: UPSSSC मुख्य परीक्षाएँ (PET-2025) – लेखा परीक्षक एवं सहायक लेखाकार (विज्ञापन 14), विधान भवन रक्षक/अग्निक (09), पशुधन प्रसार अधिकारी (17), वेटनरी फार्मासिस्ट (18), महाधिवक्ता कार्यालय कंप्यूटर ऑपरेटर (20)\n'
+            'परीक्षा: 20 से 22 दिसंबर 2026; अनंतिम उत्तर कुंजी 23 दिसंबर 2026 को वेबसाइट पर\n'
+            'आपत्ति: केवल ऑनलाइन, हर नोटिस में दिए लिंक से, केवल एक बार; प्रमाण के लिए 5 MB से कम की PDF\n'
+            'शुल्क: लेखा परीक्षक नोटिस में ₹100 प्रति आपत्ति\n'
+            'अंतिम तिथि: 30 दिसंबर 2026'
+        ),
+    },
+    {
+        # Source: four UPSSSC notices dated 24.12.2026 (upsssc.gov.in notice board), Controller of Examinations:
+        # main exam fee for shortlisted candidates - Advt 19 JE (Agriculture) mains 10.01.2027 10-12 (shortlist
+        # 17.12.2026); Advt 21 SIRD Senior Instructor cadre 10.01.2027 3-5 pm (shortlist 17.12.2026); Advt 22
+        # Sports Directorate 17.01.2027 3-5 pm (shortlist 23.12.2026); Advt 23 Regional Youth Welfare & PRD
+        # Officer and Vyayam Prashikshak 17.01.2027 10-12 (shortlist 23.12.2026); fee UR/OBC Rs 200, SC/ST Rs 80,
+        # PwD nil, via "Main Examination Fee Deposition"; admit card only after fee, date to be notified
+        'slug': 'upsssc-mains-exam-date-january-2027-fee',
+        'exam_name': 'UPSSSC Mains Exam Date January 2027: JE Agriculture, SIRD on 10 Jan; Sports, Youth Welfare on 17 Jan',
+        'organization': 'upsssc',
+        'category': 'state-psc',
+        'exam_year': 2027,
+        'result_date': datetime.date(2026, 12, 24),
+        'total_posts': None,
+        'result_pdf_link': 'https://upsssc.gov.in/News.aspx?id=1',
+        'meta_description': (
+            'UPSSSC main exams in January 2027: Advt 19 and 21 on 10 Jan, Advt 22 and 23 on 17 Jan. Pay the main '
+            'exam fee (Rs 200, SC/ST Rs 80) to get the admit card.'
+        ),
+        'description': (
+            'The Uttar Pradesh Subordinate Services Selection Commission (UPSSSC), Lucknow, has asked candidates '
+            'shortlisted for four main examinations of the PET-2025 cycle to pay the main exam fee, in notices '
+            'dated 24 December 2026. The exam dates were announced in the Commission\'s notification of 1 December '
+            '2026, and the shortlisting results came out on 17 and 23 December.\n\n'
+            'Exam schedule:\n'
+            '- Junior Engineer (Agriculture), Directorate of Agriculture, Advt 19-Exam/2026: Sunday 10 January '
+            '2027, 10 am to 12 noon (shortlist out 17 December 2026).\n'
+            '- State Institute of Rural Development (Senior Instructor cadre), Deendayal Upadhyay State Institute of '
+            'Rural Development, Lucknow, Advt 21-Exam/2026: 10 January 2027, 3 pm to 5 pm (shortlist out 17 '
+            'December 2026).\n'
+            '- Regional Youth Welfare and Pradeshik Vikas Dal Officer, and Vyayam Prashikshak (exercise '
+            'instructor), Advt 23-Exam/2026: Sunday 17 January 2027, 10 am to 12 noon (shortlist out 23 December '
+            '2026).\n'
+            '- Directorate of Sports, U.P., various posts, Advt 22-Exam/2026: 17 January 2027, 3 pm to 5 pm '
+            '(shortlist out 23 December 2026).\n\n'
+            'Main exam fee: Rs 200 for unreserved and OBC candidates and Rs 80 for SC and ST candidates, paid online; '
+            'candidates with disabilities pay nothing. Use the "Main Examination Fee Deposition" option on the '
+            'upsssc.gov.in home page and fill in the details asked for.\n\n'
+            'Admit card: you can download your admit card only after paying the main exam fee. The Commission will '
+            'announce the admit card date separately on its website.'
+        ),
+        'summary_hi': (
+            'परीक्षा: UPSSSC मुख्य परीक्षाएँ (PET-2025), जनवरी 2027\n'
+            'तिथियाँ: अवर अभियंता (कृषि), विज्ञापन 19 – 10 जनवरी, सुबह 10 से 12; राज्य ग्राम्य विकास संस्थान (ज्येष्ठ अनुदेशक), विज्ञापन 21 – 10 जनवरी, दोपहर 3 से 5; क्षेत्रीय युवा कल्याण एवं प्रादेशिक विकास दल अधिकारी व व्यायाम प्रशिक्षक, विज्ञापन 23 – 17 जनवरी, सुबह 10 से 12; खेल निदेशालय, विज्ञापन 22 – 17 जनवरी, दोपहर 3 से 5\n'
+            'मुख्य परीक्षा शुल्क: अनारक्षित व OBC ₹200, SC/ST ₹80, दिव्यांग निःशुल्क – होमपेज पर Main Examination Fee Deposition से\n'
+            'प्रवेश-पत्र: शुल्क जमा करने के बाद ही; तिथि आयोग अलग से बताएगा'
         ),
     },
 ]

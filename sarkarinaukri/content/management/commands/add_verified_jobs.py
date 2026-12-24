@@ -64,6 +64,85 @@ ORGANIZATIONS = [
 VERIFIED_JOBS = [
     {
         'source': (
+            'RCF Ltd Advertisement No. 10112026, Officer (Finance) E1 Grade for Trombay, Thal and area offices '
+            '(29-page detailed advertisement, from rcfltd.com/hrrecruitment/recruitment-1); online registration '
+            'through ibpsreg.ibps.in/rcffodec26'
+        ),
+        'slug': 'rcf-officer-finance-e1-10112026',
+        'watch_words': '10112026\nOfficer (Finance) E1',
+        'summary_hi': (
+            'पद: ऑफिसर (फाइनेंस) E1 ग्रेड, कुल 10 – UR 6, SC 1, OBC 2, EWS 1 (विज्ञापन 10112026)\n'
+            'योग्यता: CA या CMA; या वाणिज्य/लेखा/वित्त में स्नातक (B.Com, BMS, BAF, BBA) और वित्त विशेषज्ञता के साथ 2 वर्ष का MBA/MMS/PGDM (कम से कम 60%, SC 55%); M.Com मान्य नहीं\n'
+            'अनुभव: योग्यता के बाद लेखा-वित्त (ऑडिट, बजट, टैक्सेशन) में कम से कम 2 वर्ष का एग्ज़ीक्यूटिव अनुभव; SAP FICO का ज्ञान वांछनीय\n'
+            'अधिकतम आयु: UR/EWS 34, OBC 37, SC 39 वर्ष (विज्ञापन में कट-ऑफ तिथि 1 फरवरी 2025 छपी है)\n'
+            'वेतन: ₹40,000–1,40,000 (E1), शुरुआती कुल मासिक वेतन लगभग ₹83,880\n'
+            'चयन: ऑनलाइन टेस्ट (80%) और साक्षात्कार (20%)\n'
+            'शुल्क: ₹1,000 + GST; SC, ST, दिव्यांग, पूर्व सैनिक, महिलाएँ निःशुल्क\n'
+            'अंतिम तिथि: 9 जनवरी 2027, शाम 5 बजे (rcfltd.com)'
+        ),
+        'location': ('Administrative Building, Chembur', 'Mumbai', 'Maharashtra', '400074'),
+        'qualification': 'pg',
+        'title': 'RCF Officer Finance E1 Recruitment 2026 (10 Posts, Advt 10112026)',
+        'organization': 'rcf',
+        'category': 'engineering',
+        'vacancies': 10,
+        'application_start_date': datetime.date(2026, 12, 24),
+        'application_end_date': datetime.date(2027, 1, 9),
+        'exam_date': None,
+        'max_age': 34,
+        'min_age': None,
+        'salary_min': Decimal('40000'),
+        'salary_max': Decimal('140000'),
+        'application_fee': Decimal('1000'),
+        'application_link': 'https://www.rcfltd.com/hrrecruitment/recruitment-1',
+        'meta_description': (
+            'RCF Officer (Finance) E1 2026: 10 posts for CA, CMA or finance MBA with 2 years\' experience. Pay '
+            'Rs 40,000-1,40,000. Apply by 9 Jan 2027.'
+        ),
+        'eligibility': (
+            'Qualification, either of these:\n'
+            'A. CA or CMA (no minimum percentage).\n'
+            'B. A regular, full-time bachelor\'s degree in commerce, accounting or finance (B.Com, BMS, BAF or BBA), '
+            'and a two-year regular, full-time MBA, MMS, PGDBM or PGDM with specialisation in finance, or an '
+            'equivalent master\'s degree in finance, with at least 60 percent in the final year or the last two '
+            'semesters (55 percent for SC). M.Com is not accepted. If your mark sheet or certificate does not show '
+            'the finance specialisation, you need a letter from the college or university saying so. If you have a '
+            'CGPA, get the equivalent percentage from your university and enter it in the application.\n\n'
+            'Experience: at least 2 years after the qualification in an executive cadre handling accounts and '
+            'finance, including audit, budgeting or taxation. Training, internship and articleship do not count. '
+            'Knowledge of the SAP FICO module is desirable.\n\n'
+            'Upper age limit: 34 years for unreserved and EWS, 37 for OBC (non-creamy layer) and 39 for SC, with 5 '
+            'more years for children and family members of victims of the 1984 riots, and relaxation for candidates '
+            'with disabilities under government rules. The advertisement prints 1 February 2025 as the cut-off date '
+            'for qualification, age and experience; check rcfltd.com in case RCF corrects it.'
+        ),
+        'description': (
+            'Rashtriya Chemicals and Fertilizers Limited (RCF), a Navratna central public sector fertiliser and '
+            'chemicals company, will recruit 10 Officers (Finance) in the E1 grade under Advertisement No. 10112026, '
+            'for its Trombay (Mumbai) and Thal (Raigad) units and area offices across India. The posts: unreserved '
+            '6, SC 1, OBC (non-creamy layer) 2 and EWS 1. RCF may also keep a panel for vacancies that arise within '
+            'a year.\n\n'
+            'Pay: the E1 scale is Rs 40,000 to 1,40,000. RCF puts the gross monthly salary at the start at about Rs '
+            '83,880, including basic pay, variable dearness allowance, perks at 34 percent and HRA at the class A '
+            'city rate. Officers also get company accommodation (in the township at Thal, and at Trombay if '
+            'available), performance-related pay, free medical care for the family, gratuity, provident fund, a '
+            'pension scheme and insurance.\n\n'
+            'Selection: an online test and a personal interview.\n'
+            '- Online test: 100 questions in 90 minutes, in Hindi and English: 50 questions of 2 marks each on '
+            'your finance qualification and 50 of 1 mark each on general English, quantitative aptitude, reasoning '
+            'and general awareness, with negative marking for wrong answers. Centres are in Bhopal, Delhi NCR, '
+            'Lucknow, Hyderabad, Bengaluru, Chennai, Guwahati, Kolkata, Mumbai region and Nagpur. SC, ST and PwBD '
+            'candidates from outside the test city get their rail or bus fare refunded.\n'
+            '- Interview: about 7 candidates per post, chosen on the online test, after document checking.\n'
+            'The final merit list weights the online test 80 percent and the interview 20 percent.\n\n'
+            'Fee: Rs 1,000 plus bank charges and GST, paid online and not refunded. SC, ST, PwBD, ex-servicemen and '
+            'women candidates do not pay.\n\n'
+            'How to apply: online through the IBPS portal linked from rcfltd.com (HR, Recruitment) from 8 am on 24 '
+            'December 2026 to 5 pm on 9 January 2027.'
+        ),
+    },
+    {
+        'source': (
             'PSPCL CRA 319/2026, Recruitment of 450 vacancies of Clerk (30-page advertisement dated 23.12.2026), '
             'from pspcl.in'
         ),
