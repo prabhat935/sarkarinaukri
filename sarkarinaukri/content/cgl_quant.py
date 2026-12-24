@@ -55,9 +55,9 @@ SYLLABUS = [
         ('Graphs of linear equations', None, None, ''),
     ]),
     ('Geometry', [
-        ('Triangle and its various kinds of centres', None, 'geometry-trigonometry-government-exams-practice', ''),
-        ('Congruence and similarity of triangles', None, 'geometry-trigonometry-government-exams-practice', ''),
-        ('Circle: chords, tangents, angles subtended by chords, common tangents', None,
+        ('Triangle and its various kinds of centres', 'geometry', 'geometry-trigonometry-government-exams-practice', ''),
+        ('Congruence and similarity of triangles', 'geometry', 'geometry-trigonometry-government-exams-practice', ''),
+        ('Circle: chords, tangents, angles subtended by chords, common tangents', 'geometry',
          'geometry-trigonometry-government-exams-practice', ''),
     ]),
     ('Mensuration', [
@@ -66,9 +66,9 @@ SYLLABUS = [
          'mensuration-2d-3d-government-exams-practice', ''),
     ]),
     ('Trigonometry', [
-        ('Trigonometric ratios, degree and radian measures', None, 'geometry-trigonometry-government-exams-practice', ''),
-        ('Standard identities and complementary angles', None, 'geometry-trigonometry-government-exams-practice', ''),
-        ('Heights and distances', None, 'geometry-trigonometry-government-exams-practice', ''),
+        ('Trigonometric ratios, degree and radian measures', 'trigonometry', 'geometry-trigonometry-government-exams-practice', ''),
+        ('Standard identities and complementary angles', 'trigonometry', 'geometry-trigonometry-government-exams-practice', ''),
+        ('Heights and distances', 'trigonometry', 'geometry-trigonometry-government-exams-practice', ''),
     ]),
     ('Statistics and data', [
         ('Histogram, frequency polygon, bar diagram and pie chart', None, None, ''),
@@ -1067,6 +1067,203 @@ TOPICS = [
             'a³ + b³ = (a + b)³ − 3ab(a + b)।',
             'x + 1/x = k हो तो x² + 1/x² = k² − 2 और x³ + 1/x³ = k³ − 3k; x − 1/x = k हो तो x² + 1/x² = k² + 2।',
             'a + b + c = 0 हो तो a³ + b³ + c³ = 3abc।',
+        ],
+    },
+    {
+        'slug': 'geometry',
+        'name': 'Geometry',
+        'name_hi': 'ज्यामिति',
+        'tutorial': 'geometry-trigonometry-government-exams-practice',
+        'h1': 'SSC CGL Geometry Practice: Triangles, Centres, Circles and 12 Problems',
+        'title': 'SSC CGL Geometry: Rules and 12 Questions',
+        'meta': 'SSC CGL geometry practice: angles, polygons, triangle centres, similar triangles, circles and '
+                'tangents, with 12 questions and explanations.',
+        'why': 'Triangles and their centres, congruence and similarity, and circles with chords and tangents are '
+               'all named in the SSC CGL syllabus. Most questions need one fact and one line of working, so the '
+               'facts below are worth learning exactly.',
+        'must_know': [
+            'Angles of a triangle add to 180°. An exterior angle equals the sum of the two interior opposite angles.',
+            'Interior angles of an n-sided polygon add to (n − 2) × 180°. Each exterior angle of a regular polygon '
+            'is 360° ÷ n, and interior + exterior = 180°.',
+            'Pythagoras: in a right triangle, hypotenuse² = sum of squares of the other two sides. Common triplets: '
+            '3-4-5, 5-12-13, 8-15-17, 7-24-25.',
+            'Centroid divides each median in the ratio 2 : 1 from the vertex. In a right triangle the circumcentre '
+            'is the midpoint of the hypotenuse, so the circumradius is half the hypotenuse.',
+            'Equilateral triangle of side a: height = (√3/2)a, inradius = a ÷ (2√3), circumradius = a ÷ √3 '
+            '(twice the inradius).',
+            'Incentre I: ∠BIC = 90° + A/2. Circumcentre O (acute triangle): ∠BOC = 2A. Orthocentre H: ∠BHC = '
+            '180° − A.',
+            'Similar triangles: corresponding sides are in one ratio, and areas are in the square of that ratio.',
+            'Circles: the angle at the centre is twice the angle at the circumference on the same arc; the angle in '
+            'a semicircle is 90°; opposite angles of a cyclic quadrilateral add to 180°; a tangent is perpendicular '
+            'to the radius at the point of contact; the two tangents from an outside point are equal.',
+        ],
+        'shortcuts': [
+            'Tangent length from a point d away from the centre of a circle of radius r: √(d² − r²).',
+            'Basic proportionality: a line parallel to one side of a triangle cuts the other two sides in the same '
+            'ratio (AD/DB = AE/EC).',
+            'Number of diagonals of an n-sided polygon: n(n − 3) ÷ 2.',
+            'If an interior angle is given, find the exterior angle first (180° − interior), then n = 360° ÷ exterior.',
+        ],
+        'traps': [
+            'Using the side ratio for areas of similar triangles; areas need the ratio squared.',
+            'Mixing up the centres: 90° + A/2 is for the incentre, 2A for the circumcentre, 180° − A for the '
+            'orthocentre.',
+            'Taking the centroid as the midpoint of the median; it is two-thirds of the way from the vertex.',
+        ],
+        'examples': [
+            ('In triangle ABC, ∠A = 70° and I is the incentre. Find ∠BIC.',
+             ['For the incentre, ∠BIC = 90° + A/2.',
+              '90° + 35° = 125°.']),
+            ('Two similar triangles have areas 81 cm² and 144 cm². A side of the smaller triangle is 6 cm. Find '
+             'the matching side of the larger one.',
+             ['Ratio of areas 81 : 144, so ratio of sides = √81 : √144 = 9 : 12 = 3 : 4.',
+              'Matching side = 6 × 4/3 = 8 cm.']),
+        ],
+        'questions': [
+            {'id': 'gm01', 'q': 'Each interior angle of a regular polygon is 140°. How many sides does it have?',
+             'options': ['8', '9', '10', '12'], 'ans': 1,
+             'why': 'Exterior angle = 180° − 140° = 40°, so n = 360° ÷ 40° = 9.'},
+            {'id': 'gm02', 'q': 'The angles of a triangle are in the ratio 2 : 3 : 4. What is the largest angle?',
+             'options': ['80°', '60°', '90°', '100°'], 'ans': 0,
+             'why': '2 + 3 + 4 = 9 parts = 180°, so one part is 20° and the largest angle is 4 × 20° = 80°.'},
+            {'id': 'gm03', 'q': 'An exterior angle of a triangle is 115° and one of the interior opposite angles '
+                                'is 45°. What is the other interior opposite angle?',
+             'options': ['65°', '45°', '70°', '135°'], 'ans': 2,
+             'why': 'Exterior angle = sum of the two interior opposite angles, so the other is 115° − 45° = 70°.'},
+            {'id': 'gm04', 'q': 'The two shorter sides of a right triangle are 8 cm and 15 cm. What is its '
+                                'circumradius?',
+             'options': ['7.5 cm', '8 cm', '17 cm', '8.5 cm'], 'ans': 3,
+             'why': 'Hypotenuse = 17 cm (8-15-17). The circumradius of a right triangle is half the hypotenuse: '
+                    '8.5 cm.'},
+            {'id': 'gm05', 'q': 'How many diagonals does a decagon (10 sides) have?',
+             'options': ['35', '45', '40', '30'], 'ans': 0,
+             'why': 'n(n − 3) ÷ 2 = 10 × 7 ÷ 2 = 35.'},
+            {'id': 'gm06', 'q': 'What is the inradius of an equilateral triangle of side 6√3 cm?',
+             'options': ['6 cm', '2√3 cm', '3 cm', '3√3 cm'], 'ans': 2,
+             'why': 'Inradius = a ÷ (2√3) = 6√3 ÷ 2√3 = 3 cm. (The circumradius is twice this, 6 cm.)'},
+            {'id': 'gm07', 'q': 'G is the centroid of triangle ABC and the median AD is 12 cm. What is AG?',
+             'options': ['6 cm', '8 cm', '4 cm', '9 cm'], 'ans': 1,
+             'why': 'The centroid divides the median 2 : 1 from the vertex, so AG = 2/3 × 12 = 8 cm.'},
+            {'id': 'gm08', 'q': 'In an acute triangle ABC, ∠A = 50° and O is the circumcentre. What is ∠BOC?',
+             'options': ['130°', '115°', '25°', '100°'], 'ans': 3,
+             'why': 'The angle at the centre is twice the angle at the circumference: ∠BOC = 2 × 50° = 100°.'},
+            {'id': 'gm09', 'q': 'A point is 13 cm from the centre of a circle of radius 5 cm. What is the length of '
+                                'the tangent from the point to the circle?',
+             'options': ['12 cm', '8 cm', '18 cm', '√194 cm'], 'ans': 0,
+             'why': 'The tangent is perpendicular to the radius, so length = √(13² − 5²) = √144 = 12 cm.'},
+            {'id': 'gm10', 'q': 'ABCD is a cyclic quadrilateral with ∠A = 75°. What is ∠C?',
+             'options': ['75°', '105°', '115°', '95°'], 'ans': 1,
+             'why': 'Opposite angles of a cyclic quadrilateral add to 180°: ∠C = 180° − 75° = 105°.'},
+            {'id': 'gm11', 'q': 'In triangle ABC, D is on AB and E is on AC with DE parallel to BC. AD = 4 cm, '
+                                'DB = 6 cm and AE = 6 cm. What is EC?',
+             'options': ['4 cm', '6 cm', '9 cm', '10 cm'], 'ans': 2,
+             'why': 'AD/DB = AE/EC, so 4/6 = 6/EC and EC = 36 ÷ 4 = 9 cm.'},
+            {'id': 'gm12', 'q': 'The sides of two similar triangles are in the ratio 2 : 5. What is the ratio of '
+                                'their areas?',
+             'options': ['2 : 5', '4 : 10', '√2 : √5', '4 : 25'], 'ans': 3,
+             'why': 'Areas of similar triangles are in the square of the side ratio: 2² : 5² = 4 : 25.'},
+        ],
+        'summary_hi': [
+            'त्रिभुज के कोणों का योग 180°; बाहरी कोण = दो सम्मुख अंतः कोणों का योग।',
+            'n भुजा वाले बहुभुज के अंतः कोणों का योग (n − 2) × 180°; सम बहुभुज का प्रत्येक बाहरी कोण 360° ÷ n।',
+            'केन्द्रक माध्यिका को शीर्ष से 2 : 1 में बाँटता है; समकोण त्रिभुज में परिकेन्द्र कर्ण का मध्य बिंदु है।',
+            'अंतःकेन्द्र: ∠BIC = 90° + A/2; परिकेन्द्र: ∠BOC = 2A; लम्बकेन्द्र: ∠BHC = 180° − A।',
+            'समरूप त्रिभुजों के क्षेत्रफल भुजाओं के अनुपात के वर्ग में होते हैं।',
+            'केन्द्र पर कोण परिधि पर कोण का दोगुना; अर्धवृत्त में कोण 90°; चक्रीय चतुर्भुज के सम्मुख कोणों का योग 180°।',
+        ],
+    },
+    {
+        'slug': 'trigonometry',
+        'name': 'Trigonometry',
+        'name_hi': 'त्रिकोणमिति',
+        'tutorial': 'geometry-trigonometry-government-exams-practice',
+        'h1': 'SSC CGL Trigonometry Practice: Ratios, Identities, Heights and Distances',
+        'title': 'SSC CGL Trigonometry: Rules and 12 Questions',
+        'meta': 'SSC CGL trigonometry practice: ratios and standard values, identities, complementary angles, '
+                'radians, heights and distances, with 12 questions.',
+        'why': 'Trigonometric ratios, standard identities, complementary angles and heights and distances are in '
+               'the SSC CGL syllabus. A short table of values and three identities answer most of these questions.',
+        'must_know': [
+            'In a right triangle: sin θ = opposite ÷ hypotenuse, cos θ = adjacent ÷ hypotenuse, tan θ = opposite ÷ '
+            'adjacent. cosec, sec and cot are their reciprocals.',
+            'Standard values: sin 0°, 30°, 45°, 60°, 90° = 0, 1/2, 1/√2, √3/2, 1 (cos runs the same list backwards). '
+            'tan 30° = 1/√3, tan 45° = 1, tan 60° = √3.',
+            'Identities: sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = cosec²θ.',
+            'Complementary angles: sin(90° − θ) = cos θ, tan(90° − θ) = cot θ, sec(90° − θ) = cosec θ.',
+            'π radians = 180°, so π/6 = 30°, π/4 = 45°, π/3 = 60°. One radian is about 57.3°.',
+            'Heights and distances: tan(angle of elevation) = height ÷ horizontal distance. The angle of depression '
+            'from the top equals the angle of elevation from the ground (alternate angles).',
+        ],
+        'shortcuts': [
+            'If sec θ + tan θ = k, then sec θ − tan θ = 1/k, because their product is sec²θ − tan²θ = 1. The same '
+            'works for cosec θ + cot θ.',
+            'tan A × tan B = 1 whenever A + B = 90°, so long products like tan 1° × tan 2° × … × tan 89° equal 1.',
+            'At 45° the height equals the distance; at 60° the height is √3 times the distance; at 30° the distance '
+            'is √3 times the height.',
+        ],
+        'traps': [
+            'Reading sin²θ as sin(θ²); it means (sin θ)².',
+            'Using the complementary rule when the angles do not add to 90°.',
+            'Using the slant length (ladder, string) as the horizontal distance; draw the right triangle first.',
+        ],
+        'examples': [
+            ('If sec θ + tan θ = 3, find sec θ.',
+             ['sec θ − tan θ = 1/3, because the product of the two is 1.',
+              'Add the two equations: 2 sec θ = 3 + 1/3 = 10/3, so sec θ = 5/3.']),
+            ('From a point 40 m from the foot of a tower, the angle of elevation of the top is 60°. Find the height.',
+             ['tan 60° = height ÷ 40, and tan 60° = √3.',
+              'Height = 40√3 m, about 69.3 m.']),
+        ],
+        'questions': [
+            {'id': 'tg01', 'q': 'What is sin 30° + cos 60°?',
+             'options': ['1', '1/2', '√3', '0'], 'ans': 0,
+             'why': 'sin 30° = 1/2 and cos 60° = 1/2, so the sum is 1.'},
+            {'id': 'tg02', 'q': 'What is sin²25° + sin²65°?',
+             'options': ['0', '1', '2', '1/2'], 'ans': 1,
+             'why': 'sin 65° = cos 25° (complementary), so the sum is sin²25° + cos²25° = 1.'},
+            {'id': 'tg03', 'q': 'What is tan 20° × tan 70°?',
+             'options': ['0', '√3', '1', '1/√3'], 'ans': 2,
+             'why': 'tan 70° = cot 20°, and tan 20° × cot 20° = 1.'},
+            {'id': 'tg04', 'q': 'If sin θ = 3/5 and θ is acute, what is tan θ?',
+             'options': ['4/3', '3/5', '4/5', '3/4'], 'ans': 3,
+             'why': 'Opposite 3, hypotenuse 5, so adjacent 4 (3-4-5). tan θ = 3/4.'},
+            {'id': 'tg05', 'q': 'How many degrees is π/6 radians?',
+             'options': ['30°', '60°', '45°', '15°'], 'ans': 0,
+             'why': 'π radians = 180°, so π/6 = 180° ÷ 6 = 30°.'},
+            {'id': 'tg06', 'q': 'If cosec θ + cot θ = 4, what is cosec θ − cot θ?',
+             'options': ['4', '1/4', '3', '1/2'], 'ans': 1,
+             'why': '(cosec θ + cot θ)(cosec θ − cot θ) = cosec²θ − cot²θ = 1, so the answer is 1/4.'},
+            {'id': 'tg07', 'q': 'Simplify (1 + tan²θ) × cos²θ.',
+             'options': ['tan²θ', 'sin²θ', '1', 'sec²θ'], 'ans': 2,
+             'why': '1 + tan²θ = sec²θ, and sec²θ × cos²θ = 1.'},
+            {'id': 'tg08', 'q': 'A ladder makes an angle of 60° with the ground and its foot is 5 m from the wall. '
+                                'How long is the ladder?',
+             'options': ['5√3 m', '5 m', '10√3 m', '10 m'], 'ans': 3,
+             'why': 'cos 60° = 5 ÷ length, and cos 60° = 1/2, so the length is 10 m.'},
+            {'id': 'tg09', 'q': 'The shadow of a pole is equal to its height. What is the angle of elevation of the '
+                                'sun?',
+             'options': ['45°', '30°', '60°', '90°'], 'ans': 0,
+             'why': 'tan θ = height ÷ shadow = 1, so θ = 45°.'},
+            {'id': 'tg10', 'q': 'What is tan 60° × cot 30°?',
+             'options': ['1', '3', '√3', '1/3'], 'ans': 1,
+             'why': 'tan 60° = √3 and cot 30° = √3, so the product is 3.'},
+            {'id': 'tg11', 'q': 'What is 2 sin 30° cos 30°?',
+             'options': ['1/2', '1', '√3/2', '√3'], 'ans': 2,
+             'why': '2 × 1/2 × √3/2 = √3/2.'},
+            {'id': 'tg12', 'q': 'From the top of a 30 m building, the angle of depression of a car on the road is '
+                                '30°. How far is the car from the foot of the building?',
+             'options': ['30 m', '10√3 m', '15√3 m', '30√3 m'], 'ans': 3,
+             'why': 'The angle of elevation of the top from the car is also 30°. tan 30° = 30 ÷ distance, so '
+                    'distance = 30 ÷ (1/√3) = 30√3 m.'},
+        ],
+        'summary_hi': [
+            'sin = लम्ब/कर्ण, cos = आधार/कर्ण, tan = लम्ब/आधार; cosec, sec, cot इनके व्युत्क्रम हैं।',
+            'sin 0°, 30°, 45°, 60°, 90° = 0, 1/2, 1/√2, √3/2, 1; cos में यही क्रम उल्टा।',
+            'sin²θ + cos²θ = 1; 1 + tan²θ = sec²θ; 1 + cot²θ = cosec²θ।',
+            'sin(90° − θ) = cos θ; tan(90° − θ) = cot θ।',
+            'sec θ + tan θ = k हो तो sec θ − tan θ = 1/k।',
+            'उन्नयन कोण का tan = ऊँचाई ÷ क्षैतिज दूरी; अवनमन कोण = उन्नयन कोण।',
         ],
     },
 ]

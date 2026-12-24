@@ -156,6 +156,11 @@
     "name": "{{ article.author_name|escapejs }}",
     "url": "https://www.sarkarinaukriresult.online/about-authors/"
   },
+  "editor": {
+    "@type": "Person",
+    "name": "Prabhat Chaturvedi",
+    "url": "https://www.sarkarinaukriresult.online/about-authors/#editor"
+  },
   "publisher": {
     "@type": "Organization",
     "name": "Sarkari Naukri",
@@ -198,6 +203,7 @@
                     <span class="author-byline-label"><i class="fas fa-user-circle"></i> By:</span>
                     <a href="{% url 'about_authors' %}" class="author-byline-name">{{ article.author_name }}</a>
                     <div class="author-byline-creds">{{ article.author_credentials }}</div>
+                    <div class="author-byline-creds">Edited by <a href="{% url 'about_authors' %}#editor">Prabhat Chaturvedi</a></div>
                     <div style="color: #94a3b8; font-size: 12px; margin-top: 8px;">
                         <i class="fas fa-calendar-alt"></i> Last updated {{ article.updated_at|date:"d M Y" }}
                     </div>
