@@ -71,9 +71,9 @@ SYLLABUS = [
         ('Heights and distances', 'trigonometry', 'geometry-trigonometry-government-exams-practice', ''),
     ]),
     ('Statistics and data', [
-        ('Histogram, frequency polygon, bar diagram and pie chart', None, None, ''),
-        ('Mean, median, mode, standard deviation', None, None, 'Tier-II only'),
-        ('Simple probability', None, None, 'Tier-II only'),
+        ('Histogram, frequency polygon, bar diagram and pie chart', 'statistics', None, ''),
+        ('Mean, median, mode, standard deviation', 'statistics', None, 'Tier-II only'),
+        ('Simple probability', 'statistics', None, 'Tier-II only'),
     ]),
 ]
 
@@ -1264,6 +1264,108 @@ TOPICS = [
             'sin(90° − θ) = cos θ; tan(90° − θ) = cot θ।',
             'sec θ + tan θ = k हो तो sec θ − tan θ = 1/k।',
             'उन्नयन कोण का tan = ऊँचाई ÷ क्षैतिज दूरी; अवनमन कोण = उन्नयन कोण।',
+        ],
+    },
+    {
+        'slug': 'statistics',
+        'name': 'Statistics and Data Interpretation',
+        'name_hi': 'सांख्यिकी और आँकड़ों की व्याख्या',
+        'tutorial': '',
+        'h1': 'SSC CGL Statistics and Data Interpretation: Mean, Median, Pie Charts and Probability',
+        'title': 'SSC CGL Statistics and DI: Rules and 12 Questions',
+        'meta': 'SSC CGL statistics and data interpretation: mean, median, mode, standard deviation, pie charts, '
+                'tables and simple probability, with 12 questions.',
+        'why': 'The SSC CGL syllabus lists bar diagrams, pie charts and histograms, and Tier-II adds mean, median, '
+               'mode, standard deviation and simple probability. Data questions mostly test percentages and '
+               'averages on numbers read from a chart, so careful reading matters as much as speed.',
+        'must_know': [
+            'Mean = sum of values ÷ number of values. Adding k to every value adds k to the mean; multiplying every '
+            'value by k multiplies the mean by k.',
+            'Median: arrange the values in order first. With an odd count it is the middle value; with an even count '
+            'it is the average of the two middle values.',
+            'Mode is the value that occurs most often. For moderately skewed data: Mode = 3 × Median − 2 × Mean.',
+            'Range = largest − smallest. Standard deviation measures spread: adding a constant to every value does '
+            'not change it, and multiplying every value by k multiplies it by k. Variance = (standard deviation)².',
+            'Pie chart: sector angle = (part ÷ total) × 360°. So 1% of the total is 3.6°, and 10% is 36°.',
+            'Probability = favourable outcomes ÷ total outcomes, always between 0 and 1. P(not A) = 1 − P(A). One die '
+            'has 6 outcomes, two dice 36, two coins 4, and a pack of cards 52 (13 of each suit, 4 of each rank).',
+        ],
+        'shortcuts': [
+            'Corrected mean after a misread value: new mean = old mean + (correct value − wrong value) ÷ n.',
+            'When one value is added to a group: new value = new total − old total = (n + 1) × new mean − n × old mean.',
+            'Percentage change between two years in a table: (new − old) ÷ old × 100. Always divide by the earlier '
+            'year.',
+            '"At least one" probabilities are easier as 1 − P(none).',
+        ],
+        'traps': [
+            'Finding the median without sorting the values first.',
+            'Dividing by the later year (or the bigger number) in percentage change questions.',
+            'Counting (1, 2) and (2, 1) as the same outcome with two dice; they are two different outcomes out of 36.',
+        ],
+        'examples': [
+            ('The mean of 20 numbers is 35. Later it was found that 64 had been read as 46. Find the correct mean.',
+             ['The total was short by 64 − 46 = 18.',
+              'Correct mean = 35 + 18 ÷ 20 = 35 + 0.9 = 35.9.']),
+            ('A family spends 30% of a monthly budget of ₹1,20,000 on food. Find the food sector angle in a pie '
+             'chart and the amount spent on food.',
+             ['Angle = 30 × 3.6° = 108°.',
+              'Amount = 30% of 1,20,000 = ₹36,000.']),
+        ],
+        'questions': [
+            {'id': 'st01', 'q': 'What is the median of 7, 3, 9, 4, 12 and 5?',
+             'options': ['5', '6', '7', '6.5'], 'ans': 1,
+             'why': 'In order: 3, 4, 5, 7, 9, 12. Six values, so the median is the average of the 3rd and 4th: '
+                    '(5 + 7) ÷ 2 = 6.'},
+            {'id': 'st02', 'q': 'What is the mean of the first 10 natural numbers?',
+             'options': ['5.5', '5', '6', '10'], 'ans': 0,
+             'why': 'Sum = 10 × 11 ÷ 2 = 55, and 55 ÷ 10 = 5.5.'},
+            {'id': 'st03', 'q': 'The mean of 5 numbers is 24. When a sixth number is added, the mean becomes 25. '
+                                'What is the sixth number?',
+             'options': ['25', '26', '30', '31'], 'ans': 2,
+             'why': 'New total 6 × 25 = 150, old total 5 × 24 = 120, so the sixth number is 30.'},
+            {'id': 'st04', 'q': 'What is the mode of 2, 3, 3, 5, 7, 7, 7, 9?',
+             'options': ['3', '5', '9', '7'], 'ans': 3,
+             'why': '7 occurs three times, more than any other value.'},
+            {'id': 'st05', 'q': 'For a set of data the mean is 40 and the median is 42. Using the empirical '
+                                'relation, what is the mode?',
+             'options': ['46', '44', '38', '48'], 'ans': 0,
+             'why': 'Mode = 3 × Median − 2 × Mean = 126 − 80 = 46.'},
+            {'id': 'st06', 'q': 'The standard deviation of a set of values is 4. If 10 is added to every value, '
+                                'what is the new standard deviation?',
+             'options': ['14', '4', '40', '16'], 'ans': 1,
+             'why': 'Adding the same number to every value shifts the data but does not change its spread, so the '
+                    'standard deviation stays 4.'},
+            {'id': 'st07', 'q': 'In a pie chart, one sector has an angle of 72°. What percentage of the total does '
+                                'it show?',
+             'options': ['72%', '25%', '20%', '18%'], 'ans': 2,
+             'why': '72 ÷ 360 × 100 = 20%. (Or 72 ÷ 3.6 = 20.)'},
+            {'id': 'st08', 'q': 'A fair die is rolled once. What is the probability of getting a number greater '
+                                'than 4?',
+             'options': ['1/2', '2/3', '1/6', '1/3'], 'ans': 3,
+             'why': 'Favourable outcomes are 5 and 6: 2 out of 6 = 1/3.'},
+            {'id': 'st09', 'q': 'Two fair coins are tossed. What is the probability of getting at least one head?',
+             'options': ['3/4', '1/2', '1/4', '2/3'], 'ans': 0,
+             'why': 'P(no head) = P(TT) = 1/4, so P(at least one head) = 1 − 1/4 = 3/4.'},
+            {'id': 'st10', 'q': 'A table shows that a shop sold 250 units in 2024 and 300 units in 2025. What is the '
+                                'percentage increase?',
+             'options': ['50%', '20%', '16.67%', '25%'], 'ans': 1,
+             'why': '(300 − 250) ÷ 250 × 100 = 20%. Divide by the earlier year, not the later one (which gives '
+                    '16.67%).'},
+            {'id': 'st11', 'q': 'Two fair dice are thrown. What is the probability that the sum is 7?',
+             'options': ['1/12', '7/36', '1/6', '5/36'], 'ans': 2,
+             'why': 'Sum 7 comes from (1,6), (2,5), (3,4), (4,3), (5,2), (6,1): 6 out of 36 = 1/6.'},
+            {'id': 'st12', 'q': 'One card is drawn from a well-shuffled pack of 52. What is the probability that '
+                                'it is a king?',
+             'options': ['1/52', '1/4', '4/13', '1/13'], 'ans': 3,
+             'why': 'There are 4 kings: 4/52 = 1/13.'},
+        ],
+        'summary_hi': [
+            'माध्य = मानों का योग ÷ मानों की संख्या; हर मान में k जोड़ें तो माध्य भी k बढ़ता है।',
+            'माध्यिका निकालने से पहले मानों को क्रम में लगाएँ; सम संख्या हो तो बीच के दो मानों का औसत।',
+            'बहुलक = सबसे अधिक बार आने वाला मान; बहुलक = 3 × माध्यिका − 2 × माध्य।',
+            'हर मान में एक ही संख्या जोड़ने से मानक विचलन नहीं बदलता।',
+            'पाई चार्ट में कोण = (भाग ÷ कुल) × 360°; 1% = 3.6°।',
+            'प्रायिकता = अनुकूल परिणाम ÷ कुल परिणाम; P(A नहीं) = 1 − P(A)।',
         ],
     },
 ]
