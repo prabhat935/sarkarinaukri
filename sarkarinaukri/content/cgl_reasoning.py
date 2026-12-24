@@ -46,13 +46,13 @@ SYLLABUS = [
     ('Logic and inference', [
         ('Syllogistic reasoning and statement-conclusion', 'syllogism', 'syllogism-reasoning-practice', ''),
         ('Drawing inferences', 'syllogism', 'syllogism-reasoning-practice', ''),
-        ('Venn diagrams', None, None, ''),
+        ('Venn diagrams', 'venn-diagrams', None, ''),
         ('Critical thinking, judgment and decision making', None, None, ''),
     ]),
     ('Problem solving and relationships', [
         ('Relationship concepts (such as family relations)', 'blood-relations', 'blood-relations-reasoning-practice', ''),
         ('Arithmetical reasoning, problem solving and trends', None, None, ''),
-        ('Seating and ordering puzzles', None, 'seating-arrangement-puzzles-reasoning-practice', ''),
+        ('Seating and ordering puzzles', 'seating-ranking', 'seating-arrangement-puzzles-reasoning-practice', ''),
     ]),
     ('Visual and spatial', [
         ('Space orientation and space visualisation', 'direction-sense', 'direction-sense-reasoning-practice', ''),
@@ -669,6 +669,219 @@ TOPICS = [
             'सीधी दूरी: √(पूर्व-पश्चिम² + उत्तर-दक्षिण²)।',
             'सुबह परछाईं पश्चिम में, शाम को पूर्व में पड़ती है।',
             'कुल पूर्व-पश्चिम और कुल उत्तर-दक्षिण दूरी अलग-अलग जोड़ते चलें।',
+        ],
+    },
+    {
+        'slug': 'seating-ranking',
+        'name': 'Seating Arrangement and Ranking',
+        'name_hi': 'बैठक व्यवस्था और क्रम',
+        'tutorial': 'seating-arrangement-puzzles-reasoning-practice',
+        'h1': 'SSC CGL Seating Arrangement and Ranking: Rows, Circles, Order and 12 Puzzles',
+        'title': 'SSC CGL Seating and Ranking: Rules and 12 Questions',
+        'meta': 'SSC CGL seating arrangement and ranking practice: linear rows, circular tables, rank from both '
+                'ends, ordering by height, with 12 questions.',
+        'why': 'Seating and ordering puzzles are named in the SSC CGL reasoning syllabus, and ranking questions '
+               'appear in almost every shift. Both reward one habit: draw the positions before reading the next '
+               'clue.',
+        'must_know': [
+            'In a row facing north, left and right are your own left and right as you look at the page. If the row '
+            'faces south, they are reversed.',
+            'Around a table facing the centre, a person\'s left is the clockwise direction and right is '
+            'anticlockwise. If everyone faces outward, this is reversed.',
+            'Rank from the top + rank from the bottom − 1 = total. The same holds for position from the left and '
+            'from the right.',
+            'In a circle of n people equally spaced, the person opposite is n/2 places away (only when n is even).',
+            'Solve with the definite clues first (ends, middle, "immediately next to"), then neighbours, then '
+            '"not" clues to settle what is left.',
+        ],
+        'shortcuts': [
+            'Total in a row = position from left + position from right − 1.',
+            'A is p-th from the left and B is q-th from the right in a row of n. If they do not cross, the number '
+            'between them is n − p − q. If they cross (p + q > n), it is p + q − n − 2.',
+            'Position from the other end = total − position + 1.',
+            'In ordering puzzles (taller, heavier, richer), write the chain with ">" signs as you read each clue.',
+        ],
+        'traps': [
+            'Forgetting to flip left and right when people face south or face away from the centre.',
+            'Reading "second to the left" as "immediately to the left".',
+            'Adding instead of subtracting 1 when finding the total from two ranks.',
+        ],
+        'examples': [
+            ('Rohan is 14th from the top and 23rd from the bottom in his class. How many students are there?',
+             ['Total = 14 + 23 − 1, because Rohan is counted in both ranks.',
+              'Total = 36 students.']),
+            ('P, Q, R, S and T sit in a row facing north. Q is at the left end and R is immediately to the right of '
+             'Q. T is at the right end and S is immediately to the left of T. Who sits in the middle?',
+             ['Number the seats 1 to 5 from the left. Q = 1, R = 2, T = 5, S = 4.',
+              'The only seat left is 3, so P sits in the middle.']),
+        ],
+        'questions': [
+            {'id': 'sa01', 'q': 'In a class of 40 students, Meena is 15th from the top. What is her rank from the '
+                                'bottom?',
+             'options': ['25', '26', '24', '27'], 'ans': 1,
+             'why': 'Rank from bottom = 40 − 15 + 1 = 26.'},
+            {'id': 'sa02', 'q': 'Ravi is 9th from the left and 12th from the right in a row. How many people are in '
+                                'the row?',
+             'options': ['20', '21', '19', '22'], 'ans': 0,
+             'why': '9 + 12 − 1 = 20.'},
+            {'id': 'sa03', 'q': 'In a row of 30 children, A is 8th from the left and B is 10th from the right, and A '
+                                'is to the left of B. How many children are between them?',
+             'options': ['10', '11', '12', '13'], 'ans': 2,
+             'why': 'They do not cross, so between = 30 − 8 − 10 = 12.'},
+            {'id': 'sa04', 'q': 'In a row of 20, A is 12th from the left and B is 11th from the right. How many '
+                                'people are between A and B?',
+             'options': ['3', '2', '0', '1'], 'ans': 3,
+             'why': 'B is 20 − 11 + 1 = 10th from the left. Between positions 10 and 12 there is one person '
+                    '(also 12 + 11 − 20 − 2 = 1).'},
+            {'id': 'sa05', 'q': 'A, B, C, D, E and F sit around a round table, equally spaced and facing the centre. '
+                                'A is opposite D. B is immediately to the left of A. C is opposite B. E is '
+                                'immediately to the right of D. Who is opposite E?',
+             'options': ['F', 'A', 'C', 'B'], 'ans': 0,
+             'why': 'Number the seats 1 to 6 clockwise and put A at seat 1, so D is at seat 4. Left is clockwise, '
+                    'so B is at seat 2 and C, opposite B, is at seat 5. Right is anticlockwise, so E is at seat 3. F '
+                    'takes seat 6, which is opposite seat 3: F is opposite E.'},
+            {'id': 'sa06', 'q': 'In a row facing north, X is third to the left of Y. If everyone turns to face south, '
+                                'where is X with respect to Y?',
+             'options': ['Third to the left', 'Third to the right', 'Fourth to the right', 'Second to the left'],
+             'ans': 1,
+             'why': 'Nobody moves, but facing the other way swaps left and right: X is now third to the right of Y.'},
+            {'id': 'sa07', 'q': 'Ten people numbered 1 to 10 sit clockwise around a round table, equally spaced. '
+                                'Who sits opposite person 3?',
+             'options': ['7', '9', '8', '6'], 'ans': 2,
+             'why': 'Opposite is 10 ÷ 2 = 5 places away: 3 + 5 = 8.'},
+            {'id': 'sa08', 'q': 'A is taller than B, B is taller than C, D is taller than A, and E is shorter than C. '
+                                'Who is in the middle by height?',
+             'options': ['A', 'C', 'D', 'B'], 'ans': 3,
+             'why': 'The chain is D > A > B > C > E, so B is third of five.'},
+            {'id': 'sa09', 'q': 'In a queue, Amit is 10th from the front and Sunil is 25th from the back. Amit is '
+                                'ahead of Sunil and there are 8 people between them. How many are in the queue?',
+             'options': ['43', '42', '44', '41'], 'ans': 0,
+             'why': '10 (up to Amit) + 8 (between) + 25 (Sunil to the back) = 43.'},
+            {'id': 'sa10', 'q': 'P, Q, R, S and T sit in a row facing north. R is in the middle, P is immediately to '
+                                'the left of R, and T is at the right end. Q is not at either end. Who is at the '
+                                'left end?',
+             'options': ['Q', 'S', 'P', 'T'], 'ans': 1,
+             'why': 'Seats 1–5 from the left: R = 3, P = 2, T = 5. Q and S take seats 1 and 4; Q is not at an end, '
+                    'so Q = 4 and S = 1.'},
+            {'id': 'sa11', 'q': 'Arun is 16th from the left in a row of 40. What is his position from the right?',
+             'options': ['24', '26', '25', '23'], 'ans': 2,
+             'why': '40 − 16 + 1 = 25.'},
+            {'id': 'sa12', 'q': 'A, B, C, D, E and F sit around a round table facing the centre. B is immediately to '
+                                'the left of A, and C is immediately to the left of B. Who is second to the left of '
+                                'A?',
+             'options': ['B', 'E', 'D', 'C'], 'ans': 3,
+             'why': 'One place to the left of A is B, and one more place in the same direction is C.'},
+        ],
+        'summary_hi': [
+            'उत्तर की ओर मुख वाली पंक्ति में बायाँ-दायाँ आपका अपना; दक्षिण की ओर मुख हो तो उल्टा।',
+            'केन्द्र की ओर मुख करके गोल मेज़ पर बायाँ = दक्षिणावर्त (clockwise), दायाँ = वामावर्त।',
+            'ऊपर से क्रम + नीचे से क्रम − 1 = कुल संख्या।',
+            'n लोगों के गोले में आमने-सामने वाला n/2 स्थान दूर होता है।',
+            'पहले निश्चित संकेत (छोर, बीच, ठीक बगल में), फिर पड़ोसी, अंत में "नहीं" वाले संकेत।',
+        ],
+    },
+    {
+        'slug': 'venn-diagrams',
+        'name': 'Venn Diagrams',
+        'name_hi': 'वेन आरेख',
+        'tutorial': '',
+        'h1': 'SSC CGL Venn Diagrams: Logical Diagrams, Set Counting and 12 Questions',
+        'title': 'SSC CGL Venn Diagrams: Rules and 12 Questions',
+        'meta': 'SSC CGL Venn diagram practice: choosing the right diagram for three classes, counting with two '
+                'and three sets, "only" and "neither", with 12 questions.',
+        'why': 'Venn diagrams are a named topic in the SSC CGL reasoning syllabus. Questions either ask which '
+               'diagram shows how three classes are related, or ask you to count people in a region of two or '
+               'three overlapping sets.',
+        'must_know': [
+            'Three ways two classes can relate: one inside the other (all dogs are animals), overlapping (some '
+            'doctors are women), or separate (no cat is a fish).',
+            'For two sets: n(A or B) = n(A) + n(B) − n(A and B).',
+            'Only A = n(A) − n(A and B). Neither = total − n(A or B).',
+            'For three sets: n(A or B or C) = A + B + C − (A and B) − (B and C) − (C and A) + (A and B and C).',
+            'In a region question, a region belongs to every shape it is inside and to none of the shapes it is '
+            'outside. Read each shape\'s label before you count.',
+        ],
+        'shortcuts': [
+            'Exactly one of two = n(A) + n(B) − 2 × n(A and B).',
+            'Fill a three-set diagram from the centre outward: the "all three" region first, then the pairs, then '
+            'the "only" regions.',
+            'For the logical diagram, test each pair of classes separately (inside, overlap or separate), then pick '
+            'the figure that matches all three pairs.',
+        ],
+        'traps': [
+            'Adding the two sets without subtracting the overlap, which counts the overlap twice.',
+            'Answering "A" when the question asks for "only A".',
+            'Choosing overlapping circles for "all X are Y"; that needs one circle inside the other.',
+        ],
+        'examples': [
+            ('In a group of 60 people, 35 like tea, 30 like coffee and 12 like both. How many like neither?',
+             ['Tea or coffee = 35 + 30 − 12 = 53.',
+              'Neither = 60 − 53 = 7.']),
+            ('Which diagram best shows Mothers, Women and Doctors?',
+             ['Every mother is a woman, so Mothers sits inside Women.',
+              'Some women and some mothers are doctors, and some doctors are men, so Doctors overlaps both.']),
+        ],
+        'questions': [
+            {'id': 'vd01', 'q': 'In a class of 50, 30 play cricket, 25 play football and 10 play both. How many '
+                                'play at least one of the two?',
+             'options': ['55', '45', '40', '35'], 'ans': 1,
+             'why': '30 + 25 − 10 = 45.'},
+            {'id': 'vd02', 'q': 'Of 80 people, 45 read a Hindi newspaper, 40 read an English one and 15 read both. '
+                                'How many read neither?',
+             'options': ['10', '15', '5', '20'], 'ans': 0,
+             'why': 'At least one = 45 + 40 − 15 = 70, so neither = 80 − 70 = 10.'},
+            {'id': 'vd03', 'q': 'Of 100 students, 60 passed Maths, 50 passed Science and 30 passed both. How many '
+                                'passed only Maths?',
+             'options': ['60', '20', '30', '40'], 'ans': 2,
+             'why': 'Only Maths = 60 − 30 = 30.'},
+            {'id': 'vd04', 'q': 'Which diagram best shows Animals, Dogs and Cats?',
+             'options': ['Three overlapping circles', 'Three separate circles',
+                         'One circle inside another inside a third', 'Two separate circles inside a larger circle'],
+             'ans': 3,
+             'why': 'Dogs and cats are both animals but no dog is a cat: two separate circles inside Animals.'},
+            {'id': 'vd05', 'q': 'Which diagram best shows Indians, Doctors and Women?',
+             'options': ['Three overlapping circles', 'Two separate circles inside a larger circle',
+                         'Three separate circles', 'One circle inside another inside a third'], 'ans': 0,
+             'why': 'Some Indians are doctors, some are women, some doctors are women, and each class has members '
+                    'outside the others: three overlapping circles.'},
+            {'id': 'vd06', 'q': 'Which diagram best shows India, Rajasthan and Jaipur?',
+             'options': ['Three separate circles', 'One circle inside another inside a third',
+                         'Three overlapping circles', 'Two overlapping circles inside a larger circle'], 'ans': 1,
+             'why': 'Jaipur is in Rajasthan, which is in India: one circle inside another inside a third.'},
+            {'id': 'vd07', 'q': '40 people like tea, 35 like coffee and 15 like both. How many like exactly one of '
+                                'the two?',
+             'options': ['60', '75', '45', '30'], 'ans': 2,
+             'why': 'Exactly one = 40 + 35 − 2 × 15 = 45. (Only tea 25 + only coffee 20.)'},
+            {'id': 'vd08', 'q': 'Which diagram best shows Fish, Birds and Trees?',
+             'options': ['Three overlapping circles', 'One circle inside another inside a third',
+                         'Two separate circles inside a larger circle', 'Three separate circles'], 'ans': 3,
+             'why': 'No member of any one class belongs to another: three separate circles.'},
+            {'id': 'vd09', 'q': 'In a survey of 100 people, 50 like A, 40 like B and 30 like C; 15 like A and B, 10 '
+                                'like B and C, 12 like C and A, and 5 like all three. How many like none of them?',
+             'options': ['12', '88', '7', '17'], 'ans': 0,
+             'why': 'At least one = 50 + 40 + 30 − 15 − 10 − 12 + 5 = 88, so none = 100 − 88 = 12.'},
+            {'id': 'vd10', 'q': '70 people speak Hindi or English or both. 50 speak Hindi and 35 speak English. How '
+                                'many speak both?',
+             'options': ['20', '15', '10', '25'], 'ans': 1,
+             'why': '70 = 50 + 35 − both, so both = 15.'},
+            {'id': 'vd11', 'q': 'Which diagram best shows the Sun, Planets and the Earth?',
+             'options': ['Three separate circles', 'Three overlapping circles',
+                         'One circle inside another, and a separate third circle',
+                         'One circle inside another inside a third'], 'ans': 2,
+             'why': 'The Earth is a planet (one circle inside another). The Sun is a star, not a planet, so it is '
+                    'a separate circle.'},
+            {'id': 'vd12', 'q': 'In a group, 25 people can only swim, 15 can only cycle, 10 can do both and 5 can do '
+                                'neither. How many are in the group?',
+             'options': ['50', '40', '45', '55'], 'ans': 3,
+             'why': '25 + 15 + 10 + 5 = 55. The "only" figures already exclude the overlap, so just add the four '
+                    'regions.'},
+        ],
+        'summary_hi': [
+            'दो वर्गों के तीन संबंध: एक दूसरे के अंदर, आंशिक रूप से साझा, या पूरी तरह अलग।',
+            'n(A या B) = n(A) + n(B) − n(A और B)।',
+            'केवल A = n(A) − n(A और B); कोई नहीं = कुल − n(A या B)।',
+            'ठीक एक = n(A) + n(B) − 2 × n(A और B)।',
+            'तीन समुच्चय: A + B + C − (AB) − (BC) − (CA) + (ABC)।',
         ],
     },
 ]
