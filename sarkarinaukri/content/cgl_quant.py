@@ -46,7 +46,7 @@ SYLLABUS = [
         ('Discount', 'profit-loss-discount', 'profit-loss-discount-government-exams-practice', ''),
         ('Partnership business', 'ratio-proportion', 'ratio-proportion-government-exams-practice', ''),
         ('Mixture and alligation', None, 'mixture-alligation-government-exams-practice', ''),
-        ('Time and distance', None, 'time-speed-distance-government-exams-practice', ''),
+        ('Time and distance', 'time-distance', 'time-speed-distance-government-exams-practice', ''),
         ('Time and work', 'time-work', 'time-and-work-government-exams-practice', ''),
     ]),
     ('Algebra', [
@@ -61,8 +61,8 @@ SYLLABUS = [
          'geometry-trigonometry-government-exams-practice', ''),
     ]),
     ('Mensuration', [
-        ('Triangle, quadrilaterals, regular polygons, circle', None, 'mensuration-2d-3d-government-exams-practice', ''),
-        ('Prism, cone, cylinder, sphere, hemisphere, cuboid, pyramid', None,
+        ('Triangle, quadrilaterals, regular polygons, circle', 'mensuration', 'mensuration-2d-3d-government-exams-practice', ''),
+        ('Prism, cone, cylinder, sphere, hemisphere, cuboid, pyramid', 'mensuration',
          'mensuration-2d-3d-government-exams-practice', ''),
     ]),
     ('Trigonometry', [
@@ -688,6 +688,207 @@ TOPICS = [
             'LCM विधि: पूरा काम = दिनों का LCM, फिर हर व्यक्ति की रोज़ की इकाइयाँ निकालें।',
             'M₁D₁H₁ ÷ W₁ = M₂D₂H₂ ÷ W₂ (आदमी × दिन × घंटे)।',
             'भरने वाला नल जोड़ें, खाली करने वाला नल या रिसाव घटाएं।',
+        ],
+    },
+    {
+        'slug': 'time-distance',
+        'name': 'Speed, Time and Distance',
+        'name_hi': 'चाल, समय और दूरी',
+        'tutorial': 'time-speed-distance-government-exams-practice',
+        'h1': 'SSC CGL Speed, Time and Distance Practice: Trains, Boats and 12 Questions',
+        'title': 'SSC CGL Speed, Time and Distance: 12 Practice Questions',
+        'meta': 'SSC CGL speed, time and distance practice: unit conversion, average speed, trains, boats and '
+                'streams, relative speed, and 12 questions with explanations.',
+        'why': 'Time and distance is listed under Arithmetic in the SSC CGL syllabus, and trains and boats are '
+               'just two forms of it. One formula, one unit check and the idea of relative speed solve almost '
+               'every question.',
+        'must_know': [
+            'Speed = distance ÷ time, so distance = speed × time and time = distance ÷ speed.',
+            'To change km/h into m/s multiply by 5/18; to change m/s into km/h multiply by 18/5. So 72 km/h = '
+            '20 m/s.',
+            'A train passing a pole or a person covers its own length. Passing a platform, bridge or another '
+            'train, it covers its own length plus the other length.',
+            'Relative speed: add the speeds when two bodies move towards each other (opposite directions); '
+            'subtract them when they move the same way.',
+            'Boats: downstream speed = boat + stream, upstream speed = boat − stream. So boat speed = (down + up) '
+            '÷ 2 and stream speed = (down − up) ÷ 2.',
+        ],
+        'shortcuts': [
+            'For the same distance at x and y km/h, the average speed is 2xy ÷ (x + y), not (x + y) ÷ 2.',
+            'For a fixed distance, time is in the inverse ratio of speed: speeds 3 : 4 mean times 4 : 3.',
+            'If you travel at a/b of your usual speed, you take b/a of your usual time. The extra time is '
+            '(b/a − 1) of the usual time, which gives the usual time at once.',
+        ],
+        'traps': [
+            'Taking the simple average of two speeds. 30 and 20 km/h over equal distances average 24 km/h, '
+            'not 25.',
+            'Mixing units: a speed in km/h with a length in metres. Convert first.',
+            'Adding speeds when both move in the same direction, as in a chase. There you subtract.',
+            'Leaving out the train\'s own length when it crosses a platform or a bridge.',
+        ],
+        'examples': [
+            ('A train 300 m long runs at 90 km/h. How long will it take to cross a bridge 200 m long?',
+             ['Speed = 90 × 5/18 = 25 m/s.',
+              'Distance = train + bridge = 300 + 200 = 500 m.',
+              'Time = 500 ÷ 25 = 20 seconds.']),
+            ('A cyclist rides to a village at 30 km/h and returns along the same road at 20 km/h. What is the '
+             'average speed for the whole trip?',
+             ['The two distances are equal, so use 2xy ÷ (x + y).',
+              '2 × 30 × 20 ÷ (30 + 20) = 1,200 ÷ 50 = 24 km/h.',
+              'Check with 60 km each way: 2 hours + 3 hours = 5 hours for 120 km, which is 24 km/h.']),
+        ],
+        'questions': [
+            {'id': 'sd01', 'q': 'A car covers 270 km in 4 hours 30 minutes. What is its speed?',
+             'options': ['60 km/h', '54 km/h', '65 km/h', '45 km/h'], 'ans': 0,
+             'why': '4 hours 30 minutes = 4.5 hours, and 270 ÷ 4.5 = 60 km/h.'},
+            {'id': 'sd02', 'q': 'What is 54 km/h in metres per second?',
+             'options': ['12 m/s', '15 m/s', '18 m/s', '20 m/s'], 'ans': 1,
+             'why': '54 × 5/18 = 15 m/s.'},
+            {'id': 'sd03', 'q': 'A train 240 m long runs at 72 km/h. How long does it take to pass a signal pole?',
+             'options': ['10 seconds', '15 seconds', '12 seconds', '20 seconds'], 'ans': 2,
+             'why': '72 km/h = 20 m/s. Passing a pole the train covers its own length: 240 ÷ 20 = 12 seconds.'},
+            {'id': 'sd04', 'q': 'A train 150 m long runs at 54 km/h. How long will it take to cross a platform '
+                                '300 m long?',
+             'options': ['20 seconds', '25 seconds', '45 seconds', '30 seconds'], 'ans': 3,
+             'why': '54 km/h = 15 m/s. Distance = 150 + 300 = 450 m, so time = 450 ÷ 15 = 30 seconds.'},
+            {'id': 'sd05', 'q': 'A man drives from A to B at 40 km/h and comes back by the same road at 60 km/h. '
+                                'What is his average speed for the whole journey?',
+             'options': ['48 km/h', '50 km/h', '45 km/h', '52 km/h'], 'ans': 0,
+             'why': 'Equal distances: 2 × 40 × 60 ÷ (40 + 60) = 4,800 ÷ 100 = 48 km/h.'},
+            {'id': 'sd06', 'q': 'Two trains 120 m and 180 m long run on parallel tracks in opposite directions at '
+                                '50 km/h and 40 km/h. How long do they take to cross each other?',
+             'options': ['10 seconds', '12 seconds', '15 seconds', '18 seconds'], 'ans': 1,
+             'why': 'Opposite directions, so add: 90 km/h = 25 m/s. Distance = 120 + 180 = 300 m, and '
+                    '300 ÷ 25 = 12 seconds.'},
+            {'id': 'sd07', 'q': 'A boat moves at 15 km/h in still water and the stream flows at 3 km/h. How long will '
+                                'the boat take to go 36 km downstream?',
+             'options': ['3 hours', '2.4 hours', '2 hours', '1.5 hours'], 'ans': 2,
+             'why': 'Downstream speed = 15 + 3 = 18 km/h, so 36 ÷ 18 = 2 hours.'},
+            {'id': 'sd08', 'q': 'Walking at 3/4 of his usual speed, a man reaches his office 20 minutes late. What is '
+                                'his usual time for the walk?',
+             'options': ['40 minutes', '80 minutes', '45 minutes', '60 minutes'], 'ans': 3,
+             'why': 'At 3/4 of the speed he takes 4/3 of the usual time. The extra 1/3 of the usual time is 20 '
+                    'minutes, so the usual time is 60 minutes.'},
+            {'id': 'sd09', 'q': 'A policeman sees a thief 200 m ahead. The thief runs at 10 km/h and the policeman '
+                                'chases at 12 km/h. How long will the policeman take to catch him?',
+             'options': ['6 minutes', '10 minutes', '5 minutes', '12 minutes'], 'ans': 0,
+             'why': 'Same direction, so subtract: 2 km/h. The gap is 0.2 km, and 0.2 ÷ 2 = 0.1 hour = '
+                    '6 minutes.'},
+            {'id': 'sd10', 'q': 'A boat goes 24 km downstream in 2 hours and comes back the same distance upstream in '
+                                '3 hours. What is the speed of the stream?',
+             'options': ['4 km/h', '2 km/h', '3 km/h', '1 km/h'], 'ans': 1,
+             'why': 'Downstream 24 ÷ 2 = 12 km/h, upstream 24 ÷ 3 = 8 km/h. Stream = (12 − 8) ÷ 2 = 2 km/h.'},
+            {'id': 'sd11', 'q': 'Two towns are 300 km apart. Two cars leave them at the same time and drive towards '
+                                'each other at 70 km/h and 80 km/h. After how long do they meet?',
+             'options': ['2.5 hours', '1.5 hours', '2 hours', '3 hours'], 'ans': 2,
+             'why': 'Towards each other, so add: 150 km/h. Time = 300 ÷ 150 = 2 hours.'},
+            {'id': 'sd12', 'q': 'A train passes a pole in 15 seconds and a platform 100 m long in 25 seconds. How long '
+                                'is the train?',
+             'options': ['120 m', '200 m', '100 m', '150 m'], 'ans': 3,
+             'why': 'The extra 10 seconds are spent covering the 100 m platform, so the speed is 10 m/s. The train '
+                    'is 10 × 15 = 150 m long.'},
+        ],
+        'summary_hi': [
+            'चाल = दूरी ÷ समय; km/h को m/s में बदलने के लिए 5/18 से गुणा करें (72 km/h = 20 m/s)।',
+            'खंभे को पार करते समय ट्रेन अपनी लंबाई तय करती है; प्लेटफॉर्म या पुल पर दोनों लंबाइयों का योग।',
+            'आमने-सामने चलें तो चालें जोड़ें, एक ही दिशा में चलें तो घटाएं।',
+            'धारा के साथ = नाव + धारा, धारा के विरुद्ध = नाव − धारा।',
+            'बराबर दूरी पर औसत चाल 2xy ÷ (x + y) होती है, साधारण औसत नहीं।',
+        ],
+    },
+    {
+        'slug': 'mensuration',
+        'name': 'Mensuration',
+        'name_hi': 'क्षेत्रमिति',
+        'tutorial': 'mensuration-2d-3d-government-exams-practice',
+        'h1': 'SSC CGL Mensuration Practice: 2D and 3D Formulas and 12 Questions',
+        'title': 'SSC CGL Mensuration: 12 Practice Questions',
+        'meta': 'SSC CGL mensuration practice: areas of triangles and circles, volumes and surfaces of cubes, '
+                'cylinders, cones and spheres, with 12 solved questions.',
+        'why': 'Mensuration is a full group in the SSC CGL syllabus: triangles, quadrilaterals, regular polygons '
+               'and circles, then prisms, cones, cylinders, spheres, cuboids and pyramids. A short list of '
+               'formulas, learnt well, covers most questions.',
+        'must_know': [
+            'Rectangle: area = l × b, perimeter = 2(l + b). Square: area = a², diagonal = a√2.',
+            'Triangle: area = ½ × base × height. Equilateral triangle of side a: area = (√3/4)a². Right triangle: '
+            'hypotenuse² = sum of the squares of the other two sides.',
+            'Rhombus: area = ½ × d₁ × d₂, and the diagonals cut each other at right angles, so side = '
+            '√((d₁/2)² + (d₂/2)²).',
+            'Circle of radius r: area = πr², circumference = 2πr. Use π = 22/7 when the radius is a multiple of 7.',
+            'Cube of side a: volume a³, total surface 6a². Cuboid: volume lbh, total surface 2(lb + bh + hl).',
+            'Cylinder: volume πr²h, curved surface 2πrh. Cone: volume ⅓πr²h, curved surface πrl, where slant '
+            'height l = √(r² + h²). Sphere: volume ⁴⁄₃πr³, surface 4πr².',
+        ],
+        'shortcuts': [
+            'If two sides change by a% and b%, the area changes by a + b + ab/100 percent (use a minus sign for a '
+            'decrease).',
+            'If every length of a figure grows by r%, its area grows by 2r + r²/100 percent. 20% longer sides give '
+            '44% more area.',
+            'Learn the common right triangles: 3-4-5, 5-12-13, 8-15-17, 7-24-25 and their multiples.',
+            '1 m³ = 1,000 litres, and 1 litre = 1,000 cm³.',
+        ],
+        'traps': [
+            'Using the diameter where the formula needs the radius.',
+            'Giving the total surface area when the question asks for the curved surface, or the other way round.',
+            'Using the height of a cone where its slant height is needed.',
+            'Mixing centimetres and metres in one answer.',
+        ],
+        'examples': [
+            ('A cylindrical tank has a radius of 7 m and a height of 3 m. How many litres of water can it hold?',
+             ['Volume = πr²h = 22/7 × 7 × 7 × 3 = 462 m³.',
+              '1 m³ = 1,000 litres, so the tank holds 462 × 1,000 = 4,62,000 litres.']),
+            ('The length of a rectangle is increased by 20% and its breadth is reduced by 10%. By what percent '
+             'does its area change?',
+             ['Use a + b + ab/100 with a = 20 and b = −10.',
+              '20 − 10 + (20 × −10)/100 = 10 − 2 = 8.',
+              'The area increases by 8%. Check: 1.2 × 0.9 = 1.08.']),
+        ],
+        'questions': [
+            {'id': 'mn01', 'q': 'The perimeter of a rectangle is 60 cm and its length is 18 cm. What is its area?',
+             'options': ['216 cm²', '180 cm²', '240 cm²', '196 cm²'], 'ans': 0,
+             'why': 'l + b = 60 ÷ 2 = 30, so b = 12 cm. Area = 18 × 12 = 216 cm².'},
+            {'id': 'mn02', 'q': 'What is the area of a circle of radius 14 cm? (Take π = 22/7.)',
+             'options': ['440 cm²', '616 cm²', '308 cm²', '1,232 cm²'], 'ans': 1,
+             'why': 'πr² = 22/7 × 14 × 14 = 22 × 2 × 14 = 616 cm².'},
+            {'id': 'mn03', 'q': 'What is the area of an equilateral triangle of side 8 cm?',
+             'options': ['32√3 cm²', '8√3 cm²', '16√3 cm²', '64 cm²'], 'ans': 2,
+             'why': '(√3/4) × 8² = (√3/4) × 64 = 16√3 cm².'},
+            {'id': 'mn04', 'q': 'The two shorter sides of a right-angled triangle are 9 cm and 12 cm. What is its area?',
+             'options': ['108 cm²', '45 cm²', '72 cm²', '54 cm²'], 'ans': 3,
+             'why': 'The two shorter sides are the base and height: ½ × 9 × 12 = 54 cm².'},
+            {'id': 'mn05', 'q': 'The total surface area of a cube is 150 cm². What is its volume?',
+             'options': ['125 cm³', '150 cm³', '216 cm³', '100 cm³'], 'ans': 0,
+             'why': '6a² = 150, so a² = 25 and a = 5 cm. Volume = 5³ = 125 cm³.'},
+            {'id': 'mn06', 'q': 'What is the volume of a cylinder of radius 7 cm and height 10 cm? (Take π = 22/7.)',
+             'options': ['1,440 cm³', '1,540 cm³', '770 cm³', '3,080 cm³'], 'ans': 1,
+             'why': 'πr²h = 22/7 × 49 × 10 = 22 × 7 × 10 = 1,540 cm³.'},
+            {'id': 'mn07', 'q': 'A cone has a base radius of 3 cm and a height of 4 cm. What is its curved surface area?',
+             'options': ['12π cm²', '24π cm²', '15π cm²', '20π cm²'], 'ans': 2,
+             'why': 'Slant height = √(3² + 4²) = 5 cm. Curved surface = πrl = π × 3 × 5 = 15π cm².'},
+            {'id': 'mn08', 'q': 'What is the volume of a sphere of radius 3 cm?',
+             'options': ['27π cm³', '108π cm³', '12π cm³', '36π cm³'], 'ans': 3,
+             'why': '⁴⁄₃ × π × 3³ = ⁴⁄₃ × 27π = 36π cm³.'},
+            {'id': 'mn09', 'q': 'A wheel has a radius of 35 cm. How far does it travel in 100 full turns? (Take π = '
+                                '22/7.)',
+             'options': ['220 m', '110 m', '440 m', '22 m'], 'ans': 0,
+             'why': 'One turn = circumference = 2 × 22/7 × 35 = 220 cm. 100 turns = 22,000 cm = 220 m.'},
+            {'id': 'mn10', 'q': 'Each side of a square is increased by 20%. By what percent does its area increase?',
+             'options': ['40%', '44%', '20%', '21%'], 'ans': 1,
+             'why': '2r + r²/100 = 40 + 4 = 44%. Check: 1.2 × 1.2 = 1.44.'},
+            {'id': 'mn11', 'q': 'What is the total surface area of a cuboid 10 cm long, 8 cm wide and 5 cm high?',
+             'options': ['400 cm²', '170 cm²', '340 cm²', '300 cm²'], 'ans': 2,
+             'why': '2(lb + bh + hl) = 2(80 + 40 + 50) = 2 × 170 = 340 cm².'},
+            {'id': 'mn12', 'q': 'The diagonals of a rhombus are 16 cm and 12 cm. What is its perimeter?',
+             'options': ['48 cm', '28 cm', '56 cm', '40 cm'], 'ans': 3,
+             'why': 'The diagonals bisect each other at right angles, so each side = √(8² + 6²) = 10 cm. '
+                    'Perimeter = 4 × 10 = 40 cm.'},
+        ],
+        'summary_hi': [
+            'आयत: क्षेत्रफल l × b, परिमाप 2(l + b); वर्ग: a², विकर्ण a√2।',
+            'त्रिभुज: ½ × आधार × ऊँचाई; समबाहु त्रिभुज: (√3/4)a²; समचतुर्भुज: ½ × d₁ × d₂।',
+            'वृत्त: क्षेत्रफल πr², परिधि 2πr (त्रिज्या 7 का गुणज हो तो π = 22/7)।',
+            'बेलन πr²h, शंकु ⅓πr²h (वक्र पृष्ठ πrl, l = √(r² + h²)), गोला ⁴⁄₃πr³।',
+            'भुजाएँ r% बढ़ें तो क्षेत्रफल 2r + r²/100 प्रतिशत बढ़ता है; 1 m³ = 1,000 लीटर।',
         ],
     },
 ]
