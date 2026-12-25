@@ -14,6 +14,7 @@ from content.search_ping import notify_jobs
 
 
 ORGANIZATIONS = [
+    {'name': 'RRC Eastern Railway', 'slug': 'rrc-eastern-railway', 'website': 'https://www.rrcer.org'},
     {'name': 'MPPSC', 'slug': 'mppsc', 'website': 'https://mppsc.mp.gov.in'},
     {'name': 'UPSRTC', 'slug': 'upsrtc', 'website': 'https://upsrtc.up.gov.in'},
     {'name': 'United India Insurance Company (UIIC)', 'slug': 'uiic', 'website': 'https://uiic.co.in'},
@@ -65,6 +66,88 @@ ORGANIZATIONS = [
 
 
 VERIFIED_JOBS = [
+    {
+        'source': (
+            'RRC Eastern Railway Notification No. RRC/ER/Sports Quota/(Open Advertisement)/2026-27 published '
+            '01.12.2026 (17-page notification; fee, dates and notification number also checked on the official '
+            'application page rrcrecruit.co.in/rrcERsportsQ2627vl1)'
+        ),
+        'slug': 'rrc-eastern-railway-sports-quota-2026-27-60-posts',
+        'watch_words': 'RRC/ER/Sports Quota\nEastern Railway Sports Quota',
+        'summary_hi': (
+            'पद: पूर्व रेलवे खेल कोटा (खुला विज्ञापन) 2026-27 – कुल 60: लेवल 4/5 के 5, लेवल 2/3 के 16, लेवल 1 के 39\n'
+            'लेवल 4/5: एथलेटिक्स (महिला) 2, बास्केटबॉल (महिला) 1, शूटिंग (पुरुष/महिला) 2\n'
+            'योग्यता: लेवल 4/5 के लिए स्नातक; लेवल 2/3 के लिए 12वीं (या 10वीं + ITI/एक्ट अप्रेंटिस); लेवल 1 के लिए 10वीं या ITI; साथ में निर्धारित खेल उपलब्धि\n'
+            'आयु (1 जनवरी 2027 को): 18 से 25 वर्ष; कोई छूट नहीं\n'
+            'चयन: फील्ड ट्रायल (फरवरी 2027 से), खेल उपलब्धि के 50, ट्रायल के 40 और शिक्षा के 10 अंक; फिर मेडिकल\n'
+            'शुल्क: ₹500 (UR/OBC/EWS पुरुष); ₹250 (SC/ST, महिला, पूर्व सैनिक, अल्पसंख्यक, दिव्यांग, EBC)\n'
+            'आरक्षण: इस भर्ती में कोई आरक्षण या छूट नहीं\n'
+            'तिथियाँ: ऑनलाइन आवेदन 9 दिसंबर 2026 से 8 जनवरी 2027 शाम 6 बजे तक (rrcer.org)'
+        ),
+        'location': ('Railway Recruitment Cell, 11th Floor, N.K.G. Building, 14 Strand Road', 'Kolkata', 'West Bengal', '700001'),
+        'qualification': '12th',
+        'state': 'West Bengal',
+        'title': 'Eastern Railway Sports Quota Recruitment 2026-27: 60 Posts for Sportspersons (RRC/ER Open Advertisement)',
+        'organization': 'rrc-eastern-railway',
+        'category': 'railway',
+        'vacancies': 60,
+        'application_start_date': datetime.date(2026, 12, 9),
+        'application_end_date': datetime.date(2027, 1, 8),
+        'exam_date': None,
+        'max_age': 25,
+        'min_age': 18,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': Decimal('500'),
+        'application_link': 'https://rrcrecruit.co.in/rrcERsportsQ2627vl1/',
+        'meta_description': (
+            'Eastern Railway sports quota 2026-27: 60 posts in Level 4/5, 2/3 and 1 for sportspersons aged 18-25. '
+            'Apply 9 Dec 2026 to 8 Jan 2027; trials from Feb.'
+        ),
+        'eligibility': (
+            'Who can apply: Indian sportspersons who meet the sports achievement norms for the post level, set out '
+            'in the notification sport by sport. Recognised achievements must fall in the current or the previous '
+            'two financial years. You can apply for more than one level or sport if you qualify, but each needs a '
+            'separate application and fee.\n\n'
+            'Education: Level 4/5 needs a graduation (any subject) from a recognised university. Level 2/3 needs '
+            'class 12, or class 10 plus an Act Apprenticeship course, or class 10 plus ITI or an NAC from NCVT. '
+            'Level 1 needs class 10, or ITI, or an NAC. No relaxation in education is allowed.\n\n'
+            'Age on 1 January 2027: 18 to 25 years, with no relaxation at either end. Upload an age proof such as '
+            'the class 10 certificate.\n\n'
+            'There is no reservation for any community and no relaxation in the qualifying criteria in this '
+            'recruitment, as per the Railway Board\'s master circular on sports quota. You must also be found '
+            'medically fit for the post.'
+        ),
+        'description': (
+            'The Railway Recruitment Cell (RRC) of Eastern Railway, Kolkata, has invited online applications from '
+            'sportspersons under its Sports Quota (Open Advertisement) 2026-27, Notification No. RRC/ER/Sports '
+            'Quota/(Open Advertisement)/2026-27, published on 1 December 2026.\n\n'
+            'Posts: 60 in all.\n'
+            '- Level 4/5 (grade pay Rs 2,400 or 2,800): 5 posts - athletics (women) 2, basketball (women) 1 and '
+            'shooting (men or women) 2.\n'
+            '- Level 2/3 (grade pay Rs 1,900 or 2,000): 16 posts, one or two per sport across archery, athletics, '
+            'badminton, basketball, chess, cricket (women), cycling, football, gymnastics, shooting, tennis, '
+            'volleyball and water polo.\n'
+            '- Level 1 (grade pay Rs 1,800, the old Group D): 39 posts across a wider list of sports, including '
+            'archery, athletics, badminton, basketball, cricket, cycling and cross country. The notification lists '
+            'the events or playing positions wanted in each sport and the number of places.\n'
+            'Appointments are to suitable posts in any unit of Eastern Railway, in the pay band of Rs 5,200 to '
+            '20,200 (as per the notification).\n\n'
+            'Selection: there is no written exam. Eligible candidates are called to field trials, tentatively from '
+            'February 2027, with dates posted on rrcer.org; the e-call letter can be downloaded for 20 days before '
+            'the trial. The trial is video-recorded. The marking is out of 100: 50 for recognised sports '
+            'achievement, 40 for game skill, fitness and the coach\'s observation at the trial, and 10 for '
+            'educational qualification. You need at least 25 of the 40 trial marks to be declared fit and go to the '
+            'next stage. Those who are fit then face the medical examination.\n\n'
+            'Fee: Rs 500 for general, OBC and EWS men; Rs 250 for SC, ST, women, ex-servicemen, minorities, EBC and '
+            'persons with disabilities, plus the online service charge. Each form needs its own fee.\n\n'
+            'Dates: the form opened at 10 am on 9 December 2026 and closes at 6 pm on 8 January 2027. Apply at '
+            'rrcer.org (the link for the 2026-27 sports quota form takes you to the application system). Documents '
+            'proving your sports achievement, education and age must be uploaded with the form, and the originals '
+            'are checked at the trial. Photo 20 to 50 KB, signature and left thumb impression 10 to 40 KB, other '
+            'documents PDF of 100 KB to 2 MB.'
+        ),
+    },
     {
         'source': (
             'MPPSC Advertisement No. 15/2026 dated 24.12.2026, State Service Examination 2027 (10-page Hindi '
