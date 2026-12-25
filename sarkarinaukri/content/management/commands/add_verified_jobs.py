@@ -14,6 +14,7 @@ from content.search_ping import notify_jobs
 
 
 ORGANIZATIONS = [
+    {'name': 'MPPSC', 'slug': 'mppsc', 'website': 'https://mppsc.mp.gov.in'},
     {'name': 'UPSRTC', 'slug': 'upsrtc', 'website': 'https://upsrtc.up.gov.in'},
     {'name': 'United India Insurance Company (UIIC)', 'slug': 'uiic', 'website': 'https://uiic.co.in'},
     {'name': 'NLC India Limited', 'slug': 'nlc-india', 'website': 'https://www.nlcindia.in'},
@@ -64,6 +65,174 @@ ORGANIZATIONS = [
 
 
 VERIFIED_JOBS = [
+    {
+        'source': (
+            'MPPSC Advertisement No. 15/2026 dated 24.12.2026, State Service Examination 2027 (10-page Hindi '
+            'advertisement with appendices, from mppsc.mp.gov.in)'
+        ),
+        'slug': 'mppsc-state-service-exam-2027-361-posts',
+        'watch_words': '15/2026\nराज्य सेवा परीक्षा 2027\nState Service Examination 2027',
+        'summary_hi': (
+            'पद: राज्य सेवा परीक्षा 2027 – कुल 361 पद (विज्ञापन 15/2026): उप जिलाध्यक्ष (डिप्टी कलेक्टर) 13, उप पुलिस अधीक्षक 22, वाणिज्यिक कर अधिकारी 13, जिला आबकारी अधिकारी 5, नायब तहसीलदार 117, वाणिज्यिक कर निरीक्षक 24, आबकारी उप निरीक्षक 37, सहकारी निरीक्षक 37 आदि\n'
+            'वर्गवार: अनारक्षित 144, SC 55, ST 77, OBC 47, EWS 38\n'
+            'योग्यता: किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक (अंतिम वर्ष के विद्यार्थी भी पात्र, मुख्य परीक्षा के आवेदन तक डिग्री ज़रूरी)\n'
+            'आयु (1 जनवरी 2027 को): 21 से 40 वर्ष; वर्दीधारी पदों के लिए 21 से 33 वर्ष; मध्य प्रदेश के आरक्षित वर्ग व महिलाओं को 5 वर्ष की छूट, अधिकतम 45 वर्ष\n'
+            'शुल्क: मप्र के SC/ST/OBC/EWS/दिव्यांग ₹250; अन्य सभी ₹500; पोर्टल शुल्क ₹40 अतिरिक्त\n'
+            'चयन: प्रारंभिक परीक्षा (7 फरवरी 2027, दो प्रश्न पत्र, गलत उत्तर पर ऋणात्मक अंक), मुख्य परीक्षा, साक्षात्कार\n'
+            'तिथियाँ: ऑनलाइन आवेदन 26 दिसंबर 2026 से 8 जनवरी 2027 (रात 12 बजे); विलंब शुल्क ₹3000 के साथ 12 जनवरी तक; त्रुटि सुधार 28 दिसंबर से 13 जनवरी; प्रवेश-पत्र 28 जनवरी 2027'
+        ),
+        'location': ('Madhya Pradesh Public Service Commission, Residency Area', 'Indore', 'Madhya Pradesh', '452001'),
+        'qualification': 'graduate',
+        'state': 'Madhya Pradesh',
+        'title': 'MPPSC State Service Exam 2027 Recruitment: 361 Posts incl. Deputy Collector, DSP and Naib Tehsildar (Advt 15/2026)',
+        'organization': 'mppsc',
+        'category': 'state-psc',
+        'vacancies': 361,
+        'application_start_date': datetime.date(2026, 12, 26),
+        'application_end_date': datetime.date(2027, 1, 8),
+        'exam_date': datetime.date(2027, 2, 7),
+        'max_age': 40,
+        'min_age': 21,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': Decimal('500'),
+        'application_link': 'https://mppsc.mp.gov.in',
+        'meta_description': (
+            'MPPSC State Service Exam 2027: 361 posts incl. Deputy Collector, DSP, Naib Tehsildar. Graduates aged '
+            '21-40. Apply 26 Dec 2026 to 8 Jan 2027; prelims 7 Feb.'
+        ),
+        'eligibility': (
+            'Qualification: a bachelor\'s degree from a university or institution recognised under the UGC Act, or '
+            'an equivalent qualification. Students in the final year of a degree can apply for the preliminary '
+            'exam, but must have passed the degree by the last date for applying for the Main exam. A '
+            'professional or technical degree that the state government treats as equal to a degree also counts.\n\n'
+            'Age on 1 January 2027: 21 or more and under 40 years for non-uniformed posts; 21 or more and under '
+            '33 years for uniformed posts (the police, commercial tax and excise, jail and transport posts that '
+            'have a physical standard). Women, candidates of the reserved '
+            'categories, and state government and corporation employees get 5 extra years under the state rules, '
+            'with special rules for ex-servicemen. In no case can the upper age be more than 45 years (38 for uniformed '
+            'posts), after all relaxations.\n\n'
+            'Reservation, domicile and age relaxation apply only to natives of Madhya Pradesh; candidates from '
+            'other states are treated as unreserved. Women, disabled candidates and ex-servicemen are '
+            'accommodated horizontally within each category.\n\n'
+            'Physical standard for the uniformed posts (home/police, commercial tax and excise, jail and transport '
+            'departments): men 168 cm tall with a '
+            'chest of 84 cm (89 cm expanded); women 155 cm.'
+        ),
+        'description': (
+            'The Madhya Pradesh Public Service Commission (MPPSC), Indore, has invited online applications for the '
+            'State Service Examination 2027 under Advertisement No. 15/2026 dated 24 December 2026. The '
+            'recruitment is for 361 posts in the state government, and the number can change if the government '
+            'revises it before the preliminary result.\n\n'
+            'Posts by category: unreserved 144, SC 55, ST 77, OBC 47 and EWS 38. The vacancies are subject to the '
+            'Supreme Court\'s decision on special leave petition SLP(C) 040141/2026.\n\n'
+            'Class II gazetted posts (241): Naib Tehsildar 117; Deputy Superintendent of Police 22; State '
+            'Administrative Service Deputy Collector 13; Commercial Tax Officer 13; Additional Assistant Development '
+            'Commissioner (CEO, Janpad Panchayat) 22; Assistant Director (School Education) 12; Assistant Regional '
+            'Transport Officer 8; Assistant Director (Public Relations) 8; Assistant Commissioner or Assistant '
+            'Registrar of Cooperative Societies 7; Chief Municipal Officer Grade B 7; District Excise Officer 5; '
+            'District Registrar 5; Assistant Director (Urban Development) 2.\n\n'
+            'Class III executive posts (120): Excise Sub Inspector 37; Cooperative Inspector or Cooperative '
+            'Extension Officer 37; Commercial Tax Inspector 24; Sub Registrar 12; Chief Municipal Officer Grade C 10. '
+            'The notice gives the pay scale of each post in its table; dearness allowance and other allowances '
+            'are paid on top as the state government decides.\n\n'
+            'Selection: three stages. First the State Service Preliminary Examination (objective, OMR-based, with '
+            'negative marking) on Sunday 7 February 2027, in two papers on the same day: General Studies from 10:30 am '
+            'to 12:30 pm and General Aptitude Test from 2:45 pm to 4:45 pm. It only decides who goes to the Main '
+            'exam. Then the State Service Main Examination (written, descriptive), and finally an interview and '
+            'personality test. For uniformed posts there are physical standards. The final merit is the total of '
+            'the written Main exam and the interview. Candidates can give a preference order for the posts after '
+            'the Main exam. The same preliminary exam is used for the State Forest Service (Advt 16/2026).\n\n'
+            'Fee: Rs 250 for natives of Madhya Pradesh who are SC, ST, OBC, EWS or disabled; Rs 500 for everyone '
+            'else, including candidates from other states. A portal fee of Rs 40 is charged in addition. The fee is '
+            'paid online through MPOnline, and it is refunded only if the advertisement itself is cancelled.\n\n'
+            'Dates: apply online from 26 December 2026 to 8 January 2027 (midnight) on mponline.gov.in or '
+            'mppsc.mp.gov.in. A late application with a fee of Rs 3,000 is accepted from 9 to 12 January 2027. Errors '
+            'in the form can be corrected from 28 December 2026 to 13 January 2027 at Rs 50 per correction. Admit cards '
+            'will be available from 28 January 2027. Make sure your name, parents\' names and date of birth match your '
+            'class 10 mark sheet.\n\n'
+            'Exam centres: the preliminary exam is held in district headquarters; the notice lists 55 cities such as '
+            'Indore, Ujjain, Gwalior, Bhopal, Jabalpur, Rewa and Sagar. Candidates from Madhya Pradesh choose their home '
+            'district; others are allotted a centre by the Commission.\n\n'
+            'How to apply: register at mponline.gov.in (or through the Commission\'s website), fill in the form, upload '
+            'a recent passport photo (25 to 200 KB) and signature, pay the fee online or at an MPOnline kiosk, and '
+            'keep the printout.'
+        ),
+    },
+    {
+        'source': (
+            'MPPSC Advertisement No. 16/2026 dated 24.12.2026, State Forest Service Preliminary Examination 2027 '
+            '(9-page Hindi advertisement, from mppsc.mp.gov.in)'
+        ),
+        'slug': 'mppsc-state-forest-service-exam-2027-36-posts',
+        'watch_words': '16/2026\nराज्य वन सेवा परीक्षा 2027\nState Forest Service Examination 2027',
+        'summary_hi': (
+            'पद: राज्य वन सेवा परीक्षा 2027 – कुल 36 पद (विज्ञापन 16/2026): सहायक वन संरक्षक 2 (वेतन ₹56,100–1,77,500), वन क्षेत्रपाल 34 (वेतन ₹9,300–34,800 + ग्रेड पे 3600)\n'
+            'योग्यता: विज्ञान/इंजीनियरिंग/तकनीकी की किसी शाखा में स्नातक\n'
+            'आयु (1 जनवरी 2027 को): सहायक वन संरक्षक 21 से 40 वर्ष; वन क्षेत्रपाल 21 से 33 वर्ष, नियमानुसार छूट\n'
+            'शारीरिक मापदंड: पुरुष ऊँचाई 163 सेमी (अनु. जनजाति 152), सीना 79 सेमी (फुलाकर 84); महिला 150 सेमी (अनु. जनजाति 145), सीना 74 सेमी; पैदल चाल पुरुष 25 किमी चार घंटे में\n'
+            'चयन: राज्य सेवा प्रारंभिक परीक्षा 7 फरवरी 2027 (संयुक्त), वन सेवा मुख्य परीक्षा, साक्षात्कार, शारीरिक परीक्षण, स्वास्थ्य परीक्षण\n'
+            'तिथियाँ: ऑनलाइन आवेदन 26 दिसंबर 2026 से 8 जनवरी 2027; विलंब शुल्क ₹3000 के साथ 12 जनवरी तक; प्रवेश-पत्र 28 जनवरी 2027'
+        ),
+        'location': ('Madhya Pradesh Public Service Commission, Residency Area', 'Indore', 'Madhya Pradesh', '452001'),
+        'qualification': 'graduate',
+        'state': 'Madhya Pradesh',
+        'title': 'MPPSC State Forest Service Exam 2027 Recruitment: 36 Posts, Assistant Conservator and Forest Range Officer (Advt 16/2026)',
+        'organization': 'mppsc',
+        'category': 'state-psc',
+        'vacancies': 36,
+        'application_start_date': datetime.date(2026, 12, 26),
+        'application_end_date': datetime.date(2027, 1, 8),
+        'exam_date': datetime.date(2027, 2, 7),
+        'max_age': 40,
+        'min_age': 21,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': Decimal('500'),
+        'application_link': 'https://mppsc.mp.gov.in',
+        'meta_description': (
+            'MPPSC State Forest Service 2027: 36 posts, 2 Assistant Conservator and 34 Forest Range Officer. '
+            'Science degree. Apply 26 Dec 2026 to 8 Jan 2027.'
+        ),
+        'eligibility': (
+            'Qualification: a bachelor\'s degree in any branch of science, engineering or technology.\n\n'
+            'Training: for Assistant Conservator of Forests, you must complete two years of training at the Indian '
+            'Forest College, Dehradun, or equivalent training set by the government, and pass the departmental '
+            'exam. Forest Range Officers also undergo two years of training, at the Dehradun forest college or an '
+            'institution the government names.\n\n'
+            'Age on 1 January 2027: Assistant Conservator 21 or more and under 40 years; Forest Range Officer 21 or '
+            'more and under 33 years. The relaxations are the same as in the State Service Examination notice. '
+            'For Forest Range Officer, the notice says only SC and ST candidates who are natives of Madhya '
+            'Pradesh are considered for the SC and ST posts.\n\n'
+            'Physical standard (men / women): height 163 cm / 150 cm (152 cm / 145 cm for scheduled tribes); chest '
+            '79 cm / 74 cm unexpanded, with at least 5 cm of expansion; and a walking test, 25 km in four hours for '
+            'men (14 km in four hours for women applying as Assistant Conservator). Failing the physical or medical tests means '
+            'the selection is cancelled.'
+        ),
+        'description': (
+            'The Madhya Pradesh Public Service Commission (MPPSC) has invited applications for the State Forest '
+            'Service Examination 2027 under Advertisement No. 16/2026 dated 24 December 2026, for posts in the '
+            'Madhya Pradesh Forest Department.\n\n'
+            'Posts: Assistant Conservator of Forests 2 (one unreserved and one ST, pay Rs 56,100 to 1,77,500, '
+            'permanent gazetted Class II); Forest Range Officer 34 (7 unreserved, 9 SC, 12 ST, 2 OBC and 4 EWS, pay '
+            'Rs 9,300 to 34,800 with grade pay Rs 3,600 and allowances). Total 36. The number can be revised before the '
+            'State Service Preliminary result.\n\n'
+            'Selection has five steps. (1) The State Service Preliminary Examination 2027, which is the combined '
+            'preliminary for both the State Service and the State Forest Service, on Sunday 7 February 2027 '
+            '(General Studies 10:30 am to 12:30 pm, General Aptitude Test 2:45 to 4:45 pm; OMR sheets, negative marking). '
+            'You must also take it to be eligible for the Forest Service; only science, engineering and technology '
+            'graduates qualify. The preliminary is a screening test, and its marks do not count in the final merit. (2) '
+            'The State Forest Service Main Examination. (3) An interview at the Commission. (4) The physical standards and '
+            'fitness test set by the state government. (5) A medical examination by the medical board.\n\n'
+            'Fee and dates: this notice refers you to the appendices of the State Service advertisement (Advt '
+            '15/2026) for the fee and form: Rs 250 for Madhya Pradesh natives of the reserved and disabled '
+            'categories, Rs 500 for the rest, plus a Rs 40 portal fee. Apply online at mponline.gov.in or mppsc.mp.gov.in from 26 December 2026 to 8 January '
+            '2027; with a late fee of Rs 3,000 until 12 January. Corrections are open from 28 December 2026 to 13 '
+            'January 2027, and admit cards from 28 January 2027.\n\n'
+            'Bond: selected Assistant Conservators sign a bond before training; if you leave the training, you repay '
+            'the cost, and after training you must serve the department for five years.'
+        ),
+    },
     {
         'source': (
             'UPSRTC Parivahan Nigam Mukhyalaya, Lucknow, notice No. 6270 CNT/26-810 Nigam/Bharti-Bahali/2010 dated '
