@@ -298,7 +298,7 @@ RESULTS = [
         # of the Assistant Director Farmer Welfare and Agriculture Development (Field and Extension) Exam 2025, written
         # exam held 22.11.2026 12-3 pm at Indore, Advt 35/2025; 71 posts after the High Court order of 09.10.2026
         # (Part A 48 + Part B 23); 256 roll numbers shortlisted
-        'slug': 'mppsc-assistant-director-farmer-welfare-2025-interview-list',
+        'slug': 'mppsc-ad-farmer-welfare-2025-interview-list',
         'exam_name': 'MPPSC Assistant Director Farmer Welfare and Agriculture Development Exam 2025: 256 Shortlisted for Interview',
         'organization': 'mppsc',
         'category': 'state-psc',
@@ -342,7 +342,7 @@ RESULTS = [
         # Source: mppsc.mp.gov.in selection list No. 13341/34/2026/Chayan dated 24.12.2026 (6 pages): Assistant
         # Director / Veterinary Assistant Surgeon / Veterinary Extension Officer Exam 2026, Advt 04/2026 dated
         # 10.03.2026; Part A 70 posts (22 UR, 13 SC, 16 ST, 11 OBC, 8 EWS), Part B 10 posts; main list headed 80
-        'slug': 'mppsc-veterinary-assistant-surgeon-2026-selection-list',
+        'slug': 'mppsc-veterinary-ad-vas-2026-selection-list',
         'exam_name': 'MPPSC Assistant Director, Veterinary Assistant Surgeon and Extension Officer 2026: Selection List for 80 Posts',
         'organization': 'mppsc',
         'category': 'state-psc',
@@ -387,7 +387,7 @@ RESULTS = [
         # Examination" dated 18.11.2026 (10 pages; main result published 06.11.2026, CCE-3185 + FAO-207 = 3392
         # successful; DV 01.12.2026 to 28.12.2026, two sessions daily at 10 am and 2 pm, by roll number) and the
         # Important Notice dated 07.12.2026 on the disability test of 43 DD, 42 VI and 61 OH candidates at IGIMS Patna
-        'slug': 'bpsc-71st-cce-mains-result-document-verification-2026',
+        'slug': 'bpsc-71st-cce-mains-result-dv-2026',
         'exam_name': 'BPSC 71st Combined Competitive Exam (Mains) Result 2026: 3,392 Pass, Document Verification 1 to 28 Dec',
         'organization': 'bpsc',
         'category': 'state-psc',
