@@ -15,6 +15,96 @@ from content.search_ping import SITE_URL, notify
 
 RESULTS = [
     {
+        # Source: bpsc.bihar.gov.in notices - "Document Verification Program: Integrated 71st Combined Competitive
+        # Examination" dated 18.11.2026 (10 pages; main result published 06.11.2026, CCE-3185 + FAO-207 = 3392
+        # successful; DV 01.12.2026 to 28.12.2026, two sessions daily at 10 am and 2 pm, by roll number) and the
+        # Important Notice dated 07.12.2026 on the disability test of 43 DD, 42 VI and 61 OH candidates at IGIMS Patna
+        'slug': 'bpsc-71st-cce-mains-result-document-verification-2026',
+        'exam_name': 'BPSC 71st Combined Competitive Exam (Mains) Result 2026: 3,392 Pass, Document Verification 1 to 28 Dec',
+        'organization': 'bpsc',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 11, 6),
+        'total_posts': None,
+        'result_pdf_link': 'https://bpsc.bihar.gov.in',
+        'meta_description': (
+            'BPSC 71st CCE Mains result (6 Nov 2026): 3,392 passed. Document verification 1-28 Dec in Patna, then '
+            'interview. Documents to carry and PwD medical dates.'
+        ),
+        'description': (
+            'The Bihar Public Service Commission (BPSC) published the result of the Integrated 71st Combined '
+            '(Main/Written) Competitive Examination on 6 November 2026. In all 3,392 candidates were declared '
+            'successful: 3,185 for the Combined Competitive Examination (CCE) posts and 207 for the Finance '
+            'Accounts Officer (FAO) posts.\n\n'
+            'Document verification: in a notice dated 18 November 2026 the Commission called all the successful '
+            'candidates to its office in Patna (15, Nehru Path, Bailey Road) for document verification, from 1 '
+            'December to 28 December 2026. Each day has two sessions, a first at 10:00 am and a second at 2:00 pm, '
+            'and the notice lists the roll numbers for each session day by day (for example, 1 December from '
+            'roll number 100079 in the first session and 110505 in the second). Find your roll number in the '
+            'notice and report on your date and session, at least one hour before it starts.\n\n'
+            'What to carry: original certificates and mark sheets with self-attested photocopies, including the '
+            'caste certificate (SC, ST, EBC or backward class) in the format issued by the Bihar government, a '
+            'non-creamy layer certificate for backward class candidates, the EWS certificate for the relevant year '
+            'if you claim EWS, the permanent residence certificate, certificates for disability, ex-servicemen, '
+            'freedom fighter\'s family or government-service claims, a no-objection certificate if you work for '
+            'the government or a public sector body, two recent passport-size photographs and a photo identity '
+            'card with one photocopy. Electronic gadgets such as mobile phones and Bluetooth devices are not allowed '
+            'inside the Commission\'s premises.\n\n'
+            'Important: being called for verification does not by itself make your candidature final. If a claim '
+            'cannot be proved by the original document, the Commission can cancel the candidature.\n\n'
+            'Candidates with disabilities: in a notice dated 7 December 2026 the Commission listed 146 successful '
+            'candidates (43 hearing-impaired, 42 visually impaired and 61 with locomotor disability) who must '
+            'take a disability test at IGIMS, Sheikhpura, Bailey Road, Patna. They were to report at the OPD at '
+            '9:00 am on dates between 10 and 23 December 2026, and then meet the Medical Superintendent, IGIMS, '
+            'with the complete report on 24 December 2026 at 10:00 am before the medical board.\n\n'
+            'What next: after document verification the Commission will hold interviews, and the dates will be '
+            'announced on bpsc.bihar.gov.in.'
+        ),
+        'summary_hi': (
+            'परीक्षा: बिहार लोक सेवा आयोग (BPSC) एकीकृत 71वीं संयुक्त (मुख्य/लिखित) प्रतियोगिता परीक्षा\n'
+            'परिणाम: 6 नवंबर 2026 को घोषित; कुल 3,392 सफल (CCE 3,185 और FAO 207)\n'
+            'दस्तावेज़ सत्यापन: 1 दिसंबर से 28 दिसंबर 2026, पटना में आयोग कार्यालय; दो पालियाँ – सुबह 10 बजे और दोपहर 2 बजे, अनुक्रमांक के अनुसार तिथि\n'
+            'साथ ले जाएँ: मूल प्रमाण पत्र व स्व-सत्यापित प्रतियाँ, जाति/नॉन-क्रीमीलेयर/EWS/निवास प्रमाण पत्र, एनओसी (सरकारी सेवा में हों तो), दो फोटो, फोटो पहचान पत्र\n'
+            'दिव्यांग अभ्यर्थी: 146 (43 मूक-बधिर, 42 दृष्टिबाधित, 61 चलन्त) की जाँच IGIMS पटना में 10–23 दिसंबर; रिपोर्ट के साथ 24 दिसंबर को सुबह 10 बजे\n'
+            'आगे: दस्तावेज़ सत्यापन के बाद साक्षात्कार; तिथि bpsc.bihar.gov.in पर'
+        ),
+    },
+    {
+        # Source: bpsc.bihar.gov.in Important Notice dated 22.12.2026 signed by the Controller of Examinations:
+        # Integrated 72nd Combined (Preliminary) Competitive Examination on 17.01.2027, 12:00 noon to 02:00 pm,
+        # in district centres within Bihar
+        'slug': 'bpsc-72nd-prelims-exam-date-2027',
+        'exam_name': 'BPSC 72nd Combined Prelims Exam Date 2027: 17 January',
+        'organization': 'bpsc',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 22),
+        'total_posts': None,
+        'result_pdf_link': 'https://bpsc.bihar.gov.in',
+        'meta_description': (
+            'BPSC 72nd Combined (Preliminary) exam on 17 Jan 2027, 12 noon to 2 pm, at district centres in Bihar. '
+            'Notice dated 22 Dec 2026.'
+        ),
+        'description': (
+            'The Bihar Public Service Commission (BPSC) has announced, in an important notice of 22 December 2026 '
+            'signed by its Controller of Examinations, that the Integrated 72nd Combined (Preliminary) '
+            'Competitive Examination will be held on Sunday 17 January 2027 from 12:00 noon to 2:00 pm. The exam '
+            'will be held at centres in districts within Bihar.\n\n'
+            'The notice gives only the date, the time and the fact that the centres are in Bihar\'s districts. The '
+            'admit card and the list of centres are not out yet; watch bpsc.bihar.gov.in. When the admit card '
+            'is released, you will download it with your registration details, and you should carry it with an '
+            'original photo identity card.\n\n'
+            'This notice concerns only the exam date; applications for this exam have closed.'
+        ),
+        'summary_hi': (
+            'परीक्षा: बिहार लोक सेवा आयोग एकीकृत 72वीं संयुक्त (प्रारंभिक) प्रतियोगिता परीक्षा\n'
+            'तिथि: 17 जनवरी 2027 (रविवार), दोपहर 12:00 से 2:00 बजे तक\n'
+            'केंद्र: बिहार के जिलों में\n'
+            'सूचना: परीक्षा नियंत्रक, 22 दिसंबर 2026\n'
+            'प्रवेश-पत्र: अभी जारी नहीं; bpsc.bihar.gov.in देखते रहें'
+        ),
+    },
+    {
         # Source: psc.uk.gov.in/candidate-corner/results, UKPSC notices dated 10.12.2026 signed by the Secretary:
         # No. 137/04/Adhinasth Shiksha Pravakta/G-2/2026-27 (press note) and No. 136/... (document verification list,
         # 2 pages: Lecturer Hindi general branch TOTAL = 247, women branch TOTAL = 36, note on 7 pending writ petitions)
