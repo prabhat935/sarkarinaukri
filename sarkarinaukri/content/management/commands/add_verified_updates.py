@@ -1596,19 +1596,18 @@ RESULTS = [
         # Source: ibps.in/index.php/clerical-cadre-xvi/ - "17 Dec 2026 Result Status of Online Preliminary
         # Examination for CRP-CSA-XVI" (login link); Notification for CRP-CSA-XVI dated 01.08.2026 (age, exam
         # pattern, penalty, tentative schedule: Main December 2026, provisional allotment March 2027);
-        # Corrigendum and Annexure I updated vacancies as on 29.09.2026 (state totals summed by us: 11,663,
-        # Union Bank of India not reported)
+        # Corrigendum and Annexure I updated vacancies as on 23.12.2026 (state totals summed by us: 14,353)
         'slug': 'ibps-clerk-csa-xvi-prelims-result-2026',
         'exam_name': 'IBPS Clerk (CRP CSA-XVI) Prelims Result 2026 and Mains Call Letter',
         'organization': 'ibps',
         'category': 'bank',
         'exam_year': 2026,
         'result_date': datetime.date(2026, 12, 17),
-        'total_posts': 11663,
+        'total_posts': 14353,
         'result_pdf_link': 'https://www.ibps.in/index.php/clerical-cadre-xvi/',
         'meta_description': (
-            'IBPS Clerk CSA-XVI: prelims result 17 Dec, Mains call letter 19 Dec 2026. Mains pattern (160 '
-            'questions, 200 marks), languages and 11,663 vacancies.'
+            'IBPS Clerk CSA-XVI: prelims result 17 Dec, Mains call letter 19 Dec, scores 23 Dec 2026. Mains pattern '
+            'and about 14,353 vacancies.'
         ),
         'description': (
             'The Institute of Banking Personnel Selection (IBPS) published the result of the online preliminary '
@@ -1638,11 +1637,18 @@ RESULTS = [
             'marks of the Main examination alone, on merit-cum-preference. IBPS says Main scores will not be '
             'shared before provisional allotment is complete. Candidates must also be proficient in the official '
             'language of the state they applied for; the allotted bank can hold a local language test.\n\n'
-            'Vacancies: IBPS updated the indicative vacancies on 29 September 2026. Adding up the state totals in '
-            'that Annexure I gives 11,663 posts (Union Bank of India did not report its numbers). The largest '
-            'are Uttar Pradesh 1,752, Karnataka 1,458, Maharashtra 1,062, West Bengal 951, Gujarat 761, Tamil '
-            'Nadu 698 and Madhya Pradesh 576; Bihar has 491, Punjab 487, Delhi 421, Rajasthan 410, Haryana 199 '
-            'and Uttarakhand 146. IBPS notes that allotment depends on the actual vacancies the banks report.\n\n'
+            'Earlier vacancies: on 29 September 2026 IBPS listed about 11,663 posts, without Union Bank of India. '
+            'The 23 December update, described below, replaced that list.\n\n'
+            'Update, 23 December 2026: IBPS has released the Scores of the Online Preliminary Examination for CRP '
+            'CSA-XVI; log in from the CRP CSA-XVI page to see yours. The prelims is qualifying only, so these scores '
+            'do not count in the final merit.\n\n'
+            'Vacancies raised, 23 December 2026: in a corrigendum IBPS updated Annexure I, so the indicative '
+            'vacancies are now higher than in the 29 September list. Adding up the state and UT totals in the new '
+            'Annexure I gives about 14,353 posts, and Union Bank of India now reports numbers. The largest are '
+            'Uttar Pradesh 2,299, Karnataka 1,649, Maharashtra 1,303, West Bengal 1,121, Gujarat 957, Madhya '
+            'Pradesh 836, Tamil Nadu 754, Bihar 655, Punjab 554, Rajasthan 517, Delhi 453, Odisha 441 and Haryana '
+            '235; Uttarakhand has 168. IBPS says the numbers are indicative and provisional allotment will follow '
+            'the actual vacancies the banks report; all other terms of the 1 August notification are unchanged.\n\n'
             'Eligibility reminder: age 20 to 28 years on 1 August 2026 (born between 2 August 1998 and 1 August '
             '2006), with the usual relaxation for reserved categories, and a graduate degree.'
         ),
@@ -1654,7 +1660,8 @@ RESULTS = [
             'भाषा: सामान्य अंग्रेज़ी केवल अंग्रेज़ी में; बाकी परीक्षण अंग्रेज़ी और राज्य की भाषा में (जैसे बिहार, राजस्थान: अंग्रेज़ी और हिंदी)\n'
             'मुख्य परीक्षा पैटर्न: 160 प्रश्न, 200 अंक, 2 घंटे 5 मिनट; गलत उत्तर पर 1/4 अंक कटेंगे\n'
             'मेरिट: केवल मुख्य परीक्षा के अंकों से; प्रारंभिक परीक्षा केवल क्वालिफाइंग\n'
-            'रिक्तियाँ: लगभग 11,663 (29 सितंबर की सूची, हमारी गिनती); उत्तर प्रदेश 1,752, बिहार 491, राजस्थान 410, मध्य प्रदेश 576'
+            'प्रारंभिक परीक्षा के स्कोर: 23 दिसंबर 2026 को जारी (लॉगिन से देखें)\n'
+            'रिक्तियाँ: 23 दिसंबर 2026 की संशोधित सूची में लगभग 14,353 (हमारी गिनती); उत्तर प्रदेश 2,299, बिहार 655, राजस्थान 517, मध्य प्रदेश 836'
         ),
     },
     {
