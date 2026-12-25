@@ -15,6 +15,285 @@ from content.search_ping import SITE_URL, notify
 
 RESULTS = [
     {
+        # Source: hpsc.gov.in Result dated 22-12-2026, Deputy Secretary: posts in FSL Madhuban, Karnal, roll numbers
+        # recommended: Assistant Director (DNA) Advt 07/2025: 10010; Assistant Director (Lie-Detection) Advt 08/2025:
+        # 10516; SSO (Scene of Crime) Advt 12/2025: 30606, 30666, 30722, 31015, 31105, 31152; SSO (Documents) Advt
+        # 13/2025: 40023, 40085; SSO (Physics) Advt 14/2025: 40673, 40713
+        'slug': 'hpsc-fsl-madhuban-karnal-final-result-2026',
+        'exam_name': 'HPSC FSL Madhuban Karnal Final Result 2026: Assistant Director (DNA, Lie-Detection) and Senior Scientific Officer',
+        'organization': 'hpsc',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 22),
+        'total_posts': None,
+        'result_pdf_link': 'https://hpsc.gov.in',
+        'meta_description': (
+            'HPSC final result 22 Dec 2026: 12 roll numbers recommended for Assistant Director and Senior '
+            'Scientific Officer posts at FSL Madhuban, Karnal.'
+        ),
+        'description': (
+            'The Haryana Public Service Commission (HPSC), Panchkula, has finalised the result for five types of '
+            'posts in the Forensic Science Laboratory (FSL), Madhuban, Karnal, in a result dated 22 December 2026. '
+            'The candidates with the roll numbers below, in ascending order, have been recommended for appointment.\n\n'
+            '- Assistant Director (DNA), Advt No. 07/2025: 10010\n'
+            '- Assistant Director (Lie-Detection), Advt No. 08/2025: 10516\n'
+            '- Senior Scientific Officer (Scene of Crime), Advt No. 12/2025: 30606, 30666, 30722, 31015, 31105 and '
+            '31152\n'
+            '- Senior Scientific Officer (Documents), Advt No. 13/2025: 40023 and 40085\n'
+            '- Senior Scientific Officer (Physics), Advt No. 14/2025: 40673 and 40713\n\n'
+            'In all, 12 candidates are recommended. Check your roll number against the list in the Results section '
+            'of hpsc.gov.in (the PDF of 22 December 2026). The appointment itself is made by the department after '
+            'the Commission\'s recommendation.\n\n'
+            'Separate recruitments: the Senior Scientific Officer (Toxicology) and (NDPS) posts at the same laboratory '
+            '(Advt No. 15/2025 and 16/2025) are at the interview stage; see our page on their interview schedule.'
+        ),
+        'summary_hi': (
+            'आयोग: हरियाणा लोक सेवा आयोग (HPSC), पंचकूला\n'
+            'परिणाम: एफएसएल मधुबन, करनाल के पदों का अंतिम परिणाम, 22 दिसंबर 2026\n'
+            'सिफारिश: सहायक निदेशक (डीएनए) 1, सहायक निदेशक (लाई-डिटेक्शन) 1, वरिष्ठ वैज्ञानिक अधिकारी (घटनास्थल) 6, (दस्तावेज़) 2, (भौतिकी) 2 – कुल 12 अनुक्रमांक\n'
+            'विज्ञापन: 07, 08, 12, 13, 14 / 2025\n'
+            'कैसे देखें: hpsc.gov.in के परिणाम अनुभाग में PDF'
+        ),
+    },
+    {
+        # Source: hpsc.gov.in Result dated 22-12-2026 (Subject Knowledge Test, SSO Toxicology Advt 15/2025: 8 roll
+        # numbers qualified) and Announcement dated 25.12.2026 (interview 04.01.2027 at 09:00 AM at the Commission's
+        # office for SSO Toxicology Advt 15/2025 and SSO NDPS Advt 16/2025; roll nos 50001, 50026, 60001, 60037,
+        # 60065, 60072, 60112, 60115 and 60526)
+        'slug': 'hpsc-sso-toxicology-ndps-interview-4-jan-2027',
+        'exam_name': 'HPSC Senior Scientific Officer Toxicology and NDPS Interview on 4 January 2027',
+        'organization': 'hpsc',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 25),
+        'total_posts': None,
+        'result_pdf_link': 'https://hpsc.gov.in',
+        'meta_description': (
+            'HPSC SSO (Toxicology, Advt 15/2025) and SSO (NDPS, Advt 16/2025): 9 roll numbers called for the '
+            'interview on 4 Jan 2027, 9 am, Panchkula.'
+        ),
+        'description': (
+            'The Haryana Public Service Commission (HPSC) announced on 25 December 2026 that the interview (viva '
+            'voce) for the posts of Senior Scientific Officer (Toxicology), Advt No. 15/2025, and Senior Scientific '
+            'Officer (NDPS), Advt No. 16/2025, in the FSL Madhuban, Karnal, will be held on 4 January 2027 at 9:00 am '
+            'at the Commission\'s office, Bays 1-10, Block-B, Sector 4, Panchkula.\n\n'
+            'Who is called: Senior Scientific Officer (Toxicology): roll numbers 50001, 50026, 60001, 60037, 60065, '
+            '60072, 60112 and 60115. Senior Scientific Officer (NDPS): roll number 60526. These are provisional calls, '
+            'subject to checking the eligibility as per the advertisement; the Commission can reject a candidature '
+            'at any stage.\n\n'
+            'How they qualified: the eight Toxicology roll numbers were declared qualified for the interview in the '
+            'result of the Subject Knowledge Test dated 22 December 2026, which is itself subject to the final '
+            'outcome of any litigation pending in the High Court.\n\n'
+            'What to bring: one photograph and all original documents with a set of photocopies of what you '
+            'claimed in the application about the essential qualification and experience. The interview letter is '
+            'sent to the email ID given in the application form.'
+        ),
+        'summary_hi': (
+            'आयोग: हरियाणा लोक सेवा आयोग (HPSC), पंचकूला\n'
+            'पद: वरिष्ठ वैज्ञानिक अधिकारी (टॉक्सिकोलॉजी) विज्ञापन 15/2025 और (एनडीपीएस) विज्ञापन 16/2025, एफएसएल मधुबन, करनाल\n'
+            'साक्षात्कार: 4 जनवरी 2027, सुबह 9 बजे, आयोग कार्यालय, पंचकूला\n'
+            'बुलाए गए अनुक्रमांक: टॉक्सिकोलॉजी 50001, 50026, 60001, 60037, 60065, 60072, 60112, 60115; एनडीपीएस 60526\n'
+            'साथ लाएँ: एक फोटो, मूल दस्तावेज़ और फोटोकॉपी का सेट\n'
+            'सूचना: 25 दिसंबर 2026; साक्षात्कार पत्र ईमेल पर'
+        ),
+    },
+    {
+        # Source: dsssb.delhi.gov.in Result Notice No. 216 dated 17.12.2026 (4 pages), Translator (Hindi), post code
+        # 07/24, Legislative Assembly Secretariat, advertisement 04/24; Tier-II CBT 02.07.2026, 78 candidates;
+        # 10 asked for e-dossier 09.10.2026-23.10.2026, 9 uploaded; 2 vacancies (OBC 1, SC 1); Rejection Notice 215
+        'slug': 'dsssb-translator-hindi-07-24-result-2026',
+        'exam_name': 'DSSSB Translator (Hindi) Final Result (Post Code 07/24): Legislative Assembly Secretariat',
+        'organization': 'dsssb',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 17),
+        'total_posts': 2,
+        'result_pdf_link': 'https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/216.pdf',
+        'meta_description': (
+            'DSSSB Translator (Hindi) result, post code 07/24 (Notice 216, 17 Dec 2026): 2 candidates provisionally '
+            'nominated, Legislative Assembly Secretariat.'
+        ),
+        'description': (
+            'The Delhi Subordinate Services Selection Board (DSSSB) issued Result Notice No. 216 on 17 December 2026 '
+            'for the post of Translator (Hindi), post code 07/24, in the Legislative Assembly Secretariat of Delhi. '
+            'The post was advertised in Advertisement No. 04/24 (with corrigenda of 29 November 2024 and 8 July '
+            '2025 and an addendum of 2 September 2025) for 2 vacancies, one for OBC and one for SC.\n\n'
+            'How the result was made: the Tier-II online exam was held on 2 July 2026, and 78 candidates appeared. '
+            'Ten candidates were asked to upload e-dossiers between 9 and 23 October 2026; nine did so, and the '
+            'candidature of the one who did not was rejected under Rejection Notice No. 215 of the same date. The '
+            'result is based on the marks in the exam and on the claims made in the online application. The Board '
+            'has not scrutinised documents at this stage, so the user department will check eligibility as on the '
+            'cut-off date of 13 March 2024 before issuing an offer of appointment.\n\n'
+            'Nominated: two candidates are provisionally nominated, one in the OBC category (Tier-II roll number '
+            '240072209000013) and one in the SC category (roll number 240072210000030), subject to meeting all '
+            'conditions of eligibility and the correctness of the information in the application and e-dossier.'
+        ),
+        'summary_hi': (
+            'बोर्ड: दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB)\n'
+            'पद: अनुवादक (हिंदी), पोस्ट कोड 07/24, दिल्ली विधानसभा सचिवालय; विज्ञापन 04/24; 2 पद (OBC 1, SC 1)\n'
+            'परिणाम: परिणाम नोटिस 216, 17 दिसंबर 2026\n'
+            'परीक्षा: टियर-II ऑनलाइन, 2 जुलाई 2026; 78 उपस्थित\n'
+            'अनंतिम रूप से नामित: OBC – 240072209000013; SC – 240072210000030\n'
+            'ई-डॉजियर: 10 बुलाए गए, 9 ने अपलोड किया, 1 की अभ्यर्थिता निरस्त (नोटिस 215)'
+        ),
+    },
+    {
+        # Source: dsssb.delhi.gov.in Notice No. 396 dated 23.12.2026 (3 pages), Programmer, post code 29/25, Delhi
+        # Urban Shelter Improvement Board, Advt 02/25 dated 31.07.2025, 2 vacancies UR; Tier-I 15.07.2026, 239 appeared,
+        # 8 shortlisted for e-dossier, cut-off 184.56 of 300; e-dossier window 30.12.2026 to 13.01.2027 (15 days)
+        'slug': 'dsssb-programmer-29-25-edossier-notice-2026',
+        'exam_name': 'DSSSB Programmer (Post Code 29/25) Result: 8 Shortlisted for E-Dossier, DUSIB',
+        'organization': 'dsssb',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 23),
+        'total_posts': 2,
+        'result_pdf_link': 'https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/result231226.pdf',
+        'meta_description': (
+            'DSSSB Programmer post code 29/25 (Notice 396, 23 Dec 2026): 8 shortlisted for e-dossier, cut-off 184.56 '
+            'of 300. Upload documents 30 Dec to 13 Jan.'
+        ),
+        'description': (
+            'The Delhi Subordinate Services Selection Board (DSSSB) released the Tier-I marks and the e-dossier '
+            'shortlist for the post of Programmer, post code 29/25, in the Delhi Urban Shelter Improvement Board '
+            '(DUSIB) in Notice No. 396 dated 23 December 2026. The post was advertised in Advertisement No. 02/25 '
+            'of 31 July 2025 for 2 vacancies, both unreserved.\n\n'
+            'The exam: the Tier-I online exam was held on 15 July 2026 and 239 candidates appeared. You can see your '
+            'marks by logging in to your OARS account at dsssbonline.nic.in. The advertisement says there is a minimum '
+            'qualifying mark only in the domain-specific Section B; the combined marks of Sections A and B are used for '
+            'the final merit list.\n\n'
+            'Shortlist: 8 candidates who scored at least 184.56 out of 300 are provisionally shortlisted to upload '
+            'their e-dossier. The e-dossier link in OARS is open for 15 days, from 30 December 2026 to 13 January '
+            '2027, and the notice says candidates who do not upload their documents in that time will be rejected '
+            'with no further chance. You will also get an SMS and an email. If a technical glitch stops you, report it '
+            'with screenshots to the DSSSB helpdesk within 48 hours after the window closes; a genuine case gets three '
+            'more days.\n\n'
+            'Documents: educational certificates and mark sheets, caste certificate, proof of experience, government '
+            'servant or ex-serviceman proof and the admit card, as applicable. You must have met every essential '
+            'qualification by the closing date of the application, 16 September 2025. Being asked to upload documents '
+            'gives no right to selection; the final selection is on merit.'
+        ),
+        'summary_hi': (
+            'बोर्ड: दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB)\n'
+            'पद: प्रोग्रामर, पोस्ट कोड 29/25, दिल्ली शहरी आश्रय सुधार बोर्ड (DUSIB); विज्ञापन 02/25; 2 पद (अनारक्षित)\n'
+            'टियर-I परीक्षा: 15 जुलाई 2026; 239 उपस्थित\n'
+            'ई-डॉजियर हेतु शॉर्टलिस्ट: 8 अभ्यर्थी; न्यूनतम अंक 184.56 (300 में से)\n'
+            'ई-डॉजियर अपलोड: 30 दिसंबर 2026 से 13 जनवरी 2027 (OARS पर)\n'
+            'सूचना: नोटिस 396, 23 दिसंबर 2026'
+        ),
+    },
+    {
+        # Source: dsssb.delhi.gov.in Notice dated 21.12.2026, Stenographer Grade-I, post code 17/26, DPCC, advertisement
+        # 02/26 dated 25.02.2026, closing 28.03.2026, 3 vacancies UR; one-tier exam 01.09.2026, 49 appeared, 29
+        # shortlisted for skill test, cut-off 87.00 of 200
+        'slug': 'dsssb-stenographer-17-26-skill-test-list',
+        'exam_name': 'DSSSB Stenographer Grade-I (Post Code 17/26) Result: 29 Shortlisted for Skill Test, DPCC',
+        'organization': 'dsssb',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 21),
+        'total_posts': 3,
+        'result_pdf_link': 'https://dsssb.delhi.gov.in/sites/default/files/DSSSB/circulars-orders/docs_0001_3.pdf',
+        'meta_description': (
+            'DSSSB Stenographer Grade-I post code 17/26 (DPCC), notice of 21 Dec 2026: 29 shortlisted for the skill '
+            'test, cut-off 87 out of 200.'
+        ),
+        'description': (
+            'The Delhi Subordinate Services Selection Board (DSSSB) released the marks and the skill-test '
+            'shortlist for Stenographer, Grade-I, post code 17/26, in the Delhi Pollution Control Committee (DPCC), '
+            'in a notice dated 21 December 2026. The post was advertised in the vacancy notice (Advertisement No. '
+            '02/26) of 25 February 2026, with a closing date of 28 March 2026, for 3 vacancies, all unreserved.\n\n'
+            'The exam: the one-tier (general) online written exam, an objective test of 200 marks, was held on 1 '
+            'September 2026 and 49 candidates appeared. The prorated marks have been uploaded, and you can view them '
+            'by logging in to your OARS account at dsssbonline.nic.in.\n\n'
+            'Shortlist: 29 candidates have been provisionally shortlisted for the skill test. The marks of the last '
+            'shortlisted candidate were 87.00 out of 200. Those who qualify will be called for the skill test '
+            'separately.\n\n'
+            'Please note: only candidates who declared themselves OBC (Delhi) in the online form have been considered '
+            'in the OBC category. Documents have not been called at this stage, so the Board has not checked '
+            'eligibility yet, and being shortlisted gives no right over the post. The list is subject to the outcome of '
+            'any pending court cases.'
+        ),
+        'summary_hi': (
+            'बोर्ड: दिल्ली अधीनस्थ सेवा चयन बोर्ड (DSSSB)\n'
+            'पद: आशुलिपिक ग्रेड-I, पोस्ट कोड 17/26, दिल्ली प्रदूषण नियंत्रण समिति (DPCC); विज्ञापन 02/26; 3 पद (अनारक्षित)\n'
+            'परीक्षा: एक-स्तरीय ऑनलाइन, 1 सितंबर 2026; 49 उपस्थित\n'
+            'स्किल टेस्ट हेतु शॉर्टलिस्ट: 29 अभ्यर्थी; अंतिम शॉर्टलिस्ट अंक 87.00 (200 में से)\n'
+            'सूचना: 21 दिसंबर 2026; स्किल टेस्ट की तिथि अलग से'
+        ),
+    },
+    {
+        # Source: sssc.uk.gov.in notice (Sankhya 2091/2026-27, 03 December 2026, signed by the Secretary):
+        # written exam for Advt 79 dated 21 July 2026 (accountant, assistant accountant, office assistant-III and
+        # other Group C posts, 379 posts) fixed for 17 January 2027
+        'slug': 'uksssc-advt-79-accounts-exam-date-2027',
+        'exam_name': 'UKSSSC Accountant, Assistant Accountant, Office Assistant-III Exam Date 2027: 17 January (Advt 79)',
+        'organization': 'uksssc',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 3),
+        'total_posts': 379,
+        'result_pdf_link': 'https://sssc.uk.gov.in/recruitment-notification/',
+        'meta_description': (
+            'UKSSSC Accountant, Assistant Accountant, Office Assistant-III (Advt 79, 379 posts) written exam on 17 '
+            'Jan 2027. Notice dated 3 Dec 2026.'
+        ),
+        'description': (
+            'The Uttarakhand Subordinate Service Selection Commission (UKSSSC) has fixed 17 January 2027 as the '
+            'date of the written competitive exam for the posts advertised under Advertisement No. 79 of 21 July '
+            '2026: Accountant, Assistant Accountant, Office Assistant-III and other Group C posts in various '
+            'departments of Uttarakhand, 379 posts in all. The notice, number 2091/2026-27, is dated 3 December '
+            '2026 and signed by the Commission\'s Secretary.\n\n'
+            'The notice gives only the date. The exam time, the exam centres and the admit card will be announced '
+            'on the Commission\'s website, sssc.uk.gov.in, so keep checking its recruitment and notification '
+            'page.'
+        ),
+        'summary_hi': (
+            'आयोग: उत्तराखण्ड अधीनस्थ सेवा चयन आयोग (UKSSSC)\n'
+            'विज्ञापन: संख्या 79 (21 जुलाई 2026) – लेखाकार, सहायक लेखाकार, कार्यालय सहायक-तृतीय व अन्य समूह-ग; कुल 379 पद\n'
+            'लिखित प्रतियोगी परीक्षा: 17 जनवरी 2027\n'
+            'सूचना: संख्या 2091/2026-27, 3 दिसंबर 2026\n'
+            'समय, केंद्र और प्रवेश-पत्र: आयोग की वेबसाइट पर बाद में'
+        ),
+    },
+    {
+        # Source: sssc.uk.gov.in notice Patrank-Pariksha 393/2026-27 dated 22.12.2026, Secretary: result of Advt
+        # 74/UKSSSC/2025 dated 03.12.2025, Assistant Boring Technician (Minor Irrigation Dept, Uttarakhand), 27
+        # vacancies; written exam 27.09.2026; provisional merit list for document scrutiny 18.10.2026; scrutiny 17 and
+        # 18.11.2026; order of merit for the selection recommendation sent to the appointing department
+        'slug': 'uksssc-boring-technician-advt-74-result-2026',
+        'exam_name': 'UKSSSC Assistant Boring Technician (Advt 74) Selection Recommendation List 2026',
+        'organization': 'uksssc',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 22),
+        'total_posts': 27,
+        'result_pdf_link': 'https://sssc.uk.gov.in/recruitment-notification/',
+        'meta_description': (
+            'UKSSSC Assistant Boring Technician (Advt 74/2025, Minor Irrigation, 27 posts): selection '
+            'recommendation list published 22 Dec 2026 after document scrutiny.'
+        ),
+        'description': (
+            'The Uttarakhand Subordinate Service Selection Commission (UKSSSC) has published the provisional order '
+            'of merit, the list of selection recommendations, for Assistant Boring Technician in the Minor '
+            'Irrigation Department of Uttarakhand, under Advertisement No. 74/UKSSSC/2025 of 3 December 2025, for 27 '
+            'vacancies. The notice, number 393/2026-27, is dated 22 December 2026 and signed by the Secretary.\n\n'
+            'The process: the written competitive exam was held on 27 September 2026. The provisional merit list for '
+            'document scrutiny was published on 18 October 2026, and the candidates\' documents were scrutinised at '
+            'the Commission\'s office on 17 and 18 November 2026, under a notice of 9 November 2026.\n\n'
+            'The result: on the basis of the exam marks and the document scrutiny, the Commission has put the '
+            'provisional order of merit for the recommendation of selection on its website, sssc.uk.gov.in, and is '
+            'sending it to the appointing department. Appointment letters come from the department.'
+        ),
+        'summary_hi': (
+            'आयोग: उत्तराखण्ड अधीनस्थ सेवा चयन आयोग (UKSSSC)\n'
+            'पद: सहायक बोरिंग टैक्नीशियन (लघु सिंचाई विभाग), विज्ञापन 74/2025 (3 दिसंबर 2025); 27 पद\n'
+            'लिखित परीक्षा: 27 सितंबर 2026; अभिलेख सन्निरीक्षा 17–18 नवंबर 2026\n'
+            'परिणाम: चयन संस्तुति की औपबंधिक श्रेष्ठता सूची 22 दिसंबर 2026 को आयोग की वेबसाइट पर\n'
+            'आगे: सूची नियोक्ता विभाग को भेजी जा रही है; नियुक्ति विभाग करेगा'
+        ),
+    },
+    {
         # Source: mppsc.mp.gov.in notice No. 13352/40/2026/Anu-10 dated 24.12.2026 (6 pages): shortlist for interview
         # of the Assistant Director Farmer Welfare and Agriculture Development (Field and Extension) Exam 2025, written
         # exam held 22.11.2026 12-3 pm at Indore, Advt 35/2025; 71 posts after the High Court order of 09.10.2026
