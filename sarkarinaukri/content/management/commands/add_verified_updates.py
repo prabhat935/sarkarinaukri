@@ -15,6 +15,95 @@ from content.search_ping import SITE_URL, notify
 
 RESULTS = [
     {
+        # Source: mppsc.mp.gov.in notice No. 13352/40/2026/Anu-10 dated 24.12.2026 (6 pages): shortlist for interview
+        # of the Assistant Director Farmer Welfare and Agriculture Development (Field and Extension) Exam 2025, written
+        # exam held 22.11.2026 12-3 pm at Indore, Advt 35/2025; 71 posts after the High Court order of 09.10.2026
+        # (Part A 48 + Part B 23); 256 roll numbers shortlisted
+        'slug': 'mppsc-assistant-director-farmer-welfare-2025-interview-list',
+        'exam_name': 'MPPSC Assistant Director Farmer Welfare and Agriculture Development Exam 2025: 256 Shortlisted for Interview',
+        'organization': 'mppsc',
+        'category': 'state-psc',
+        'exam_year': 2025,
+        'result_date': datetime.date(2026, 12, 24),
+        'total_posts': 71,
+        'result_pdf_link': 'https://mppsc.mp.gov.in',
+        'meta_description': (
+            'MPPSC Assistant Director (Farmer Welfare) 2025 written result: 256 roll numbers shortlisted for the '
+            'interview, for 71 posts. List of 24 Dec 2026.'
+        ),
+        'description': (
+            'The Madhya Pradesh Public Service Commission (MPPSC), Indore, published on 24 December 2026 the '
+            'roll-number-wise list of candidates provisionally shortlisted for the interview in the Assistant '
+            'Director, Farmer Welfare and Agriculture Development Department (Field and Extension) Examination 2025. '
+            'The notice is No. 13352/40/2026/Anu-10.\n\n'
+            'About the exam: the recruitment was advertised under Advertisement No. 35/2025, with corrigenda dated '
+            '1 April 2026 and 15 October 2026, and online applications closed on 24 May 2026. The written exam was '
+            'held on Sunday 22 November 2026 in one session from 12:00 noon to 3:00 pm at the Indore centre.\n\n'
+            'Posts: after the final order of the Madhya Pradesh High Court, Jabalpur, of 9 October 2026 in '
+            'petition 5901/2019 and a letter of the General Administration Department of 17 December 2026, the posts '
+            'stand at 71. Part A has 48 posts (SC 14, ST 10, OBC 24) and Part B has 23 posts. '
+            'Overall the 71 posts are 23 unreserved, 14 SC, 10 ST and 24 OBC, with 25 reserved for women and 4 for '
+            'persons with disabilities.\n\n'
+            'The list: 256 candidates, three times the number of posts plus those tied on the last marks, have been '
+            'shortlisted by roll number. Check your roll number in the list on mppsc.mp.gov.in. The list is '
+            'provisional, and shortlisting does not by itself guarantee selection.\n\n'
+            'What next: the interview dates and the instructions for the documents will be announced separately on '
+            'the Commission\'s website. Keep your original certificates ready.'
+        ),
+        'summary_hi': (
+            'परीक्षा: मप्र लोक सेवा आयोग – सहायक संचालक किसान कल्याण तथा कृषि विकास (क्षेत्र एवं विस्तार) परीक्षा-2025\n'
+            'लिखित परीक्षा: 22 नवंबर 2026, इंदौर (दोपहर 12 से 3 बजे)\n'
+            'परिणाम: साक्षात्कार हेतु लघुसूचीकृत 256 अभ्यर्थियों की अनुक्रमांकवार सूची, 24 दिसंबर 2026\n'
+            'पद: 71 (अनारक्षित 23, SC 14, ST 10, OBC 24; महिलाओं हेतु 25, दिव्यांग 4) – उच्च न्यायालय के 9 अक्टूबर 2026 के आदेश के बाद\n'
+            'विज्ञापन: 35/2025\n'
+            'आगे: साक्षात्कार की तिथि आयोग की वेबसाइट पर अलग से'
+        ),
+    },
+    {
+        # Source: mppsc.mp.gov.in selection list No. 13341/34/2026/Chayan dated 24.12.2026 (6 pages): Assistant
+        # Director / Veterinary Assistant Surgeon / Veterinary Extension Officer Exam 2026, Advt 04/2026 dated
+        # 10.03.2026; Part A 70 posts (22 UR, 13 SC, 16 ST, 11 OBC, 8 EWS), Part B 10 posts; main list headed 80
+        'slug': 'mppsc-veterinary-assistant-surgeon-2026-selection-list',
+        'exam_name': 'MPPSC Assistant Director, Veterinary Assistant Surgeon and Extension Officer 2026: Selection List for 80 Posts',
+        'organization': 'mppsc',
+        'category': 'state-psc',
+        'exam_year': 2026,
+        'result_date': datetime.date(2026, 12, 24),
+        'total_posts': 80,
+        'result_pdf_link': 'https://mppsc.mp.gov.in',
+        'meta_description': (
+            'MPPSC Assistant Director / Veterinary Assistant Surgeon / Veterinary Extension Officer 2026 final '
+            'selection list for 80 posts, out 24 Dec 2026.'
+        ),
+        'description': (
+            'The Madhya Pradesh Public Service Commission (MPPSC) published on 24 December 2026 the selection list '
+            'for the Assistant Director / Veterinary Assistant Surgeon / Veterinary Extension Officer Examination '
+            '2026, for posts in the Animal Husbandry and Dairy Department of Madhya Pradesh (notice No. '
+            '13341/34/2026/Chayan).\n\n'
+            'The recruitment was advertised in Advertisement No. 04/2026 of 10 March 2026. Part A of the posts has '
+            '70 posts: 22 unreserved, 13 SC, 16 ST, 11 OBC and 8 EWS, of which 8, 5, 6, 4 and 3 are reserved for '
+            'women, with no posts for persons with disabilities. Part B has 10 posts. After the High Court order of '
+            '9 October 2026 in petition 5901/2019 and the General Administration Department letter of 17 December '
+            '2026, the main list is drawn up for 80 posts: 32 unreserved, 13 SC, 16 ST, 11 OBC and 8 EWS, with 11, 5, 6, '
+            '4 and 3 of them reserved for women.\n\n'
+            'How the list was made: the Commission selected candidates in merit order by the total of their '
+            'marks in the written exam and the interview. The main list gives, serial by serial, the roll number, '
+            'name, gender, the seat they were selected against (unreserved, unreserved female and so on) and '
+            'their category (UNR, EWS, OBC, SC, ST). Appointments will be '
+            'made by the Animal Husbandry and Dairy Department.\n\n'
+            'Where to see it: the selection list is in the results section of mppsc.mp.gov.in, dated 24 December '
+            '2026, and the Commission has also put up a separate list of the marks obtained.'
+        ),
+        'summary_hi': (
+            'परीक्षा: मप्र लोक सेवा आयोग – सहायक संचालक/पशु चिकित्सा सहायक शल्यज्ञ/पशु चिकित्सा विस्तार अधिकारी परीक्षा-2026 (पशुपालन एवं डेयरी विभाग)\n'
+            'परिणाम: चयन सूची 24 दिसंबर 2026 को जारी\n'
+            'पद: भाग-ए 70 (अनारक्षित 22, SC 13, ST 16, OBC 11, EWS 8) और भाग-बी 10; मुख्य सूची कुल 80 पदों की\n'
+            'विज्ञापन: 04/2026 (10 मार्च 2026)\n'
+            'सूची में: अनुक्रमांक, नाम, लिंग, सीट और श्रेणी\n'
+            'आगे: नियुक्ति पशुपालन एवं डेयरी विभाग द्वारा'
+        ),
+    },
+    {
         # Source: bpsc.bihar.gov.in notices - "Document Verification Program: Integrated 71st Combined Competitive
         # Examination" dated 18.11.2026 (10 pages; main result published 06.11.2026, CCE-3185 + FAO-207 = 3392
         # successful; DV 01.12.2026 to 28.12.2026, two sessions daily at 10 am and 2 pm, by roll number) and the
