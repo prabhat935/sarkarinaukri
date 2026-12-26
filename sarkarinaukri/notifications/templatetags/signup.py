@@ -8,6 +8,7 @@ register = template.Library()
 def signup_box(context, box_id='box'):
     return {
         'request': context.get('request'),
+        'hindi': context.get('hindi'),
         'csrf_token': context.get('csrf_token'),
         'states': State.objects.all(),
         'qualifications': QualificationLevel.objects.all(),

@@ -293,6 +293,17 @@ HI = {
     'Maths practice': 'गणित अभ्यास',
     'English practice': 'अंग्रेज़ी अभ्यास',
     'original questions with explanations; your progress stays in this browser.': 'व्याख्या सहित मौलिक प्रश्न; आपकी प्रगति इसी ब्राउज़र में रहती है।',
+    # Job alerts (email, browser notification)
+    'Job Alerts': 'जॉब अलर्ट',
+    'Share:': 'शेयर करें:',
+    'Subscribe': 'सब्सक्राइब करें',
+    'All states': 'सभी राज्य',
+    'Any qualification': 'कोई भी योग्यता',
+    'Get new jobs by email': 'नई नौकरियाँ ईमेल पर पाएँ',
+    'Get new government jobs by email': 'नई सरकारी नौकरियाँ ईमेल पर पाएँ',
+    'Get job alerts in this browser': 'इस ब्राउज़र में जॉब अलर्ट पाएँ',
+    'Free. One email a day at most. Unsubscribe anytime.': 'मुफ़्त। दिन में अधिकतम एक ईमेल। कभी भी सदस्यता छोड़ें।',
+    'Free. One email a day at most, only when there are new jobs or a last date is near. Unsubscribe anytime.': 'मुफ़्त। दिन में अधिकतम एक ईमेल, केवल तब जब नई नौकरी आए या अंतिम तिथि पास हो। कभी भी सदस्यता छोड़ें।',
 }
 
 
