@@ -62,7 +62,7 @@ ORGANIZATIONS = [
     {'name': 'Rani Lakshmi Bai Central Agricultural University (RLBCAU), Jhansi', 'slug': 'rlbcau', 'website': 'https://rlbcau.ac.in'},
     {'name': 'Tamil Nadu Public Service Commission (TNPSC)', 'slug': 'tnpsc', 'website': 'https://www.tnpsc.gov.in'},
     {'name': 'India Post Payments Bank (IPPB)', 'slug': 'ippb', 'website': 'https://ippbonline.bank.in'},
-    {'name': 'Kerala Public Service Commission (Kerala PSC)', 'slug': 'kerala-psc', 'website': 'https://keralapsc.gov.in'},
+    {'name': 'Kerala Public Service Commission (Kerala PSC)', 'slug': 'kerala-psc', 'website': 'https://keralapsc.gov.in'},    {'name': 'Maharashtra Public Service Commission (MPSC)', 'slug': 'mpsc', 'website': 'https://mpsc.gov.in'},
 ]
 
 
@@ -6481,6 +6481,67 @@ VERIFIED_JOBS = [
             'Open the official advertisement before applying. Our page for the Permanent Appointment posts of the '
             'same course lists the selection stages (CGCAT, PSB, FSB, medical, induction) that apply to that entry.\n\n'
             'The last day is 27 December 2026, so check the notice and apply early.'
+        ),
+    },
+    {
+        'source': (
+            'MPSC Latest Updates list on mpsc.gov.in (page last updated 24-12-2026): "Advt. No. 013/2026 Civil Judge '
+            'Junior Division and Judicial Magistrate First Class Preliminary Examination 2024 - Regarding Admission '
+            'Certificate". The notice text itself was NOT read: 286 posts and the 3 Jan 2027 exam date are from '
+            'several coaching and news sites, not from MPSC'
+        ),
+        'slug': 'mpsc-civil-judge-jmfc-prelims-admit-card-2026',
+        'watch_words': 'Civil Judge Junior Division and Judicial Magistrate First Class\nMPSC Civil Judge admit card\nAdvt. No. 013/2026',
+        'summary_hi': (
+            'पद: सिविल जज (जूनियर डिवीज़न) एवं न्यायिक मजिस्ट्रेट प्रथम श्रेणी (JMFC), विज्ञापन क्र. 013/2026 – प्रारंभिक परीक्षा\n'
+            'प्रवेश पत्र (Admission Certificate): MPSC की वेबसाइट पर सूचना जारी (24 दिसंबर 2026 तक अपडेट); '
+            'उम्मीदवार अपने MPSC खाते में लॉगिन करके mpsconline.gov.in से डाउनलोड करें\n'
+            'परीक्षा तिथि: कई रिपोर्टों में 3 जनवरी 2027 बताई गई है – आधिकारिक सूचना से पुष्टि करें\n'
+            'पदों की संख्या: लगभग 286 (रिपोर्टों के अनुसार), योग्यता और आयु की पुष्टि इस पृष्ठ पर नहीं की गई है'
+        ),
+        'qualification': 'graduate',
+        'state': 'Maharashtra',
+        'title': 'MPSC Civil Judge (Junior Division) and JMFC Prelims Admit Card 2026-27 (Advt 013/2026)',
+        'organization': 'mpsc',
+        'category': 'state-psc',
+        'vacancies': 286,
+        'application_start_date': datetime.date(2026, 4, 30),
+        'application_end_date': datetime.date(2026, 11, 9),
+        'exam_date': datetime.date(2027, 1, 3),
+        'max_age': None,
+        'min_age': None,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': None,
+        'application_link': 'https://mpsc.gov.in',
+        'update_date': datetime.date(2026, 12, 26),
+        'update_note': (
+            'MPSC has posted a notice on admission certificates for the Civil Judge (Junior Division) and JMFC '
+            'Preliminary Examination, Advt. No. 013/2026, on its Latest Updates list. Download it from your own MPSC '
+            'account. Check the official notice for the exam date and reporting rules.'
+        ),
+        'meta_description': (
+            'MPSC Civil Judge and JMFC prelims admit card, Advt 013/2026: notice out on mpsc.gov.in. '
+            'Exam reported for 3 Jan 2027; check the notice.'
+        ),
+        'eligibility': (
+            'This page is about the admit card, not the application. Eligibility, age limit and fee for Advt. No. '
+            '013/2026 are not confirmed here, because reports disagree on them and the advertisement was not '
+            'available when this was written. Read the advertisement and any corrigendum on mpsc.gov.in.'
+        ),
+        'description': (
+            'The Maharashtra Public Service Commission (MPSC) has put out a notice titled "Advt. No. 013/2026 Civil '
+            'Judge Junior Division and Judicial Magistrate First Class Preliminary Examination 2024 - Regarding '
+            'Admission Certificate" on the Latest Updates list of its website, mpsc.gov.in. The official title '
+            'still says "Preliminary Examination 2024".\n\n'
+            'How to get the admission certificate: it is not sent by post. Reports say you log in to your own account '
+            'on the MPSC online portal (mpsconline.gov.in) with your registered user ID and password and download '
+            'it there. Check the notice for what to carry to the exam hall.\n\n'
+            'Exam date: several coaching and news sites report the preliminary examination for Sunday, 3 January '
+            '2027, and the recruitment at about 286 posts. We have not read the MPSC notice itself, so confirm the '
+            'date, reporting time and centre rules in the official notice before you travel.\n\n'
+            'Careful: download only from mpsc.gov.in or mpsconline.gov.in, and do not pay anyone for an admission certificate.'
+            'admission certificate.'
         ),
     },
 ]
