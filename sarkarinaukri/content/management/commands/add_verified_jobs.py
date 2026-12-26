@@ -6426,6 +6426,63 @@ VERIFIED_JOBS = [
             'The Coast Guard warns that selection is on merit only and that candidates should not pay agents.'
         ),
     },
+    {
+        'source': (
+            'Indian Coast Guard Assistant Commandant 2028 course, Short Service Appointment (Employment News 12-18 Dec '
+            '2026; applications 14 to 27 Dec 2026, joinindiancoastguard.cdac.in). NOT checked against the SSA PDF: only '
+            'facts on which several reports agree are given'
+        ),
+        'slug': 'indian-coast-guard-assistant-commandant-2028-ssa',
+        'watch_words': 'Assistant Commandant Short Service Appointment\nCoast Guard SSA 2028\nCGCAT-2028 SSA',
+        'summary_hi': (
+            'पद: असिस्टेंट कमांडेंट (ग्रुप A राजपत्रित), 2028 कोर्स, शॉर्ट सर्विस अपॉइंटमेंट (SSA) – कुल 51 पद (अनुमानित)\n'
+            'आवेदन: 14 दिसंबर 2026 से 27 दिसंबर 2026, रात 11:30 बजे तक (joinindiancoastguard.cdac.in)\n'
+            'योग्यता, आयु, शुल्क और चयन के नियम: आवेदन से पहले तटरक्षक की आधिकारिक अधिसूचना (एम्प्लॉयमेंट न्यूज़ 12–18 दिसंबर 2026) '
+            'ज़रूर देखें; इस पृष्ठ पर इनकी पुष्टि नहीं की गई है'
+        ),
+        'location': ('Coast Guard Headquarters, Directorate of Recruitment', 'Noida', 'Uttar Pradesh', ''),
+        'qualification': 'graduate',
+        'title': 'Indian Coast Guard Assistant Commandant 2028 SSA Recruitment (51 Posts, Apply by 27 Dec)',
+        'organization': 'coast-guard',
+        'category': 'defence',
+        'vacancies': 51,
+        'application_start_date': datetime.date(2026, 12, 14),
+        'application_end_date': datetime.date(2026, 12, 27),
+        'exam_date': None,
+        'max_age': None,
+        'min_age': None,
+        'salary_min': None,
+        'salary_max': None,
+        'application_fee': None,
+        'application_link': 'https://joinindiancoastguard.cdac.in',
+        'meta_description': (
+            'Indian Coast Guard Assistant Commandant 2028 Short Service Appointment: about 51 posts. '
+            'Apply online 14 to 27 Dec 2026, 11:30 pm. Check the official notice.'
+        ),
+        'eligibility': (
+            'Eligibility, age limit and the fee for the Short Service Appointment (SSA) posts are not confirmed on '
+            'this page, because the SSA advertisement itself was not available when it was written. Read the '
+            'official SSA advertisement in Employment News (12 to 18 December 2026) or on joinindiancoastguard.cdac.in '
+            'before you apply.\n\n'
+            'For comparison, the Permanent Appointment advertisement for the same course asks for a degree with '
+            'Mathematics and Physics up to Class 12 for General Duty, and an engineering degree for Technical. It '
+            'sets the age at 21 to 25 years on 1 July 2027. Do not assume the SSA rules are the same.'
+        ),
+        'description': (
+            'The Indian Coast Guard has invited online applications for Assistant Commandant (Group A gazetted '
+            'officer) on Short Service Appointment for the 2028 course. Reports on the notice put the number of SSA '
+            'vacancies at 51 (tentative), which together with 119 Permanent Appointment posts makes 170 for the '
+            'course. The split of the 51 posts by branch or gender is reported differently in different places, so '
+            'it is not given here.\n\n'
+            'Applications are online only, from 14 December 2026 (11:00 am) to 27 December 2026 (11:30 pm), on '
+            'joinindiancoastguard.cdac.in. The portal asks you to register with an email ID and mobile number.\n\n'
+            'Note on this page: it was written from reports on the notice, not from the SSA advertisement itself. '
+            'The age limit, qualifications, fee, tenure and selection stages are therefore left out on purpose. '
+            'Open the official advertisement before applying. Our page for the Permanent Appointment posts of the '
+            'same course lists the selection stages (CGCAT, PSB, FSB, medical, induction) that apply to that entry.\n\n'
+            'The last day is 27 December 2026, so check the notice and apply early.'
+        ),
+    },
 ]
 
 
