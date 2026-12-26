@@ -232,3 +232,26 @@ class PcIngestTests(TestCase):
             run = nd.run_detection()
         self.assertEqual(called, ['http://srv.test/'])
         self.assertIn('PC runner has not reported for 30 hours', run.report)
+
+
+class ChangingLinksTests(TestCase):
+    def test_by_title_source_ignores_same_title_with_new_link(self):
+        src = {'name': 'Tok', 'url': 'http://tok.test/', 'kind': 'links', 'by_title': True}
+        run = DetectorRun.objects.create(slot=-9)
+        nd.store_source(src, [('http://tok.test/f?x=1', 'Notice A'), ('http://tok.test/f?x=2', 'Notice B')], set(), run)
+        # next read: same notices, new tokens, plus one genuinely new notice
+        line, new = nd.store_source(
+            src, [('http://tok.test/f?x=3', 'Notice A'), ('http://tok.test/f?x=4', 'Notice B'),
+                  ('http://tok.test/f?x=5', 'Notice C')], {'http://tok.test/'}, run)
+        self.assertEqual(new, 1)
+        self.assertEqual(list(DetectedNotice.objects.filter(status='new').values_list('title', flat=True)), ['Notice C'])
+
+    def test_old_duplicates_are_healed(self):
+        src = {'name': 'Tok', 'url': 'http://tok.test/', 'kind': 'links', 'by_title': True}
+        run = DetectorRun.objects.create(slot=-10)
+        for i, st in enumerate(['baseline', 'new', 'new']):
+            DetectedNotice.objects.create(source='Tok', page=src['url'], title='Same title',
+                                          url=f'http://tok.test/f?x={i}', status=st)
+        nd.store_source(src, [], {'http://tok.test/'}, run)
+        self.assertEqual(DetectedNotice.objects.filter(status='new').count(), 0)
+        self.assertEqual(DetectedNotice.objects.filter(status='ignored').count(), 2)

@@ -109,7 +109,8 @@ SOURCES = [
     {'name': 'Punjab PSC', 'kind': 'links',
      'url': 'https://ppsc.gov.in/index.aspx?page=1486&tabid=43&tablinkid=4526&tablinkyes=1'},
     {'name': 'BSF', 'kind': 'links', 'url': 'https://rectt.bsf.gov.in/updates'},
-    {'name': 'CISF', 'kind': 'links', 'url': 'https://cisfrectt.cisf.gov.in/'},
+    # by_title: its file links carry a token that changes on every request, so notices are told apart by title
+    {'name': 'CISF', 'kind': 'links', 'url': 'https://cisfrectt.cisf.gov.in/', 'by_title': True},
     {'name': 'ITBP', 'kind': 'links', 'url': 'https://recruitment.itbpolice.nic.in/'},
     {'name': 'ITBP', 'kind': 'links', 'url': 'https://recruitment.itbpolice.nic.in/statics/results'},
     {'name': 'CRPF', 'kind': 'links', 'url': 'https://rect.crpf.gov.in/'},
@@ -345,6 +346,21 @@ def fetch_all(sources):
         return list(pool.map(one, sources))
 
 
+def _ignore_repeated_titles(source):
+    """For pages whose links change on every read: marks 'new' rows that repeat the title of an
+    earlier row of the same page as 'ignored' (clears duplicates stored before this check existed)."""
+    from .models import DetectedNotice
+    first, repeats = {}, []
+    for pk, title, status in DetectedNotice.objects.filter(page=source['url']).order_by('id') \
+            .values_list('id', 'title', 'status'):
+        if title in first and status == 'new':
+            repeats.append(pk)
+        else:
+            first.setdefault(title, pk)
+    if repeats:
+        DetectedNotice.objects.filter(pk__in=repeats).update(status='ignored')
+
+
 def store_source(source, items, stored_pages, run):
     """Stores the links of one successfully read source that are not known yet. Returns the report
     line and how many new notices (not baseline) were stored."""
@@ -356,7 +372,16 @@ def store_source(source, items, stored_pages, run):
         finished_at__isnull=False, report__regex=r'\(' + re.escape(source['url']) + r'\): [0-9]'
     ).exclude(pk=run.pk).exists()
     known = set(DetectedNotice.objects.filter(url__in=[u for u, _ in items]).values_list('url', flat=True))
-    fresh = [(u, t) for u, t in items if u not in known]
+    if source.get('by_title'):
+        _ignore_repeated_titles(source)
+        seen = set(DetectedNotice.objects.filter(page=source['url']).values_list('title', flat=True))
+        fresh = []
+        for u, t in items:
+            if u not in known and t not in seen:
+                seen.add(t)
+                fresh.append((u, t))
+    else:
+        fresh = [(u, t) for u, t in items if u not in known]
     DetectedNotice.objects.bulk_create(
         [DetectedNotice(source=source['name'], page=source['url'], url=u, title=t,
                         status='baseline' if first_time else 'new')
