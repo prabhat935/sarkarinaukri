@@ -351,6 +351,7 @@
                             <ul>
                                 <li><a href="{% url 'job_list' %}">{% t "Latest Jobs" %}</a></li>
                                 <li><a href="{% url 'preparation_index' %}">{% t "Exam Preparation" %}</a></li>
+                                <li><a href="{% url 'job_alerts' %}">{% t "Job Alerts" %}</a></li>
                                 {% if results_in_menu %}<li><a href="{% url 'result_list' %}">{% t "Exam Results" %}</a></li>{% endif %}
                                 {% if admit_cards_in_menu %}<li><a href="{% url 'admit_card_list' %}">{% t "Admit Cards" %}</a></li>{% endif %}
                                 {% if has_syllabus %}<li><a href="{% url 'syllabus_list' %}">{% t "Syllabus" %}</a></li>{% endif %}

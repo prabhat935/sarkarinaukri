@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% load signup %}
+{% block title %}Job Alerts: new government jobs by email, browser or Telegram - Sarkari Naukri{% endblock %}
+{% block meta_description %}Get new government job notifications by email, browser notification or Telegram. Free, no account needed, unsubscribe anytime.{% endblock %}
+{% block robots %}noindex, follow{% endblock %}
+{% block adsense %}{% endblock %}
+{% block content %}
+<div class="container" style="max-width:760px;margin:30px auto;padding:0 16px">
+    <h1 style="font-size:1.6rem">Job Alerts</h1>
+    <p>Choose how you want to hear about new government jobs. All three are free and need no account.</p>
+
+    <h2 style="font-size:1.2rem;margin-top:22px"><i class="fas fa-envelope"></i> Email</h2>
+    <p>One email a day at most, sent only when there are new jobs that match your state and qualification, or when the last date of a matching job is two days away. You confirm your address by clicking a link first, and every email has an unsubscribe link.</p>
+    {% signup_box %}
+
+    <h2 style="font-size:1.2rem;margin-top:22px"><i class="fas fa-bell"></i> Browser notification</h2>
+    <p>Use the <strong>Get job alerts in this browser</strong> button in the footer of any page. You get a notification on this device when new jobs are added. Press the same button again to turn it off. On iPhone this works only after adding the site to your Home Screen.</p>
+
+    <h2 style="font-size:1.2rem;margin-top:22px"><i class="fab fa-telegram"></i> Telegram</h2>
+    <p>Join our channel for short posts about new jobs, admit cards and results: <a href="https://t.me/sarkari_naukri_results" target="_blank" rel="noopener">t.me/sarkari_naukri_results</a>.</p>
+
+    <p style="color:#475569;font-size:.9rem;margin-top:22px">Alerts are a convenience. Always read the official notification and apply only on the official website. See our <a href="{% url 'privacy_policy' %}">Privacy Policy</a> for how addresses are stored.</p>
+</div>
+{% endblock %}

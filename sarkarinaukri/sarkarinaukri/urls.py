@@ -61,6 +61,7 @@ urlpatterns = [
          name="django.contrib.sitemaps.views.sitemap"),
     path("robots.txt", robots_txt, name="robots_txt"),
     path("sw.js", notification_views.service_worker, name="service_worker"),
+    path("job-alerts/", notification_views.alerts_page, name="job_alerts"),
     path("ads.txt", ads_txt, name="ads_txt"),
     path("favicon.ico", RedirectView.as_view(url="/static/img/favicon.ico", permanent=True)),
     path(f"{INDEXNOW_KEY}.txt", indexnow_key, name="indexnow_key"),

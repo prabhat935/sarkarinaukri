@@ -260,3 +260,8 @@ def run_digests(request):
         return JsonResponse({'started': False, 'reason': 'already running'}, status=409)
     threading.Thread(target=_run_digests, daemon=True).start()
     return JsonResponse({'started': True}, status=202)
+
+
+
+def alerts_page(request):
+    return render(request, 'notifications/alerts.html')
