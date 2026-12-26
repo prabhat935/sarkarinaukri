@@ -24,6 +24,11 @@ class Command(BaseCommand):
         parser.add_argument('--dry-run', action='store_true')
 
     def handle(self, *args, **opts):
+        if 'console' in settings.EMAIL_BACKEND and not opts['dry_run']:
+            # Without SMTP settings mail only prints to the log; sending would mark every subscriber as
+            # emailed while nothing was delivered
+            self.stdout.write('Email is not configured (EMAIL_HOST_USER not set); nothing sent')
+            return
         sent = skipped = failed = 0
         now = timezone.now()
         deadline = timezone.localdate() + timedelta(days=2)  # each job is mentioned once, two days before its last date
