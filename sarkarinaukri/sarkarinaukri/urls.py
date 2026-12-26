@@ -1,4 +1,5 @@
 from django.conf import settings
+from django.views.decorators.csrf import csrf_exempt
 from sarkarinaukri.lang import set_language
 from django.urls import include, path
 from django.contrib import admin
@@ -11,7 +12,7 @@ from wagtail import urls as wagtail_urls
 from wagtail.documents import urls as wagtaildocs_urls
 
 from content.feed_views import notices_feed
-from content.notice_detector import run_detector_view
+from content.notice_detector import ingest_notices_view, run_detector_view
 from search import views as search_views
 from home import views as home_views
 from notifications import views as notification_views
@@ -76,6 +77,7 @@ urlpatterns = [
     path("internal/notices-feed/", notices_feed, name="notices_feed"),
     path("internal/run-digests/", notification_views.run_digests, name="run_digests"),
     path("internal/run-detector/", run_detector_view, name="run_detector"),
+    path("internal/ingest-notices/", csrf_exempt(ingest_notices_view), name="ingest_notices"),
     path("tools/photo-signature-resizer/", home_views.photo_resizer, name="photo_resizer"),
     path("tools/ssc-typing-test/", home_views.typing_test, name="typing_test"),
     path("tools/7th-pay-commission-salary-calculator/", home_views.salary_calculator, name="salary_calculator"),

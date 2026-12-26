@@ -165,3 +165,70 @@ class ParallelFetchTests(TestCase):
         self.assertIn('Bad (http://b.test/): could not read', first.report)
         self.assertEqual(second.new_count, 1)
         self.assertEqual(DetectedNotice.objects.get(url='http://g.test/a.pdf').status, 'new')
+
+
+class PcIngestTests(TestCase):
+    KEY = '0123456789abcdef0123'
+
+    def post(self, results, key=KEY, **extra):
+        import json
+        return self.client.post('/internal/ingest-notices/', data=json.dumps({'results': results}),
+                                content_type='application/json', HTTP_X_CRON_KEY=key, **extra)
+
+    def test_needs_post_and_key(self):
+        with mock.patch.dict('os.environ', {'DETECTOR_CRON_KEY': self.KEY}):
+            self.assertEqual(self.client.get('/internal/ingest-notices/', HTTP_X_CRON_KEY=self.KEY).status_code, 404)
+            self.assertEqual(self.post([], key='wrong' * 5).status_code, 404)
+
+    def test_bad_body(self):
+        with mock.patch.dict('os.environ', {'DETECTOR_CRON_KEY': self.KEY}):
+            r = self.client.post('/internal/ingest-notices/', data='nonsense', content_type='application/json',
+                                 HTTP_X_CRON_KEY=self.KEY)
+        self.assertEqual(r.status_code, 400)
+
+    def test_baseline_then_new_and_alert(self):
+        page = sorted(nd.PC_ONLY_URLS)[0]
+        name = next(s['name'] for s in nd.SOURCES if s['url'] == page)
+        sent = []
+        with mock.patch.dict('os.environ', {'DETECTOR_CRON_KEY': self.KEY}), \
+                mock.patch.object(nd, 'send_telegram', sent.append):
+            first = self.post([{'url': page, 'items': [['http://s.test/a.pdf', 'Old notice A']], 'error': None},
+                               {'url': 'http://not-a-known-page.test/', 'items': [['http://x.test/z', 'Z']], 'error': None}])
+            self.assertEqual(first.json(), {'ok': True, 'pages': 1, 'new': 0})
+            self.assertEqual(DetectedNotice.objects.get(url='http://s.test/a.pdf').status, 'baseline')
+            self.assertFalse(DetectedNotice.objects.filter(url='http://x.test/z').exists())  # unknown page ignored
+            self.assertEqual(sent, [])
+            second = self.post([{'url': page, 'items': [['http://s.test/a.pdf', 'Old notice A'],
+                                                        ['http://s.test/b.pdf', 'Fresh notice B']], 'error': None}])
+            self.assertEqual(second.json()['new'], 1)
+        n = DetectedNotice.objects.get(url='http://s.test/b.pdf')
+        self.assertEqual((n.status, n.source), ('new', name))
+        self.assertEqual(len(sent), 1)
+        self.assertIn('Fresh notice B', sent[0])
+        self.assertTrue(DetectorRun.objects.filter(slot__lt=-nd.PC_SLOT_OFFSET // 2, report__startswith='PC runner').exists())
+
+    def test_error_page_is_reported(self):
+        page = sorted(nd.PC_ONLY_URLS)[0]
+        with mock.patch.dict('os.environ', {'DETECTOR_CRON_KEY': self.KEY}), mock.patch.object(nd, 'send_telegram'):
+            self.post([{'url': page, 'items': [], 'error': 'URLError: timed out'}])
+        self.assertIn('could not read (URLError: timed out)', DetectorRun.objects.latest('started_at').report)
+
+    def test_server_run_skips_pc_pages_and_warns_when_pc_is_silent(self):
+        from django.utils import timezone
+        import datetime
+        page = sorted(nd.PC_ONLY_URLS)[0]
+        old = DetectorRun.objects.create(slot=-(nd.PC_SLOT_OFFSET + 5), report='PC runner')
+        DetectorRun.objects.filter(pk=old.pk).update(finished_at=timezone.now() - datetime.timedelta(hours=30))
+        sources = [{'name': 'Server', 'url': 'http://srv.test/', 'kind': 'links'},
+                   {'name': 'PCOnly', 'url': page, 'kind': 'links'}]
+        called = []
+
+        def fake(source):
+            called.append(source['url'])
+            return []
+
+        with mock.patch.object(nd, 'SOURCES', sources), mock.patch.object(nd, 'check_source', fake), \
+                mock.patch.object(nd, 'send_telegram'):
+            run = nd.run_detection()
+        self.assertEqual(called, ['http://srv.test/'])
+        self.assertIn('PC runner has not reported for 30 hours', run.report)

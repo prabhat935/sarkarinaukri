@@ -168,6 +168,47 @@ SOURCES = [
     ]],
 ]
 
+# Pages Railway's servers (in the US) cannot read: they time out, refuse or fail the certificate check there,
+# but load fine from India. A runner on the editor's own PC (tools/pc-runner) reads them and posts the
+# headlines to /internal/ingest-notices/. The server's own run skips them. Tested 2026-12-26: 28 of the 31
+# unreadable pages load from the PC. Still checked by hand: MPPSC (outdated TLS) and NABARD (times out).
+PC_ONLY_URLS = {
+    'https://rpsc.rajasthan.gov.in/',
+    'https://rpsc.rajasthan.gov.in/viewcommon?Slice=RA',
+    'https://gpsc.gujarat.gov.in/',
+    'https://ojas.gujarat.gov.in/',
+    'https://hpsc.gov.in/',
+    'https://psc.cg.gov.in/',
+    'https://www.ossc.gov.in/',
+    'https://www.esic.gov.in/recruitments',
+    'https://www.joinindiannavy.gov.in/',
+    'https://upessc.up.gov.in/',
+    'https://psc.uk.gov.in/candidate-corner/recruitment',
+    'https://www.coconutboard.gov.in/Vacancy.aspx',
+    'https://bssc.bihar.gov.in/NoticeBoard.htm',
+    'https://jssc.jharkhand.gov.in/',
+    'https://www.tnpsc.gov.in/English/Notification.aspx',
+    'https://ppsc.gov.in/index.aspx?page=1486&tabid=43&tablinkid=4526&tablinkyes=1',
+    'https://rectt.bsf.gov.in/updates',
+    'https://cisfrectt.cisf.gov.in/',
+    'https://recruitment.itbpolice.nic.in/',
+    'https://recruitment.itbpolice.nic.in/statics/results',
+    'https://rect.crpf.gov.in/',
+    'https://patnahighcourt.gov.in/notices/recruitments',
+    'https://uppcl.org/uppcl/hi/page/vacancy-results',
+    'https://haryanapolice.gov.in/',
+    'https://highcourtchd.gov.in/?mod=archive_recruit',
+    'https://highcourtchd.gov.in/?mod=archive_cra',
+    'https://highcourtchd.gov.in/?mod=archive_recruit_judicial',
+    'https://pstcl.org/recruitindex_rec.aspx',
+}
+PC_SLOT_OFFSET = 10 ** 14  # PC runner runs have slot -(PC_SLOT_OFFSET + ms), so they can be told apart
+
+
+def pc_sources():
+    return [s for s in SOURCES if s['url'] in PC_ONLY_URLS]
+
+
 # Text that marks a link as a recruitment-related notice (English and Hindi)
 WANTED = re.compile(
     r'advert|recruit|vacanc|notification|notice|result|admit|call letter|answer key|exam|'
@@ -304,6 +345,43 @@ def fetch_all(sources):
         return list(pool.map(one, sources))
 
 
+def store_source(source, items, stored_pages, run):
+    """Stores the links of one successfully read source that are not known yet. Returns the report
+    line and how many new notices (not baseline) were stored."""
+    from .models import DetectedNotice, DetectorRun
+    # A page counts as checked before if notices from it are stored, or if an earlier finished
+    # run read it successfully (its report line then starts with a link count). The stored-pages
+    # check is one query per run; the report search only runs for pages that listed nothing yet.
+    first_time = source['url'] not in stored_pages and not DetectorRun.objects.filter(
+        finished_at__isnull=False, report__regex=r'\(' + re.escape(source['url']) + r'\): [0-9]'
+    ).exclude(pk=run.pk).exists()
+    known = set(DetectedNotice.objects.filter(url__in=[u for u, _ in items]).values_list('url', flat=True))
+    fresh = [(u, t) for u, t in items if u not in known]
+    DetectedNotice.objects.bulk_create(
+        [DetectedNotice(source=source['name'], page=source['url'], url=u, title=t,
+                        status='baseline' if first_time else 'new')
+         for u, t in fresh],
+        ignore_conflicts=True,
+    )
+    line = (f"{source['name']} ({source['url']}): {len(items)} links, {len(fresh)} new"
+            + (' (first check: stored as baseline)' if first_time and fresh else ''))
+    return line, (0 if first_time else len(fresh))
+
+
+def pc_runner_silence(hours=12):
+    """A report line if the PC runner has reported before but not for `hours`; '' otherwise."""
+    from django.utils import timezone
+    from .models import DetectorRun
+    last = (DetectorRun.objects.filter(slot__lt=-PC_SLOT_OFFSET // 2, finished_at__isnull=False)
+            .order_by('-started_at').first())
+    if not last:
+        return ''
+    gap = (timezone.now() - last.finished_at).total_seconds() / 3600
+    if gap < hours:
+        return ''
+    return f'PC runner has not reported for {int(gap)} hours: {len(PC_ONLY_URLS)} pages are not being checked'
+
+
 def run_detection(run=None):
     """Checks every source and stores links not seen before. The first time a
     source works, everything it lists is stored as 'baseline' so the review
@@ -315,29 +393,18 @@ def run_detection(run=None):
         run = DetectorRun.objects.create(slot=-int(time.time() * 1000))  # manual runs use a negative slot
     lines, new_total = [], 0
     stored_pages = set(DetectedNotice.objects.values_list('page', flat=True).distinct())
-    fetched = fetch_all(SOURCES)
-    for source, (items, e) in zip(SOURCES, fetched):
+    server_sources = [src for src in SOURCES if src['url'] not in PC_ONLY_URLS]
+    fetched = fetch_all(server_sources)
+    for source, (items, e) in zip(server_sources, fetched):
         if e is not None:  # one broken site must not stop the others
             lines.append(f"{source['name']} ({source['url']}): could not read ({type(e).__name__}: {str(e)[:120]})")
             continue
-        # A page counts as checked before if notices from it are stored, or if an earlier finished
-        # run read it successfully (its report line then starts with a link count). The stored-pages
-        # check is one query per run; the report search only runs for pages that listed nothing yet.
-        first_time = source['url'] not in stored_pages and not DetectorRun.objects.filter(
-            finished_at__isnull=False, report__regex=r'\(' + re.escape(source['url']) + r'\): [0-9]'
-        ).exclude(pk=run.pk).exists()
-        known = set(DetectedNotice.objects.filter(url__in=[u for u, _ in items]).values_list('url', flat=True))
-        fresh = [(u, t) for u, t in items if u not in known]
-        DetectedNotice.objects.bulk_create(
-            [DetectedNotice(source=source['name'], page=source['url'], url=u, title=t,
-                            status='baseline' if first_time else 'new')
-             for u, t in fresh],
-            ignore_conflicts=True,
-        )
-        if not first_time:
-            new_total += len(fresh)
-        lines.append(f"{source['name']} ({source['url']}): {len(items)} links, {len(fresh)} new"
-                     + (' (first check: stored as baseline)' if first_time and fresh else ''))
+        line, fresh_count = store_source(source, items, stored_pages, run)
+        lines.append(line)
+        new_total += fresh_count
+    stale = pc_runner_silence()
+    if stale:
+        lines.append(stale)
     try:
         gaps = find_competitor_gaps(run)
         if gaps:
@@ -506,6 +573,14 @@ def _send_list(notices, what):
         send_telegram(c)
 
 
+def _cron_key_ok(request):
+    import hmac
+    import os
+    secret = os.environ.get('DETECTOR_CRON_KEY') or os.environ.get('DIGEST_CRON_KEY', '')
+    given = request.headers.get('X-Cron-Key') or request.GET.get('key', '')
+    return len(secret) >= 16 and hmac.compare_digest(given.encode(), secret.encode())
+
+
 def run_detector_view(request):
     """GET/POST /internal/run-detector/ with the secret in header X-Cron-Key (or ?key=), meant for an
     outside scheduler every 15 minutes. 404 unless DETECTOR_CRON_KEY (or DIGEST_CRON_KEY) is set."""
@@ -517,9 +592,7 @@ def run_detector_view(request):
     from django.db import connection
     from .models import DetectorRun
 
-    secret = os.environ.get('DETECTOR_CRON_KEY') or os.environ.get('DIGEST_CRON_KEY', '')
-    given = request.headers.get('X-Cron-Key') or request.GET.get('key', '')
-    if len(secret) < 16 or not hmac.compare_digest(given.encode(), secret.encode()):
+    if not _cron_key_ok(request):
         raise Http404()
     if request.GET.get('test') == '1':
         # Sends one line to the editor's bot to prove the setup works; starts no check
@@ -754,3 +827,64 @@ class NoticeDetectorMiddleware:
         response = self.get_response(request)
         maybe_run_in_background()
         return response
+
+
+MAX_INGEST_ITEMS = 2000
+MAX_INGEST_BYTES = 4 * 1024 * 1024
+
+
+def ingest_notices_view(request):
+    """POST /internal/ingest-notices/ (same X-Cron-Key as the detector; exempted from CSRF in urls.py).
+    The PC runner sends what it read from the pages in PC_ONLY_URLS:
+    {"results": [{"url": ..., "items": [[link, title], ...], "error": null}]}.
+    Only known page addresses are accepted, and the source name always comes from the server's own list."""
+    import json
+    from django.http import Http404, JsonResponse
+    from django.utils import timezone
+    from .models import DetectedNotice, DetectorRun
+    if request.method != 'POST' or not _cron_key_ok(request):
+        raise Http404()
+    if int(request.META.get('CONTENT_LENGTH') or 0) > MAX_INGEST_BYTES:
+        return JsonResponse({'error': 'body too large'}, status=413)
+    try:
+        results = json.loads(request.body)['results']
+        assert isinstance(results, list)
+    except Exception:
+        return JsonResponse({'error': 'expected {"results": [...]}'}, status=400)
+    by_url = {s['url']: s for s in pc_sources()}
+    run = DetectorRun.objects.create(slot=-(PC_SLOT_OFFSET + int(time.time() * 1000)))
+    stored_pages = set(DetectedNotice.objects.values_list('page', flat=True).distinct())
+    lines, new_total, seen = ['PC runner'], 0, set()
+    for r in results:
+        source = by_url.get(r.get('url')) if isinstance(r, dict) else None
+        if not source or source['url'] in seen:
+            continue  # unknown or repeated page: ignored
+        seen.add(source['url'])
+        if r.get('error'):
+            lines.append(f"{source['name']} ({source['url']}): could not read ({str(r['error'])[:140]})")
+            continue
+        items, out = r.get('items') or [], []
+        for item in items[:MAX_INGEST_ITEMS]:
+            if isinstance(item, (list, tuple)) and len(item) == 2:
+                url, title = str(item[0]), str(item[1])
+                if url.startswith('http') and len(url) <= 600:
+                    out.append((url, title[:300]))
+        line, fresh_count = store_source(source, out, stored_pages, run)
+        lines.append(line)
+        new_total += fresh_count
+    lines.append(f'{len(seen)} of {len(by_url)} PC pages reported')
+    try:
+        matched = match_notices()
+        if matched:
+            lines.append(f'Matched to jobs on the site: {matched}')
+    except Exception:
+        logger.exception('Notice matching failed')
+    run.finished_at = timezone.now()
+    run.new_count = new_total
+    run.report = '\n'.join(lines)
+    run.save(update_fields=['finished_at', 'new_count', 'report'])
+    try:
+        send_new_notice_alert(run)
+    except Exception:
+        logger.exception('Notice alert failed')
+    return JsonResponse({'ok': True, 'pages': len(seen), 'new': new_total})
