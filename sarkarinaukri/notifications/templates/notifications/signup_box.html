@@ -1,0 +1,18 @@
+{% load lang %}<form method="post" action="{% url 'email_subscribe' %}" class="signup-box" style="background:#f0fdf4;border:1px solid #86efac;border-radius:10px;padding:14px 16px;margin:16px 0">
+    <input type="hidden" name="csrfmiddlewaretoken" value="{{ csrf_token }}">
+    <strong style="display:block;margin-bottom:8px"><i class="fas fa-envelope"></i> {% t "Get new government jobs by email" %}</strong>
+    <div style="display:flex;flex-wrap:wrap;gap:8px">
+        <input type="email" name="email" required maxlength="254" placeholder="you@example.com" autocomplete="email" aria-label="Email" style="flex:2 1 200px;min-width:0;padding:8px 10px;border-radius:6px;border:1px solid #cbd5e1">
+        <select name="state" aria-label="State" style="flex:1 1 130px;padding:8px;border-radius:6px;border:1px solid #cbd5e1">
+            <option value="">{% t "All states" %}</option>
+            {% for s in states %}<option value="{{ s.pk }}">{{ s.name }}</option>{% endfor %}
+        </select>
+        <select name="qualification" aria-label="Qualification" style="flex:1 1 130px;padding:8px;border-radius:6px;border:1px solid #cbd5e1">
+            <option value="">{% t "Any qualification" %}</option>
+            {% for q in qualifications %}<option value="{{ q.pk }}">{{ q }}</option>{% endfor %}
+        </select>
+        <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+        <button type="submit" style="padding:8px 16px;border:0;border-radius:6px;background:#15803d;color:#fff;font-weight:700">{% t "Subscribe" %}</button>
+    </div>
+    <small style="color:#475569">{% t "Free. One email a day at most, only when there are new jobs or a last date is near. Unsubscribe anytime." %}</small>
+</form>

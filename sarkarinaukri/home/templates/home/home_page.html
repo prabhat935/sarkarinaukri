@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load static lang %}
+{% load static lang signup %}
 
 {% block body_class %}template-homepage{% endblock %}
 {% block title %}Sarkari Naukri 2026-27: Govt Job Recruitment, Admit Card, Result{% endblock %}
@@ -294,6 +294,7 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
 })();
 </script>
 
+<section class="quick"><div class="container">{% signup_box %}</div></section>
 <!-- Free exam practice: below the board so jobs stay first on phones -->
 <section class="quick" id="practice">
     <div class="container">

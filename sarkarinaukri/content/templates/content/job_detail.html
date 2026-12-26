@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load static lang %}
+{% load static lang signup %}
 
 {% block title %}{{ job.page_title }}{% endblock %}
 {% block meta_description %}{{ job.meta_description|default:job.description|truncatechars:160 }}{% endblock %}
@@ -258,6 +258,7 @@
                                 <div class="content-text">{{ job.description|linebreaks }}</div>
                             </div>
                             {% endif %}
+                            {% signup_box %}
                             {% if related_guides %}
                             <div class="detail-content-block related-guides">
                                 <h3><i class="fas fa-book-open"></i> Related Guides</h3>
