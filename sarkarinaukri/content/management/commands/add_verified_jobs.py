@@ -479,6 +479,7 @@ VERIFIED_JOBS = [
             'शुल्क: ₹1,000 + GST; SC, ST, दिव्यांग, पूर्व सैनिक, महिलाएँ निःशुल्क\n'
             'अंतिम तिथि: 9 जनवरी 2027, शाम 5 बजे (rcfltd.com)'
         ),
+        'state': 'Maharashtra',
         'location': ('Administrative Building, Chembur', 'Mumbai', 'Maharashtra', '400074'),
         'qualification': 'pg',
         'title': 'RCF Officer Finance E1 Recruitment 2026 (10 Posts, Advt 10112026)',
@@ -645,6 +646,7 @@ VERIFIED_JOBS = [
             'शुल्क: ₹700 + GST; SC, ST, महिलाएँ, पूर्व सैनिक, दिव्यांग निःशुल्क\n'
             'अंतिम तिथि: 6 जनवरी 2027, शाम 5 बजे (rcfltd.com)'
         ),
+        'state': 'Maharashtra',
         'location': ('Administrative Building, Chembur', 'Mumbai', 'Maharashtra', '400074'),
         'qualification': 'graduate',
         'title': 'RCF Operator Chemical Trainee Recruitment 2026 (50 Posts, Advt 10122026)',
@@ -733,6 +735,7 @@ VERIFIED_JOBS = [
             'शुल्क: ₹700 + GST; SC, ST, महिलाएँ, पूर्व सैनिक, दिव्यांग निःशुल्क\n'
             'अंतिम तिथि: 2 जनवरी 2027, शाम 5 बजे (rcfltd.com)'
         ),
+        'state': 'Maharashtra',
         'location': ('Administrative Building, Chembur', 'Mumbai', 'Maharashtra', '400074'),
         'qualification': '10th',
         'title': 'RCF Nurse, X-Ray, Crane and Boiler Operator Recruitment 2026 (7 Posts, Advt 05122026)',
@@ -4030,6 +4033,7 @@ VERIFIED_JOBS = [
             'शुल्क: ₹485 + GST; दिव्यांग और बंदरगाह कर्मचारियों के लिए ₹100 + GST\n'
             'अंतिम तिथि: 4 जनवरी 2027 (deendayalport.gov.in)'
         ),
+        'state': 'Gujarat',
         'location': ('Deendayal Port Authority, New Kandla', 'Kandla', 'Gujarat', '370210'),
         'qualification': 'graduate',
         'title': 'Deendayal Port AEE, Traffic Manager Recruitment 2026: 5 Posts, Kandla (DPA)',
@@ -4110,6 +4114,7 @@ VERIFIED_JOBS = [
             'शुल्क: सामान्य, EWS, OBC ₹700 + बैंक शुल्क व GST; SC, ST, महिला, दिव्यांग व पूर्व सैनिक निःशुल्क\n'
             'अंतिम तिथि: 21 दिसंबर 2026, शाम 5 बजे (rcfltd.com)'
         ),
+        'state': 'Maharashtra',
         'location': ('Administrative Building, Chembur', 'Mumbai', 'Maharashtra', '400074'),
         'qualification': '10th',
         'title': 'RCF Technician Trainee, Equipment Attendant Recruitment 2026: 56 Posts, Advt 15072026',
@@ -4876,7 +4881,7 @@ VERIFIED_JOBS = [
         ),
         'location': ('Burmamines', 'Jamshedpur', 'Jharkhand', '831007'),
         'qualification': '10th',
-        'state': '',
+        'state': 'Jharkhand',
         'title': 'CSIR NML Technician Recruitment 2026: 28 Posts for 10th + ITI in 12 Trades, Advt 01/2026',
         'organization': 'csir-nml',
         'category': 'engineering',
@@ -5108,7 +5113,7 @@ VERIFIED_JOBS = [
         ),
         'location': ('Sector 12', 'Chandigarh', 'Chandigarh', '160012'),
         'qualification': '10th',
-        'state': '',
+        'state': 'Chandigarh',
         'title': 'PGIMER Chandigarh Group B and C Recruitment 2026: 47 Posts, Advt PGI/RC/057/2026/3502',
         'organization': 'pgimer',
         'category': 'medical',
@@ -5355,7 +5360,7 @@ VERIFIED_JOBS = [
         ),
         'location': ('Dr. Homi Bhabha Marg, Pashan', 'Pune', 'Maharashtra', '411021'),
         'qualification': '10th',
-        'state': '',
+        'state': 'Maharashtra',
         'title': 'DRDO ARDE Pune Apprentice 2026-27: 105 Slots for B.E., Diploma and ITI Holders',
         'organization': 'drdo-arde',
         'category': 'defence',
@@ -5435,7 +5440,7 @@ VERIFIED_JOBS = [
         ),
         'location': ('RCI Campus, PO Vignyana Kancha', 'Hyderabad', 'Telangana', '500069'),
         'qualification': '12th',
-        'state': '',
+        'state': 'Telangana',
         'title': 'DRDO CHESS Hyderabad Apprentice 2026: 25 Slots for B.E./B.Tech and Diploma Engineers',
         'organization': 'drdo-chess',
         'category': 'defence',
