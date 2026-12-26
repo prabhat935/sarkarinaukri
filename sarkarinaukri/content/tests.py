@@ -124,3 +124,44 @@ class TestMessageTests(TestCase):
     def test_test_option_needs_the_key(self):
         with mock.patch.dict('os.environ', {'DETECTOR_CRON_KEY': self.KEY}):
             self.assertEqual(self.client.get('/internal/run-detector/?test=1').status_code, 404)
+
+
+class ParallelFetchTests(TestCase):
+    def test_fetch_all_keeps_order_and_isolates_errors(self):
+        sources = [{'name': str(i), 'url': f'http://x.test/{i}', 'kind': 'links'} for i in range(20)]
+
+        def fake(source):
+            if source['name'] == '7':
+                raise OSError('down')
+            return [(source['url'], source['name'])]
+
+        with mock.patch.object(nd, 'check_source', fake):
+            out = nd.fetch_all(sources)
+        self.assertEqual(len(out), 20)
+        for i, (items, err) in enumerate(out):
+            if i == 7:
+                self.assertIsInstance(err, OSError)
+                self.assertEqual(items, [])
+            else:
+                self.assertIsNone(err)
+                self.assertEqual(items, [(f'http://x.test/{i}', str(i))])
+
+    def test_run_detection_stores_new_and_reports_unreadable(self):
+        sources = [{'name': 'Good', 'url': 'http://g.test/', 'kind': 'links'},
+                   {'name': 'Bad', 'url': 'http://b.test/', 'kind': 'links'}]
+
+        def fake(source):
+            if source['name'] == 'Bad':
+                raise OSError('timed out')
+            return [('http://g.test/a.pdf', 'A notice title')]
+
+        with mock.patch.object(nd, 'SOURCES', sources), mock.patch.object(nd, 'check_source', fake), \
+                mock.patch.object(nd, 'send_telegram'):
+            first = nd.run_detection()
+            DetectedNotice.objects.all().delete()  # forget it, but the first run's report stays
+            DetectedNotice.objects.create(source='Good', page='http://g.test/', title='old',
+                                          url='http://g.test/old.pdf', status='baseline')
+            second = nd.run_detection()
+        self.assertIn('Bad (http://b.test/): could not read', first.report)
+        self.assertEqual(second.new_count, 1)
+        self.assertEqual(DetectedNotice.objects.get(url='http://g.test/a.pdf').status, 'new')

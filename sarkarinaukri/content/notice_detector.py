@@ -17,6 +17,7 @@ import logging
 import re
 import threading
 import time
+from concurrent.futures import ThreadPoolExecutor
 import urllib.request
 from html.parser import HTMLParser
 from urllib.parse import unquote, urldefrag, urljoin
@@ -24,7 +25,8 @@ from urllib.parse import unquote, urldefrag, urljoin
 logger = logging.getLogger(__name__)
 
 USER_AGENT = 'Mozilla/5.0 (compatible; SarkariNaukriNoticeCheck/1.0; +https://www.sarkarinaukriresult.online/contact/)'
-TIMEOUT = 25
+TIMEOUT = 15
+WORKERS = 8  # pages read at the same time; reading is network wait, so this cuts a pass from ~12 to ~2 minutes
 MAX_BYTES = 4 * 1024 * 1024
 RUN_EVERY_SECONDS = 6 * 3600
 
@@ -290,6 +292,18 @@ def check_source(source):
     return out
 
 
+def fetch_all(sources):
+    """Reads every source, WORKERS at a time, and returns [(items, error)] in the same order. Only
+    the network reading happens in threads; all database work stays in the calling thread."""
+    def one(source):
+        try:
+            return check_source(source), None
+        except Exception as e:
+            return [], e
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        return list(pool.map(one, sources))
+
+
 def run_detection(run=None):
     """Checks every source and stores links not seen before. The first time a
     source works, everything it lists is stored as 'baseline' so the review
@@ -298,13 +312,12 @@ def run_detection(run=None):
     from .models import DetectedNotice, DetectorRun
 
     if run is None:
-        run = DetectorRun.objects.create(slot=-int(time.time()))  # manual runs use a negative slot
+        run = DetectorRun.objects.create(slot=-int(time.time() * 1000))  # manual runs use a negative slot
     lines, new_total = [], 0
     stored_pages = set(DetectedNotice.objects.values_list('page', flat=True).distinct())
-    for source in SOURCES:
-        try:
-            items = check_source(source)
-        except Exception as e:  # one broken site must not stop the others
+    fetched = fetch_all(SOURCES)
+    for source, (items, e) in zip(SOURCES, fetched):
+        if e is not None:  # one broken site must not stop the others
             lines.append(f"{source['name']} ({source['url']}): could not read ({type(e).__name__}: {str(e)[:120]})")
             continue
         # A page counts as checked before if notices from it are stored, or if an earlier finished
@@ -518,7 +531,7 @@ def run_detector_view(request):
             return JsonResponse({'sent': False, 'error': 'TELEGRAM_ALERT_BOT_TOKEN or TELEGRAM_ALERT_CHAT_ID is not set'},
                                 status=503)
         return JsonResponse({'sent': True})
-    recent = timezone.now() - datetime.timedelta(minutes=30)
+    recent = timezone.now() - datetime.timedelta(minutes=15)
     if DetectorRun.objects.filter(finished_at__isnull=True, started_at__gte=recent).exists():
         return JsonResponse({'started': False, 'reason': 'a check is still running'}, status=409)
     run = DetectorRun.objects.create(slot=-int(time.time() * 1000))  # outside runs use a negative slot
