@@ -61,7 +61,7 @@ RESULTS = [
         # office for SSO Toxicology Advt 15/2025 and SSO NDPS Advt 16/2025; roll nos 50001, 50026, 60001, 60037,
         # 60065, 60072, 60112, 60115 and 60526)
         'slug': 'hpsc-sso-toxicology-ndps-interview-4-jan-2027',
-        'exam_name': 'HPSC Senior Scientific Officer Toxicology and NDPS Interview on 4 January 2027',
+        'exam_name': 'HPSC SSO Toxicology NDPS 2026 Interview 4 Jan 2027',
         'organization': 'hpsc',
         'category': 'state-psc',
         'exam_year': 2026,
@@ -299,7 +299,7 @@ RESULTS = [
         # exam held 22.11.2026 12-3 pm at Indore, Advt 35/2025; 71 posts after the High Court order of 09.10.2026
         # (Part A 48 + Part B 23); 256 roll numbers shortlisted
         'slug': 'mppsc-ad-farmer-welfare-2025-interview-list',
-        'exam_name': 'MPPSC Assistant Director Farmer Welfare and Agriculture Development Exam 2025: 256 Shortlisted for Interview',
+        'exam_name': 'MPPSC Assistant Director Farmer Welfare 2025: 256 Shortlisted for Interview',
         'organization': 'mppsc',
         'category': 'state-psc',
         'exam_year': 2025,
@@ -343,7 +343,7 @@ RESULTS = [
         # Director / Veterinary Assistant Surgeon / Veterinary Extension Officer Exam 2026, Advt 04/2026 dated
         # 10.03.2026; Part A 70 posts (22 UR, 13 SC, 16 ST, 11 OBC, 8 EWS), Part B 10 posts; main list headed 80
         'slug': 'mppsc-veterinary-ad-vas-2026-selection-list',
-        'exam_name': 'MPPSC Assistant Director, Veterinary Assistant Surgeon and Extension Officer 2026: Selection List for 80 Posts',
+        'exam_name': 'MPPSC Assistant Director, Veterinary Assistant Surgeon 2026: Selection List for 80 Posts',
         'organization': 'mppsc',
         'category': 'state-psc',
         'exam_year': 2026,
