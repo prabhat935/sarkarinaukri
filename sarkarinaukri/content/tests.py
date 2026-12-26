@@ -102,3 +102,25 @@ class CompetitorGapTests(TestCase):
         self.assertIn('Official thing', sent[0])
         self.assertNotIn('Gap thing', sent[0])
         self.assertIn('Gap thing', sent[1])
+
+
+class TestMessageTests(TestCase):
+    KEY = '0123456789abcdef0123'
+
+    def test_test_option_sends_and_starts_no_run(self):
+        with mock.patch.dict('os.environ', {'DETECTOR_CRON_KEY': self.KEY}), \
+                mock.patch.object(nd, 'send_telegram', return_value=True) as send:
+            r = self.client.get(f'/internal/run-detector/?test=1&key={self.KEY}')
+        self.assertEqual((r.status_code, r.json()), (200, {'sent': True}))
+        send.assert_called_once()
+        self.assertEqual(DetectorRun.objects.count(), 0)
+
+    def test_test_option_reports_missing_variables(self):
+        env = {'DETECTOR_CRON_KEY': self.KEY, 'TELEGRAM_ALERT_BOT_TOKEN': '', 'TELEGRAM_ALERT_CHAT_ID': ''}
+        with mock.patch.dict('os.environ', env):
+            r = self.client.get(f'/internal/run-detector/?test=1&key={self.KEY}')
+        self.assertEqual(r.status_code, 503)
+
+    def test_test_option_needs_the_key(self):
+        with mock.patch.dict('os.environ', {'DETECTOR_CRON_KEY': self.KEY}):
+            self.assertEqual(self.client.get('/internal/run-detector/?test=1').status_code, 404)

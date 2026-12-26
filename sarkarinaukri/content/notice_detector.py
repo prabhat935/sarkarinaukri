@@ -508,6 +508,16 @@ def run_detector_view(request):
     given = request.headers.get('X-Cron-Key') or request.GET.get('key', '')
     if len(secret) < 16 or not hmac.compare_digest(given.encode(), secret.encode()):
         raise Http404()
+    if request.GET.get('test') == '1':
+        # Sends one line to the editor's bot to prove the setup works; starts no check
+        try:
+            sent = send_telegram('Alerts are working: the notice checker can reach this chat.')
+        except Exception as e:
+            return JsonResponse({'sent': False, 'error': f'{type(e).__name__}: {str(e)[:120]}'}, status=502)
+        if not sent:
+            return JsonResponse({'sent': False, 'error': 'TELEGRAM_ALERT_BOT_TOKEN or TELEGRAM_ALERT_CHAT_ID is not set'},
+                                status=503)
+        return JsonResponse({'sent': True})
     recent = timezone.now() - datetime.timedelta(minutes=30)
     if DetectorRun.objects.filter(finished_at__isnull=True, started_at__gte=recent).exists():
         return JsonResponse({'started': False, 'reason': 'a check is still running'}, status=409)
