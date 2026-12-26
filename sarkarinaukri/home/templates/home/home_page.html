@@ -123,6 +123,7 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
 .hp-btn { display:inline-flex; align-items:center; gap:8px; padding:9px 15px; border-radius:8px; font-weight:700; font-size:.9rem; text-decoration:none; color:#fff; }
 .hp-btn-main { background:#1d4ed8; } .hp-btn-main:hover { background:#1e40af; color:#fff; }
 .hp-btn-tg { background:#229ED9; } .hp-btn-tg:hover { background:#1a86ba; color:#fff; }
+.hp-btn-wa { background:#128C7E; } .hp-btn-wa:hover { background:#0e6f64; color:#fff; }
 .board { background:#f1f5f9; padding:16px 0 8px; }
 .board-grid { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:14px; }
 .board-col { background:#fff; border:1px solid #cbd5e1; border-radius:6px; display:flex; flex-direction:column; overflow:hidden; }
@@ -222,6 +223,7 @@ a.ticker-item:hover { color: var(--accent-light); text-decoration: underline; }
         <div class="hp-cta">
             <a class="hp-btn hp-btn-main" href="{% url 'eligibility_finder' %}"><i class="fas fa-user-check"></i> {% t "Find jobs I can apply for" %}</a>
             <a class="hp-btn hp-btn-tg" href="https://t.me/sarkari_naukri_results" target="_blank" rel="noopener"><i class="fab fa-telegram-plane"></i> {% t "Telegram alerts" %}</a>
+            <a class="hp-btn hp-btn-wa" href="https://whatsapp.com/channel/0029VbEzwfxDeONChLFhpm0Y" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i> {% t "WhatsApp alerts" %}</a>
         </div>
     </div>
 </section>

@@ -304,6 +304,8 @@ HI = {
     'Get job alerts in this browser': 'इस ब्राउज़र में जॉब अलर्ट पाएँ',
     'Free. One email a day at most. Unsubscribe anytime.': 'मुफ़्त। दिन में अधिकतम एक ईमेल। कभी भी सदस्यता छोड़ें।',
     'Free. One email a day at most, only when there are new jobs or a last date is near. Unsubscribe anytime.': 'मुफ़्त। दिन में अधिकतम एक ईमेल, केवल तब जब नई नौकरी आए या अंतिम तिथि पास हो। कभी भी सदस्यता छोड़ें।',
+    'Join our WhatsApp channel': 'हमारा व्हाट्सऐप चैनल जॉइन करें',
+    'WhatsApp alerts': 'व्हाट्सऐप अलर्ट',
 }
 
 

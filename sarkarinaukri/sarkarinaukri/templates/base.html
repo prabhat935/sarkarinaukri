@@ -306,6 +306,10 @@
                            style="display:inline-flex;align-items:center;gap:8px;margin-top:10px;padding:8px 14px;border-radius:999px;background:#229ED9;color:#fff;font-weight:700;font-size:14px;text-decoration:none;">
                             <i class="fab fa-telegram-plane"></i> {% t "Join our Telegram channel" %}
                         </a>
+                        <a href="https://whatsapp.com/channel/0029VbEzwfxDeONChLFhpm0Y" target="_blank" rel="noopener" class="footer-whatsapp"
+                           style="display:inline-flex;align-items:center;gap:8px;margin-top:10px;margin-left:6px;padding:8px 14px;border-radius:999px;background:#128C7E;color:#fff;font-weight:700;font-size:14px;text-decoration:none;">
+                            <i class="fab fa-whatsapp"></i> {% t "Join our WhatsApp channel" %}
+                        </a>
                         <form method="post" action="{% url 'email_subscribe' %}" class="footer-subscribe" style="margin-top:12px;max-width:340px">
                             {% csrf_token %}
                             <label for="sub-email" style="display:block;font-weight:700;font-size:14px;margin-bottom:4px"><i class="fas fa-envelope"></i> {% t "Get new jobs by email" %}</label>
