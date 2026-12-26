@@ -55,3 +55,50 @@ class AlertTests(TestCase):
     def test_telegram_skipped_without_env(self):
         with mock.patch.dict('os.environ', {'TELEGRAM_ALERT_BOT_TOKEN': '', 'TELEGRAM_ALERT_CHAT_ID': ''}):
             self.assertFalse(nd.send_telegram('hello'))
+
+
+class CompetitorGapTests(TestCase):
+    def test_rss_title_parser(self):
+        xml = ('<rss><channel><item><title>UIIC AO Result 2026 Out &amp; PDF</title>'
+               '<link>https://x.test/a</link></item></channel></rss>')
+        self.assertEqual(nd._items_rss_title(xml, {}), [('https://x.test/a', 'UIIC AO Result 2026 Out & PDF')])
+
+    def test_kind_detection(self):
+        self.assertEqual(nd._kind_of('RRB JE Result 04/2026 Out'), 'result')
+        self.assertEqual(nd._kind_of('RRB NTPC City Intimation Slip 2026'), 'admit')
+        self.assertEqual(nd._kind_of('UPESSC TGT Answer Key 2026'), 'key')
+        self.assertEqual(nd._kind_of('OSSC CTSRE Recruitment 2027 Notification Out'), 'job')
+
+    def test_gap_vs_covered(self):
+        sets = {'job': [nd._tokens('OSSC CTSRE Junior Engineer Recruitment 2027 Odisha Staff Selection Commission')],
+                'result': [], 'admit': [], 'key': []}
+        self.assertTrue(nd.is_covered('OSSC CTSRE Recruitment 2027 Notification Out - Apply Online for 294 Junior Engineer', sets))
+        self.assertFalse(nd.is_covered('JIPMER Recruitment 2026 - Apply Online for Project Nurse Posts', sets))
+        # a result is not covered just because the job exists
+        self.assertFalse(nd.is_covered('OSSC CTSRE Junior Engineer Result 2027 Out', sets))
+
+    def test_gap_run_marks_covered_ignored_and_keeps_gaps(self):
+        run = DetectorRun.objects.create(slot=-3)
+        DetectedNotice.objects.create(source='Competitor FreeJobAlert', page='http://f.test/feed/',
+                                      title='JIPMER Recruitment 2026 Apply Online for Project Nurse',
+                                      url='http://f.test/1', status='new')
+        DetectedNotice.objects.create(source='Competitor FreeJobAlert', page='http://f.test/feed/',
+                                      title='CM Kamal Yojana Online Form 2026', url='http://f.test/2', status='new')
+        with mock.patch.object(nd, '_site_token_sets', return_value={'job': [], 'result': [], 'admit': [], 'key': []}):
+            self.assertEqual(nd.find_competitor_gaps(run), 1)
+        self.assertEqual(DetectedNotice.objects.get(url='http://f.test/1').status, 'new')
+        self.assertEqual(DetectedNotice.objects.get(url='http://f.test/2').status, 'ignored')
+
+    def test_alert_has_separate_competitor_section(self):
+        run = DetectorRun.objects.create(slot=-4)
+        DetectedNotice.objects.create(source='UPSC', page='http://u.test/', title='Official thing',
+                                      url='http://u.test/1', status='new')
+        DetectedNotice.objects.create(source='Competitor FreeJobAlert', page='http://f.test/feed/',
+                                      title='Gap thing', url='http://f.test/9', status='new')
+        sent = []
+        with mock.patch.object(nd, 'send_telegram', sent.append):
+            nd.send_new_notice_alert(run)
+        self.assertEqual(len(sent), 2)
+        self.assertIn('Official thing', sent[0])
+        self.assertNotIn('Gap thing', sent[0])
+        self.assertIn('Gap thing', sent[1])

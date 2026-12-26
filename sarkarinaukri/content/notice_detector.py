@@ -35,6 +35,10 @@ RUN_EVERY_SECONDS = 6 * 3600
 IBPS_EXAM_LINKS = r'ibpsreg\.ibps\.in|\.pdf|information-handout|cut-?off|score'
 
 SOURCES = [
+    # Competitor watch (see find_competitor_gaps): public RSS feeds of the big job portals. Only their
+    # headlines are read, to learn which posts the site is missing; nothing from them is ever republished.
+    {'name': 'Competitor FreeJobAlert', 'kind': 'rss_title', 'url': 'https://www.freejobalert.com/feed/'},
+    {'name': 'Competitor SarkariResult', 'kind': 'rss_title', 'url': 'https://www.sarkariresult.com/feed/'},
     {'name': 'IBPS', 'kind': 'links', 'url': 'https://www.ibps.in/index.php/recruitment/',
      'only': r'ibpsreg\.ibps\.in|\.pdf'},
     {'name': 'BPSC', 'kind': 'links', 'url': 'https://bpsc.bihar.gov.in/'},
@@ -230,6 +234,17 @@ def _items_rss(text, source):
     return items
 
 
+def _items_rss_title(text, source):
+    """RSS items as (link, title) taken from each item's <title>."""
+    items = []
+    for block in re.findall(r'<item>(.*?)</item>', text, re.S):
+        link = re.search(r'<link>\s*(.*?)\s*</link>', block, re.S)
+        title = re.search(r'<title>\s*(?:<!\[CDATA\[)?(.*?)(?:\]\]>)?\s*</title>', block, re.S)
+        if link and title and link.group(1).startswith('http'):
+            items.append((link.group(1).strip(), html.unescape(' '.join(title.group(1).split()))))
+    return items
+
+
 def _items_links(text, source):
     parser = _Links()
     parser.feed(text)
@@ -266,7 +281,7 @@ def check_source(source):
             raise
         time.sleep(5)
         text = _fetch(source['url'])
-    parse = _items_rss if source['kind'] == 'rss' else _items_links
+    parse = {'rss': _items_rss, 'rss_title': _items_rss_title}.get(source['kind'], _items_links)
     seen, out = set(), []
     for url, title in parse(text, source):
         if url not in seen and len(url) <= 600:
@@ -311,6 +326,13 @@ def run_detection(run=None):
         lines.append(f"{source['name']} ({source['url']}): {len(items)} links, {len(fresh)} new"
                      + (' (first check: stored as baseline)' if first_time and fresh else ''))
     try:
+        gaps = find_competitor_gaps(run)
+        if gaps:
+            lines.append(f'Competitor posts with nothing on the site: {gaps}')
+    except Exception as e:
+        logger.exception('Competitor gap check failed')
+        lines.append(f'Competitor gap check failed ({type(e).__name__})')
+    try:
         matched = match_notices()
         if matched:
             lines.append(f'Matched to jobs on the site: {matched}')
@@ -328,6 +350,91 @@ def run_detection(run=None):
         logger.exception('Notice alert failed')
     return run
 
+
+
+# ---------------------------------------------------------------------------
+# Competitor gap watch
+#
+# New headlines from the competitor feeds are compared with what the site already
+# has of the same kind (job, result, admit card, answer key). Headlines the site
+# does not seem to cover stay 'new' with source "Competitor ..." and are sent to
+# the editor as "competitor has this, you don't"; covered ones are set to 'ignored'.
+# The comparison is by shared telling words, so it can be wrong either way: it is
+# a prompt to look, never a decision.
+
+COMPETITOR_PREFIX = 'Competitor '
+_GAP_NOISE = {
+    'and', 'of', 'the', 'for', 'in', 'to', 'recruitment', 'online', 'form', 'forms', 'posts', 'post', 'vacancy',
+    'vacancies', 'notification', 'advt', 'no', 'various', 'apply', 'last', 'seats', 'via', 'through', 'exam',
+    'examination', 'revised', 'new',
+    'result', 'results', 'out', 'download', 'pdf', 'check', 'here', 'direct', 'link', 'admit', 'card', 'cards',
+    'answer', 'key', 'hall', 'ticket', 'call', 'letter', 'merit', 'list', 'cut', 'off', 'marks', 'score',
+    'released', 'declared', 'notice', 'official', 'latest', 'full', 'details', 'check', 'now', 'cbt', 'stage',
+    'phase', 'part', 'final', 'provisional', 'selection', 'city', 'intimation', 'slip', 'date', 'schedule',
+    'mains', 'prelims', 'preliminary', 'main', 'tier', 'with', 'from', 'on', 'at', 'by', 'is', 'are', 'a'}
+_SKIP_KIND = re.compile(r'yojana|yojna|scholarship|admission|syllabus|scheme|\bcuet\b|\bneet\b|\bjee\b|'
+                        r'time ?table|date sheet|board exam', re.I)
+_KINDS = [('result', re.compile(r'result|merit list|selection list|cut ?off|score ?card', re.I)),
+          ('admit', re.compile(r'admit card|hall ticket|call letter|intimation slip|city intimation', re.I)),
+          ('key', re.compile(r'answer key|response sheet', re.I))]
+
+
+def _kind_of(title):
+    for kind, rx in _KINDS:
+        if rx.search(title):
+            return kind
+    return 'job'
+
+
+def _tokens(text):
+    return {w for w in _norm(text).split() if w not in _GAP_NOISE and not re.fullmatch(r'20\d\d(-\d+)?', w)
+            and len(w) > 1}
+
+
+def _site_token_sets():
+    """Token sets of the site's posts, by kind."""
+    import datetime
+    from django.utils import timezone
+    from .models import AdmitCard, AnswerKey, ExamResult, JobPosting
+    since = timezone.now() - datetime.timedelta(days=500)
+    sets = {'job': [], 'result': [], 'admit': [], 'key': []}
+    for j in JobPosting.objects.filter(created_at__gte=since).select_related('organization') \
+            .only('title', 'organization__name', 'organization__slug'):
+        sets['job'].append(_tokens(f'{j.title} {j.organization.name} {j.organization.slug}'))
+    for kind, model in (('result', ExamResult), ('admit', AdmitCard), ('key', AnswerKey)):
+        for r in model.objects.filter(created_at__gte=since).select_related('organization') \
+                .only('exam_name', 'organization__name', 'organization__slug'):
+            sets[kind].append(_tokens(f'{r.exam_name} {r.organization.name} {r.organization.slug}'))
+    # a result/admit card is also usually mentioned by the job it belongs to
+    for kind in ('result', 'admit', 'key'):
+        sets[kind].extend(sets['job'])
+    return sets
+
+
+def is_covered(title, sets):
+    toks = _tokens(title)
+    if len(toks) < 2:
+        return True  # too little to compare; do not nag about it
+    need = min(3, len(toks))
+    return any(len(toks & s) >= need for s in sets[_kind_of(title)])
+
+
+def find_competitor_gaps(run):
+    """Sorts this run's new competitor headlines into gaps (kept 'new') and covered ('ignored')."""
+    from .models import DetectedNotice
+    fresh = list(DetectedNotice.objects.filter(status='new', found_at__gte=run.started_at,
+                                               source__startswith=COMPETITOR_PREFIX))
+    if not fresh:
+        return 0
+    sets = _site_token_sets()
+    gaps = 0
+    for n in fresh:
+        if _SKIP_KIND.search(n.title) or is_covered(n.title, sets):
+            n.status = 'ignored'
+            n.save(update_fields=['status'])
+        else:
+            gaps += 1
+    return gaps
 
 # ---------------------------------------------------------------------------
 # Instant alert to the editor (private Telegram bot) and the cron endpoint
@@ -357,8 +464,15 @@ def send_telegram(text):
 def send_new_notice_alert(run):
     """Messages the editor the notices this run found, those tied to a job already on the site first."""
     from .models import DetectedNotice
-    notices = list(DetectedNotice.objects.filter(status='new', found_at__gte=run.started_at)
-                   .select_related('job').order_by('-job_id', 'source')[:MAX_ALERT_ITEMS + 1])
+    base = DetectedNotice.objects.filter(status='new', found_at__gte=run.started_at).select_related('job')
+    _send_list(list(base.exclude(source__startswith=COMPETITOR_PREFIX)
+                    .order_by('-job_id', 'source')[:MAX_ALERT_ITEMS + 1]), 'new official notice(s)')
+    _send_list(list(base.filter(source__startswith=COMPETITOR_PREFIX)
+                    .order_by('source')[:MAX_ALERT_ITEMS + 1]),
+               'post(s) a competitor has and the site seems not to (check, then write from the official notice)')
+
+
+def _send_list(notices, what):
     if not notices:
         return
     more = len(notices) > MAX_ALERT_ITEMS
@@ -366,7 +480,7 @@ def send_new_notice_alert(run):
     for n in notices[:MAX_ALERT_ITEMS]:
         tag = f'\n   -> for job: {n.job.title[:70]}' if n.job_id else ''
         entries.append(f'[{n.source}] {n.title[:140]}{tag}\n   {n.url}')
-    header = f'{min(len(notices), MAX_ALERT_ITEMS)}{"+" if more else ""} new official notice(s):'
+    header = f'{min(len(notices), MAX_ALERT_ITEMS)}{"+" if more else ""} {what}:'
     chunks, current = [], header
     for e in entries:
         if len(current) + len(e) + 2 > TELEGRAM_LIMIT:
