@@ -256,7 +256,10 @@ CELERY_BEAT_SCHEDULE = {
 # Real mail is sent when EMAIL_HOST_USER is set as a Railway variable (any SMTP provider, e.g. Brevo);
 # without it, mail is printed to the console and nothing leaves the server.
 import os as _os
-if _os.environ.get('EMAIL_HOST_USER'):
+if _os.environ.get('BREVO_API_KEY'):
+    # HTTPS API: works on Railway plans that block outbound SMTP
+    EMAIL_BACKEND = 'notifications.brevo_backend.BrevoAPIBackend'
+elif _os.environ.get('EMAIL_HOST_USER'):
     EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
     EMAIL_HOST = _os.environ.get('EMAIL_HOST', 'smtp-relay.brevo.com')
     EMAIL_PORT = int(_os.environ.get('EMAIL_PORT', '587'))

@@ -128,6 +128,8 @@ def email_subscribe(request):
                 'nothing will be sent to you.' % link,
                 settings.DEFAULT_FROM_EMAIL, [email])
         except Exception:
+            import logging
+            logging.getLogger('notifications').exception('confirmation email failed')
             return _message(request, 'Could not send the email', 'Please try again later.', 503)
     return _message(request, 'Check your inbox', 'We sent a confirmation link to %s. Click it to start the daily job email.' % email)
 
