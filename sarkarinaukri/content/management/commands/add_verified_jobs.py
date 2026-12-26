@@ -49,6 +49,7 @@ ORGANIZATIONS = [
     {'name': 'Indian Oil Corporation Limited (IOCL)', 'slug': 'iocl', 'website': 'https://iocl.com'},
     {'name': 'Bank of Baroda', 'slug': 'bank-of-baroda', 'website': 'https://www.bankofbaroda.bank.in'},
     {'name': 'Indian Navy', 'slug': 'indian-navy', 'website': 'https://www.joinindiannavy.gov.in'},
+    {'name': 'Indian Coast Guard', 'slug': 'coast-guard', 'website': 'https://joinindiancoastguard.cdac.in'},
     {'name': 'CSIR-National Metallurgical Laboratory (NML)', 'slug': 'csir-nml', 'website': 'https://www.nml.res.in'},
     {'name': 'Jammu & Kashmir Bank (J&K Bank)', 'slug': 'jk-bank', 'website': 'https://www.jkb.bank.in'},
     {'name': 'Himachal Pradesh Rajya Chayan Aayog (HPRCA)', 'slug': 'hprca', 'website': 'https://hprca.hp.gov.in'},
@@ -6329,6 +6330,100 @@ VERIFIED_JOBS = [
             'Important dates: apply on upsconline.nic.in from 14 January 2027 until 6 pm on 3 February 2027. '
             'Interview dates will be announced separately. Register on the portal and prepare your documents '
             'before the window opens.'
+        ),
+    },
+    {
+        'source': (
+            'Indian Coast Guard advertisement "Assistant Commandant - General Duty and Technical for 2028 Course '
+            '(Permanent Appointment)", Employment News 12-18 Dec 2026 (applications 14 Dec to 27 Dec 2026), '
+            'portal joinindiancoastguard.cdac.in'
+        ),
+        'slug': 'indian-coast-guard-assistant-commandant-2028-pa',
+        'watch_words': 'Assistant Commandant 2028\nCGCAT-2028\nCGCAT 2028\nCoast Guard Assistant Commandant 01/2028',
+        'summary_hi': (
+            'पद: असिस्टेंट कमांडेंट (ग्रुप A राजपत्रित), 2028 कोर्स, स्थायी नियुक्ति – कुल 119 (जनरल ड्यूटी 98, टेक्निकल 21; '
+            'पुरुष 84, महिला 35); रिक्तियाँ अनुमानित हैं\n'
+            'योग्यता: जनरल ड्यूटी – 12वीं तक गणित और भौतिकी के साथ किसी मान्यता प्राप्त विश्वविद्यालय की डिग्री; '
+            'टेक्निकल – नौसेना वास्तुकला, मैकेनिकल, मरीन, इलेक्ट्रिकल, इलेक्ट्रॉनिक्स आदि में इंजीनियरिंग डिग्री\n'
+            'आयु: 21–25 वर्ष (1 जुलाई 2027 को), यानी जन्म 2 जुलाई 2002 से 1 जुलाई 2006 के बीच; SC/ST को 5 और OBC (NCL) को 3 वर्ष की छूट\n'
+            'वेतन: पे लेवल 10, ₹56,100 से शुरू\n'
+            'चयन: CGCAT (ऑनलाइन परीक्षा, अनुमानित तारीख 16 जनवरी 2027), फिर PSB, FSB और मेडिकल\n'
+            'शुल्क: ₹550; SC/ST को छूट\n'
+            'आवेदन: 14 दिसंबर 2026 से 27 दिसंबर 2026, रात 11:30 बजे तक (joinindiancoastguard.cdac.in)'
+        ),
+        'location': ('Coast Guard Headquarters, Directorate of Recruitment', 'Noida', 'Uttar Pradesh', ''),
+        'qualification': 'graduate',
+        'title': 'Indian Coast Guard Assistant Commandant 2028 Recruitment (119 Posts, Apply by 27 Dec)',
+        'organization': 'coast-guard',
+        'category': 'defence',
+        'vacancies': 119,
+        'application_start_date': datetime.date(2026, 12, 14),
+        'application_end_date': datetime.date(2026, 12, 27),
+        'exam_date': datetime.date(2027, 1, 16),
+        'max_age': 25,
+        'min_age': 21,
+        'salary_min': Decimal('56100'),
+        'salary_max': None,
+        'application_fee': Decimal('550'),
+        'application_link': 'https://joinindiancoastguard.cdac.in',
+        'meta_description': (
+            'Indian Coast Guard Assistant Commandant 2028 (GD and Technical): 119 posts. Apply online till '
+            '27 Dec 2026, 11:30 pm. Fee Rs 550. CGCAT on 16 Jan 2027.'
+        ),
+        'eligibility': (
+            'General Duty (men and women): a degree from a recognised university, with Mathematics and Physics as '
+            'subjects up to Intermediate or Class 12 of the 10+2+3 scheme (or equivalent).\n\n'
+            'Technical (men and women): a degree in Naval Architecture, Mechanical, Marine, Automotive, Mechatronics, '
+            'Industrial and Production, Metallurgy, Design, Aeronautical, Aerospace, Electrical, Electronics, '
+            'Telecommunication, Instrumentation and Control, Electronics and Communication, Power Engineering or '
+            'Power Electronics, or an equivalent qualification in these disciplines recognised by the Institution of '
+            'Engineers (India) as exempting Sections A and B of its associate membership examination.\n\n'
+            'Age: 21 to 25 years on 1 July 2027, that is, born between 2 July 2002 and 1 July 2006, both dates '
+            'inclusive. Five years of relaxation for serving Coast Guard personnel or equivalent personnel of the '
+            'Army, Navy and Air Force. SC and ST candidates get five more years and OBC (non-creamy layer) '
+            'candidates three, but only where posts are reserved for them.\n\n'
+            'Final-year students may apply, but must submit proof of passing the degree before 31 October 2027, and '
+            'no extension is given. Candidates with an integrated post-graduate degree can apply with a certificate '
+            'from the institution showing they are eligible for the award of the graduation degree.\n\n'
+            'Not eligible: anyone withdrawn on disciplinary grounds from another service training academy or '
+            'government training institution, anyone arrested, convicted, prosecuted or with a criminal case '
+            'pending when applying, and anyone debarred from public service examinations. Date of birth and gender '
+            'cannot be changed at any later stage.'
+        ),
+        'description': (
+            'The Indian Coast Guard, an armed force of the Union under the Ministry of Defence, has invited online '
+            'applications from men and women for Assistant Commandant (Group A gazetted officer) in the General '
+            'Duty and Technical branches, for the 2028 course, on Permanent Appointment. Applications close on '
+            '27 December 2026 at 11:30 pm, so apply without waiting for the last day.\n\n'
+            'Vacancies (tentative and subject to change): General Duty 98 (69 men, 29 women) and Technical 21 '
+            '(15 men, 6 women), a total of 119. Reservation follows the latest Government of India orders.\n\n'
+            'Pay: Assistant Commandant is Pay Level 10, starting at Rs 56,100 a month. The notice lists later '
+            'ranks up to Director General (Level 16, Rs 2,05,400).\n\n'
+            'Selection has five stages and clearing the first four is compulsory:\n'
+            '1. Stage I, CGCAT: a computer-based online test in English at centres across India, tentatively on '
+            '16 January 2027. It has 100 multiple-choice questions, 25 each in English, Reasoning and Numerical '
+            'Ability, General Science and Mathematical Aptitude, and General Knowledge. Each correct answer gives '
+            '4 marks and each wrong answer costs 1 mark. The time allowed is 2 hours.\n'
+            '2. Stage II, Preliminary Selection Board (PSB), tentatively February 2027. It is qualifying only.\n'
+            '3. Stage III, Final Selection Board (FSB), tentatively March to September 2027.\n'
+            '4. Stage IV, medical examination, tentatively April to October 2027.\n'
+            '5. Stage V, induction, tentatively December 2027.\n'
+            'The final all-India merit list uses the marks from Stage I and Stage III and the vacancies in each '
+            'branch. A candidate eligible for both branches can apply to both and give first and second '
+            'preferences; shortlisting for Stage II uses the first preference only.\n\n'
+            'Medical standards: minimum height 157 cm for men and 152 cm for women, with a relaxation of up to '
+            '5 cm for Gorkhas and for candidates from Assam, Nagaland, Mizoram, Meghalaya, Arunachal Pradesh, '
+            'Manipur, Tripura, Garhwal, Sikkim and the local tribes of the Andaman and Nicobar Islands, and up to '
+            '2 cm for Lakshadweep. Weight is judged by the height and age chart on the portal.\n\n'
+            'Fee: Rs 550, paid by net banking, card or UPI. SC and ST candidates pay nothing. The fee is not '
+            'refunded. If you submit more than one application, only the latest is kept and the earlier fees are '
+            'not returned.\n\n'
+            'How to apply: register on joinindiancoastguard.cdac.in with an email ID and mobile number that stay '
+            'valid until at least 31 January 2028. Upload a photo (100 to 200 KB), a signature (80 to 150 KB) and '
+            'the other required documents as JPEG files of 100 KB to 5 MB each, and live image capture is part '
+            'of registration. Choose three examination cities. The remaining documents are uploaded only if you '
+            'are shortlisted for Stage II. For queries write to dte-rectofficer@indiancoastguard.nic.in. '
+            'The Coast Guard warns that selection is on merit only and that candidates should not pay agents.'
         ),
     },
 ]
