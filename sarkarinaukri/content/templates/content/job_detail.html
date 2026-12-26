@@ -3,6 +3,9 @@
 
 {% block title %}{{ job.page_title }}{% endblock %}
 {% block meta_description %}{{ job.meta_description|default:job.description|truncatechars:160 }}{% endblock %}
+{% block og_title %}{{ job.page_title }}{% endblock %}
+{% block og_description %}{{ job.meta_description|default:job.description|truncatechars:160 }}{% endblock %}
+{% block og_type %}article{% endblock %}
 {% block nav_jobs %}active{% endblock %}
 {% block body_class %}page-jobs{% endblock %}
 {% block robots %}{% if job.is_indexable %}index, follow{% else %}noindex, follow{% endif %}{% endblock %}
@@ -88,6 +91,11 @@
                         </div>
                         <div class="detail-card-body">
                             <h1 class="detail-title">{{ job.title }}</h1>
+                            <div class="share-row" style="display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 12px;align-items:center;font-size:.9rem">
+                                <span style="color:#475569">{% t "Share:" %}</span>
+                                <a href="https://wa.me/?text={{ job.title|urlencode }}%20https%3A%2F%2Fwww.sarkarinaukriresult.online{{ request.path|urlencode }}" target="_blank" rel="noopener" style="background:#15803d;color:#fff;padding:4px 12px;border-radius:6px;text-decoration:none"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                                <a href="https://t.me/share/url?url=https%3A%2F%2Fwww.sarkarinaukriresult.online{{ request.path|urlencode }}&text={{ job.title|urlencode }}" target="_blank" rel="noopener" style="background:#0369a1;color:#fff;padding:4px 12px;border-radius:6px;text-decoration:none"><i class="fab fa-telegram"></i> Telegram</a>
+                            </div>
 
                             {% if not job.is_open and job.application_end_date %}
                             <style>
