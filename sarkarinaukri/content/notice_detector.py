@@ -285,15 +285,17 @@ def run_detection(run=None):
     if run is None:
         run = DetectorRun.objects.create(slot=-int(time.time()))  # manual runs use a negative slot
     lines, new_total = [], 0
+    stored_pages = set(DetectedNotice.objects.values_list('page', flat=True).distinct())
     for source in SOURCES:
         try:
             items = check_source(source)
         except Exception as e:  # one broken site must not stop the others
             lines.append(f"{source['name']} ({source['url']}): could not read ({type(e).__name__}: {str(e)[:120]})")
             continue
-        # A page counts as checked before if an earlier finished run read it
-        # successfully (its report line then starts with a link count)
-        first_time = not DetectorRun.objects.filter(
+        # A page counts as checked before if notices from it are stored, or if an earlier finished
+        # run read it successfully (its report line then starts with a link count). The stored-pages
+        # check is one query per run; the report search only runs for pages that listed nothing yet.
+        first_time = source['url'] not in stored_pages and not DetectorRun.objects.filter(
             finished_at__isnull=False, report__regex=r'\(' + re.escape(source['url']) + r'\): [0-9]'
         ).exclude(pk=run.pk).exists()
         known = set(DetectedNotice.objects.filter(url__in=[u for u, _ in items]).values_list('url', flat=True))
@@ -320,7 +322,93 @@ def run_detection(run=None):
     run.report = '\n'.join(lines)
     run.save(update_fields=['finished_at', 'new_count', 'report'])
     logger.info('Notice check done: %s new. %s', new_total, ' | '.join(lines))
+    try:
+        send_new_notice_alert(run)
+    except Exception:  # an alert problem must never lose the run
+        logger.exception('Notice alert failed')
     return run
+
+
+# ---------------------------------------------------------------------------
+# Instant alert to the editor (private Telegram bot) and the cron endpoint
+#
+# Set TELEGRAM_ALERT_BOT_TOKEN and TELEGRAM_ALERT_CHAT_ID (your own chat with
+# a private bot, not the public channel) to get a message the moment a check
+# finds new notices. Without them nothing is sent.
+
+TELEGRAM_LIMIT = 3800
+MAX_ALERT_ITEMS = 40
+
+
+def send_telegram(text):
+    import json
+    import os
+    token = os.environ.get('TELEGRAM_ALERT_BOT_TOKEN', '').strip()
+    chat = os.environ.get('TELEGRAM_ALERT_CHAT_ID', '').strip()
+    if not token or not chat:
+        return False
+    body = json.dumps({'chat_id': chat, 'text': text, 'disable_web_page_preview': True}).encode()
+    req = urllib.request.Request(f'https://api.telegram.org/bot{token}/sendMessage', data=body,
+                                 headers={'Content-Type': 'application/json'})
+    urllib.request.urlopen(req, timeout=20).read()
+    return True
+
+
+def send_new_notice_alert(run):
+    """Messages the editor the notices this run found, those tied to a job already on the site first."""
+    from .models import DetectedNotice
+    notices = list(DetectedNotice.objects.filter(status='new', found_at__gte=run.started_at)
+                   .select_related('job').order_by('-job_id', 'source')[:MAX_ALERT_ITEMS + 1])
+    if not notices:
+        return
+    more = len(notices) > MAX_ALERT_ITEMS
+    entries = []
+    for n in notices[:MAX_ALERT_ITEMS]:
+        tag = f'\n   -> for job: {n.job.title[:70]}' if n.job_id else ''
+        entries.append(f'[{n.source}] {n.title[:140]}{tag}\n   {n.url}')
+    header = f'{min(len(notices), MAX_ALERT_ITEMS)}{"+" if more else ""} new official notice(s):'
+    chunks, current = [], header
+    for e in entries:
+        if len(current) + len(e) + 2 > TELEGRAM_LIMIT:
+            chunks.append(current)
+            current = e
+        else:
+            current += '\n\n' + e
+    chunks.append(current)
+    for c in chunks:
+        send_telegram(c)
+
+
+def run_detector_view(request):
+    """GET/POST /internal/run-detector/ with the secret in header X-Cron-Key (or ?key=), meant for an
+    outside scheduler every 15 minutes. 404 unless DETECTOR_CRON_KEY (or DIGEST_CRON_KEY) is set."""
+    import datetime
+    import hmac
+    import os
+    from django.http import Http404, JsonResponse
+    from django.utils import timezone
+    from django.db import connection
+    from .models import DetectorRun
+
+    secret = os.environ.get('DETECTOR_CRON_KEY') or os.environ.get('DIGEST_CRON_KEY', '')
+    given = request.headers.get('X-Cron-Key') or request.GET.get('key', '')
+    if len(secret) < 16 or not hmac.compare_digest(given.encode(), secret.encode()):
+        raise Http404()
+    recent = timezone.now() - datetime.timedelta(minutes=30)
+    if DetectorRun.objects.filter(finished_at__isnull=True, started_at__gte=recent).exists():
+        return JsonResponse({'started': False, 'reason': 'a check is still running'}, status=409)
+    run = DetectorRun.objects.create(slot=-int(time.time() * 1000))  # outside runs use a negative slot
+
+    def work():
+        try:
+            run_detection(run)
+        except Exception:
+            logger.exception('Notice check failed')
+        finally:
+            connection.close()
+
+    threading.Thread(target=work, name='notice-detector-cron', daemon=True).start()
+    return JsonResponse({'started': True}, status=202)
 
 
 # ---------------------------------------------------------------------------
