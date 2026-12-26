@@ -6250,6 +6250,87 @@ VERIFIED_JOBS = [
             'keralapsc.gov.in before applying.'
         ),
     },
+    {
+        'source': 'UPSC Advertisement No. 16/2026, published 26 Dec 2026 (official PDF on upsc.gov.in)',
+        'slug': 'upsc-advt-16-2026-jso-psychology-vet-officer',
+        'watch_words': '16/2026\nJunior Scientific Officer (Psychology)\nVeterinary Officer Government of NCT of Delhi',
+        'summary_hi': (
+            'पद: कुल 17 – जूनियर साइंटिफिक ऑफिसर (मनोविज्ञान), रेलवे बोर्ड 3; पशु चिकित्सा अधिकारी, दिल्ली सरकार का विकास विभाग 14 (विज्ञापन 16/2026)\n'
+            'योग्यता: JSO – मनोविज्ञान में मास्टर्स और 2 वर्ष का अनुभव; पशु चिकित्सा अधिकारी – भारतीय पशु चिकित्सा परिषद अधिनियम 1984 के तहत मान्य पशु चिकित्सा डिग्री और पंजीकरण\n'
+            'आयु: JSO – UR 30 वर्ष; पशु चिकित्सा अधिकारी – UR/EWS 35, SC 40 वर्ष; दिव्यांग को 10 वर्ष तक अतिरिक्त छूट\n'
+            'वेतन: JSO – लेवल-8; पशु चिकित्सा अधिकारी – लेवल-10 और NPA\n'
+            'चयन: आवेदन के आधार पर शॉर्टलिस्ट, फिर साक्षात्कार (भर्ती परीक्षा भी हो सकती है)\n'
+            'शुल्क: ₹25; महिलाएँ, SC, ST और दिव्यांग निःशुल्क\n'
+            'आवेदन: 14 जनवरी 2027 से 3 फरवरी 2027, शाम 6 बजे तक (upsconline.nic.in)'
+        ),
+        'location': ('Dholpur House, Shahjahan Road', 'New Delhi', 'Delhi', '110069'),
+        'qualification': 'graduate',
+        'title': 'UPSC JSO Psychology and Veterinary Officer Recruitment 2026 (17 Posts, Advt 16/2026)',
+        'organization': 'upsc',
+        'category': 'medical',
+        'vacancies': 17,
+        'application_start_date': datetime.date(2027, 1, 14),
+        'application_end_date': datetime.date(2027, 2, 3),
+        'exam_date': None,
+        'max_age': 40,
+        'min_age': None,
+        'salary_min': Decimal('47600'),
+        'salary_max': Decimal('177500'),
+        'application_fee': Decimal('25'),
+        'application_link': 'https://upsconline.nic.in',
+        'meta_description': (
+            'UPSC Advt 16/2026: 3 JSO (Psychology) and 14 Veterinary Officer (Delhi) posts. '
+            'Apply online 14 Jan to 3 Feb 2027, 6 pm. Fee Rs 25.'
+        ),
+        'eligibility': (
+            'Junior Scientific Officer (Psychology), 3 posts: a Master\'s degree in Psychology from a recognised '
+            'university or equivalent, plus two years\' practical experience in psychology or in administering '
+            'intelligence, aptitude and personality tests, including occupational counselling and selecting '
+            'candidates for job allocation, in central or state government, the HR departments of research '
+            'institutions, semi-government organisations or academic institutions. Desirable: two years\' '
+            'experience in accident research in similar bodies.\n\n'
+            'Veterinary Officer, 14 posts: a recognised veterinary qualification from an institution listed in the '
+            'First or Second Schedule to the Indian Veterinary Council Act, 1984 (in India or abroad), and '
+            'registration with a State Veterinary Council or the Veterinary Council of India. Desirable: at least '
+            'six months\' professional experience handling dairy, cattle or poultry work.\n\n'
+            'Upper age limit: 30 years for the JSO post; 35 years for unreserved and EWS candidates and 40 for SC '
+            'candidates for the Veterinary Officer post. Candidates with benchmark disabilities get up to 10 more '
+            'years. UPSC may relax the qualifications for otherwise well-qualified candidates, with reasons '
+            'recorded in writing. Eligibility in every respect is judged on the closing date, 3 February 2027.'
+        ),
+        'description': (
+            'The Union Public Service Commission has advertised 17 Group A and Group B gazetted posts under '
+            'Advertisement No. 16/2026. The vacancies were published on 26 December 2026, but the online '
+            'application window opens only on 14 January 2027.\n\n'
+            'The posts:\n'
+            '1. Junior Scientific Officer (Psychology), Railway Board, Ministry of Railways: 3 vacancies '
+            '(all unreserved, one of them reserved for a candidate with a benchmark disability, specifically '
+            'deaf or hard of hearing). Level 8 of the 7th Pay Commission pay matrix (Rs 47,600 to 1,51,100 '
+            'basic). A Railway Service Group B gazetted, non-ministerial post. Probation is two years. '
+            'Headquarters are in New Delhi, and officers can be posted anywhere in India. The duties include '
+            'psychological aptitude tests, case studies of railway staff involved in accidents and research on '
+            'human factors in accidents. The post falls under the New Pension Scheme.\n'
+            '2. Veterinary Officer, Development Department, Government of NCT of Delhi: 14 vacancies (UR 9, '
+            'EWS 2, SC 3). Level 10 of the pay matrix (Rs 56,100 to 1,77,500 basic) plus non-practising '
+            'allowance; private practice of any kind, including consultation and laboratory practice, is not '
+            'allowed. A permanent General Central Service Group A gazetted, non-ministerial post, with one year '
+            'of probation, based in Delhi. The work covers treating sick livestock and companion animals, '
+            'vaccination against contagious diseases, veterinary aid in natural calamities, health certificates '
+            'for insured cattle, post-mortems in medico-legal cases, state schemes and animal husbandry '
+            'extension work. This post is not reserved for, but is suitable for, candidates with benchmark '
+            'disabilities.\n\n'
+            'Selection: UPSC usually shortlists candidates on the information in the online application and '
+            'calls them for an interview, and may hold a Recruitment Test first. Shortlisting can use the '
+            'desirable qualifications or more experience than the minimum, so enter every qualification and '
+            'upload experience certificates in the prescribed format. The minimum interview score is 50 out of '
+            '100 for unreserved, 45 for OBC and 40 for SC, ST and disabled candidates.\n\n'
+            'Fee: Rs 25, paid online by card, UPI or net banking. Women, SC, ST and disabled candidates pay no '
+            'fee, and the fee is not refunded. Applications cannot be withdrawn after submission.\n\n'
+            'Important dates: apply on upsconline.nic.in from 14 January 2027 until 6 pm on 3 February 2027. '
+            'Interview dates will be announced separately. Register on the portal and prepare your documents '
+            'before the window opens.'
+        ),
+    },
 ]
 
 
