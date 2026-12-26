@@ -13,6 +13,7 @@ from wagtail.documents import urls as wagtaildocs_urls
 from content.feed_views import notices_feed
 from search import views as search_views
 from home import views as home_views
+from notifications import views as notification_views
 from .sitemaps import sitemaps
 from content.search_ping import INDEXNOW_KEY, SITE_URL
 
@@ -58,6 +59,7 @@ urlpatterns = [
     path("sitemap.xml", sitemap, {"sitemaps": sitemaps},
          name="django.contrib.sitemaps.views.sitemap"),
     path("robots.txt", robots_txt, name="robots_txt"),
+    path("sw.js", notification_views.service_worker, name="service_worker"),
     path("ads.txt", ads_txt, name="ads_txt"),
     path("favicon.ico", RedirectView.as_view(url="/static/img/favicon.ico", permanent=True)),
     path(f"{INDEXNOW_KEY}.txt", indexnow_key, name="indexnow_key"),

@@ -1,7 +1,7 @@
 # notifications/admin.py
 
 from django.contrib import admin
-from .models import UserPreference, NotificationLog, NotificationTemplate, AlertRule, EmailSubscriber
+from .models import UserPreference, NotificationLog, NotificationTemplate, AlertRule, EmailSubscriber, PushSubscription
 
 
 # Hidden from the admin (never used; data kept): admin.register(UserPreference)
@@ -41,3 +41,12 @@ class EmailSubscriberAdmin(admin.ModelAdmin):
     list_filter = ('confirmed', 'state')
     search_fields = ('email',)
     readonly_fields = ('token', 'confirmed_at', 'last_sent_at')
+
+
+@admin.register(PushSubscription)
+class PushSubscriptionAdmin(admin.ModelAdmin):
+    list_display = ('short_endpoint', 'last_sent_at', 'created_at')
+    readonly_fields = ('endpoint', 'p256dh', 'auth', 'last_sent_at')
+
+    def short_endpoint(self, obj):
+        return obj.endpoint[:70]

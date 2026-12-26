@@ -294,3 +294,11 @@ CSRF_TRUSTED_ORIGINS = [
     'http://localhost:8000',
 ]
 
+
+
+# ============= WEB PUSH =============
+# Browser push is switched on only when both keys are set as Railway variables.
+# Make a pair with: python manage.py generate_vapid_keys
+VAPID_PUBLIC_KEY = _os.environ.get('VAPID_PUBLIC_KEY', '')
+VAPID_PRIVATE_KEY = _os.environ.get('VAPID_PRIVATE_KEY', '')
+VAPID_CONTACT = _os.environ.get('VAPID_CONTACT', 'mailto:noreply@sarkarinaukriresult.online')

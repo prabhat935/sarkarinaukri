@@ -15,3 +15,4 @@ django-redis
 redis
 google-auth
 requests
+pywebpush

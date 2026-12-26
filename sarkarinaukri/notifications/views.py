@@ -147,3 +147,65 @@ def email_unsubscribe(request, token):
     if sub:
         sub.delete()
     return _message(request, 'Unsubscribed', 'Your email address has been removed. You will get no more emails from us.')
+
+
+
+# ---- Browser push (no account, no personal data) ----
+import json
+from django.http import HttpResponse
+from .models import PushSubscription
+
+SW_JS = """self.addEventListener('push', function (e) {
+  var d = {};
+  try { d = e.data.json(); } catch (x) {}
+  e.waitUntil(self.registration.showNotification(d.title || 'New government jobs', {
+    body: d.body || '', icon: '/static/img/apple-touch-icon.png', badge: '/static/img/favicon.png',
+    data: { url: d.url || '/' }, tag: 'new-jobs', renotify: true
+  }));
+});
+self.addEventListener('notificationclick', function (e) {
+  e.notification.close();
+  var url = (e.notification.data && e.notification.data.url) || '/';
+  e.waitUntil(clients.openWindow(url));
+});
+"""
+
+
+def service_worker(request):
+    r = HttpResponse(SW_JS, content_type='application/javascript')
+    r['Service-Worker-Allowed'] = '/'
+    r['Cache-Control'] = 'no-cache'
+    return r
+
+
+def _json_body(request):
+    try:
+        return json.loads(request.body.decode('utf-8') or '{}')
+    except ValueError:
+        return {}
+
+
+@require_POST
+def push_subscribe(request):
+    ip = (request.META.get('HTTP_X_FORWARDED_FOR', '').split(',')[0].strip() or request.META.get('REMOTE_ADDR', ''))
+    key = 'pushsub:' + ip
+    if cache.get(key, 0) >= 20:
+        return JsonResponse({'ok': False}, status=429)
+    cache.set(key, cache.get(key, 0) + 1, 3600)
+    d = _json_body(request)
+    keys = d.get('keys') or {}
+    endpoint, p256dh, auth = d.get('endpoint', ''), keys.get('p256dh', ''), keys.get('auth', '')
+    if not (isinstance(endpoint, str) and endpoint.startswith('https://') and len(endpoint) <= 1000
+            and isinstance(p256dh, str) and isinstance(auth, str)
+            and 0 < len(p256dh) <= 200 and 0 < len(auth) <= 100):
+        return JsonResponse({'ok': False}, status=400)
+    PushSubscription.objects.update_or_create(endpoint=endpoint, defaults={'p256dh': p256dh, 'auth': auth})
+    return JsonResponse({'ok': True})
+
+
+@require_POST
+def push_unsubscribe(request):
+    endpoint = _json_body(request).get('endpoint', '')
+    if isinstance(endpoint, str):
+        PushSubscription.objects.filter(endpoint=endpoint).delete()
+    return JsonResponse({'ok': True})

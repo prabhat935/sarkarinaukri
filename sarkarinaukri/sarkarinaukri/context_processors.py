@@ -65,6 +65,7 @@ def monetization_context(request):
     Add monetization settings (Google AdSense, Analytics) to template context
     """
     return {
+        'vapid_public_key': settings.VAPID_PUBLIC_KEY if settings.VAPID_PRIVATE_KEY else '',
         'google_adsense_client_id': settings.GOOGLE_ADSENSE_CLIENT_ID,
         'google_adsense_enabled': settings.GOOGLE_ADSENSE_ENABLED,
         # The site owner's devices never load ads, so they cannot click their

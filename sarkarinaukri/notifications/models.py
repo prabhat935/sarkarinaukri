@@ -158,3 +158,16 @@ class EmailSubscriber(models.Model):
 
     def __str__(self):
         return self.email
+
+
+class PushSubscription(models.Model):
+    """A browser that agreed to push notifications of new jobs. No personal data: just the
+    browser's push address and keys. Removed when the browser unsubscribes or the push service says it is gone."""
+    endpoint = models.TextField(unique=True)
+    p256dh = models.CharField(max_length=200)
+    auth = models.CharField(max_length=100)
+    last_sent_at = models.DateTimeField(null=True, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    def __str__(self):
+        return self.endpoint[:60]

@@ -316,6 +316,34 @@
                             </div>
                             <small style="opacity:.8">{% t "Free. One email a day at most. Unsubscribe anytime." %}</small>
                         </form>
+                        {% if vapid_public_key %}
+                        <button type="button" id="push-btn" hidden data-key="{{ vapid_public_key }}" style="margin-top:10px;padding:7px 14px;border:0;border-radius:6px;background:#0369a1;color:#fff;font-weight:700"><i class="fas fa-bell"></i> <span>{% t "Get job alerts in this browser" %}</span></button>
+                        <script>
+                        (function () {
+                          var b = document.getElementById('push-btn');
+                          if (!b || !('serviceWorker' in navigator) || !('PushManager' in window) || !('Notification' in window)) return;
+                          var label = b.querySelector('span'), on = 'Job alerts on - click to turn off', off = label.textContent;
+                          function tok() { var i = document.querySelector('input[name=csrfmiddlewaretoken]'); return i ? i.value : ''; }
+                          function post(u, d) { return fetch(u, {method: 'POST', headers: {'Content-Type': 'application/json', 'X-CSRFToken': tok()}, body: JSON.stringify(d)}); }
+                          function key(k) { var p = '='.repeat((4 - k.length % 4) % 4), s = (k + p).replace(/-/g, '+').replace(/_/g, '/'), r = atob(s), a = new Uint8Array(r.length); for (var i = 0; i < r.length; i++) a[i] = r.charCodeAt(i); return a; }
+                          navigator.serviceWorker.register('/sw.js').then(function (reg) {
+                            b.hidden = false;
+                            reg.pushManager.getSubscription().then(function (s) { if (s) label.textContent = on; });
+                            b.onclick = function () {
+                              reg.pushManager.getSubscription().then(function (s) {
+                                if (s) { post('{% url "push_unsubscribe" %}', {endpoint: s.endpoint}); s.unsubscribe(); label.textContent = off; return; }
+                                Notification.requestPermission().then(function (p) {
+                                  if (p !== 'granted') return;
+                                  reg.pushManager.subscribe({userVisibleOnly: true, applicationServerKey: key(b.dataset.key)}).then(function (n) {
+                                    post('{% url "push_subscribe" %}', n.toJSON()); label.textContent = on;
+                                  });
+                                });
+                              });
+                            };
+                          }).catch(function () {});
+                        })();
+                        </script>
+                        {% endif %}
                     </div>
                     <div class="footer-links">
                         <div class="footer-column">
