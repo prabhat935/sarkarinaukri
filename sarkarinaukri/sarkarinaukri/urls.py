@@ -72,6 +72,7 @@ urlpatterns = [
     path("tools/age-eligibility-calculator/", home_views.age_calculator, name="age_calculator"),
     # Private read-only feed for the editor's assistant (404 unless NOTICE_FEED_TOKEN is set and sent)
     path("internal/notices-feed/", notices_feed, name="notices_feed"),
+    path("internal/run-digests/", notification_views.run_digests, name="run_digests"),
     path("tools/photo-signature-resizer/", home_views.photo_resizer, name="photo_resizer"),
     path("tools/ssc-typing-test/", home_views.typing_test, name="typing_test"),
     path("tools/7th-pay-commission-salary-calculator/", home_views.salary_calculator, name="salary_calculator"),

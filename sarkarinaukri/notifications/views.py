@@ -209,3 +209,54 @@ def push_unsubscribe(request):
     if isinstance(endpoint, str):
         PushSubscription.objects.filter(endpoint=endpoint).delete()
     return JsonResponse({'ok': True})
+
+
+
+# ---- Daily trigger for the two digests, called by an outside scheduler (e.g. cron-job.org) ----
+import hmac
+import os
+import tempfile
+import threading
+import time
+from django.http import Http404
+from django.views.decorators.csrf import csrf_exempt
+
+_LOCK_PATH = os.path.join(tempfile.gettempdir(), 'sn_digest.lock')
+
+
+def _run_digests():
+    import logging
+    from django.core.management import call_command
+    from django import db
+    log = logging.getLogger('digests')
+    try:
+        for name in ('send_job_digest', 'send_push_digest'):
+            try:
+                call_command(name)
+            except Exception:
+                log.exception('%s failed', name)
+    finally:
+        db.close_old_connections()
+        try:
+            os.remove(_LOCK_PATH)
+        except OSError:
+            pass
+
+
+@csrf_exempt
+def run_digests(request):
+    """GET/POST /internal/run-digests/ with the secret in header X-Cron-Key (or ?key=).
+    404 unless DIGEST_CRON_KEY is set, so the URL does not exist by default."""
+    secret = os.environ.get('DIGEST_CRON_KEY', '')
+    given = request.headers.get('X-Cron-Key') or request.GET.get('key', '')
+    if len(secret) < 16 or not hmac.compare_digest(given.encode(), secret.encode()):
+        raise Http404()
+    # One run at a time across both gunicorn workers; a lock older than 30 minutes is stale
+    try:
+        if os.path.exists(_LOCK_PATH) and time.time() - os.path.getmtime(_LOCK_PATH) > 1800:
+            os.remove(_LOCK_PATH)
+        os.close(os.open(_LOCK_PATH, os.O_CREAT | os.O_EXCL | os.O_WRONLY))
+    except FileExistsError:
+        return JsonResponse({'started': False, 'reason': 'already running'}, status=409)
+    threading.Thread(target=_run_digests, daemon=True).start()
+    return JsonResponse({'started': True}, status=202)
