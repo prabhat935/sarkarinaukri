@@ -253,10 +253,22 @@ CELERY_BEAT_SCHEDULE = {
 
 # ============= EMAIL CONFIGURATION =============
 
-EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
-EMAIL_HOST = 'localhost'
-EMAIL_PORT = 1025
-DEFAULT_FROM_EMAIL = 'noreply@sarkarinaukriresult.online'
+# Real mail is sent when EMAIL_HOST_USER is set as a Railway variable (any SMTP provider, e.g. Brevo);
+# without it, mail is printed to the console and nothing leaves the server.
+import os as _os
+if _os.environ.get('EMAIL_HOST_USER'):
+    EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
+    EMAIL_HOST = _os.environ.get('EMAIL_HOST', 'smtp-relay.brevo.com')
+    EMAIL_PORT = int(_os.environ.get('EMAIL_PORT', '587'))
+    EMAIL_USE_TLS = True
+    EMAIL_HOST_USER = _os.environ['EMAIL_HOST_USER']
+    EMAIL_HOST_PASSWORD = _os.environ.get('EMAIL_HOST_PASSWORD', '')
+    EMAIL_TIMEOUT = 15
+else:
+    EMAIL_BACKEND = 'django.core.mail.backends.console.EmailBackend'
+    EMAIL_HOST = 'localhost'
+    EMAIL_PORT = 1025
+DEFAULT_FROM_EMAIL = _os.environ.get('DEFAULT_FROM_EMAIL', 'Sarkari Naukri <noreply@sarkarinaukriresult.online>')
 
 
 # ============= CACHING CONFIGURATION =============

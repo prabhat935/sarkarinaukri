@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}{{ title }} - Sarkari Naukri{% endblock %}
+{% block robots %}noindex, nofollow{% endblock %}
+{% block adsense %}{% endblock %}
+{% block content %}
+<div class="container" style="max-width:640px;margin:40px auto;padding:0 16px">
+    <h1 style="font-size:1.5rem">{{ title }}</h1>
+    <p>{{ text }}</p>
+    <p><a href="/">Back to the homepage</a></p>
+</div>
+{% endblock %}

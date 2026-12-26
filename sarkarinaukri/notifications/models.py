@@ -2,7 +2,7 @@
 
 from django.db import models
 from django.contrib.auth.models import User
-from content.models import State, ExamCategory, Organization
+from content.models import State, ExamCategory, Organization, QualificationLevel
 
 
 class UserPreference(models.Model):
@@ -134,3 +134,27 @@ class AlertRule(models.Model):
 
     def __str__(self):
         return self.name
+
+
+class EmailSubscriber(models.Model):
+    """Visitor who asked for a daily email of new jobs. No account needed.
+    Double opt-in: nothing is sent until the link in the confirmation email is clicked."""
+    email = models.EmailField(unique=True)
+    token = models.CharField(max_length=40, unique=True, editable=False)
+    state = models.ForeignKey(State, on_delete=models.SET_NULL, null=True, blank=True,
+                              help_text="Only jobs for this state (plus all-India jobs); blank = all")
+    qualification = models.ForeignKey(QualificationLevel, on_delete=models.SET_NULL, null=True, blank=True,
+                                      help_text="Only jobs for this qualification (plus jobs with none set); blank = all")
+    confirmed = models.BooleanField(default=False)
+    confirmed_at = models.DateTimeField(null=True, blank=True)
+    last_sent_at = models.DateTimeField(null=True, blank=True)
+    created_at = models.DateTimeField(auto_now_add=True)
+
+    def save(self, *args, **kwargs):
+        if not self.token:
+            import secrets
+            self.token = secrets.token_urlsafe(24)[:40]
+        super().save(*args, **kwargs)
+
+    def __str__(self):
+        return self.email

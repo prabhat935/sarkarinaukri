@@ -1,7 +1,7 @@
 # notifications/admin.py
 
 from django.contrib import admin
-from .models import UserPreference, NotificationLog, NotificationTemplate, AlertRule
+from .models import UserPreference, NotificationLog, NotificationTemplate, AlertRule, EmailSubscriber
 
 
 # Hidden from the admin (never used; data kept): admin.register(UserPreference)
@@ -33,3 +33,11 @@ class AlertRuleAdmin(admin.ModelAdmin):
     list_filter = ('alert_type', 'is_active', 'state', 'exam_category', 'organization')
     search_fields = ('name', 'description')
     filter_horizontal = ('notify_users',)
+
+
+@admin.register(EmailSubscriber)
+class EmailSubscriberAdmin(admin.ModelAdmin):
+    list_display = ('email', 'confirmed', 'state', 'qualification', 'last_sent_at', 'created_at')
+    list_filter = ('confirmed', 'state')
+    search_fields = ('email',)
+    readonly_fields = ('token', 'confirmed_at', 'last_sent_at')

@@ -72,3 +72,78 @@ def save_job(request, job_id):
     
     except JobPosting.DoesNotExist:
         return JsonResponse({'status': 'error', 'message': 'Job not found'}, status=404)
+
+
+
+# ---- Daily job email for visitors (no account; double opt-in) ----
+from django.conf import settings
+from django.core.cache import cache
+from django.core.mail import send_mail
+from django.core.validators import validate_email
+from django.core.exceptions import ValidationError
+from django.urls import reverse
+from django.utils import timezone
+from .models import EmailSubscriber
+
+
+def _message(request, title, text, status=200):
+    return render(request, 'notifications/message.html', {'title': title, 'text': text}, status=status)
+
+
+def _abs(request, name, token):
+    return 'https://www.sarkarinaukriresult.online' + reverse(name, args=[token])
+
+
+@require_POST
+def email_subscribe(request):
+    if request.POST.get('website'):  # honeypot field, real visitors leave it empty
+        return _message(request, 'Check your inbox', 'If the address is valid, a confirmation email is on its way.')
+    email = (request.POST.get('email') or '').strip().lower()[:254]
+    try:
+        validate_email(email)
+    except ValidationError:
+        return _message(request, 'That email address does not look right', 'Please go back and try again.', 400)
+
+    ip = (request.META.get('HTTP_X_FORWARDED_FOR', '').split(',')[0].strip() or request.META.get('REMOTE_ADDR', ''))
+    key = 'emailsub:' + ip
+    if cache.get(key, 0) >= 5:
+        return _message(request, 'Too many requests', 'Please try again in an hour.', 429)
+    cache.set(key, cache.get(key, 0) + 1, 3600)
+
+    from content.models import State, QualificationLevel
+    state = State.objects.filter(pk=request.POST.get('state') or 0).first()
+    qual = QualificationLevel.objects.filter(pk=request.POST.get('qualification') or 0).first()
+    sub, created = EmailSubscriber.objects.get_or_create(email=email, defaults={'state': state, 'qualification': qual})
+    if not created and not sub.confirmed:
+        sub.state, sub.qualification = state, qual
+        sub.save()
+    # Already confirmed addresses get no email (so nobody can be spammed through this form)
+    if not sub.confirmed:
+        link = _abs(request, 'email_confirm', sub.token)
+        try:
+            send_mail(
+                'Confirm your Sarkari Naukri job alerts',
+                'Please confirm that you want a daily email of new government jobs from Sarkari Naukri '
+                '(www.sarkarinaukriresult.online).\n\nConfirm: %s\n\nIf you did not ask for this, ignore this email; '
+                'nothing will be sent to you.' % link,
+                settings.DEFAULT_FROM_EMAIL, [email])
+        except Exception:
+            return _message(request, 'Could not send the email', 'Please try again later.', 503)
+    return _message(request, 'Check your inbox', 'We sent a confirmation link to %s. Click it to start the daily job email.' % email)
+
+
+def email_confirm(request, token):
+    sub = EmailSubscriber.objects.filter(token=token).first()
+    if not sub:
+        return _message(request, 'Link not valid', 'This confirmation link is not valid or was removed.', 404)
+    if not sub.confirmed:
+        sub.confirmed, sub.confirmed_at = True, timezone.now()
+        sub.save()
+    return _message(request, 'You are subscribed', 'You will get an email on days when new jobs match your choices. Every email has an unsubscribe link.')
+
+
+def email_unsubscribe(request, token):
+    sub = EmailSubscriber.objects.filter(token=token).first()
+    if sub:
+        sub.delete()
+    return _message(request, 'Unsubscribed', 'Your email address has been removed. You will get no more emails from us.')

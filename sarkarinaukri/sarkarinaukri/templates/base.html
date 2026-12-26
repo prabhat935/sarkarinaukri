@@ -306,6 +306,16 @@
                            style="display:inline-flex;align-items:center;gap:8px;margin-top:10px;padding:8px 14px;border-radius:999px;background:#229ED9;color:#fff;font-weight:700;font-size:14px;text-decoration:none;">
                             <i class="fab fa-telegram-plane"></i> {% t "Join our Telegram channel" %}
                         </a>
+                        <form method="post" action="{% url 'email_subscribe' %}" class="footer-subscribe" style="margin-top:12px;max-width:340px">
+                            {% csrf_token %}
+                            <label for="sub-email" style="display:block;font-weight:700;font-size:14px;margin-bottom:4px"><i class="fas fa-envelope"></i> {% t "Get new jobs by email" %}</label>
+                            <div style="display:flex;gap:6px">
+                                <input id="sub-email" type="email" name="email" required maxlength="254" placeholder="you@example.com" autocomplete="email" style="flex:1;min-width:0;padding:7px 10px;border-radius:6px;border:1px solid #cbd5e1">
+                                <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+                                <button type="submit" style="padding:7px 14px;border:0;border-radius:6px;background:#15803d;color:#fff;font-weight:700">{% t "Subscribe" %}</button>
+                            </div>
+                            <small style="opacity:.8">{% t "Free. One email a day at most. Unsubscribe anytime." %}</small>
+                        </form>
                     </div>
                     <div class="footer-links">
                         <div class="footer-column">
