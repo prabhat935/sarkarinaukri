@@ -119,7 +119,8 @@ SOURCES = [
     # the big portals rarely cover. Each page was tested from India to load with a normal secure
     # connection. Not added (checked by hand): NHM Haryana (certificate does not verify), Punjab
     # Police (outdated TLS), HVPN, NHM Punjab and UP Metro (pages built by JavaScript), SGPGI (notices
-    # open inside the page, no links), UPRVUNL (career page lists no links).
+    # open inside the page, no links), UPRVUNL (career page lists no links), BHU (bhu.ac.in/rac
+    # redirects to an AngularJS page; its notices load by script, so the scan finds only menu links).
     {'name': 'UPPCL', 'kind': 'links', 'url': 'https://uppcl.org/uppcl/hi/page/vacancy-results'},
     {'name': 'UP NHM', 'kind': 'links', 'url': 'https://upnrhm.gov.in/'},
     {'name': 'UP Cooperative Bank', 'kind': 'links', 'url': 'https://upcbl.in/'},
